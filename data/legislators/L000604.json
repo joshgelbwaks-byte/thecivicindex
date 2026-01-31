@@ -1,0 +1,60 @@
+{
+  "bioguideId": "L000604",
+  "ids": {
+    "govtrack": 456960,
+    "votesmart": 16895,
+    "fec": [
+      "H4CO04348"
+    ],
+    "wikipedia": "Greg Lopez",
+    "ballotpedia": "Greg Lopez"
+  },
+  "name": {
+    "first": "Greg",
+    "last": "Lopez",
+    "officialFull": "Greg Lopez"
+  },
+  "bio": {
+    "birthday": "1964-06-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000604.jpg",
+  "websiteUrl": "https://lopez.house.gov",
+  "office": "2455 Rayburn House Office Building",
+  "phone": "202-225-4676",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2024-07-08",
+      "end": "2025-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://lopez.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-4676",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 157,
+    "votesWithParty": 148,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.26751592356688,
+    "attendancePercent": 100,
+    "nominateDim1": 0.894,
+    "nominateDim2": 0.448,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000604",
+    "congressGov": "https://www.congress.gov/member/greg-lopez/L000604",
+    "govtrack": "https://www.govtrack.us/congress/members/456960"
+  }
+}

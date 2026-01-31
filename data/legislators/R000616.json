@@ -1,0 +1,62 @@
+{
+  "bioguideId": "R000616",
+  "ids": {
+    "govtrack": 412759,
+    "opensecrets": "N00040666",
+    "votesmart": 179404,
+    "fec": [
+      "H8CA48035"
+    ],
+    "icpsr": 21960,
+    "wikipedia": "Harley Rouda",
+    "ballotpedia": "Harley Rouda"
+  },
+  "name": {
+    "first": "Harley",
+    "last": "Rouda",
+    "officialFull": "Harley Rouda"
+  },
+  "bio": {
+    "birthday": "1961-12-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000616.jpg",
+  "websiteUrl": "https://rouda.house.gov",
+  "office": "2300 Rayburn House Office Building",
+  "phone": "202-225-2415",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 48,
+      "url": "https://rouda.house.gov",
+      "office": "2300 Rayburn House Office Building",
+      "phone": "202-225-2415",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 793,
+    "votesWithParty": 782,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.61286254728878,
+    "attendancePercent": 100,
+    "nominateDim1": -0.336,
+    "nominateDim2": 0.559,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000616",
+    "congressGov": "https://www.congress.gov/member/harley-rouda/R000616",
+    "govtrack": "https://www.govtrack.us/congress/members/412759"
+  }
+}

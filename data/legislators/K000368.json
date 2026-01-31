@@ -1,0 +1,110 @@
+{
+  "bioguideId": "K000368",
+  "ids": {
+    "thomas": "01907",
+    "govtrack": 412286,
+    "opensecrets": "N00029260",
+    "votesmart": 28425,
+    "fec": [
+      "H8AZ01104"
+    ],
+    "cspan": 1031338,
+    "icpsr": 20902,
+    "wikipedia": "Ann Kirkpatrick",
+    "ballotpedia": "Ann Kirkpatrick"
+  },
+  "name": {
+    "first": "Ann",
+    "last": "Kirkpatrick",
+    "officialFull": "Ann Kirkpatrick"
+  },
+  "bio": {
+    "birthday": "1950-03-24",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000368.jpg",
+  "websiteUrl": "https://kirkpatrick.house.gov",
+  "office": "309 Cannon House Office Building",
+  "phone": "202-225-2542",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://kirkpatrick.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://kirkpatrick.house.gov",
+      "office": "330 Cannon House Office Building",
+      "phone": "202-225-3361",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://kirkpatrick.house.gov",
+      "office": "201 Cannon House Office Building",
+      "phone": "202-225-3361",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://kirkpatrick.house.gov",
+      "office": "309 Cannon House Office Building",
+      "phone": "202-225-2542",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://kirkpatrick.house.gov",
+      "office": "309 Cannon House Office Building",
+      "phone": "202-225-2542",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 838,
+    "votesWithParty": 824,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.32935560859188,
+    "attendancePercent": 100,
+    "nominateDim1": -0.169,
+    "nominateDim2": -0.01,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000368",
+    "congressGov": "https://www.congress.gov/member/ann-kirkpatrick/K000368",
+    "govtrack": "https://www.govtrack.us/congress/members/412286"
+  }
+}

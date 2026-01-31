@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hr7092-119",
+    "title": "RAYS Act",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Referred to the House Committee on Education and Workforce.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "hr",
+    "number": 7092,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7092"
+  },
+  {
+    "billId": "hr6782-119",
+    "title": "Public Health Air Quality Act of 2025",
+    "introducedDate": "2025-12-17",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-12-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 6782,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6782"
+  },
+  {
+    "billId": "hr6560-119",
+    "title": "National Flood Insurance Program Automatic Extension Act of 2025",
+    "introducedDate": "2025-12-10",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-12-10",
+    "congress": 119,
+    "type": "hr",
+    "number": 6560,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6560"
+  },
+  {
+    "billId": "hres926-119",
+    "title": "RESPECT Resolution",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, Education and Workforce, Foreign Affairs, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "hres",
+    "number": 926,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/926"
+  },
+  {
+    "billId": "hres675-119",
+    "title": "Expressing support for the designation of September 2025 as \"National Prostate Cancer Awareness Month\".",
+    "introducedDate": "2025-09-03",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-09-03",
+    "congress": 119,
+    "type": "hres",
+    "number": 675,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/675"
+  },
+  {
+    "billId": "hr5109-119",
+    "title": "To require the Administrator of the Transportation Security Administration of the United States to develop guidelines to improve returning citizens' access to the Transportation Worker Identification Credential program, to assist individuals in custody of Federal, State, and local prisons in pre-applying or preparing applications for Transportation Worker Identification Credential cards, and to assist individuals requesting an appeal or waiver of preliminary determination of ineligibility, and for other purposes.",
+    "introducedDate": "2025-09-03",
+    "latestAction": "Referred to the House Committee on Homeland Security.",
+    "latestActionDate": "2025-09-03",
+    "congress": 119,
+    "type": "hr",
+    "number": 5109,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5109"
+  },
+  {
+    "billId": "hres544-119",
+    "title": "Supporting the designation of the month of June 2025, as \"National Men's Health Month\".",
+    "introducedDate": "2025-06-25",
+    "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+    "latestActionDate": "2025-06-25",
+    "congress": 119,
+    "type": "hres",
+    "number": 544,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/544"
+  },
+  {
+    "billId": "hres495-119",
+    "title": "Supporting the designation of the week of June 9 through June 15, 2025, as \"National Men's Health Week\".",
+    "introducedDate": "2025-06-10",
+    "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+    "latestActionDate": "2025-06-10",
+    "congress": 119,
+    "type": "hres",
+    "number": 495,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/495"
+  },
+  {
+    "billId": "hr3805-119",
+    "title": "Protecting Community Television Act",
+    "introducedDate": "2025-06-06",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-06-06",
+    "congress": 119,
+    "type": "hr",
+    "number": 3805,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3805"
+  },
+  {
+    "billId": "hr2992-119",
+    "title": "To amend title 23, United States Code, and the Infrastructure Investment and Jobs Act with respect to vehicle roadside crashes, work zone safety, and for other purposes.",
+    "introducedDate": "2025-04-24",
+    "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+    "latestActionDate": "2025-04-24",
+    "congress": 119,
+    "type": "hr",
+    "number": 2992,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2992"
+  },
+  {
+    "billId": "hr2822-119",
+    "title": "To extend the National Flood Insurance Program through December 31, 2026.",
+    "introducedDate": "2025-04-10",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-04-10",
+    "congress": 119,
+    "type": "hr",
+    "number": 2822,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2822"
+  },
+  {
+    "billId": "hr2539-119",
+    "title": "FISCAL Act",
+    "introducedDate": "2025-04-01",
+    "latestAction": "Referred to the House Committee on Education and Workforce.",
+    "latestActionDate": "2025-04-01",
+    "congress": 119,
+    "type": "hr",
+    "number": 2539,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2539"
+  },
+  {
+    "billId": "hr2037-119",
+    "title": "Open RAN Outreach Act",
+    "introducedDate": "2025-03-11",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2025-07-15",
+    "congress": 119,
+    "type": "hr",
+    "number": 2037,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2037"
+  },
+  {
+    "billId": "hr1374-119",
+    "title": "Securing the Cities Improvement Act",
+    "introducedDate": "2025-02-14",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-03-11",
+    "congress": 119,
+    "type": "hr",
+    "number": 1374,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1374"
+  },
+  {
+    "billId": "hr9536-118",
+    "title": "To amend title 23, United States Code, and the Infrastructure Investment and Jobs Act with respect to vehicle roadside accidents, and for other purposes.",
+    "introducedDate": "2024-09-11",
+    "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+    "latestActionDate": "2024-09-12",
+    "congress": 118,
+    "type": "hr",
+    "number": 9536,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9536"
+  },
+  {
+    "billId": "hr9037-118",
+    "title": "Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act",
+    "introducedDate": "2024-07-15",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 664.",
+    "latestActionDate": "2024-12-05",
+    "congress": 118,
+    "type": "hr",
+    "number": 9037,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9037"
+  },
+  {
+    "billId": "hres1359-118",
+    "title": "Condemning the atrocities that occurred in New Orleans, Louisiana, on July 30, 1866, in which a White supremacist mob brutalized, terrorized, and killed dozens of Black Americans, and reaffirming the commitment of the House of Representatives to supporting the fundamental right to vote and to combating hatred, injustice, and White supremacy.",
+    "introducedDate": "2024-07-15",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2024-07-15",
+    "congress": 118,
+    "type": "hres",
+    "number": 1359,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1359"
+  },
+  {
+    "billId": "hr9036-118",
+    "title": "To amend the Small Business Act to provide for cancellation or repayment for Small Business Administration disaster loans, and for other purposes.",
+    "introducedDate": "2024-07-15",
+    "latestAction": "Referred to the House Committee on Small Business.",
+    "latestActionDate": "2024-07-15",
+    "congress": 118,
+    "type": "hr",
+    "number": 9036,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9036"
+  },
+  {
+    "billId": "hr8917-118",
+    "title": "Marijuana Misdemeanor Expungement Act",
+    "introducedDate": "2024-07-02",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2024-07-02",
+    "congress": 118,
+    "type": "hr",
+    "number": 8917,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8917"
+  },
+  {
+    "billId": "hres1325-118",
+    "title": "Supporting the designation of the month of June 2024, as \"National Men's Health Month\".",
+    "introducedDate": "2024-06-27",
+    "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+    "latestActionDate": "2024-06-27",
+    "congress": 118,
+    "type": "hres",
+    "number": 1325,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1325"
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "bioguideId": "N000127",
+  "ids": {
+    "thomas": "00867",
+    "govtrack": 408211,
+    "opensecrets": "N00021207",
+    "votesmart": 138505,
+    "fec": [
+      "H2MN08111"
+    ],
+    "cspan": 1001760,
+    "icpsr": 14263,
+    "wikipedia": "Rick Nolan",
+    "ballotpedia": "Rick Nolan"
+  },
+  "name": {
+    "first": "Richard",
+    "middle": "M.",
+    "last": "Nolan",
+    "officialFull": "Richard M. Nolan"
+  },
+  "bio": {
+    "birthday": "1943-12-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000127.jpg",
+  "websiteUrl": "https://nolan.house.gov",
+  "office": "2366 Rayburn House Office Building",
+  "phone": "202-225-6211",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1975-01-14",
+      "end": "1977-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 94
+    },
+    {
+      "type": "rep",
+      "start": "1977-01-04",
+      "end": "1979-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 95
+    },
+    {
+      "type": "rep",
+      "start": "1979-01-15",
+      "end": "1981-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 96
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://nolan.house.gov",
+      "office": "2447 Rayburn House Office Building",
+      "phone": "202-225-6211",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://nolan.house.gov",
+      "office": "2366 Rayburn House Office Building",
+      "phone": "202-225-6211",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 8,
+      "url": "https://nolan.house.gov",
+      "office": "2366 Rayburn House Office Building",
+      "phone": "202-225-6211",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 881,
+    "votesWithParty": 801,
+    "votesAgainstParty": 80,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.91940976163451,
+    "attendancePercent": 100,
+    "nominateDim1": -0.372,
+    "nominateDim2": -0.372,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000127",
+    "congressGov": "https://www.congress.gov/member/richard-nolan/N000127",
+    "govtrack": "https://www.govtrack.us/congress/members/408211"
+  }
+}

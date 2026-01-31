@@ -1,0 +1,103 @@
+{
+  "bioguideId": "S001191",
+  "ids": {
+    "thomas": "02099",
+    "govtrack": 412509,
+    "opensecrets": "N00033983",
+    "votesmart": 28338,
+    "fec": [
+      "H2AZ09019",
+      "S8AZ00197"
+    ],
+    "cspan": 68489,
+    "icpsr": 21300,
+    "wikipedia": "Kyrsten Sinema",
+    "ballotpedia": "Kyrsten Sinema"
+  },
+  "name": {
+    "first": "Kyrsten",
+    "last": "Sinema",
+    "officialFull": "Kyrsten Sinema"
+  },
+  "bio": {
+    "birthday": "1976-07-12",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001191.jpg",
+  "websiteUrl": "https://www.sinema.senate.gov",
+  "contactForm": "https://www.sinema.senate.gov/contact-kyrsten",
+  "office": "317 Hart Senate Office Building",
+  "phone": "202-224-4521",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 9,
+      "url": "http://sinema.house.gov",
+      "office": "1237 Longworth House Office Building",
+      "phone": "202-225-9888",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 9,
+      "url": "https://sinema.house.gov",
+      "office": "1530 Longworth House Office Building",
+      "phone": "202-225-9888",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 9,
+      "url": "https://sinema.house.gov",
+      "office": "1725 Longworth House Office Building",
+      "phone": "202-225-9888",
+      "congress": 115
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "AZ",
+      "party": "Independent",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.sinema.senate.gov",
+      "office": "317 Hart Senate Office Building",
+      "phone": "202-224-4521",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 586,
+    "votesWithParty": 564,
+    "votesAgainstParty": 22,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.24573378839591,
+    "attendancePercent": 100,
+    "nominateDim1": -0.186,
+    "nominateDim2": 0.387,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001191",
+    "congressGov": "https://www.congress.gov/member/kyrsten-sinema/S001191",
+    "govtrack": "https://www.govtrack.us/congress/members/412509"
+  }
+}

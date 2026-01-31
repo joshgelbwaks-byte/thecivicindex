@@ -1,0 +1,105 @@
+{
+  "bioguideId": "S000018",
+  "ids": {
+    "thomas": "01009",
+    "govtrack": 400606,
+    "opensecrets": "N00006446",
+    "votesmart": 22184,
+    "fec": [
+      "H4AZ01038",
+      "H2AZ06130"
+    ],
+    "cspan": 37033,
+    "icpsr": 29500,
+    "wikipedia": "Matt Salmon",
+    "ballotpedia": "Matt Salmon"
+  },
+  "name": {
+    "first": "Matt",
+    "last": "Salmon",
+    "officialFull": "Matt Salmon"
+  },
+  "bio": {
+    "birthday": "1958-01-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S000018.jpg",
+  "websiteUrl": "http://salmon.house.gov",
+  "contactForm": "https://salmon.house.gov/contact/email-me",
+  "office": "2349 Rayburn House Office Building",
+  "phone": "202-225-2635",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 1,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 1,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 1,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://salmon.house.gov",
+      "office": "2349 Rayburn House Office Building",
+      "phone": "202-225-2635",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://salmon.house.gov",
+      "office": "2349 Rayburn House Office Building",
+      "phone": "202-225-2635",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1092,
+    "votesWithParty": 1030,
+    "votesAgainstParty": 62,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.32234432234432,
+    "attendancePercent": 100,
+    "nominateDim1": 0.673,
+    "nominateDim2": -0.272,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S000018",
+    "congressGov": "https://www.congress.gov/member/matt-salmon/S000018",
+    "govtrack": "https://www.govtrack.us/congress/members/400606"
+  }
+}

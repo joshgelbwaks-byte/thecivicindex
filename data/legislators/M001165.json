@@ -1,0 +1,156 @@
+{
+  "bioguideId": "M001165",
+  "ids": {
+    "thomas": "01833",
+    "govtrack": 412190,
+    "opensecrets": "N00028152",
+    "votesmart": 28918,
+    "fec": [
+      "H6CA22125"
+    ],
+    "cspan": 85231,
+    "icpsr": 20703,
+    "wikipedia": "Kevin McCarthy",
+    "ballotpedia": "Kevin McCarthy (California)"
+  },
+  "name": {
+    "first": "Kevin",
+    "last": "McCarthy",
+    "officialFull": "Kevin McCarthy"
+  },
+  "bio": {
+    "birthday": "1965-01-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001165.jpg",
+  "websiteUrl": "https://kevinmccarthy.house.gov",
+  "office": "2468 Rayburn House Office Building",
+  "phone": "202-225-2915",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 22,
+      "url": "http://kevinmccarthy.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 22,
+      "url": "http://kevinmccarthy.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 22,
+      "url": "http://kevinmccarthy.house.gov",
+      "office": "326 Cannon House Office Building",
+      "phone": "202-225-2915",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 23,
+      "url": "http://kevinmccarthy.house.gov",
+      "office": "2421 Rayburn House Office Building",
+      "phone": "202-225-2915",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 23,
+      "url": "http://kevinmccarthy.house.gov",
+      "office": "2421 Rayburn House Office Building",
+      "phone": "202-225-2915",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://kevinmccarthy.house.gov",
+      "office": "2421 Rayburn House Office Building",
+      "phone": "202-225-2915",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://kevinmccarthy.house.gov",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-2915",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://kevinmccarthy.house.gov",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-2915",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2023-12-31",
+      "state": "CA",
+      "party": "Republican",
+      "district": 20,
+      "url": "https://kevinmccarthy.house.gov",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-2915",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 366,
+    "votesWithParty": 330,
+    "votesAgainstParty": 36,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.1639344262295,
+    "attendancePercent": 100,
+    "nominateDim1": 0.453,
+    "nominateDim2": 0.233,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001165",
+    "congressGov": "https://www.congress.gov/member/kevin-mccarthy/M001165",
+    "govtrack": "https://www.govtrack.us/congress/members/412190"
+  }
+}

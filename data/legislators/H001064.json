@@ -1,0 +1,100 @@
+{
+  "bioguideId": "H001064",
+  "ids": {
+    "thomas": "02170",
+    "govtrack": 412584,
+    "opensecrets": "N00031557",
+    "votesmart": 126058,
+    "fec": [
+      "H0WA03161"
+    ],
+    "cspan": 9269006,
+    "icpsr": 21369,
+    "wikipedia": "Denny Heck",
+    "ballotpedia": "Denny Heck"
+  },
+  "name": {
+    "first": "Denny",
+    "last": "Heck",
+    "officialFull": "Denny Heck"
+  },
+  "bio": {
+    "birthday": "1952-07-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001064.jpg",
+  "websiteUrl": "https://dennyheck.house.gov",
+  "office": "2452 Rayburn House Office Building",
+  "phone": "202-225-9740",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "http://dennyheck.house.gov",
+      "office": "425 Cannon House Office Building",
+      "phone": "202-225-9740",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "http://dennyheck.house.gov",
+      "office": "425 Cannon House Office Building",
+      "phone": "202-225-9740",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://dennyheck.house.gov",
+      "office": "2452 Cannon House Office Building",
+      "phone": "202-225-9740",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://dennyheck.house.gov",
+      "office": "2452 Rayburn House Office Building",
+      "phone": "202-225-9740",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 798,
+    "votesWithParty": 792,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.24812030075188,
+    "attendancePercent": 100,
+    "nominateDim1": -0.312,
+    "nominateDim2": -0.128,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001064",
+    "congressGov": "https://www.congress.gov/member/denny-heck/H001064",
+    "govtrack": "https://www.govtrack.us/congress/members/412584"
+  }
+}

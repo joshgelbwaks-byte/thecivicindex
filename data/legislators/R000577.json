@@ -1,0 +1,165 @@
+{
+  "bioguideId": "R000577",
+  "ids": {
+    "thomas": "01756",
+    "govtrack": 400352,
+    "opensecrets": "N00025280",
+    "votesmart": 45638,
+    "fec": [
+      "H2OH17109"
+    ],
+    "cspan": 1003608,
+    "icpsr": 20343,
+    "wikipedia": "Tim Ryan (Ohio politician)",
+    "ballotpedia": "Tim Ryan (Ohio)"
+  },
+  "name": {
+    "first": "Tim",
+    "middle": "J.",
+    "last": "Ryan",
+    "officialFull": "Tim Ryan"
+  },
+  "bio": {
+    "birthday": "1973-07-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000577.jpg",
+  "websiteUrl": "https://timryan.house.gov",
+  "office": "1126 Longworth House Office Building",
+  "phone": "202-225-5261",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://www.house.gov/timryan",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://www.house.gov/timryan",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://timryan.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://timryan.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://timryan.house.gov",
+      "office": "1421 Longworth House Office Building",
+      "phone": "202-225-5261",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "url": "http://timryan.house.gov",
+      "office": "1421 Longworth House Office Building",
+      "phone": "202-225-5261",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "url": "http://timryan.house.gov",
+      "office": "1421 Longworth House Office Building",
+      "phone": "202-225-5261",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://timryan.house.gov",
+      "office": "1126 Longworth House Office Building",
+      "phone": "202-225-5261",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://timryan.house.gov",
+      "office": "1126 Longworth House Office Building",
+      "phone": "202-225-5261",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://timryan.house.gov",
+      "office": "1126 Longworth House Office Building",
+      "phone": "202-225-5261",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 830,
+    "votesWithParty": 824,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.27710843373494,
+    "attendancePercent": 100,
+    "nominateDim1": -0.402,
+    "nominateDim2": 0.208,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000577",
+    "congressGov": "https://www.congress.gov/member/tim-ryan/R000577",
+    "govtrack": "https://www.govtrack.us/congress/members/400352"
+  }
+}

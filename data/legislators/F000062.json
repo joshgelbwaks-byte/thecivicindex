@@ -1,0 +1,119 @@
+{
+  "bioguideId": "F000062",
+  "ids": {
+    "thomas": "01332",
+    "govtrack": 300043,
+    "opensecrets": "N00007364",
+    "votesmart": 53273,
+    "fec": [
+      "S0CA00199"
+    ],
+    "cspan": 13061,
+    "icpsr": 49300,
+    "wikipedia": "Dianne Feinstein",
+    "ballotpedia": "Dianne Feinstein"
+  },
+  "name": {
+    "first": "Dianne",
+    "last": "Feinstein",
+    "officialFull": "Dianne Feinstein"
+  },
+  "bio": {
+    "birthday": "1933-06-22",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000062.jpg",
+  "websiteUrl": "https://www.feinstein.senate.gov",
+  "contactForm": "https://www.feinstein.senate.gov/public/index.cfm/e-mail-me",
+  "office": "331 Hart Senate Office Building",
+  "phone": "202-224-3841",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "1992-11-10",
+      "end": "1995-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 1,
+      "congress": 102
+    },
+    {
+      "type": "sen",
+      "start": "1995-01-04",
+      "end": "2001-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 1,
+      "congress": 104
+    },
+    {
+      "type": "sen",
+      "start": "2001-01-03",
+      "end": "2007-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://feinstein.senate.gov",
+      "congress": 107
+    },
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://feinstein.senate.gov",
+      "office": "331 Hart Senate Office Building",
+      "phone": "202-224-3841",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.feinstein.senate.gov",
+      "office": "331 Hart Senate Office Building",
+      "phone": "202-224-3841",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2023-09-28",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.feinstein.senate.gov",
+      "office": "331 Hart Senate Office Building",
+      "phone": "202-224-3841",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 119,
+    "votesWithParty": 118,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.15966386554622,
+    "attendancePercent": 100,
+    "nominateDim1": -0.268,
+    "nominateDim2": -0.184,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000062",
+    "congressGov": "https://www.congress.gov/member/dianne-feinstein/F000062",
+    "govtrack": "https://www.govtrack.us/congress/members/300043"
+  }
+}

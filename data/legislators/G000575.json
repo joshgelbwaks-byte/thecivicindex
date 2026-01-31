@@ -1,0 +1,62 @@
+{
+  "bioguideId": "G000575",
+  "ids": {
+    "thomas": "02234",
+    "govtrack": 412620,
+    "opensecrets": "N00035688",
+    "votesmart": 146129,
+    "fec": [
+      "H4FL02062"
+    ],
+    "wikipedia": "Gwen Graham",
+    "ballotpedia": "Gwen Graham"
+  },
+  "name": {
+    "first": "Gwen",
+    "last": "Graham",
+    "officialFull": "Gwen Graham"
+  },
+  "bio": {
+    "birthday": "1963-01-31",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000575.jpg",
+  "websiteUrl": "https://graham.house.gov",
+  "office": "1213 Longworth House Office Building",
+  "phone": "202-225-5235",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://graham.house.gov",
+      "office": "1213 Longworth House Office Building",
+      "phone": "202-225-5235",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1124,
+    "votesWithParty": 1028,
+    "votesAgainstParty": 96,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.45907473309609,
+    "attendancePercent": 100,
+    "nominateDim1": -0.233,
+    "nominateDim2": 0.255,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000575",
+    "congressGov": "https://www.congress.gov/member/gwen-graham/G000575",
+    "govtrack": "https://www.govtrack.us/congress/members/412620"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "bioguideId": "L000565",
+  "ids": {
+    "thomas": "01846",
+    "govtrack": 412209,
+    "opensecrets": "N00027741",
+    "votesmart": 68964,
+    "fec": [
+      "H6IA02146"
+    ],
+    "cspan": 1022883,
+    "icpsr": 20720,
+    "wikipedia": "Dave Loebsack",
+    "ballotpedia": "Dave Loebsack"
+  },
+  "name": {
+    "first": "David",
+    "last": "Loebsack",
+    "officialFull": "David Loebsack"
+  },
+  "bio": {
+    "birthday": "1952-12-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000565.jpg",
+  "websiteUrl": "https://loebsack.house.gov",
+  "office": "1211 Longworth House Office Building",
+  "phone": "202-225-6576",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://loebsack.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://loebsack.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://loebsack.house.gov",
+      "office": "1527 Longworth House Office Building",
+      "phone": "202-225-6576",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://loebsack.house.gov",
+      "office": "1527 Longworth House Office Building",
+      "phone": "202-225-6576",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://loebsack.house.gov",
+      "office": "1527 Longworth House Office Building",
+      "phone": "202-225-6576",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://loebsack.house.gov",
+      "office": "1527 Longworth House Office Building",
+      "phone": "202-225-6576",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://loebsack.house.gov",
+      "office": "1211 Longworth House Office Building",
+      "phone": "202-225-6576",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 794,
+    "votesWithParty": 786,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.99244332493703,
+    "attendancePercent": 100,
+    "nominateDim1": -0.276,
+    "nominateDim2": -0.027,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000565",
+    "congressGov": "https://www.congress.gov/member/david-loebsack/L000565",
+    "govtrack": "https://www.govtrack.us/congress/members/412209"
+  }
+}

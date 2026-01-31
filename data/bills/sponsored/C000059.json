@@ -1,0 +1,112 @@
+[
+  {
+    "billId": "hres978-119",
+    "title": "Expressing the profound sorrow of the House of Representatives on the death of the Honorable Doug LaMalfa.",
+    "introducedDate": "2026-01-07",
+    "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+    "latestActionDate": "2026-01-07",
+    "congress": 119,
+    "type": "hres",
+    "number": 978,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/978"
+  },
+  {
+    "billId": "hr5992-119",
+    "title": "Stuck On Hold Act",
+    "introducedDate": "2025-11-10",
+    "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+    "latestActionDate": "2025-11-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 5992,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5992"
+  },
+  {
+    "billId": "hr5935-119",
+    "title": "Agua Caliente Band of Cahuilla Indians Water Rights Settlement Act",
+    "introducedDate": "2025-11-07",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2025-11-07",
+    "congress": 119,
+    "type": "hr",
+    "number": 5935,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5935"
+  },
+  {
+    "billId": "hr5726-119",
+    "title": "DOD Entrepreneurial Innovation Act",
+    "introducedDate": "2025-10-10",
+    "latestAction": "Referred to the House Committee on Armed Services.",
+    "latestActionDate": "2025-10-10",
+    "congress": 119,
+    "type": "hr",
+    "number": 5726,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5726"
+  },
+  {
+    "billId": "hr4638-119",
+    "title": "BOWOW Act of 2025",
+    "introducedDate": "2025-07-23",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 355.",
+    "latestActionDate": "2025-12-12",
+    "congress": 119,
+    "type": "hr",
+    "number": 4638,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4638"
+  },
+  {
+    "billId": "hr4016-119",
+    "title": "Department of Defense Appropriations Act, 2026",
+    "introducedDate": "2025-06-16",
+    "latestAction": "Motion to proceed to consideration of measure made in Senate. (CR S8522)",
+    "latestActionDate": "2025-12-08",
+    "congress": 119,
+    "type": "hr",
+    "number": 4016,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4016"
+  },
+  {
+    "billId": "hr2093-119",
+    "title": "To amend the Federal Water Pollution Control Act with respect to permitting terms, and for other purposes.",
+    "introducedDate": "2025-03-14",
+    "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+    "latestActionDate": "2025-03-14",
+    "congress": 119,
+    "type": "hr",
+    "number": 2093,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2093"
+  },
+  {
+    "billId": "hr2026-119",
+    "title": "Ending Major Borderland Environmental Ruin from Wildfires (EMBER) Act",
+    "introducedDate": "2025-03-11",
+    "latestAction": "Referred to the Subcommittee on Forestry and Horticulture.",
+    "latestActionDate": "2025-04-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 2026,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2026"
+  },
+  {
+    "billId": "hr1894-119",
+    "title": "FISH Act of 2025",
+    "introducedDate": "2025-03-06",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2025-03-06",
+    "congress": 119,
+    "type": "hr",
+    "number": 1894,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1894"
+  },
+  {
+    "billId": "hr1821-119",
+    "title": "HELD Act",
+    "introducedDate": "2025-03-04",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-03-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 1821,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1821"
+  }
+]

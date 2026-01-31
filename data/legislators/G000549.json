@@ -1,0 +1,107 @@
+{
+  "bioguideId": "G000549",
+  "ids": {
+    "thomas": "01743",
+    "govtrack": 400147,
+    "opensecrets": "N00025025",
+    "votesmart": 5226,
+    "fec": [
+      "H2PA06114"
+    ],
+    "cspan": 1003611,
+    "icpsr": 20345,
+    "wikipedia": "Jim Gerlach",
+    "ballotpedia": "Jim Gerlach"
+  },
+  "name": {
+    "first": "Jim",
+    "last": "Gerlach",
+    "officialFull": "Jim Gerlach"
+  },
+  "bio": {
+    "birthday": "1955-02-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000549.jpg",
+  "websiteUrl": "http://gerlach.house.gov",
+  "contactForm": "https://gerlach.house.gov/contact/contactform.htm",
+  "office": "2442 Rayburn House Office Building",
+  "phone": "202-225-4315",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://www.house.gov/gerlach",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://www.house.gov/gerlach",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://gerlach.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://gerlach.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://gerlach.house.gov",
+      "office": "2442 Rayburn House Office Building",
+      "phone": "202-225-4315",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://gerlach.house.gov",
+      "office": "2442 Rayburn House Office Building",
+      "phone": "202-225-4315",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000549",
+    "congressGov": "https://www.congress.gov/member/jim-gerlach/G000549",
+    "govtrack": "https://www.govtrack.us/congress/members/400147"
+  }
+}

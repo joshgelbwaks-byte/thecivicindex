@@ -1,0 +1,101 @@
+{
+  "bioguideId": "R000602",
+  "ids": {
+    "thomas": "02262",
+    "govtrack": 412647,
+    "opensecrets": "N00035927",
+    "votesmart": 127653,
+    "fec": [
+      "H4NY04075"
+    ],
+    "cspan": 76332,
+    "icpsr": 21540,
+    "wikipedia": "Kathleen Rice",
+    "ballotpedia": "Kathleen Rice"
+  },
+  "name": {
+    "first": "Kathleen",
+    "middle": "M.",
+    "last": "Rice",
+    "officialFull": "Kathleen M. Rice"
+  },
+  "bio": {
+    "birthday": "1965-02-15",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000602.jpg",
+  "websiteUrl": "https://kathleenrice.house.gov",
+  "office": "2435 Rayburn House Office Building",
+  "phone": "202-225-5516",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://kathleenrice.house.gov",
+      "office": "1508 Longworth House Office Building",
+      "phone": "202-225-5516",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://kathleenrice.house.gov",
+      "office": "1508 Longworth House Office Building",
+      "phone": "202-225-5516",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://kathleenrice.house.gov",
+      "office": "2435 Rayburn House Office Building",
+      "phone": "202-225-5516",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://kathleenrice.house.gov",
+      "office": "2435 Rayburn House Office Building",
+      "phone": "202-225-5516",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 812,
+    "votesWithParty": 796,
+    "votesAgainstParty": 16,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.0295566502463,
+    "attendancePercent": 100,
+    "nominateDim1": -0.28,
+    "nominateDim2": 0.039,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000602",
+    "congressGov": "https://www.congress.gov/member/kathleen-rice/R000602",
+    "govtrack": "https://www.govtrack.us/congress/members/412647"
+  }
+}

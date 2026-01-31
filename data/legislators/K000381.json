@@ -1,0 +1,124 @@
+{
+  "bioguideId": "K000381",
+  "ids": {
+    "thomas": "02169",
+    "govtrack": 412583,
+    "opensecrets": "N00034453",
+    "votesmart": 51516,
+    "fec": [
+      "H2WA06129"
+    ],
+    "cspan": 68310,
+    "icpsr": 21368,
+    "wikipedia": "Derek Kilmer",
+    "ballotpedia": "Derek Kilmer"
+  },
+  "name": {
+    "first": "Derek",
+    "last": "Kilmer",
+    "officialFull": "Derek Kilmer"
+  },
+  "bio": {
+    "birthday": "1974-01-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000381.jpg",
+  "websiteUrl": "https://kilmer.house.gov",
+  "office": "1226 Longworth House Office Building",
+  "phone": "202-225-5916",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 6,
+      "url": "http://kilmer.house.gov",
+      "office": "1429 Longworth House Office Building",
+      "phone": "202-225-5916",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 6,
+      "url": "http://kilmer.house.gov",
+      "office": "1520 Longworth House Office Building",
+      "phone": "202-225-5916",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://kilmer.house.gov",
+      "office": "1520 Longworth House Office Building",
+      "phone": "202-225-5916",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://kilmer.house.gov",
+      "office": "1410 Longworth House Office Building",
+      "phone": "202-225-5916",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://kilmer.house.gov",
+      "office": "2059 Rayburn House Office Building",
+      "phone": "202-225-5916",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://kilmer.house.gov",
+      "office": "1226 Longworth House Office Building",
+      "phone": "202-225-5916",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1108,
+    "votesWithParty": 1097,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.0072202166065,
+    "attendancePercent": 100,
+    "nominateDim1": -0.316,
+    "nominateDim2": 0.005,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000381",
+    "congressGov": "https://www.congress.gov/member/derek-kilmer/K000381",
+    "govtrack": "https://www.govtrack.us/congress/members/412583"
+  }
+}

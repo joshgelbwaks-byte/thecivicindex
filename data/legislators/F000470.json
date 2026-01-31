@@ -1,0 +1,328 @@
+{
+  "bioguideId": "F000470",
+  "ids": {
+    "govtrack": 456828,
+    "opensecrets": "N00045251",
+    "votesmart": 3882,
+    "fec": [
+      "H0MN07091"
+    ],
+    "wikipedia": "Michelle Fischbach",
+    "ballotpedia": "Michelle Fischbach"
+  },
+  "name": {
+    "first": "Michelle",
+    "middle": "Louise Helene",
+    "last": "Fischbach",
+    "officialFull": "Michelle Fischbach"
+  },
+  "bio": {
+    "birthday": "1965-11-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000470.jpg",
+  "websiteUrl": "https://fischbach.house.gov",
+  "office": "2229 Rayburn House Office Building",
+  "phone": "202-225-2165",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://fischbach.house.gov",
+      "office": "1237 Longworth House Office Building",
+      "phone": "202-225-2165",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://fischbach.house.gov",
+      "office": "1004 Longworth House Office Building",
+      "phone": "202-225-2165",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://fischbach.house.gov",
+      "office": "2229 Rayburn House Office Building",
+      "phone": "202-225-2165",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSWM",
+      "committeeName": "House Committee on Ways and Means",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSRU",
+      "committeeName": "House Committee on Rules",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM04",
+      "committeeName": "House Committee on Ways and Means - Trade",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM06",
+      "committeeName": "House Committee on Ways and Means - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSRU04",
+      "committeeName": "House Committee on Rules - Rules and Organization of the House",
+      "role": "Chair",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 339,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.26086956521739,
+    "attendancePercent": 100,
+    "nominateDim1": 0.539,
+    "nominateDim2": -0.024,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres988-119",
+      "title": "Providing for consideration of the bill (H.R. 2988) to amend the Employee Retirement Income Security Act of 1974 to specify requirements concerning the consideration of pecuniary and non-pecuniary factors, and for other purposes; providing for consideration of the bill (H.R. 2262) to amend the Fair Labor Standards Act of 1938 to exclude certain activities from hours worked, and for other purposes; providing for consideration of the bill (H.R. 2270) to amend the Fair Labor Standards Act of 1938 to exclude child and dependent care services and payments from the rate used to compute overtime compensation; providing for consideration of the bill (H.R. 2312) to amend the Fair Labor Standards Act of 1938 to revise the definition of the term ''tipped employee'', and for other purposes; and providing for consideration of the bill (H.R. 4366) to clarify the treatment of 2 or more employers as joint employers under the National Labor Relations Act and the Fair Labor Standards Act of 1938.",
+      "introducedDate": "2026-01-12",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hres",
+      "number": 988,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/988"
+    },
+    {
+      "billId": "hr6945-119",
+      "title": "Supporting Pregnant and Parenting Women and Families Act",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2026-01-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 6945,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6945"
+    },
+    {
+      "billId": "hres873-119",
+      "title": "Providing for consideration of the Senate amendment to the bill (H.R. 5371) making continuing appropriations and extensions for fiscal year 2026, and for other purposes.",
+      "introducedDate": "2025-11-12",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-11-12",
+      "congress": 119,
+      "type": "hres",
+      "number": 873,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/873"
+    },
+    {
+      "billId": "hr4591-119",
+      "title": "Habitat Enhancement Now Act",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 4591,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4591"
+    },
+    {
+      "billId": "hres458-119",
+      "title": "Providing for consideration of the bill (H.R. 2483) to reauthorize certain programs that provide for opioid use disorder prevention, treatment, and recovery, and for other purposes; providing for consideration of the bill (H.R. 2931) to direct the Administrator of the Small Business Administration to relocate certain offices of the Small Business Administration in sanctuary jurisdictions, and for other purposes; providing for consideration of the bill (H.R. 2966) to require the Administrator of the Small Business Administration to require an applicant for certain loans of the Administration to provide certain citizenship status documentation, and for other purposes; and providing for consideration of the bill (H.R. 2987) to amend the Small Business Act to require a limit on the number of small business lending companies, and for other purposes.",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 458,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/458"
+    },
+    {
+      "billId": "hr3586-119",
+      "title": "To establish limitations on advanced payments for bus rolling stock, and for other purposes.",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-05-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 3586,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3586"
+    },
+    {
+      "billId": "hr3436-119",
+      "title": "Law Enforcement Education Grant Program Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3436,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3436"
+    },
+    {
+      "billId": "hr3235-119",
+      "title": "MOMS Act",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3235,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3235"
+    },
+    {
+      "billId": "hres211-119",
+      "title": "Providing for consideration of the joint resolution (H.J. Res. 25) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to \"Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales\"; providing for consideration of the bill (H.R. 1156) to amend the CARES Act to extend the statute of limitations for fraud under certain unemployment programs, and for other purposes; providing for consideration of the bill (H.R. 1968) making further continuing appropriations and other extensions for the fiscal year ending September 30, 2025, and for other purposes; and for other purposes.",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Pursuant to the provisons of H.Res. 707, H.Res. 211 is amended.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hres",
+      "number": 211,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/211"
+    },
+    {
+      "billId": "hr1921-119",
+      "title": "Hearing Device Coverage Clarification Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1921,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1921"
+    },
+    {
+      "billId": "hr1683-119",
+      "title": "Protecting Rural Seniors’ Access to Care Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1683,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1683"
+    },
+    {
+      "billId": "hr1303-119",
+      "title": "Protecting America’s Seniors’ Access to Care Act",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1303,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1303"
+    },
+    {
+      "billId": "hr1246-119",
+      "title": "Investing in Rural America Act of 2025",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "latestActionDate": "2025-03-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 1246,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1246"
+    },
+    {
+      "billId": "hres122-119",
+      "title": "Providing for consideration of the bill (H.R. 77) to amend chapter 8 of title 5, United States Code, to provide for en bloc consideration in resolutions of disapproval for \"midnight rules\", and for other purposes.",
+      "introducedDate": "2025-02-10",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-02-11",
+      "congress": 119,
+      "type": "hres",
+      "number": 122,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/122"
+    },
+    {
+      "billId": "hr272-119",
+      "title": "Protecting Life and Taxpayers Act of 2025",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-01-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 272,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/272"
+    },
+    {
+      "billId": "hr271-119",
+      "title": "Defund Planned Parenthood Act of 2025",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-01-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 271,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/271"
+    },
+    {
+      "billId": "hres5-119",
+      "title": "Adopting the Rules of the House of Representatives for the One Hundred Nineteenth Congress, and for other purposes.",
+      "introducedDate": "2025-01-03",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-01-03",
+      "congress": 119,
+      "type": "hres",
+      "number": 5,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5"
+    },
+    {
+      "billId": "hconres1-119",
+      "title": "Regarding consent to assemble outside the seat of government.",
+      "introducedDate": "2025-01-03",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2025-01-06",
+      "congress": 119,
+      "type": "hconres",
+      "number": 1,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+    },
+    {
+      "billId": "hres6-119",
+      "title": "Fixing the daily hour of meeting of the First Session of the One Hundred Nineteenth Congress.",
+      "introducedDate": "2025-01-03",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-01-03",
+      "congress": 119,
+      "type": "hres",
+      "number": 6,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000470",
+    "congressGov": "https://www.congress.gov/member/michelle-fischbach/F000470",
+    "govtrack": "https://www.govtrack.us/congress/members/456828",
+    "house": "https://fischbach.house.gov"
+  }
+}

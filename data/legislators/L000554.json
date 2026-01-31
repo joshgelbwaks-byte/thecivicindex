@@ -1,0 +1,177 @@
+{
+  "bioguideId": "L000554",
+  "ids": {
+    "thomas": "00699",
+    "govtrack": 400244,
+    "opensecrets": "N00000851",
+    "votesmart": 21890,
+    "fec": [
+      "H2NJ02037"
+    ],
+    "cspan": 30867,
+    "icpsr": 29539,
+    "wikipedia": "Frank LoBiondo",
+    "ballotpedia": "Frank LoBiondo"
+  },
+  "name": {
+    "first": "Frank",
+    "middle": "A.",
+    "last": "LoBiondo",
+    "officialFull": "Frank A. LoBiondo"
+  },
+  "bio": {
+    "birthday": "1946-05-12",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000554.jpg",
+  "websiteUrl": "https://lobiondo.house.gov",
+  "office": "2427 Rayburn House Office Building",
+  "phone": "202-225-6572",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/lobiondo",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/lobiondo",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/lobiondo",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/lobiondo",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/lobiondo",
+      "office": "2427 Rayburn House Office Building",
+      "phone": "202-225-6572",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://lobiondo.house.gov",
+      "office": "2427 Rayburn House Office Building",
+      "phone": "202-225-6572",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://lobiondo.house.gov",
+      "office": "2427 Rayburn House Office Building",
+      "phone": "202-225-6572",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://lobiondo.house.gov",
+      "office": "2427 Rayburn House Office Building",
+      "phone": "202-225-6572",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 950,
+    "votesWithParty": 843,
+    "votesAgainstParty": 107,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 88.73684210526316,
+    "attendancePercent": 100,
+    "nominateDim1": 0.211,
+    "nominateDim2": -0.224,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000554",
+    "congressGov": "https://www.congress.gov/member/frank-lobiondo/L000554",
+    "govtrack": "https://www.govtrack.us/congress/members/400244"
+  }
+}

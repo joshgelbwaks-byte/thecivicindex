@@ -1,0 +1,326 @@
+{
+  "bioguideId": "G000603",
+  "ids": {
+    "govtrack": 457023,
+    "opensecrets": "N00054402",
+    "fec": [
+      "H4TX26149"
+    ],
+    "wikipedia": "Brandon Gill"
+  },
+  "name": {
+    "first": "Brandon",
+    "middle": "Gene",
+    "last": "Gill",
+    "officialFull": "Brandon Gill"
+  },
+  "bio": {
+    "birthday": "1994-02-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000603.jpg",
+  "websiteUrl": "https://gill.house.gov",
+  "office": "1305 Longworth House Office Building",
+  "phone": "202-225-7772",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 26,
+      "url": "https://gill.house.gov",
+      "office": "1305 Longworth House Office Building",
+      "phone": "202-225-7772",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBU",
+      "committeeName": "House Committee on the Budget",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU13",
+      "committeeName": "House Committee on the Judiciary - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO24",
+      "committeeName": "House Committee on Oversight and Government Reform - Government Operations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO27",
+      "committeeName": "House Committee on Oversight and Government Reform - Health Care and Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU10",
+      "committeeName": "House Committee on the Judiciary - The Constitution and Limited Government",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO16",
+      "committeeName": "House Committee on Oversight and Government Reform - Delivering on Government Efficiency",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 339,
+    "votesWithParty": 327,
+    "votesAgainstParty": 12,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.46017699115043,
+    "attendancePercent": 100,
+    "nominateDim1": 0.767,
+    "nominateDim2": -0.268,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hjres142-119",
+      "title": "Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hjres",
+      "number": 142,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/142"
+    },
+    {
+      "billId": "hr7063-119",
+      "title": "To improve student and exchange visitor visa programs.",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 7063,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7063"
+    },
+    {
+      "billId": "hr6140-119",
+      "title": "Congressional Budget Office Scheduling Reform Act",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on the Budget.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6140,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6140"
+    },
+    {
+      "billId": "hres858-119",
+      "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+      "introducedDate": "2025-11-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 858,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/858"
+    },
+    {
+      "billId": "hr5750-119",
+      "title": "EQUALS Act of 2025",
+      "introducedDate": "2025-10-14",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 24 - 19.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 5750,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5750"
+    },
+    {
+      "billId": "hr5713-119",
+      "title": "Expedited Removal of Criminal Aliens Act",
+      "introducedDate": "2025-10-08",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 17 - 7.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 5713,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5713"
+    },
+    {
+      "billId": "hr5232-119",
+      "title": "Domestic Jobs Protection Act",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 5232,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5232"
+    },
+    {
+      "billId": "hr5140-119",
+      "title": "To lower the age at which a minor may be tried as an adult for certain criminal offenses in the District of Columbia to 14 years of age.",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5140,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5140"
+    },
+    {
+      "billId": "hr4448-119",
+      "title": "Restoring Equal Opportunity Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 4448,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4448"
+    },
+    {
+      "billId": "hr4172-119",
+      "title": "OCED Elimination Act",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4172,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4172"
+    },
+    {
+      "billId": "hr4131-119",
+      "title": "Respectful Treatment of Unborn Remains Act of 2025",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4131,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4131"
+    },
+    {
+      "billId": "hr3715-119",
+      "title": "New IDEA Act",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committees on the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 3715,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3715"
+    },
+    {
+      "billId": "hr3284-119",
+      "title": "To require audits of institutions with respect to disclosures of foreign gifts, and for other purposes.",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3284,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3284"
+    },
+    {
+      "billId": "hr2430-119",
+      "title": "To direct the United States Postal Service to designate a single, unique ZIP Code for Northlake, Texas.",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2430,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2430"
+    },
+    {
+      "billId": "hres229-119",
+      "title": "Impeaching James E. Boasberg, United States District Court Chief Judge for the District of Columbia, for high crimes and misdemeanors.",
+      "introducedDate": "2025-03-18",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-18",
+      "congress": 119,
+      "type": "hres",
+      "number": 229,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/229"
+    },
+    {
+      "billId": "hr2124-119",
+      "title": "LAND Act",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
+      "latestActionDate": "2025-04-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 2124,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2124"
+    },
+    {
+      "billId": "hr1790-119",
+      "title": "Golden Age Act of 2025",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1790,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1790"
+    },
+    {
+      "billId": "hr1120-119",
+      "title": "Abolish the Fogarty International Center Act of 2025",
+      "introducedDate": "2025-02-07",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-02-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 1120,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1120"
+    },
+    {
+      "billId": "hr273-119",
+      "title": "REMAIN in Mexico Act of 2025",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 273,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000603",
+    "congressGov": "https://www.congress.gov/member/brandon-gill/G000603",
+    "govtrack": "https://www.govtrack.us/congress/members/457023",
+    "house": "https://gill.house.gov"
+  }
+}

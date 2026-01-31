@@ -1,0 +1,95 @@
+{
+  "bioguideId": "C000560",
+  "ids": {
+    "thomas": "00212",
+    "govtrack": 400576,
+    "opensecrets": "N00005601",
+    "votesmart": 22085,
+    "fec": [
+      "S4OK00174",
+      "H4OK02048"
+    ],
+    "cspan": 36751,
+    "icpsr": 29555,
+    "wikipedia": "Tom Coburn",
+    "ballotpedia": "Tom Coburn"
+  },
+  "name": {
+    "first": "Thomas",
+    "middle": "A.",
+    "last": "Coburn",
+    "officialFull": "Tom Coburn"
+  },
+  "bio": {
+    "birthday": "1948-03-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000560.jpg",
+  "websiteUrl": "http://www.coburn.senate.gov",
+  "contactForm": "http://www.coburn.senate.gov/public/?p=ContactForm#form_904650a1-34fd-4705-aec9-87815cbf9cb4",
+  "office": "172 Russell Senate Office Building",
+  "phone": "202-224-5754",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 2,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 2,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 2,
+      "congress": 106
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 3,
+      "url": "http://coburn.senate.gov",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2015-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "http://www.coburn.senate.gov",
+      "office": "172 Russell Senate Office Building",
+      "phone": "202-224-5754",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000560",
+    "congressGov": "https://www.congress.gov/member/thomas-coburn/C000560",
+    "govtrack": "https://www.govtrack.us/congress/members/400576"
+  }
+}

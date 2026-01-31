@@ -1,0 +1,222 @@
+{
+  "bioguideId": "T000278",
+  "ids": {
+    "govtrack": 456796,
+    "opensecrets": "N00044434",
+    "votesmart": 188306,
+    "fec": [
+      "S0AL00230"
+    ],
+    "wikipedia": "Tommy Tuberville",
+    "ballotpedia": "Tommy Tuberville"
+  },
+  "name": {
+    "first": "Tommy",
+    "middle": "Hawley",
+    "last": "Tuberville",
+    "officialFull": "Tommy Tuberville"
+  },
+  "bio": {
+    "birthday": "1954-09-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000278.jpg",
+  "websiteUrl": "https://www.tuberville.senate.gov",
+  "contactForm": "https://www.tuberville.senate.gov/contact/contact-form/",
+  "office": "455 Russell Senate Office Building",
+  "phone": "202-224-4124",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2021-01-03",
+      "end": "2027-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "https://www.tuberville.senate.gov",
+      "office": "455 Russell Senate Office Building",
+      "phone": "202-224-4124",
+      "congress": 117
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSAF",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAF13",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry - Commodities, Derivatives, Risk Management, and Trade",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAF16",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry - Food and Nutrition, Specialty Crops, Organics, and Research",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAF15",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry - Rural Development, Energy, and Credit",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS",
+      "committeeName": "Senate Committee on Armed Services",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS17",
+      "committeeName": "Senate Committee on Armed Services - Personnel",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS13",
+      "committeeName": "Senate Committee on Armed Services - Seapower",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS16",
+      "committeeName": "Senate Committee on Armed Services - Strategic Forces",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR09",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions - Education and the American Family",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR11",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions - Employment and Workplace Safety",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSVA",
+      "committeeName": "Senate Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SPAG",
+      "committeeName": "Senate Special Committee on Aging",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 638,
+    "votesWithParty": 635,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.52978056426332,
+    "attendancePercent": 100,
+    "nominateDim1": 0.936,
+    "nominateDim2": -0.352,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "sres524-119",
+      "title": "A resolution recognizing the 90th anniversary of the Alabama Highway Patrol and commemorating its history of excellence.",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the Committee on the Judiciary. (text: CR S8485)",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "sres",
+      "number": 524,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/524"
+    },
+    {
+      "billId": "s3121-119",
+      "title": "UBER Act",
+      "introducedDate": "2025-11-06",
+      "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-11-06",
+      "congress": 119,
+      "type": "s",
+      "number": 3121,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3121"
+    },
+    {
+      "billId": "s3124-119",
+      "title": "Protection on the Picket Line Act",
+      "introducedDate": "2025-11-06",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-11-06",
+      "congress": 119,
+      "type": "s",
+      "number": 3124,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3124"
+    },
+    {
+      "billId": "s3009-119",
+      "title": "Preserving a Sharia-Free America Act",
+      "introducedDate": "2025-10-15",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-10-15",
+      "congress": 119,
+      "type": "s",
+      "number": 3009,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3009"
+    },
+    {
+      "billId": "s3008-119",
+      "title": "No Shari’a Act",
+      "introducedDate": "2025-10-15",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-10-15",
+      "congress": 119,
+      "type": "s",
+      "number": 3008,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3008"
+    },
+    {
+      "billId": "s2737-119",
+      "title": "Veterans National Traumatic Brain Injury Treatment Act",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Committee on Veterans' Affairs. Hearings held.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "s",
+      "number": 2737,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2737"
+    },
+    {
+      "billId": "s2555-119",
+      "title": "Student Visa Integrity Act of 2025",
+      "introducedDate": "2025-07-30",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-07-30",
+      "congress": 119,
+      "type": "s",
+      "number": 2555,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2555"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000278",
+    "congressGov": "https://www.congress.gov/member/tommy-tuberville/T000278",
+    "govtrack": "https://www.govtrack.us/congress/members/456796",
+    "senate": "https://www.tuberville.senate.gov"
+  }
+}

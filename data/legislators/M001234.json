@@ -1,0 +1,209 @@
+{
+  "bioguideId": "M001234",
+  "ids": {
+    "govtrack": 456996,
+    "opensecrets": "N00053930",
+    "fec": [
+      "H4MN03118"
+    ],
+    "wikipedia": "Kelly Morrison"
+  },
+  "name": {
+    "first": "Kelly",
+    "middle": "Louise",
+    "last": "Morrison",
+    "officialFull": "Kelly Morrison"
+  },
+  "bio": {
+    "birthday": "1969-02-02",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001234.jpg",
+  "websiteUrl": "https://morrison.house.gov",
+  "office": "1205 Longworth House Office Building",
+  "phone": "202-225-2871",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://morrison.house.gov",
+      "office": "1205 Longworth House Office Building",
+      "phone": "202-225-2871",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM23",
+      "committeeName": "House Committee on Small Business - Contracting and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM21",
+      "committeeName": "House Committee on Small Business - Rural Development, Energy, and Supply Chains",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR09",
+      "committeeName": "House Committee on Veterans' Affairs - Disability Assistance and Memorial Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR03",
+      "committeeName": "House Committee on Veterans' Affairs - Health",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 342,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.84393063583815,
+    "attendancePercent": 100,
+    "nominateDim1": -0.302,
+    "nominateDim2": -0.28,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6215-119",
+      "title": "Small Business RELIEF Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6215,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6215"
+    },
+    {
+      "billId": "hr5203-119",
+      "title": "To direct the Secretary of Veterans Affairs to update directives of the Department of Veterans Affairs regarding the management of acute sexual assault, and for other purposes.",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 5203,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5203"
+    },
+    {
+      "billId": "hr5202-119",
+      "title": "BABIES Act",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5202,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5202"
+    },
+    {
+      "billId": "hr4709-119",
+      "title": "Newborn Screening Saves Lives Reauthorization Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4709,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4709"
+    },
+    {
+      "billId": "hr4520-119",
+      "title": "SBIR/STTR Application Assistance Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the Committee on Small Business, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4520,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4520"
+    },
+    {
+      "billId": "hres519-119",
+      "title": "Condemning the attacks on Minnesota lawmakers in Brooklyn Park and Champlin, Minnesota, and calling for unity and the rejection of political violence in Minnesota and across the United States.",
+      "introducedDate": "2025-06-17",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hres",
+      "number": 519,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/519"
+    },
+    {
+      "billId": "hr3986-119",
+      "title": "Small Business Liberation Act",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3986,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3986"
+    },
+    {
+      "billId": "hr3821-119",
+      "title": "ADINA Act",
+      "introducedDate": "2025-06-06",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 3821,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3821"
+    },
+    {
+      "billId": "hr3408-119",
+      "title": "Pathways to Policing Act",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 3408,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3408"
+    },
+    {
+      "billId": "hr804-119",
+      "title": "Rural Small Business Resilience Act",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "latestActionDate": "2025-02-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 804,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/804"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001234",
+    "congressGov": "https://www.congress.gov/member/kelly-morrison/M001234",
+    "govtrack": "https://www.govtrack.us/congress/members/456996",
+    "house": "https://morrison.house.gov"
+  }
+}

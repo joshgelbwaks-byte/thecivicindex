@@ -1,0 +1,99 @@
+{
+  "bioguideId": "D000607",
+  "ids": {
+    "thomas": "01850",
+    "govtrack": 412205,
+    "opensecrets": "N00026586",
+    "votesmart": 34212,
+    "fec": [
+      "H4IN02101",
+      "S2IN00091"
+    ],
+    "cspan": 1012000,
+    "icpsr": 20717,
+    "wikipedia": "Joe Donnelly",
+    "ballotpedia": "Joe Donnelly"
+  },
+  "name": {
+    "first": "Joe",
+    "last": "Donnelly",
+    "officialFull": "Joe Donnelly"
+  },
+  "bio": {
+    "birthday": "1955-09-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000607.jpg",
+  "websiteUrl": "https://www.donnelly.senate.gov",
+  "contactForm": "https://www.donnelly.senate.gov/contact/email-joe",
+  "office": "720 Hart Senate Office Building",
+  "phone": "202-224-4814",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://donnelly.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://donnelly.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://donnelly.house.gov",
+      "office": "1530 Longworth House Office Building",
+      "phone": "202-225-3915",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.donnelly.senate.gov",
+      "office": "720 Hart Senate Office Building",
+      "phone": "202-224-4814",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 515,
+    "votesWithParty": 498,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.69902912621359,
+    "attendancePercent": 100,
+    "nominateDim1": -0.119,
+    "nominateDim2": 0.435,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000607",
+    "congressGov": "https://www.congress.gov/member/joe-donnelly/D000607",
+    "govtrack": "https://www.govtrack.us/congress/members/412205"
+  }
+}

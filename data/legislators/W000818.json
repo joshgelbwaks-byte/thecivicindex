@@ -1,0 +1,55 @@
+{
+  "bioguideId": "W000818",
+  "ids": {
+    "thomas": "02198",
+    "govtrack": 412602,
+    "opensecrets": "N00035686",
+    "votesmart": 111027,
+    "fec": [
+      "S4MT00118"
+    ],
+    "cspan": 73846,
+    "wikipedia": "John Walsh (Montana politician)"
+  },
+  "name": {
+    "first": "John",
+    "middle": "E.",
+    "last": "Walsh",
+    "officialFull": "John E. Walsh"
+  },
+  "bio": {
+    "birthday": "1960-11-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000818.jpg",
+  "websiteUrl": "http://www.walsh.senate.gov",
+  "contactForm": "http://www.walsh.senate.gov/contact.cfm",
+  "office": "511 Hart Senate Office Building",
+  "phone": "202-224-2651",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2014-02-11",
+      "end": "2015-01-03",
+      "state": "MT",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "http://www.walsh.senate.gov",
+      "office": "511 Hart Senate Office Building",
+      "phone": "202-224-2651",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000818",
+    "congressGov": "https://www.congress.gov/member/john-walsh/W000818",
+    "govtrack": "https://www.govtrack.us/congress/members/412602"
+  }
+}

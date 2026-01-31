@@ -1,0 +1,90 @@
+{
+  "bioguideId": "N000185",
+  "ids": {
+    "thomas": "02001",
+    "govtrack": 412409,
+    "opensecrets": "N00032441",
+    "votesmart": 124333,
+    "fec": [
+      "H0FL05139"
+    ],
+    "cspan": 1033683,
+    "icpsr": 21115,
+    "wikipedia": "Rich Nugent",
+    "ballotpedia": "Richard Nugent"
+  },
+  "name": {
+    "first": "Richard",
+    "middle": "B.",
+    "last": "Nugent",
+    "officialFull": "Richard B. Nugent"
+  },
+  "bio": {
+    "birthday": "1951-05-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000185.jpg",
+  "websiteUrl": "https://nugent.house.gov",
+  "contactForm": "https://nugent.house.gov/contact/email-me",
+  "office": "1727 Longworth House Office Building",
+  "phone": "202-225-1002",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://nugent.house.gov/",
+      "office": "1517 Longworth House Office Building",
+      "phone": "202-225-1002",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://nugent.house.gov",
+      "office": "1727 Longworth House Office Building",
+      "phone": "202-225-1002",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://nugent.house.gov",
+      "office": "1727 Longworth House Office Building",
+      "phone": "202-225-1002",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 973,
+    "votesWithParty": 898,
+    "votesAgainstParty": 75,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.29188078108942,
+    "attendancePercent": 100,
+    "nominateDim1": 0.483,
+    "nominateDim2": 0.077,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000185",
+    "congressGov": "https://www.congress.gov/member/richard-nugent/N000185",
+    "govtrack": "https://www.govtrack.us/congress/members/412409"
+  }
+}

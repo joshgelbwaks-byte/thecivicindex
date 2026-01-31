@@ -1,0 +1,67 @@
+{
+  "bioguideId": "B001279",
+  "ids": {
+    "thomas": "02093",
+    "govtrack": 412502,
+    "opensecrets": "N00033981",
+    "votesmart": 137292,
+    "fec": [
+      "H2AZ08094"
+    ],
+    "cspan": 31093,
+    "icpsr": 21199,
+    "wikipedia": "Ron Barber",
+    "ballotpedia": "Ron Barber"
+  },
+  "name": {
+    "first": "Ron",
+    "last": "Barber",
+    "officialFull": "Ron Barber"
+  },
+  "bio": {
+    "birthday": "1945-08-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001279.jpg",
+  "websiteUrl": "http://barber.house.gov",
+  "contactForm": "https://barber.house.gov/contact/email-me",
+  "office": "1029 Longworth House Office Building",
+  "phone": "202-225-2542",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2012-06-12",
+      "end": "2013-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://barber.house.gov/",
+      "office": "1030 Longworth House Office Building",
+      "phone": "202-225-2542",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://barber.house.gov",
+      "office": "1029 Longworth House Office Building",
+      "phone": "202-225-2542",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001279",
+    "congressGov": "https://www.congress.gov/member/ron-barber/B001279",
+    "govtrack": "https://www.govtrack.us/congress/members/412502"
+  }
+}

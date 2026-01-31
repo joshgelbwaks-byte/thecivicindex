@@ -1,0 +1,232 @@
+{
+  "bioguideId": "M001233",
+  "ids": {
+    "govtrack": 456989,
+    "opensecrets": "N00054523",
+    "fec": [
+      "H4IN08249"
+    ],
+    "wikipedia": "Mark Messmer"
+  },
+  "name": {
+    "first": "Mark",
+    "last": "Messmer",
+    "officialFull": "Mark B. Messmer"
+  },
+  "bio": {
+    "birthday": "1967-12-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001233.jpg",
+  "websiteUrl": "https://messmer.house.gov",
+  "office": "1208 Longworth House Office Building",
+  "phone": "202-225-4636",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://messmer.house.gov",
+      "office": "1208 Longworth House Office Building",
+      "phone": "202-225-4636",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG29",
+      "committeeName": "House Committee on Agriculture - Livestock, Dairy, and Poultry",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG22",
+      "committeeName": "House Committee on Agriculture - Commodity Markets, Digital Assets, and Rural Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG14",
+      "committeeName": "House Committee on Agriculture - Conservation, Research, and Biotechnology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS29",
+      "committeeName": "House Committee on Armed Services - Strategic Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED14",
+      "committeeName": "House Committee on Education and Workforce - Early Childhood, Elementary, and Secondary Education",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS03",
+      "committeeName": "House Committee on Armed Services - Readiness",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED10",
+      "committeeName": "House Committee on Education and Workforce - Workforce Protections",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 340,
+    "votesWithParty": 335,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.52941176470588,
+    "attendancePercent": 100,
+    "nominateDim1": 0.571,
+    "nominateDim2": 0.265,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7264-119",
+      "title": "To amend the Agricultural Credit Act of 1978 to authorize the Secretary of Agriculture to provide for floodplain easement restoration and management, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7264,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7264"
+    },
+    {
+      "billId": "hr6657-119",
+      "title": "Restaurant Meals Program Reform Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6657,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6657"
+    },
+    {
+      "billId": "hr6466-119",
+      "title": "Forced Abortion Prevention and Accountability Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6466,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6466"
+    },
+    {
+      "billId": "hr6213-119",
+      "title": "Heat Workforce Standards Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6213,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6213"
+    },
+    {
+      "billId": "hr4107-119",
+      "title": "GOLDEN DOME Act of 2025",
+      "introducedDate": "2025-06-24",
+      "latestAction": "Referred to the Committee on Armed Services, and in addition to the Committees on Foreign Affairs, the Judiciary, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 4107,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4107"
+    },
+    {
+      "billId": "hres428-119",
+      "title": "Expressing support for the designation of May 2025 as \"Moving Month\".",
+      "introducedDate": "2025-05-19",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-19",
+      "congress": 119,
+      "type": "hres",
+      "number": 428,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/428"
+    },
+    {
+      "billId": "hr3044-119",
+      "title": "No Vaccine Mandates in Higher Education Act",
+      "introducedDate": "2025-04-28",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 3044,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3044"
+    },
+    {
+      "billId": "hr2270-119",
+      "title": "Empowering Employer Child and Elder Care Solutions Act",
+      "introducedDate": "2025-03-21",
+      "latestAction": "POSTPONED PROCEEDINGS - Pursuant to clause 1(c) of rule XIX, the Chair announced that further proceedings on H.R. 2270 is postponed.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 2270,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2270"
+    },
+    {
+      "billId": "hr1018-119",
+      "title": "INSTRUCT Act of 2025",
+      "introducedDate": "2025-02-05",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 1018,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1018"
+    },
+    {
+      "billId": "hjres15-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Commercial Water Heating Equipment\".",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-01-09",
+      "congress": 119,
+      "type": "hjres",
+      "number": 15,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/15"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001233",
+    "congressGov": "https://www.congress.gov/member/mark-messmer/M001233",
+    "govtrack": "https://www.govtrack.us/congress/members/456989",
+    "house": "https://messmer.house.gov"
+  }
+}

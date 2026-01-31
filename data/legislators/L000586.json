@@ -1,0 +1,88 @@
+{
+  "bioguideId": "L000586",
+  "ids": {
+    "govtrack": 412693,
+    "opensecrets": "N00030642",
+    "votesmart": 24263,
+    "fec": [
+      "H0FL02086"
+    ],
+    "cspan": 90480,
+    "icpsr": 21732,
+    "wikipedia": "Al Lawson",
+    "ballotpedia": "Alfred Lawson"
+  },
+  "name": {
+    "first": "Al",
+    "last": "Lawson",
+    "suffix": "Jr.",
+    "officialFull": "Al Lawson, Jr."
+  },
+  "bio": {
+    "birthday": "1948-09-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000586.jpg",
+  "websiteUrl": "https://lawson.house.gov",
+  "office": "2437 Rayburn House Office Building",
+  "phone": "202-225-0123",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://lawson.house.gov",
+      "office": "1337 Longworth House Office Building",
+      "phone": "202-225-0123",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://lawson.house.gov",
+      "office": "1406 Longworth House Office Building",
+      "phone": "202-225-0123",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://lawson.house.gov",
+      "office": "2437 Rayburn House Office Building",
+      "phone": "202-225-0123",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 836,
+    "votesWithParty": 826,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.80382775119617,
+    "attendancePercent": 100,
+    "nominateDim1": -0.26,
+    "nominateDim2": 0.076,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000586",
+    "congressGov": "https://www.congress.gov/member/al-lawson/L000586",
+    "govtrack": "https://www.govtrack.us/congress/members/412693"
+  }
+}

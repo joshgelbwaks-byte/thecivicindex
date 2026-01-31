@@ -1,0 +1,62 @@
+{
+  "bioguideId": "D000632",
+  "ids": {
+    "govtrack": 456922,
+    "opensecrets": "N00050681",
+    "votesmart": 174091,
+    "fec": [
+      "H2NY04277"
+    ],
+    "wikipedia": "Anthony D'Esposito",
+    "ballotpedia": "Anthony D'Esposito"
+  },
+  "name": {
+    "first": "Anthony",
+    "middle": "P.",
+    "last": "D'Esposito",
+    "officialFull": "Anthony D’Esposito"
+  },
+  "bio": {
+    "birthday": "1982-02-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000632.jpg",
+  "websiteUrl": "https://desposito.house.gov",
+  "office": "1508 Longworth House Office Building",
+  "phone": "202-225-5516",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://desposito.house.gov",
+      "office": "1508 Longworth House Office Building",
+      "phone": "202-225-5516",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1062,
+    "votesWithParty": 1015,
+    "votesAgainstParty": 47,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.5743879472693,
+    "attendancePercent": 100,
+    "nominateDim1": 0.24,
+    "nominateDim2": 0.188,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000632",
+    "congressGov": "https://www.congress.gov/member/anthony-d'esposito/D000632",
+    "govtrack": "https://www.govtrack.us/congress/members/456922"
+  }
+}

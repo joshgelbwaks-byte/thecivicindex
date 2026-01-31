@@ -1,0 +1,254 @@
+{
+  "bioguideId": "C001116",
+  "ids": {
+    "govtrack": 456813,
+    "opensecrets": "N00046654",
+    "fec": [
+      "H0GA09246"
+    ],
+    "wikipedia": "Andrew Clyde"
+  },
+  "name": {
+    "first": "Andrew",
+    "middle": "S.",
+    "last": "Clyde",
+    "officialFull": "Andrew S. Clyde"
+  },
+  "bio": {
+    "birthday": "1963-11-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001116.jpg",
+  "websiteUrl": "https://clyde.house.gov",
+  "office": "445 Cannon House Office Building",
+  "phone": "202-225-9893",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://clyde.house.gov",
+      "office": "521 Cannon House Office Building",
+      "phone": "202-225-9893",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://clyde.house.gov",
+      "office": "445 Cannon House Office Building",
+      "phone": "202-225-9893",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://clyde.house.gov",
+      "office": "445 Cannon House Office Building",
+      "phone": "202-225-9893",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBU",
+      "committeeName": "House Committee on the Budget",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP07",
+      "committeeName": "House Committee on Appropriations - Labor, Health and Human Services, Education, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP19",
+      "committeeName": "House Committee on Appropriations - Commerce, Justice, Science, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 332,
+    "votesAgainstParty": 12,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.51162790697676,
+    "attendancePercent": 100,
+    "nominateDim1": 0.828,
+    "nominateDim2": -0.138,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6372-119",
+      "title": "D.C. Shield Law Repeal Act",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6372,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6372"
+    },
+    {
+      "billId": "hr5107-119",
+      "title": "Common-Sense Law Enforcement and Accountability Now in DC Act of 2025",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 5107,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5107"
+    },
+    {
+      "billId": "hr4788-119",
+      "title": "To require the District of Columbia to permit Members of Congress who have a valid license or permit which is issued pursuant to the law of a State which permits the Member to carry a concealed firearm, or who is otherwise entitled to carry a concealed firearm in the State in which the Member resides, to carry a concealed firearm in the District of Columbia, and for other purposes.",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 4788,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4788"
+    },
+    {
+      "billId": "hr4432-119",
+      "title": "Lanier Parks Local Access Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4432,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4432"
+    },
+    {
+      "billId": "hr3228-119",
+      "title": "Constitutional Hearing Protection Act",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3228,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3228"
+    },
+    {
+      "billId": "hr2807-119",
+      "title": "Postal Service Transparency and Review Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2807,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2807"
+    },
+    {
+      "billId": "hr2395-119",
+      "title": "SHORT Act",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2395,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395"
+    },
+    {
+      "billId": "hres241-119",
+      "title": "Impeaching John James McConnell Jr., Chief Judge of the United States District Court for the District of Rhode Island, for high crimes and misdemeanors.",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-24",
+      "congress": 119,
+      "type": "hres",
+      "number": 241,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/241"
+    },
+    {
+      "billId": "hr1774-119",
+      "title": "To amend title 23, United States Code, to withhold certain apportionment funds from the District of Columbia unless the Mayor of the District of Columbia removes the phrase Black Lives Matter from the street symbolically designated as Black Lives Matter Plaza, redesignates such street as Liberty Plaza, and removes such phrase from each website, document, and other material under the jurisdiction of the District of Columbia.",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1774,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1774"
+    },
+    {
+      "billId": "hjres41-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Education relating to \"Postsecondary Student Success Grant\".",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hjres",
+      "number": 41,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/41"
+    },
+    {
+      "billId": "hjres55-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Financial Crimes Enforcement Network relating to \"Anti-Money Laundering Regulations for Residential Real Estate Transfers\".",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hjres",
+      "number": 55,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/55"
+    },
+    {
+      "billId": "hjres49-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Federal Deposit Insurance Corporation relating to \"Quality Control Standards for Automated Valuation Models\".",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hjres",
+      "number": 49,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/49"
+    },
+    {
+      "billId": "hjres40-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Defense relating to \"Cybersecurity Maturity Model Certification (CMMC) Program\".",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hjres",
+      "number": 40,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/40"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001116",
+    "congressGov": "https://www.congress.gov/member/andrew-clyde/C001116",
+    "govtrack": "https://www.govtrack.us/congress/members/456813",
+    "house": "https://clyde.house.gov"
+  }
+}

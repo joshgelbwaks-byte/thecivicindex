@@ -1,0 +1,88 @@
+{
+  "bioguideId": "L000580",
+  "ids": {
+    "thomas": "02146",
+    "govtrack": 412558,
+    "opensecrets": "N00029400",
+    "votesmart": 102404,
+    "fec": [
+      "H8NM01257"
+    ],
+    "cspan": 94791,
+    "icpsr": 21341,
+    "wikipedia": "Michelle Lujan Grisham",
+    "ballotpedia": "Michelle Lujan Grisham"
+  },
+  "name": {
+    "first": "Michelle",
+    "last": "Lujan Grisham",
+    "officialFull": "Michelle Lujan Grisham"
+  },
+  "bio": {
+    "birthday": "1959-10-24",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000580.jpg",
+  "websiteUrl": "https://lujangrisham.house.gov",
+  "office": "214 Cannon House Office Building",
+  "phone": "202-225-6316",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://lujangrisham.house.gov",
+      "office": "214 Cannon House Office Building",
+      "phone": "202-225-6316",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://lujangrisham.house.gov",
+      "office": "214 Cannon House Office Building",
+      "phone": "202-225-6316",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2018-12-31",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://lujangrisham.house.gov",
+      "office": "214 Cannon House Office Building",
+      "phone": "202-225-6316",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 899,
+    "votesWithParty": 832,
+    "votesAgainstParty": 67,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.54727474972191,
+    "attendancePercent": 100,
+    "nominateDim1": -0.313,
+    "nominateDim2": 0.047,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000580",
+    "congressGov": "https://www.congress.gov/member/michelle-lujan grisham/L000580",
+    "govtrack": "https://www.govtrack.us/congress/members/412558"
+  }
+}

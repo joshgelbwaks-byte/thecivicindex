@@ -1,0 +1,513 @@
+{
+  "bioguideId": "N000147",
+  "ids": {
+    "thomas": "00868",
+    "govtrack": 400295,
+    "opensecrets": "N00001692",
+    "votesmart": 775,
+    "fec": [
+      "H0DC00058"
+    ],
+    "cspan": 882,
+    "wikipedia": "Eleanor Holmes Norton",
+    "ballotpedia": "Eleanor Holmes Norton"
+  },
+  "name": {
+    "first": "Eleanor",
+    "middle": "Holmes",
+    "last": "Norton",
+    "officialFull": "Eleanor Holmes Norton"
+  },
+  "bio": {
+    "birthday": "1937-06-13",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000147.jpg",
+  "websiteUrl": "https://norton.house.gov",
+  "office": "2136 Rayburn House Office Building",
+  "phone": "202-225-8050",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/norton",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/norton",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/norton",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/norton",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/norton",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://norton.house.gov",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://norton.house.gov",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://norton.house.gov",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://norton.house.gov",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://norton.house.gov",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://norton.house.gov",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "DC",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://norton.house.gov",
+      "office": "2136 Rayburn House Office Building",
+      "phone": "202-225-8050",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW13",
+      "committeeName": "House Committee on Transportation and Infrastructure - Economic Development, Public Buildings, and Emergency Management",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO24",
+      "committeeName": "House Committee on Oversight and Government Reform - Government Operations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO16",
+      "committeeName": "House Committee on Oversight and Government Reform - Delivering on Government Efficiency",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 40,
+    "votesWithParty": 40,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.491,
+    "nominateDim2": -0.114,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7162-119",
+      "title": "To amend title 40, United States Code, to permit commercial filmmaking and photography on the United States Capitol grounds, and for other purposes.",
+      "introducedDate": "2026-01-20",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 7162,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7162"
+    },
+    {
+      "billId": "hr7020-119",
+      "title": "To provide for coverage of employees of the District of Columbia courts and the District of Columbia Public Defender Service under the District of Columbia Human Rights Act, and for other purposes.",
+      "introducedDate": "2026-01-12",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 7020,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7020"
+    },
+    {
+      "billId": "hr6950-119",
+      "title": "District of Columbia Transportation Funding Equality Act",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 6950,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6950"
+    },
+    {
+      "billId": "hr6935-119",
+      "title": "Postal Facilities Security Camera Act",
+      "introducedDate": "2025-12-30",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 6935,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6935"
+    },
+    {
+      "billId": "hr6928-119",
+      "title": "District of Columbia Chief Financial Officer Salary Home Rule Act",
+      "introducedDate": "2025-12-23",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 6928,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6928"
+    },
+    {
+      "billId": "hr6929-119",
+      "title": "To amend the Internal Revenue Code of 1986 to allow Federal employees who are separated from Federal service to make penalty-free distributions from Thrift Savings Plans and include such distributions in gross income over 3 years.",
+      "introducedDate": "2025-12-23",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 6929,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6929"
+    },
+    {
+      "billId": "hr6807-119",
+      "title": "Marijuana in Federally Assisted Housing Parity Act of 2025",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6807,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6807"
+    },
+    {
+      "billId": "hr6537-119",
+      "title": "To amend the Internal Revenue Code of 1986 to extend certain tax benefits related to empowerment zones to the District of Columbia.",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6537,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6537"
+    },
+    {
+      "billId": "hr6339-119",
+      "title": "District of Columbia Special Elections Home Rule Act",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 6339,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6339"
+    },
+    {
+      "billId": "hr6308-119",
+      "title": "To direct the Librarian of Congress to obtain a stained glass panel depicting the seal of the District of Columbia and install the panel among the stained glass panels depicting the seals of States, which overlook the Main Reading Room of the Library of Congress Thomas Jefferson Building.",
+      "introducedDate": "2025-11-25",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-11-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 6308,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6308"
+    },
+    {
+      "billId": "hr6064-119",
+      "title": "Protecting Homes from Trains Act of 2025",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6064,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6064"
+    },
+    {
+      "billId": "hres871-119",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "introducedDate": "2025-11-10",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Rules, Armed Services, the Judiciary, Energy and Commerce, and Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 871,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/871"
+    },
+    {
+      "billId": "hr5971-119",
+      "title": "Service Academies District of Columbia Equality Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5971,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5971"
+    },
+    {
+      "billId": "hr5920-119",
+      "title": "District of Columbia Flood Prevention Act of 2025",
+      "introducedDate": "2025-11-04",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-11-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5920,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5920"
+    },
+    {
+      "billId": "hr5856-119",
+      "title": "District of Columbia Government Title Equality Act",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 5856,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5856"
+    },
+    {
+      "billId": "hr5805-119",
+      "title": "Federal Government Advertising Equity Accountability Act",
+      "introducedDate": "2025-10-21",
+      "latestAction": "Referred to the House Committee on the Budget.",
+      "latestActionDate": "2025-10-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 5805,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5805"
+    },
+    {
+      "billId": "hr5754-119",
+      "title": "Government Accountability Office District of Columbia Home Rule Act",
+      "introducedDate": "2025-10-14",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-10-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 5754,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5754"
+    },
+    {
+      "billId": "hr5719-119",
+      "title": "To provide for interim appropriations for the National Capital Planning Commission and the Commission of Fine Arts with respect to any fiscal year for which appropriations are not otherwise provided for the commissions.",
+      "introducedDate": "2025-10-08",
+      "latestAction": "Referred to the House Committee on Appropriations.",
+      "latestActionDate": "2025-10-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5719,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5719"
+    },
+    {
+      "billId": "hr5698-119",
+      "title": "District of Columbia Clemency Home Rule Act",
+      "introducedDate": "2025-10-06",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-10-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 5698,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5698"
+    },
+    {
+      "billId": "hr5654-119",
+      "title": "To provide for interim appropriations for the District of Columbia courts and related agencies with respect to any fiscal year for which appropriations are not otherwise provided for such courts and agencies.",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Appropriations.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5654,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5654"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000147",
+    "congressGov": "https://www.congress.gov/member/eleanor-norton/N000147",
+    "govtrack": "https://www.govtrack.us/congress/members/400295",
+    "house": "https://norton.house.gov"
+  }
+}

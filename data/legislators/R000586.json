@@ -1,0 +1,101 @@
+{
+  "bioguideId": "R000586",
+  "ids": {
+    "thomas": "02048",
+    "govtrack": 412462,
+    "opensecrets": "N00031127",
+    "votesmart": 120678,
+    "fec": [
+      "H0OH16097"
+    ],
+    "cspan": 62686,
+    "icpsr": 21164,
+    "wikipedia": "Jim Renacci",
+    "ballotpedia": "Jim Renacci"
+  },
+  "name": {
+    "first": "James",
+    "middle": "B.",
+    "last": "Renacci",
+    "officialFull": "James B. Renacci"
+  },
+  "bio": {
+    "birthday": "1958-12-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000586.jpg",
+  "websiteUrl": "https://renacci.house.gov",
+  "office": "328 Cannon House Office Building",
+  "phone": "202-225-3876",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://renacci.house.gov/",
+      "office": "130 Cannon House Office Building",
+      "phone": "202-225-3876",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://renacci.house.gov",
+      "office": "130 Cannon House Office Building",
+      "phone": "202-225-3876",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 16,
+      "url": "https://renacci.house.gov",
+      "office": "328 Cannon House Office Building",
+      "phone": "202-225-3876",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 16,
+      "url": "https://renacci.house.gov",
+      "office": "328 Cannon House Office Building",
+      "phone": "202-225-3876",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 874,
+    "votesWithParty": 812,
+    "votesAgainstParty": 62,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.90617848970251,
+    "attendancePercent": 100,
+    "nominateDim1": 0.387,
+    "nominateDim2": 0.143,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000586",
+    "congressGov": "https://www.congress.gov/member/james-renacci/R000586",
+    "govtrack": "https://www.govtrack.us/congress/members/412462"
+  }
+}

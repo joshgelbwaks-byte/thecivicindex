@@ -1,0 +1,159 @@
+{
+  "bioguideId": "C001038",
+  "ids": {
+    "thomas": "01604",
+    "govtrack": 400087,
+    "opensecrets": "N00001127",
+    "votesmart": 4295,
+    "fec": [
+      "H8NY07046"
+    ],
+    "cspan": 57880,
+    "icpsr": 29925,
+    "wikipedia": "Joe Crowley",
+    "ballotpedia": "Joseph Crowley"
+  },
+  "name": {
+    "first": "Joseph",
+    "last": "Crowley",
+    "nickname": "Joe",
+    "officialFull": "Joseph Crowley"
+  },
+  "bio": {
+    "birthday": "1962-03-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001038.jpg",
+  "websiteUrl": "https://crowley.house.gov",
+  "office": "1035 Longworth House Office Building",
+  "phone": "202-225-3965",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/crowley",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/crowley",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/crowley",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/crowley",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/crowley",
+      "office": "2404 Rayburn House Office Building",
+      "phone": "202-225-3965",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 14,
+      "url": "http://crowley.house.gov",
+      "office": "1436 Longworth House Office Building",
+      "phone": "202-225-3965",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 14,
+      "url": "http://crowley.house.gov",
+      "office": "1436 Longworth House Office Building",
+      "phone": "202-225-3965",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://crowley.house.gov",
+      "office": "1035 Longworth House Office Building",
+      "phone": "202-225-3965",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 889,
+    "votesWithParty": 860,
+    "votesAgainstParty": 29,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.73790776152981,
+    "attendancePercent": 100,
+    "nominateDim1": -0.412,
+    "nominateDim2": -0.07,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001038",
+    "congressGov": "https://www.congress.gov/member/joseph-crowley/C001038",
+    "govtrack": "https://www.govtrack.us/congress/members/400087"
+  }
+}

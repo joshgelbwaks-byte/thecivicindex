@@ -1,0 +1,112 @@
+{
+  "bioguideId": "M001179",
+  "ids": {
+    "thomas": "02053",
+    "govtrack": 412468,
+    "opensecrets": "N00031777",
+    "votesmart": 119478,
+    "fec": [
+      "H0PA10078"
+    ],
+    "cspan": 95129,
+    "icpsr": 21170,
+    "wikipedia": "Tom Marino",
+    "ballotpedia": "Tom Marino"
+  },
+  "name": {
+    "first": "Tom",
+    "last": "Marino",
+    "officialFull": "Tom Marino"
+  },
+  "bio": {
+    "birthday": "1952-08-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001179.jpg",
+  "websiteUrl": "https://marino.house.gov",
+  "office": "1717 Longworth House Office Building",
+  "phone": "202-225-3731",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://marino.house.gov/",
+      "office": "410 Cannon House Office Building",
+      "phone": "202-225-3731",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://marino.house.gov",
+      "office": "410 Cannon House Office Building",
+      "phone": "202-225-3731",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://marino.house.gov",
+      "office": "410 Cannon House Office Building",
+      "phone": "202-225-3731",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://marino.house.gov",
+      "office": "2242 Rayburn House Office Building",
+      "phone": "202-225-3731",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2019-01-23",
+      "state": "PA",
+      "party": "Republican",
+      "district": 12,
+      "url": "https://marino.house.gov",
+      "office": "1717 Longworth House Office Building",
+      "phone": "202-225-3731",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 23,
+    "votesWithParty": 23,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.352,
+    "nominateDim2": 0.477,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001179",
+    "congressGov": "https://www.congress.gov/member/tom-marino/M001179",
+    "govtrack": "https://www.govtrack.us/congress/members/412468"
+  }
+}

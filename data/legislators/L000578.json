@@ -1,0 +1,137 @@
+{
+  "bioguideId": "L000578",
+  "ids": {
+    "thomas": "02100",
+    "govtrack": 412510,
+    "opensecrets": "N00033987",
+    "votesmart": 29713,
+    "fec": [
+      "H2CA02142",
+      "H2CA01144"
+    ],
+    "cspan": 68493,
+    "icpsr": 21302,
+    "wikipedia": "Doug LaMalfa",
+    "ballotpedia": "Doug LaMalfa"
+  },
+  "name": {
+    "first": "Doug",
+    "last": "LaMalfa",
+    "officialFull": "Doug LaMalfa"
+  },
+  "bio": {
+    "birthday": "1960-07-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000578.jpg",
+  "websiteUrl": "https://lamalfa.house.gov",
+  "office": "408 Cannon House Office Building",
+  "phone": "202-225-3076",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://lamalfa.house.gov",
+      "office": "506 Cannon House Office Building",
+      "phone": "202-225-3076",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://lamalfa.house.gov",
+      "office": "322 Cannon House Office Building",
+      "phone": "202-225-3076",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://lamalfa.house.gov",
+      "office": "322 Cannon House Office Building",
+      "phone": "202-225-3076",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://lamalfa.house.gov",
+      "office": "322 Cannon House Office Building",
+      "phone": "202-225-3076",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://lamalfa.house.gov",
+      "office": "408 Cannon House Office Building",
+      "phone": "202-225-3076",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://lamalfa.house.gov",
+      "office": "408 Cannon House Office Building",
+      "phone": "202-225-3076",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2026-01-05",
+      "state": "CA",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://lamalfa.house.gov",
+      "office": "408 Cannon House Office Building",
+      "phone": "202-225-3076",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 291,
+    "votesWithParty": 287,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.62542955326461,
+    "attendancePercent": 100,
+    "nominateDim1": 0.542,
+    "nominateDim2": 0.007,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000578",
+    "congressGov": "https://www.congress.gov/member/doug-lamalfa/L000578",
+    "govtrack": "https://www.govtrack.us/congress/members/412510"
+  }
+}

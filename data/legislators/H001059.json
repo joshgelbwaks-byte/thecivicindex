@@ -1,0 +1,100 @@
+{
+  "bioguideId": "H001059",
+  "ids": {
+    "thomas": "02015",
+    "govtrack": 412422,
+    "opensecrets": "N00031104",
+    "votesmart": 18199,
+    "fec": [
+      "H0IL14080"
+    ],
+    "cspan": 62575,
+    "icpsr": 21129,
+    "wikipedia": "Randy Hultgren",
+    "ballotpedia": "Randy Hultgren"
+  },
+  "name": {
+    "first": "Randy",
+    "last": "Hultgren",
+    "officialFull": "Randy Hultgren"
+  },
+  "bio": {
+    "birthday": "1966-03-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001059.jpg",
+  "websiteUrl": "https://hultgren.house.gov",
+  "office": "2455 Rayburn House Office Building",
+  "phone": "202-225-2976",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 14,
+      "url": "http://hultgren.house.gov/",
+      "office": "427 Cannon House Office Building",
+      "phone": "202-225-2976",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 14,
+      "url": "http://hultgren.house.gov",
+      "office": "332 Cannon House Office Building",
+      "phone": "202-225-2976",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 14,
+      "url": "http://hultgren.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-2976",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 14,
+      "url": "https://hultgren.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-2976",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 930,
+    "votesWithParty": 903,
+    "votesAgainstParty": 27,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.09677419354838,
+    "attendancePercent": 100,
+    "nominateDim1": 0.49,
+    "nominateDim2": -0.034,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001059",
+    "congressGov": "https://www.congress.gov/member/randy-hultgren/H001059",
+    "govtrack": "https://www.govtrack.us/congress/members/412422"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "bioguideId": "S000248",
+  "ids": {
+    "thomas": "01042",
+    "govtrack": 400366,
+    "opensecrets": "N00001813",
+    "votesmart": 26981,
+    "fec": [
+      "H0NY18065"
+    ],
+    "cspan": 14306,
+    "icpsr": 29134,
+    "wikipedia": "José E. Serrano",
+    "ballotpedia": "Jose Serrano"
+  },
+  "name": {
+    "first": "José",
+    "middle": "E.",
+    "last": "Serrano",
+    "officialFull": "José E. Serrano"
+  },
+  "bio": {
+    "birthday": "1943-10-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S000248.jpg",
+  "websiteUrl": "https://serrano.house.gov",
+  "office": "2354 Rayburn House Office Building",
+  "phone": "202-225-4361",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "url": "http://www.house.gov/serrano",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "url": "http://www.house.gov/serrano",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "url": "http://www.house.gov/serrano",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "url": "http://www.house.gov/serrano",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "url": "http://www.house.gov/serrano",
+      "office": "2227 Rayburn House Office Building",
+      "phone": "202-225-4361",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://serrano.house.gov",
+      "office": "2227 Rayburn House Office Building",
+      "phone": "202-225-4361",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://serrano.house.gov",
+      "office": "2227 Rayburn House Office Building",
+      "phone": "202-225-4361",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 15,
+      "url": "https://serrano.house.gov",
+      "office": "2354 Rayburn House Office Building",
+      "phone": "202-225-4361",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 15,
+      "url": "https://serrano.house.gov",
+      "office": "2354 Rayburn House Office Building",
+      "phone": "202-225-4361",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 718,
+    "votesWithParty": 713,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.30362116991644,
+    "attendancePercent": 100,
+    "nominateDim1": -0.491,
+    "nominateDim2": -0.377,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S000248",
+    "congressGov": "https://www.congress.gov/member/josé-serrano/S000248",
+    "govtrack": "https://www.govtrack.us/congress/members/400366"
+  }
+}

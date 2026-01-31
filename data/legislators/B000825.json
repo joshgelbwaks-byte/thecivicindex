@@ -1,0 +1,142 @@
+{
+  "bioguideId": "B000825",
+  "ids": {
+    "govtrack": 456805,
+    "opensecrets": "N00045974",
+    "votesmart": 191290,
+    "fec": [
+      "H0CO03165"
+    ],
+    "wikipedia": "Lauren Boebert",
+    "ballotpedia": "Lauren Boebert"
+  },
+  "name": {
+    "first": "Lauren",
+    "middle": "Opal",
+    "last": "Boebert",
+    "officialFull": "Lauren Boebert"
+  },
+  "bio": {
+    "birthday": "1986-12-15",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000825.jpg",
+  "websiteUrl": "https://boebert.house.gov",
+  "office": "1713 Longworth House Office Building",
+  "phone": "202-225-4761",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://boebert.house.gov",
+      "office": "1609 Longworth House Office Building",
+      "phone": "202-225-4761",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://boebert.house.gov",
+      "office": "1713 Longworth House Office Building",
+      "phone": "202-225-4761",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://boebert.house.gov",
+      "office": "1713 Longworth House Office Building",
+      "phone": "202-225-4761",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII15",
+      "committeeName": "House Committee on Natural Resources - Oversight and Investigations",
+      "role": "Vice Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII13",
+      "committeeName": "House Committee on Natural Resources - Water, Wildlife and Fisheries",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO05",
+      "committeeName": "House Committee on Oversight and Government Reform - Economic Growth, Energy Policy, and Regulatory Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO12",
+      "committeeName": "House Committee on Oversight and Government Reform - Cybersecurity, Information Technology, and Government Innovation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO33",
+      "committeeName": "House Committee on Oversight and Government Reform - Federal Law Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 334,
+    "votesWithParty": 319,
+    "votesAgainstParty": 15,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.50898203592814,
+    "attendancePercent": 100,
+    "nominateDim1": 0.718,
+    "nominateDim2": -0.521,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr3231-119",
+      "title": "American Energy Act",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3231,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B000825",
+    "congressGov": "https://www.congress.gov/member/lauren-boebert/B000825",
+    "govtrack": "https://www.govtrack.us/congress/members/456805",
+    "house": "https://boebert.house.gov"
+  }
+}

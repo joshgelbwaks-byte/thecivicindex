@@ -1,0 +1,112 @@
+{
+  "bioguideId": "W000813",
+  "ids": {
+    "thomas": "02128",
+    "govtrack": 412538,
+    "opensecrets": "N00031226",
+    "votesmart": 34205,
+    "fec": [
+      "H0IN02190"
+    ],
+    "cspan": 95005,
+    "icpsr": 21330,
+    "wikipedia": "Jackie Walorski",
+    "ballotpedia": "Jackie Walorski"
+  },
+  "name": {
+    "first": "Jackie",
+    "last": "Walorski",
+    "officialFull": "Jackie Walorski"
+  },
+  "bio": {
+    "birthday": "1963-08-17",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000813.jpg",
+  "websiteUrl": "https://walorski.house.gov",
+  "office": "466 Cannon House Office Building",
+  "phone": "202-225-3915",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walorski.house.gov",
+      "office": "419 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walorski.house.gov",
+      "office": "419 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://walorski.house.gov",
+      "office": "419 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://walorski.house.gov",
+      "office": "419 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-08-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://walorski.house.gov",
+      "office": "466 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 720,
+    "votesWithParty": 704,
+    "votesAgainstParty": 16,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.77777777777777,
+    "attendancePercent": 100,
+    "nominateDim1": 0.436,
+    "nominateDim2": 0.315,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000813",
+    "congressGov": "https://www.congress.gov/member/jackie-walorski/W000813",
+    "govtrack": "https://www.govtrack.us/congress/members/412538"
+  }
+}

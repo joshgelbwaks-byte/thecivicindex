@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hres865-119",
+    "title": "Opening the People’s House Resolution",
+    "introducedDate": "2025-11-07",
+    "latestAction": "Referred to the House Committee on Rules.",
+    "latestActionDate": "2025-11-07",
+    "congress": 119,
+    "type": "hres",
+    "number": 865,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/865"
+  },
+  {
+    "billId": "hr5802-119",
+    "title": "MAGA Act",
+    "introducedDate": "2025-10-21",
+    "latestAction": "Referred to the Committee on Appropriations, and in addition to the Committees on Oversight and Government Reform, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-10-21",
+    "congress": 119,
+    "type": "hr",
+    "number": 5802,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5802"
+  },
+  {
+    "billId": "hr5379-119",
+    "title": "HOPE Act",
+    "introducedDate": "2025-09-16",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-09-16",
+    "congress": 119,
+    "type": "hr",
+    "number": 5379,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5379"
+  },
+  {
+    "billId": "hres701-119",
+    "title": "Of inquiry requesting the President of the United States to furnish certain information to the House of Representatives relating to the Department of Government Efficiency's access to and usage of NUMIDENT and other personally identifiable information in the possession of the Social Security Administration.",
+    "introducedDate": "2025-09-11",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-09-11",
+    "congress": 119,
+    "type": "hres",
+    "number": 701,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/701"
+  },
+  {
+    "billId": "hres627-119",
+    "title": "Celebrating the 100th anniversary of Pratt & Whitney.",
+    "introducedDate": "2025-08-01",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-08-01",
+    "congress": 119,
+    "type": "hres",
+    "number": 627,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/627"
+  },
+  {
+    "billId": "hres195-119",
+    "title": "Of inquiry requesting the President of the United States to furnish certain information to the House of Representatives relating to the operations of the Social Security Administration after January 20, 2025, including information on the Department of Government Efficiency's access to the Social Security Administration and to information in the possession of such Administration.",
+    "introducedDate": "2025-03-05",
+    "latestAction": "Placed on the House Calendar, Calendar No. 11.",
+    "latestActionDate": "2025-03-21",
+    "congress": 119,
+    "type": "hres",
+    "number": 195,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/195"
+  },
+  {
+    "billId": "hr1877-119",
+    "title": "Protecting Americans’ Social Security Data Act",
+    "introducedDate": "2025-03-05",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-03-05",
+    "congress": 119,
+    "type": "hr",
+    "number": 1877,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1877"
+  },
+  {
+    "billId": "hr1876-119",
+    "title": "Keeping Our Field Offices Open Act",
+    "introducedDate": "2025-03-05",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-03-05",
+    "congress": 119,
+    "type": "hr",
+    "number": 1876,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1876"
+  },
+  {
+    "billId": "hr1321-119",
+    "title": "Ending DOGE Conflicts Act",
+    "introducedDate": "2025-02-13",
+    "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+    "latestActionDate": "2025-02-13",
+    "congress": 119,
+    "type": "hr",
+    "number": 1321,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1321"
+  },
+  {
+    "billId": "hr6759-118",
+    "title": "Segal AmeriCorps Education Award Tax Relief Act of 2023",
+    "introducedDate": "2023-12-13",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2023-12-13",
+    "congress": 118,
+    "type": "hr",
+    "number": 6759,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6759"
+  },
+  {
+    "billId": "hr4583-118",
+    "title": "Social Security 2100 Act",
+    "introducedDate": "2023-07-12",
+    "latestAction": "Referred to the Subcommittee on Social Security.",
+    "latestActionDate": "2024-12-17",
+    "congress": 118,
+    "type": "hr",
+    "number": 4583,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/4583"
+  },
+  {
+    "billId": "hr4289-118",
+    "title": "Assault Weapon Financing Accountability Act",
+    "introducedDate": "2023-06-22",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2023-06-22",
+    "congress": 118,
+    "type": "hr",
+    "number": 4289,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/4289"
+  },
+  {
+    "billId": "hr1588-118",
+    "title": "ACTION for National Service Act",
+    "introducedDate": "2023-03-14",
+    "latestAction": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+    "latestActionDate": "2023-04-25",
+    "congress": 118,
+    "type": "hr",
+    "number": 1588,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1588"
+  },
+  {
+    "billId": "hr7536-117",
+    "title": "Civic Duty to Vote Act",
+    "introducedDate": "2022-04-18",
+    "latestAction": "Referred to the House Committee on House Administration.",
+    "latestActionDate": "2022-04-18",
+    "congress": 117,
+    "type": "hr",
+    "number": 7536,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/7536"
+  },
+  {
+    "billId": "hr7274-117",
+    "title": "Improving Social Security’s Service to Victims of Identity Theft Act",
+    "introducedDate": "2022-03-29",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2022-03-29",
+    "congress": 117,
+    "type": "hr",
+    "number": 7274,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/7274"
+  },
+  {
+    "billId": "hr6683-117",
+    "title": "ACTION for National Service Act",
+    "introducedDate": "2022-02-09",
+    "latestAction": "Referred to the Subcommittee on Conservation and Forestry.",
+    "latestActionDate": "2022-02-24",
+    "congress": 117,
+    "type": "hr",
+    "number": 6683,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/6683"
+  },
+  {
+    "billId": "hr5818-117",
+    "title": "Outpatient Surgery Quality and Access Act of 2021",
+    "introducedDate": "2021-11-02",
+    "latestAction": "Referred to the Subcommittee on Health.",
+    "latestActionDate": "2021-11-03",
+    "congress": 117,
+    "type": "hr",
+    "number": 5818,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/5818"
+  },
+  {
+    "billId": "hr5723-117",
+    "title": "Social Security 2100: A Sacred Trust",
+    "introducedDate": "2021-10-26",
+    "latestAction": "Referred to the Subcommittee on Health.",
+    "latestActionDate": "2021-10-27",
+    "congress": 117,
+    "type": "hr",
+    "number": 5723,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/5723"
+  },
+  {
+    "billId": "hr5192-117",
+    "title": "Clean Hydrogen Production and Investment Tax Credit Act of 2021",
+    "introducedDate": "2021-09-07",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2021-09-07",
+    "congress": 117,
+    "type": "hr",
+    "number": 5192,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/5192"
+  },
+  {
+    "billId": "hr4962-117",
+    "title": "SHARE Plan Act",
+    "introducedDate": "2021-08-06",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2021-08-06",
+    "congress": 117,
+    "type": "hr",
+    "number": 4962,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/4962"
+  }
+]

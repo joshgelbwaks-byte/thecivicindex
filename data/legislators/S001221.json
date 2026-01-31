@@ -1,0 +1,344 @@
+{
+  "bioguideId": "S001221",
+  "ids": {
+    "govtrack": 456906,
+    "opensecrets": "N00044885",
+    "votesmart": 191584,
+    "fec": [
+      "H0MI03316"
+    ],
+    "wikipedia": "Hillary Scholten"
+  },
+  "name": {
+    "first": "Hillary",
+    "middle": "Jeanne",
+    "last": "Scholten",
+    "officialFull": "Hillary J. Scholten"
+  },
+  "bio": {
+    "birthday": "1982-02-22",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001221.jpg",
+  "websiteUrl": "https://scholten.house.gov",
+  "office": "1317 Longworth House Office Building",
+  "phone": "202-225-3831",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://scholten.house.gov",
+      "office": "1317 Longworth House Office Building",
+      "phone": "202-225-3831",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://scholten.house.gov",
+      "office": "1317 Longworth House Office Building",
+      "phone": "202-225-3831",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM22",
+      "committeeName": "House Committee on Small Business - Innovation, Entrepreneurship, and Workforce Development",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM23",
+      "committeeName": "House Committee on Small Business - Contracting and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM21",
+      "committeeName": "House Committee on Small Business - Rural Development, Energy, and Supply Chains",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW07",
+      "committeeName": "House Committee on Transportation and Infrastructure - Coast Guard and Maritime Transportation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 340,
+    "votesWithParty": 325,
+    "votesAgainstParty": 15,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.58823529411765,
+    "attendancePercent": 100,
+    "nominateDim1": -0.257,
+    "nominateDim2": 0.23,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7191-119",
+      "title": "Fatigued Pilot Protection Act",
+      "introducedDate": "2026-01-21",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 7191,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7191"
+    },
+    {
+      "billId": "hr7077-119",
+      "title": "To amend the Research and Development, Competition, and Innovation Act to require a plan for data collection and analytical capability relating to the skilled technical workforce, and for other purposes.",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 7077,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7077"
+    },
+    {
+      "billId": "hr7076-119",
+      "title": "To require the Secretary of Defense to report on certain contracts and awards to small business concerns, and for other purposes.",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 7076,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7076"
+    },
+    {
+      "billId": "hr7002-119",
+      "title": "Justice for Exploited Children Act",
+      "introducedDate": "2026-01-09",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2026-01-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 7002,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7002"
+    },
+    {
+      "billId": "hr6312-119",
+      "title": "Tri-Share Child Care Pilot Act of 2025",
+      "introducedDate": "2025-11-25",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 6312,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6312"
+    },
+    {
+      "billId": "hr6228-119",
+      "title": "Unlocking Affordable Housing Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6228,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6228"
+    },
+    {
+      "billId": "hr5858-119",
+      "title": "CATCH IT Act",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 5858,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5858"
+    },
+    {
+      "billId": "hr5784-119",
+      "title": "AI–WISE Act",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "latestActionDate": "2026-01-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5784,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5784"
+    },
+    {
+      "billId": "hr5445-119",
+      "title": "Federal-State Partnership for Clean Water Act of 2025",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5445,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5445"
+    },
+    {
+      "billId": "hr5212-119",
+      "title": "SBIR/STTR Innovation Workforce Act",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Committee on Small Business, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5212,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5212"
+    },
+    {
+      "billId": "hr5158-119",
+      "title": "Fair Price Device Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5158,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5158"
+    },
+    {
+      "billId": "hr4962-119",
+      "title": "Toll of Tariffs Act of 2025",
+      "introducedDate": "2025-08-12",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-08-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 4962,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4962"
+    },
+    {
+      "billId": "hr4961-119",
+      "title": "Public Utility Remediation and Enhancement for Water Act",
+      "introducedDate": "2025-08-12",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-08-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 4961,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4961"
+    },
+    {
+      "billId": "hr4938-119",
+      "title": "Facts First Act",
+      "introducedDate": "2025-08-08",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-08-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 4938,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4938"
+    },
+    {
+      "billId": "hr3932-119",
+      "title": "Rural Upgrades for Road Access and Local Growth Act of 2025",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3932,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3932"
+    },
+    {
+      "billId": "hr3933-119",
+      "title": "Paving the Way for American Industry Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3933,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3933"
+    },
+    {
+      "billId": "hr3931-119",
+      "title": "Kids on the Go Act of 2025",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3931,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3931"
+    },
+    {
+      "billId": "hr3735-119",
+      "title": "IG Act of 2025",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 3735,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3735"
+    },
+    {
+      "billId": "hr3255-119",
+      "title": "Grand River Bands of Ottawa Indians Restoration Act of 2025",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3255,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3255"
+    },
+    {
+      "billId": "hr1542-119",
+      "title": "Pay Our Coast Guard Parity Act of 2025",
+      "introducedDate": "2025-02-24",
+      "latestAction": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "latestActionDate": "2025-02-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1542,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1542"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001221",
+    "congressGov": "https://www.congress.gov/member/hillary-scholten/S001221",
+    "govtrack": "https://www.govtrack.us/congress/members/456906",
+    "house": "https://scholten.house.gov"
+  }
+}

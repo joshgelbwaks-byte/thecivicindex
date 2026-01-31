@@ -1,0 +1,111 @@
+{
+  "bioguideId": "W000810",
+  "ids": {
+    "thomas": "02008",
+    "govtrack": 412416,
+    "opensecrets": "N00032416",
+    "votesmart": 122251,
+    "fec": [
+      "H0GA07133"
+    ],
+    "cspan": 623342,
+    "icpsr": 21122,
+    "wikipedia": "Rob Woodall"
+  },
+  "name": {
+    "first": "Rob",
+    "last": "Woodall",
+    "officialFull": "Rob Woodall"
+  },
+  "bio": {
+    "birthday": "1970-02-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000810.jpg",
+  "websiteUrl": "https://woodall.house.gov",
+  "office": "1724 Longworth House Office Building",
+  "phone": "202-225-4272",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://woodall.house.gov/",
+      "office": "1725 Longworth House Office Building",
+      "phone": "202-225-4272",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://woodall.house.gov",
+      "office": "1725 Longworth House Office Building",
+      "phone": "202-225-4272",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://woodall.house.gov",
+      "office": "1724 Longworth House Office Building",
+      "phone": "202-225-4272",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://woodall.house.gov",
+      "office": "1724 Longworth House Office Building",
+      "phone": "202-225-4272",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://woodall.house.gov",
+      "office": "1724 Longworth House Office Building",
+      "phone": "202-225-4272",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 801,
+    "votesWithParty": 737,
+    "votesAgainstParty": 64,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.0099875156055,
+    "attendancePercent": 100,
+    "nominateDim1": 0.593,
+    "nominateDim2": -0.173,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000810",
+    "congressGov": "https://www.congress.gov/member/rob-woodall/W000810",
+    "govtrack": "https://www.govtrack.us/congress/members/412416"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "bioguideId": "M001197",
+  "ids": {
+    "thomas": "02225",
+    "govtrack": 412611,
+    "opensecrets": "N00033982",
+    "votesmart": 137299,
+    "fec": [
+      "S8AZ00221",
+      "H2AZ08102"
+    ],
+    "cspan": 29126,
+    "icpsr": 21501,
+    "wikipedia": "Martha McSally",
+    "ballotpedia": "Martha McSally"
+  },
+  "name": {
+    "first": "Martha",
+    "last": "McSally",
+    "officialFull": "Martha McSally"
+  },
+  "bio": {
+    "birthday": "1966-03-22",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001197.jpg",
+  "websiteUrl": "https://www.mcsally.senate.gov",
+  "contactForm": "https://www.mcsally.senate.gov/contact_martha",
+  "office": "404 Russell Senate Office Building",
+  "phone": "202-224-2235",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://mcsally.house.gov",
+      "office": "1029 Longworth House Office Building",
+      "phone": "202-225-2542",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://mcsally.house.gov",
+      "office": "510 Cannon House Office Building",
+      "phone": "202-225-2542",
+      "congress": 115
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2020-12-02",
+      "state": "AZ",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.mcsally.senate.gov",
+      "office": "404 Russell Senate Office Building",
+      "phone": "202-224-2235",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 605,
+    "votesWithParty": 592,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.85123966942149,
+    "attendancePercent": 100,
+    "nominateDim1": 0.345,
+    "nominateDim2": 0.027,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001197",
+    "congressGov": "https://www.congress.gov/member/martha-mcsally/M001197",
+    "govtrack": "https://www.govtrack.us/congress/members/412611"
+  }
+}

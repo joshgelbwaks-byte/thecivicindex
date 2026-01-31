@@ -1,0 +1,89 @@
+{
+  "bioguideId": "H001063",
+  "ids": {
+    "thomas": "02089",
+    "govtrack": 412498,
+    "opensecrets": "N00006806",
+    "votesmart": 70502,
+    "fec": [
+      "H8CA36097"
+    ],
+    "cspan": 57805,
+    "icpsr": 21195,
+    "wikipedia": "Janice Hahn",
+    "ballotpedia": "Janice Hahn"
+  },
+  "name": {
+    "first": "Janice",
+    "last": "Hahn",
+    "officialFull": "Janice Hahn"
+  },
+  "bio": {
+    "birthday": "1952-03-30",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001063.jpg",
+  "websiteUrl": "http://hahn.house.gov",
+  "contactForm": "https://hahn.house.gov/contact-me/email-me",
+  "office": "404 Cannon House Office Building",
+  "phone": "202-225-8220",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-07-19",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 36,
+      "url": "http://hahn.house.gov/",
+      "office": "2400 Rayburn House Office Building",
+      "phone": "202-225-8220",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 44,
+      "url": "http://hahn.house.gov",
+      "office": "404 Cannon House Office Building",
+      "phone": "202-225-8220",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2016-12-04",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 44,
+      "url": "http://hahn.house.gov",
+      "office": "404 Cannon House Office Building",
+      "phone": "202-225-8220",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1089,
+    "votesWithParty": 1051,
+    "votesAgainstParty": 38,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.51056014692378,
+    "attendancePercent": 100,
+    "nominateDim1": -0.39,
+    "nominateDim2": -0.376,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001063",
+    "congressGov": "https://www.congress.gov/member/janice-hahn/H001063",
+    "govtrack": "https://www.govtrack.us/congress/members/412498"
+  }
+}

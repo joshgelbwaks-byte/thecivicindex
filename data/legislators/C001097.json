@@ -1,0 +1,124 @@
+{
+  "bioguideId": "C001097",
+  "ids": {
+    "thomas": "02107",
+    "govtrack": 412517,
+    "opensecrets": "N00033373",
+    "votesmart": 9754,
+    "fec": [
+      "H2CA28113"
+    ],
+    "cspan": 63934,
+    "icpsr": 21309,
+    "wikipedia": "Tony Cárdenas",
+    "ballotpedia": "Tony Cardenas"
+  },
+  "name": {
+    "first": "Tony",
+    "last": "Cárdenas",
+    "officialFull": "Tony Cárdenas"
+  },
+  "bio": {
+    "birthday": "1963-03-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001097.jpg",
+  "websiteUrl": "https://cardenas.house.gov",
+  "office": "2181 Rayburn House Office Building",
+  "phone": "202-225-6131",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://cardenas.house.gov",
+      "office": "1508 Longworth House Office Building",
+      "phone": "202-225-6131",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://cardenas.house.gov",
+      "office": "1510 Longworth House Office Building",
+      "phone": "202-225-6131",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "url": "https://cardenas.house.gov",
+      "office": "1510 Longworth House Office Building",
+      "phone": "202-225-6131",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "url": "https://cardenas.house.gov",
+      "office": "2438 Rayburn House Office Building",
+      "phone": "202-225-6131",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "url": "https://cardenas.house.gov",
+      "office": "2438 Rayburn House Office Building",
+      "phone": "202-225-6131",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "url": "https://cardenas.house.gov",
+      "office": "2181 Rayburn House Office Building",
+      "phone": "202-225-6131",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1080,
+    "votesWithParty": 1043,
+    "votesAgainstParty": 37,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.57407407407408,
+    "attendancePercent": 100,
+    "nominateDim1": -0.39,
+    "nominateDim2": -0.046,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001097",
+    "congressGov": "https://www.congress.gov/member/tony-cárdenas/C001097",
+    "govtrack": "https://www.govtrack.us/congress/members/412517"
+  }
+}

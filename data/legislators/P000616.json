@@ -1,0 +1,86 @@
+{
+  "bioguideId": "P000616",
+  "ids": {
+    "govtrack": 412790,
+    "opensecrets": "N00041134",
+    "votesmart": 181357,
+    "fec": [
+      "H8MN03143"
+    ],
+    "icpsr": 21953,
+    "wikipedia": "Dean Phillips",
+    "ballotpedia": "Dean Phillips"
+  },
+  "name": {
+    "first": "Dean",
+    "last": "Phillips",
+    "officialFull": "Dean Phillips"
+  },
+  "bio": {
+    "birthday": "1969-01-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000616.jpg",
+  "websiteUrl": "https://phillips.house.gov",
+  "office": "2452 Rayburn House Office Building",
+  "phone": "202-225-2871",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://phillips.house.gov",
+      "office": "1305 Longworth House Office Building",
+      "phone": "202-225-2871",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://phillips.house.gov",
+      "office": "2452 Rayburn House Office Building",
+      "phone": "202-225-2871",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MN",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://phillips.house.gov",
+      "office": "2452 Rayburn House Office Building",
+      "phone": "202-225-2871",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 805,
+    "votesWithParty": 782,
+    "votesAgainstParty": 23,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.14285714285714,
+    "attendancePercent": 100,
+    "nominateDim1": -0.277,
+    "nominateDim2": 0.167,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000616",
+    "congressGov": "https://www.congress.gov/member/dean-phillips/P000616",
+    "govtrack": "https://www.govtrack.us/congress/members/412790"
+  }
+}

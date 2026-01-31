@@ -1,0 +1,75 @@
+{
+  "bioguideId": "B001293",
+  "ids": {
+    "thomas": "02249",
+    "govtrack": 412635,
+    "opensecrets": "N00036449",
+    "votesmart": 20157,
+    "fec": [
+      "H4MI08135"
+    ],
+    "cspan": 78290,
+    "icpsr": 21527,
+    "wikipedia": "Mike Bishop (politician)"
+  },
+  "name": {
+    "first": "Mike",
+    "last": "Bishop",
+    "officialFull": "Mike Bishop"
+  },
+  "bio": {
+    "birthday": "1967-03-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001293.jpg",
+  "websiteUrl": "https://mikebishop.house.gov",
+  "office": "428 Cannon House Office Building",
+  "phone": "202-225-4872",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://mikebishop.house.gov",
+      "office": "428 Cannon House Office Building",
+      "phone": "202-225-4872",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://mikebishop.house.gov",
+      "office": "428 Cannon House Office Building",
+      "phone": "202-225-4872",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 936,
+    "votesWithParty": 880,
+    "votesAgainstParty": 56,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.01709401709401,
+    "attendancePercent": 100,
+    "nominateDim1": 0.451,
+    "nominateDim2": 0.095,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001293",
+    "congressGov": "https://www.congress.gov/member/mike-bishop/B001293",
+    "govtrack": "https://www.govtrack.us/congress/members/412635"
+  }
+}

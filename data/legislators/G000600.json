@@ -1,0 +1,314 @@
+{
+  "bioguideId": "G000600",
+  "ids": {
+    "govtrack": 456949,
+    "opensecrets": "N00050490",
+    "votesmart": 207307,
+    "fec": [
+      "H2WA03217"
+    ],
+    "wikipedia": "Marie Gluesenkamp Perez",
+    "ballotpedia": "Marie Gluesenkamp Perez"
+  },
+  "name": {
+    "first": "Marie",
+    "last": "Gluesenkamp Perez",
+    "officialFull": "Marie Gluesenkamp Perez"
+  },
+  "bio": {
+    "birthday": "1988-06-06",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000600.jpg",
+  "websiteUrl": "https://gluesenkampperez.house.gov",
+  "office": "1431 Longworth House Office Building",
+  "phone": "202-225-3536",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://gluesenkampperez.house.gov",
+      "office": "1431 Longworth House Office Building",
+      "phone": "202-225-3536",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://gluesenkampperez.house.gov",
+      "office": "1431 Longworth House Office Building",
+      "phone": "202-225-3536",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP01",
+      "committeeName": "House Committee on Appropriations - Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP23",
+      "committeeName": "House Committee on Appropriations - Financial Services and General Government",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 342,
+    "votesWithParty": 321,
+    "votesAgainstParty": 21,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.85964912280701,
+    "attendancePercent": 100,
+    "nominateDim1": -0.096,
+    "nominateDim2": 0.363,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres878-119",
+      "title": "Disapproving the behavior of Representative Jesús G. \"Chuy\" García of Illinois.",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hres",
+      "number": 878,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/878"
+    },
+    {
+      "billId": "hr5857-119",
+      "title": "FARM Act",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 5857,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5857"
+    },
+    {
+      "billId": "hr5363-119",
+      "title": "Expanding Childcare in Rural America Act of 2025",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 5363,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5363"
+    },
+    {
+      "billId": "hr5155-119",
+      "title": "Warrior Right to Repair Act of 2025",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5155,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5155"
+    },
+    {
+      "billId": "hr4575-119",
+      "title": "Jobs in the Woods Act",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-07-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 4575,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4575"
+    },
+    {
+      "billId": "hr3991-119",
+      "title": "Research for Healthy Soils Act",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3991,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3991"
+    },
+    {
+      "billId": "hr2517-119",
+      "title": "Community Wood Facilities Assistance Act of 2025",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "latestActionDate": "2025-04-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2517,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2517"
+    },
+    {
+      "billId": "hr2220-119",
+      "title": "PARA–EMT Act of 2025",
+      "introducedDate": "2025-03-18",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2220,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2220"
+    },
+    {
+      "billId": "hr2077-119",
+      "title": "Helping Heroes Act",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2077,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2077"
+    },
+    {
+      "billId": "hr1889-119",
+      "title": "Cutting Red Tape on Child Care Providers Act of 2025",
+      "introducedDate": "2025-03-05",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-03-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 1889,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1889"
+    },
+    {
+      "billId": "hr1733-119",
+      "title": "Rural Veterans Transportation to Care Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1733,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1733"
+    },
+    {
+      "billId": "hr1629-119",
+      "title": "Farmland Security Act of 2025",
+      "introducedDate": "2025-02-26",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-02-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 1629,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1629"
+    },
+    {
+      "billId": "hr1267-119",
+      "title": "Water Systems PFAS Liability Protection Act",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 1267,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1267"
+    },
+    {
+      "billId": "hr1091-119",
+      "title": "Carried Interest Fairness Act of 2025",
+      "introducedDate": "2025-02-06",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-02-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1091,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1091"
+    },
+    {
+      "billId": "hr1090-119",
+      "title": "Truth in Tuition Act of 2025",
+      "introducedDate": "2025-02-06",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1090,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1090"
+    },
+    {
+      "billId": "hr808-119",
+      "title": "Fairness for the Trades Act",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 808,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/808"
+    },
+    {
+      "billId": "hr447-119",
+      "title": "Reliability for Ratepayers Act",
+      "introducedDate": "2025-01-15",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 447,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/447"
+    },
+    {
+      "billId": "hres28-119",
+      "title": "BRIDGE to Congress Resolution",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-01-09",
+      "congress": 119,
+      "type": "hres",
+      "number": 28,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/28"
+    },
+    {
+      "billId": "hres20-119",
+      "title": "Establishing the Select Committee on Electoral Reform.",
+      "introducedDate": "2025-01-07",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-01-07",
+      "congress": 119,
+      "type": "hres",
+      "number": 20,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/20"
+    },
+    {
+      "billId": "hr10401-118",
+      "title": "Servicemember Right-to-Repair Act of 2024",
+      "introducedDate": "2024-12-12",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2024-12-12",
+      "congress": 118,
+      "type": "hr",
+      "number": 10401,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10401"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000600",
+    "congressGov": "https://www.congress.gov/member/marie-gluesenkamp perez/G000600",
+    "govtrack": "https://www.govtrack.us/congress/members/456949",
+    "house": "https://gluesenkampperez.house.gov"
+  }
+}

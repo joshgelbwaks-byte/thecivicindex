@@ -1,0 +1,68 @@
+{
+  "id": "us",
+  "title": "United States",
+  "description": "Federal Government of the United States",
+  "icon": "landmark",
+  "type": "branch",
+  "items": [
+    {
+      "id": "executive",
+      "title": "Executive Branch",
+      "description": "The President and Vice President of the United States",
+      "icon": "shield",
+      "type": "branch",
+      "items": [
+        {
+          "id": "president",
+          "title": "Joseph R. Biden Jr.",
+          "description": "46th President of the United States",
+          "type": "politician",
+          "legislatorId": "B000444",
+          "meta": {
+            "party": "Democrat",
+            "isCurrent": true,
+            "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000444.jpg"
+          }
+        },
+        {
+          "id": "vp",
+          "title": "Kamala D. Harris",
+          "description": "49th Vice President of the United States",
+          "type": "politician",
+          "legislatorId": "H001075",
+          "meta": {
+            "party": "Democrat",
+            "isCurrent": true,
+            "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001075.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "legislative",
+      "title": "Legislative Branch",
+      "description": "The United States Congress — the lawmaking body of the federal government",
+      "icon": "building-2",
+      "type": "branch",
+      "meta": { "memberCount": 535 },
+      "items": [
+        {
+          "id": "senate",
+          "title": "Senate",
+          "description": "100 members, 2 per state, serving 6-year terms",
+          "icon": "scroll",
+          "type": "chamber",
+          "meta": { "memberCount": 100, "chamber": "senate" }
+        },
+        {
+          "id": "house",
+          "title": "House of Representatives",
+          "description": "435 members, proportional representation, serving 2-year terms",
+          "icon": "users",
+          "type": "chamber",
+          "meta": { "memberCount": 435, "chamber": "house" }
+        }
+      ]
+    }
+  ]
+}

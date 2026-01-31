@@ -1,0 +1,98 @@
+{
+  "bioguideId": "C001064",
+  "ids": {
+    "thomas": "01816",
+    "govtrack": 412011,
+    "opensecrets": "N00027565",
+    "votesmart": 29368,
+    "fec": [
+      "H6CA48039"
+    ],
+    "cspan": 1019004,
+    "icpsr": 20539,
+    "wikipedia": "John Campbell (California politician)"
+  },
+  "name": {
+    "first": "John",
+    "middle": "Bayard Taylor",
+    "last": "Campbell",
+    "suffix": "III",
+    "officialFull": "John Campbell"
+  },
+  "bio": {
+    "birthday": "1955-07-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001064.jpg",
+  "websiteUrl": "http://www.campbell.house.gov",
+  "contactForm": "https://campbell.house.gov/email-me",
+  "office": "2331 Rayburn House Office Building",
+  "phone": "202-225-5611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-12-07",
+      "end": "2007-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 48,
+      "url": "http://www.house.gov/campbell",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 48,
+      "url": "http://www.house.gov/campbell",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 48,
+      "url": "http://www.house.gov/campbell",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 48,
+      "url": "http://www.house.gov/campbell",
+      "office": "1507 Longworth House Office Building",
+      "phone": "202-225-5611",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 45,
+      "url": "http://www.campbell.house.gov",
+      "office": "2331 Rayburn House Office Building",
+      "phone": "202-225-5611",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001064",
+    "congressGov": "https://www.congress.gov/member/john-campbell/C001064",
+    "govtrack": "https://www.govtrack.us/congress/members/412011"
+  }
+}

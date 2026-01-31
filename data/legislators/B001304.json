@@ -1,0 +1,88 @@
+{
+  "bioguideId": "B001304",
+  "ids": {
+    "govtrack": 412707,
+    "opensecrets": "N00036999",
+    "votesmart": 19344,
+    "fec": [
+      "H6MD04209"
+    ],
+    "cspan": 1029537,
+    "icpsr": 21707,
+    "wikipedia": "Anthony Brown (Maryland politician)",
+    "ballotpedia": "Anthony Brown (Maryland)"
+  },
+  "name": {
+    "first": "Anthony",
+    "middle": "G.",
+    "last": "Brown",
+    "officialFull": "Anthony G. Brown"
+  },
+  "bio": {
+    "birthday": "1961-11-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001304.jpg",
+  "websiteUrl": "https://anthonybrown.house.gov",
+  "office": "1323 Longworth House Office Building",
+  "phone": "202-225-8699",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://anthonybrown.house.gov",
+      "office": "1505 Longworth House Office Building",
+      "phone": "202-225-8699",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://anthonybrown.house.gov",
+      "office": "1323 Longworth House Office Building",
+      "phone": "202-225-8699",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://anthonybrown.house.gov",
+      "office": "1323 Longworth House Office Building",
+      "phone": "202-225-8699",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 827,
+    "votesWithParty": 812,
+    "votesAgainstParty": 15,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.18621523579202,
+    "attendancePercent": 100,
+    "nominateDim1": -0.344,
+    "nominateDim2": -0.063,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001304",
+    "congressGov": "https://www.congress.gov/member/anthony-brown/B001304",
+    "govtrack": "https://www.govtrack.us/congress/members/412707"
+  }
+}

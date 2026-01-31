@@ -1,0 +1,62 @@
+{
+  "bioguideId": "B001308",
+  "ids": {
+    "govtrack": 412806,
+    "opensecrets": "N00041385",
+    "votesmart": 135258,
+    "fec": [
+      "H8NY22151"
+    ],
+    "icpsr": 21904,
+    "wikipedia": "Anthony Brindisi",
+    "ballotpedia": "Anthony Brindisi"
+  },
+  "name": {
+    "first": "Anthony",
+    "last": "Brindisi",
+    "officialFull": "Anthony Brindisi"
+  },
+  "bio": {
+    "birthday": "1978-11-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001308.jpg",
+  "websiteUrl": "https://brindisi.house.gov",
+  "office": "329 Cannon House Office Building",
+  "phone": "202-225-3665",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 22,
+      "url": "https://brindisi.house.gov",
+      "office": "329 Cannon House Office Building",
+      "phone": "202-225-3665",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 807,
+    "votesWithParty": 762,
+    "votesAgainstParty": 45,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.42379182156134,
+    "attendancePercent": 100,
+    "nominateDim1": -0.154,
+    "nominateDim2": 0.567,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001308",
+    "congressGov": "https://www.congress.gov/member/anthony-brindisi/B001308",
+    "govtrack": "https://www.govtrack.us/congress/members/412806"
+  }
+}

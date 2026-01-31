@@ -1,0 +1,56 @@
+{
+  "bioguideId": "H001049",
+  "ids": {
+    "thomas": "01902",
+    "govtrack": 412324,
+    "opensecrets": "N00029617",
+    "votesmart": 21082,
+    "fec": [
+      "S8NC00239"
+    ],
+    "cspan": 1028015,
+    "icpsr": 40907,
+    "wikipedia": "Kay Hagan",
+    "ballotpedia": "Kay Hagan"
+  },
+  "name": {
+    "first": "Kay",
+    "last": "Hagan",
+    "officialFull": "Kay R. Hagan"
+  },
+  "bio": {
+    "birthday": "1953-05-26",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001049.jpg",
+  "websiteUrl": "http://www.hagan.senate.gov",
+  "contactForm": "http://www.hagan.senate.gov/contact/",
+  "office": "521 Dirksen Senate Office Building",
+  "phone": "202-224-6342",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "http://www.hagan.senate.gov",
+      "office": "521 Dirksen Senate Office Building",
+      "phone": "202-224-6342",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001049",
+    "congressGov": "https://www.congress.gov/member/kay-hagan/H001049",
+    "govtrack": "https://www.govtrack.us/congress/members/412324"
+  }
+}

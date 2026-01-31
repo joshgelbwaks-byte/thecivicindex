@@ -1,0 +1,337 @@
+{
+  "bioguideId": "M001220",
+  "ids": {
+    "govtrack": 456904,
+    "opensecrets": "N00049295",
+    "votesmart": 139826,
+    "fec": [
+      "H2KY03206"
+    ],
+    "wikipedia": "Morgan McGarvey"
+  },
+  "name": {
+    "first": "Morgan",
+    "last": "McGarvey",
+    "officialFull": "Morgan McGarvey"
+  },
+  "bio": {
+    "birthday": "1979-12-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001220.jpg",
+  "websiteUrl": "https://mcgarvey.house.gov",
+  "office": "1527 Longworth House Office Building",
+  "phone": "202-225-5401",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://mcgarvey.house.gov",
+      "office": "1527 Longworth House Office Building",
+      "phone": "202-225-5401",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://mcgarvey.house.gov",
+      "office": "1527 Longworth House Office Building",
+      "phone": "202-225-5401",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBU",
+      "committeeName": "House Committee on the Budget",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM22",
+      "committeeName": "House Committee on Small Business - Innovation, Entrepreneurship, and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM27",
+      "committeeName": "House Committee on Small Business - Economic Growth, Tax, and Capital Access",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR09",
+      "committeeName": "House Committee on Veterans' Affairs - Disability Assistance and Memorial Affairs",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR10",
+      "committeeName": "House Committee on Veterans' Affairs - Economic Opportunity",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 337,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.39884393063583,
+    "attendancePercent": 100,
+    "nominateDim1": -0.502,
+    "nominateDim2": -0.035,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6757-119",
+      "title": "Relief for Survivors of Miners Act of 2025",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6757,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6757"
+    },
+    {
+      "billId": "hr6756-119",
+      "title": "Black Lung Benefits Improvement Act of 2025",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6756,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6756"
+    },
+    {
+      "billId": "hr6579-119",
+      "title": "Justice for Breonna Taylor Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 6579,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6579"
+    },
+    {
+      "billId": "hres900-119",
+      "title": "Expressing condolences to the families, friends, and loved ones of the victims of the crash of UPS Airlines flight 2976.",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hres",
+      "number": 900,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/900"
+    },
+    {
+      "billId": "hr5966-119",
+      "title": "Ohio River Restoration Program Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-11-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5966,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5966"
+    },
+    {
+      "billId": "hr5001-119",
+      "title": "SBIR/STTR Oversight Act",
+      "introducedDate": "2025-08-19",
+      "latestAction": "Referred to the Committee on Small Business, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 5001,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5001"
+    },
+    {
+      "billId": "hr4705-119",
+      "title": "ACHE Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-07-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 4705,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4705"
+    },
+    {
+      "billId": "hr4569-119",
+      "title": "Supporting Premature Infant Nutrition Act of 2025",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 4569,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4569"
+    },
+    {
+      "billId": "hr4139-119",
+      "title": "Cutting Copays Act",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4139,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4139"
+    },
+    {
+      "billId": "hr3116-119",
+      "title": "American Sovereign Wealth Fund Exploration Act",
+      "introducedDate": "2025-04-30",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3116,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3116"
+    },
+    {
+      "billId": "hres329-119",
+      "title": "Commemorating the second anniversary of the shootings that occurred in Louisville, Kentucky, on April 10, 2023, in the Old National Bank building, and near Jefferson Community and Technical College and the shooting on April 15, 2023, in Chickasaw Park, honoring the memory of the victims of the attacks, expressing support to all those impacted by these tragedies, and reaffirming the commitment of the House of Representatives to support all victims of gun violence.",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 329,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/329"
+    },
+    {
+      "billId": "hr2303-119",
+      "title": "Board of Veterans’ Appeals Attorney Retention and Backlog Reduction Act",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2303,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2303"
+    },
+    {
+      "billId": "hr1621-119",
+      "title": "Entrepreneurs with Disabilities Reporting Act of 2025",
+      "introducedDate": "2025-02-26",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 1621,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1621"
+    },
+    {
+      "billId": "hr10536-118",
+      "title": "INNOVATE Act",
+      "introducedDate": "2024-12-19",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2024-12-19",
+      "congress": 118,
+      "type": "hr",
+      "number": 10536,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10536"
+    },
+    {
+      "billId": "hr10432-118",
+      "title": "Ohio River Basin Restoration Program Act",
+      "introducedDate": "2024-12-16",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2024-12-16",
+      "congress": 118,
+      "type": "hr",
+      "number": 10432,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10432"
+    },
+    {
+      "billId": "hr10369-118",
+      "title": "AVERT Crises Act of 2024",
+      "introducedDate": "2024-12-11",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2024-12-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 10369,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10369"
+    },
+    {
+      "billId": "hr10229-118",
+      "title": "To amend the Infrastructure Investment and Jobs Act to extend the authorization of appropriations for the Clean Energy Demonstration Program on Current and Former Mine Land.",
+      "introducedDate": "2024-11-21",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2024-11-21",
+      "congress": 118,
+      "type": "hr",
+      "number": 10229,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10229"
+    },
+    {
+      "billId": "hr9875-118",
+      "title": "Child Safety and Well-Being Act of 2024",
+      "introducedDate": "2024-09-27",
+      "latestAction": "Referred to the House Committee on Education and the Workforce.",
+      "latestActionDate": "2024-09-27",
+      "congress": 118,
+      "type": "hr",
+      "number": 9875,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9875"
+    },
+    {
+      "billId": "hr9841-118",
+      "title": "Prison to Proprietorship for the Formerly Incarcerated Act",
+      "introducedDate": "2024-09-25",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2024-09-25",
+      "congress": 118,
+      "type": "hr",
+      "number": 9841,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9841"
+    },
+    {
+      "billId": "hres1498-118",
+      "title": "Supporting the designation of \"National Bourbon Heritage Month\".",
+      "introducedDate": "2024-09-24",
+      "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+      "latestActionDate": "2024-09-24",
+      "congress": 118,
+      "type": "hres",
+      "number": 1498,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1498"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001220",
+    "congressGov": "https://www.congress.gov/member/morgan-mcgarvey/M001220",
+    "govtrack": "https://www.govtrack.us/congress/members/456904",
+    "house": "https://mcgarvey.house.gov"
+  }
+}

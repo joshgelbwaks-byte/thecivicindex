@@ -1,0 +1,74 @@
+{
+  "bioguideId": "T000479",
+  "ids": {
+    "govtrack": 412821,
+    "opensecrets": "N00027709",
+    "votesmart": 147737,
+    "fec": [
+      "H8TX03123"
+    ],
+    "icpsr": 21973,
+    "wikipedia": "Van Taylor",
+    "ballotpedia": "Van Taylor"
+  },
+  "name": {
+    "first": "Van",
+    "last": "Taylor",
+    "officialFull": "Van Taylor"
+  },
+  "bio": {
+    "birthday": "1972-08-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000479.jpg",
+  "websiteUrl": "https://vantaylor.house.gov",
+  "office": "1404 Longworth House Office Building",
+  "phone": "202-225-4201",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://vantaylor.house.gov",
+      "office": "1404 Longworth House Office Building",
+      "phone": "202-225-4201",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://vantaylor.house.gov",
+      "office": "1404 Longworth House Office Building",
+      "phone": "202-225-4201",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 825,
+    "votesWithParty": 735,
+    "votesAgainstParty": 90,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.0909090909091,
+    "attendancePercent": 100,
+    "nominateDim1": 0.581,
+    "nominateDim2": -0.223,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000479",
+    "congressGov": "https://www.congress.gov/member/van-taylor/T000479",
+    "govtrack": "https://www.govtrack.us/congress/members/412821"
+  }
+}

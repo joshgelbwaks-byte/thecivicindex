@@ -1,0 +1,189 @@
+{
+  "bioguideId": "G000551",
+  "ids": {
+    "thomas": "01708",
+    "govtrack": 400162,
+    "opensecrets": "N00025284",
+    "votesmart": 28253,
+    "fec": [
+      "H2AZ07070"
+    ],
+    "cspan": 1003551,
+    "icpsr": 20305,
+    "wikipedia": "Raúl Grijalva",
+    "ballotpedia": "Raul Grijalva"
+  },
+  "name": {
+    "first": "Raúl",
+    "middle": "M.",
+    "last": "Grijalva",
+    "officialFull": "Raúl M. Grijalva"
+  },
+  "bio": {
+    "birthday": "1948-02-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000551.jpg",
+  "websiteUrl": "https://grijalva.house.gov",
+  "office": "1203 Longworth House Office Building",
+  "phone": "202-225-2435",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/grijalva",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/grijalva",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/grijalva",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/grijalva",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/grijalva",
+      "office": "1511 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://grijalva.house.gov",
+      "office": "1511 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://grijalva.house.gov",
+      "office": "1511 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://grijalva.house.gov",
+      "office": "1511 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://grijalva.house.gov",
+      "office": "1511 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://grijalva.house.gov",
+      "office": "1511 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://grijalva.house.gov",
+      "office": "1203 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2025-03-13",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://grijalva.house.gov",
+      "office": "1203 Longworth House Office Building",
+      "phone": "202-225-2435",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1,
+    "votesWithParty": 1,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.598,
+    "nominateDim2": -0.264,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000551",
+    "congressGov": "https://www.congress.gov/member/raúl-grijalva/G000551",
+    "govtrack": "https://www.govtrack.us/congress/members/400162"
+  }
+}

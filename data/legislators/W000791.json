@@ -1,0 +1,171 @@
+{
+  "bioguideId": "W000791",
+  "ids": {
+    "thomas": "01596",
+    "govtrack": 400419,
+    "opensecrets": "N00007690",
+    "votesmart": 2979,
+    "fec": [
+      "H6OR02116"
+    ],
+    "cspan": 57892,
+    "icpsr": 29932,
+    "wikipedia": "Greg Walden",
+    "ballotpedia": "Greg Walden"
+  },
+  "name": {
+    "first": "Greg",
+    "middle": "P.",
+    "last": "Walden",
+    "officialFull": "Greg Walden"
+  },
+  "bio": {
+    "birthday": "1957-01-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000791.jpg",
+  "websiteUrl": "https://walden.house.gov",
+  "office": "2185 Rayburn House Office Building",
+  "phone": "202-225-6730",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walden.house.gov",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walden.house.gov",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walden.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walden.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walden.house.gov",
+      "office": "2182 Rayburn House Office Building",
+      "phone": "202-225-6730",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walden.house.gov",
+      "office": "2182 Rayburn House Office Building",
+      "phone": "202-225-6730",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://walden.house.gov",
+      "office": "2185 Rayburn House Office Building",
+      "phone": "202-225-6730",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://walden.house.gov",
+      "office": "2185 Rayburn House Office Building",
+      "phone": "202-225-6730",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://walden.house.gov",
+      "office": "2185 Rayburn House Office Building",
+      "phone": "202-225-6730",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 801,
+    "votesWithParty": 747,
+    "votesAgainstParty": 54,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.25842696629213,
+    "attendancePercent": 100,
+    "nominateDim1": 0.333,
+    "nominateDim2": -0.011,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000791",
+    "congressGov": "https://www.congress.gov/member/greg-walden/W000791",
+    "govtrack": "https://www.govtrack.us/congress/members/400419"
+  }
+}

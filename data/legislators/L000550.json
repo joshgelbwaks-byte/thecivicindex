@@ -1,0 +1,77 @@
+{
+  "bioguideId": "L000550",
+  "ids": {
+    "thomas": "01546",
+    "govtrack": 300063,
+    "opensecrets": "N00005395",
+    "votesmart": 661,
+    "fec": [
+      "S6LA00227",
+      "P00003483"
+    ],
+    "cspan": 22357,
+    "icpsr": 49702,
+    "wikipedia": "Mary Landrieu",
+    "ballotpedia": "Mary Landrieu"
+  },
+  "name": {
+    "first": "Mary",
+    "middle": "L.",
+    "last": "Landrieu",
+    "officialFull": "Mary L. Landrieu"
+  },
+  "bio": {
+    "birthday": "1955-11-23",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000550.jpg",
+  "websiteUrl": "http://www.landrieu.senate.gov",
+  "contactForm": "http://www.landrieu.senate.gov/?p=contact",
+  "office": "703 Hart Senate Office Building",
+  "phone": "202-224-5824",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "1997-01-07",
+      "end": "2003-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 105
+    },
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "class": 2,
+      "url": "http://landrieu.senate.gov/",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.landrieu.senate.gov",
+      "office": "703 Hart Senate Office Building",
+      "phone": "202-224-5824",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000550",
+    "congressGov": "https://www.congress.gov/member/mary-landrieu/L000550",
+    "govtrack": "https://www.govtrack.us/congress/members/300063"
+  }
+}

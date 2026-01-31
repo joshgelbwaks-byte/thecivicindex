@@ -1,0 +1,128 @@
+{
+  "bioguideId": "F000444",
+  "ids": {
+    "thomas": "01633",
+    "govtrack": 400134,
+    "opensecrets": "N00009573",
+    "votesmart": 28128,
+    "fec": [
+      "H0AZ01184",
+      "S2AZ00141"
+    ],
+    "cspan": 87582,
+    "icpsr": 20100,
+    "wikipedia": "Jeff Flake",
+    "ballotpedia": "Jeff Flake"
+  },
+  "name": {
+    "first": "Jeff",
+    "last": "Flake",
+    "officialFull": "Jeff Flake"
+  },
+  "bio": {
+    "birthday": "1962-12-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000444.jpg",
+  "websiteUrl": "https://www.flake.senate.gov/public",
+  "contactForm": "https://www.flake.senate.gov/public/index.cfm/contact-jeff",
+  "office": "413 Russell Senate Office Building",
+  "phone": "202-224-4521",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 1,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://www.house.gov/flake",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://www.house.gov/flake",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://flake.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://flake.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://flake.house.gov",
+      "office": "240 Cannon House Office Building",
+      "phone": "202-225-2635",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.flake.senate.gov/public",
+      "office": "413 Russell Senate Office Building",
+      "phone": "202-224-4521",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 477,
+    "votesWithParty": 449,
+    "votesAgainstParty": 28,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.12997903563941,
+    "attendancePercent": 100,
+    "nominateDim1": 0.855,
+    "nominateDim2": -0.518,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000444",
+    "congressGov": "https://www.congress.gov/member/jeff-flake/F000444",
+    "govtrack": "https://www.govtrack.us/congress/members/400134"
+  }
+}

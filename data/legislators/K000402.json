@@ -1,0 +1,333 @@
+{
+  "bioguideId": "K000402",
+  "ids": {
+    "govtrack": 456957,
+    "opensecrets": "N00054366",
+    "votesmart": 91670,
+    "fec": [
+      "H4NY26078"
+    ],
+    "cspan": 134035,
+    "wikipedia": "Tim Kennedy (politician)",
+    "ballotpedia": "Timothy M. Kennedy"
+  },
+  "name": {
+    "first": "Timothy",
+    "last": "Kennedy",
+    "officialFull": "Timothy M. Kennedy"
+  },
+  "bio": {
+    "birthday": "1976-10-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000402.jpg",
+  "websiteUrl": "https://kennedy.house.gov",
+  "office": "423 Cannon House Office Building",
+  "phone": "202-225-3306",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2024-05-06",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 26,
+      "url": "https://kennedy.house.gov",
+      "office": "2269 Rayburn House Office Building",
+      "phone": "202-225-3306",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 26,
+      "url": "https://kennedy.house.gov",
+      "office": "423 Cannon House Office Building",
+      "phone": "202-225-3306",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM12",
+      "committeeName": "House Committee on Homeland Security - Emergency Management and Technology",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR08",
+      "committeeName": "House Committee on Veterans' Affairs - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM07",
+      "committeeName": "House Committee on Homeland Security - Transportation and Maritime Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR10",
+      "committeeName": "House Committee on Veterans' Affairs - Economic Opportunity",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 338,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.6878612716763,
+    "attendancePercent": 100,
+    "nominateDim1": -0.381,
+    "nominateDim2": 0.28,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6574-119",
+      "title": "Loan Equity for Advanced Professionals Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 6574,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6574"
+    },
+    {
+      "billId": "hr6507-119",
+      "title": "DHS Grants Accountability Act",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the Committee on Homeland Security, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6507,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6507"
+    },
+    {
+      "billId": "hr6201-119",
+      "title": "To require the Administrator of the Federal Emergency Management Agency to administer the Next Generation Warning System grant program and disburse obligated funds under such program, and for other purposes.",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6201,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6201"
+    },
+    {
+      "billId": "hr5635-119",
+      "title": "Veterans Healthcare Equality Act of 2025",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-10-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 5635,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5635"
+    },
+    {
+      "billId": "hr4683-119",
+      "title": "Securing America’s Ports of Entry Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Committee on Homeland Security, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4683,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4683"
+    },
+    {
+      "billId": "hr4596-119",
+      "title": "McCarran-Walter Technical Corrections Act",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 4596,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4596"
+    },
+    {
+      "billId": "hr4037-119",
+      "title": "Occupational Therapy Mental Health Parity Act.",
+      "introducedDate": "2025-06-17",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4037,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4037"
+    },
+    {
+      "billId": "hr3975-119",
+      "title": "Tax Fairness for Disaster Victims Act",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3975,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3975"
+    },
+    {
+      "billId": "hr3398-119",
+      "title": "Aaron Salter, Jr., Responsible Body Armor Possession Act",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 3398,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3398"
+    },
+    {
+      "billId": "hr3106-119",
+      "title": "Weatherizing Infrastructure in the North and Terrorism Emergency Readiness Act of 2025",
+      "introducedDate": "2025-04-30",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3106,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3106"
+    },
+    {
+      "billId": "hres334-119",
+      "title": "Amending House Resolution 211 with respect to a national emergency declared by the President on February 1, 2025, and House Resolution 313 with respect to a national emergency declared by the President on April 2, 2025.",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 334,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/334"
+    },
+    {
+      "billId": "hr2938-119",
+      "title": "To direct the United States Postal Service to designate a single, unique ZIP Code for Wheatfield, New York.",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2938,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2938"
+    },
+    {
+      "billId": "hr2855-119",
+      "title": "Protecting Medical Research Funding Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2855,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2855"
+    },
+    {
+      "billId": "hr2856-119",
+      "title": "Great Lakes and National Weather Service Funding Protection Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2856,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2856"
+    },
+    {
+      "billId": "hr2780-119",
+      "title": "Setting the Table for Transition Act",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2780,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2780"
+    },
+    {
+      "billId": "hr2721-119",
+      "title": "Honoring Our Heroes Act of 2025",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2721,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2721"
+    },
+    {
+      "billId": "hr2719-119",
+      "title": "Staff Sergeant John D. Martek Purple Heart Restoration Act",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 2719,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2719"
+    },
+    {
+      "billId": "hres304-119",
+      "title": "Amending House Resolution 211 to ensure that days occurring during the first session of the One Hundred Nineteenth Congress constitute calendar days for purposes of section 202 of the National Emergencies Act (50 U.S.C. 1622) with respect to a joint resolution terminating a national emergency declared by the President on February 1, 2025.",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hres",
+      "number": 304,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/304"
+    },
+    {
+      "billId": "hr2723-119",
+      "title": "VA Home Loan GRACE Act of 2025",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 2723,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2723"
+    },
+    {
+      "billId": "hr2722-119",
+      "title": "VA Funding and Workforce Protection Act",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 2722,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2722"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000402",
+    "congressGov": "https://www.congress.gov/member/timothy-kennedy/K000402",
+    "govtrack": "https://www.govtrack.us/congress/members/456957",
+    "house": "https://kennedy.house.gov"
+  }
+}

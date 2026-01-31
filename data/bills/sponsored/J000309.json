@@ -1,0 +1,112 @@
+[
+  {
+    "billId": "hr1998-119",
+    "title": "Sanction Sea Pirates Act of 2025",
+    "introducedDate": "2025-03-10",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
+    "latestActionDate": "2025-06-24",
+    "congress": 119,
+    "type": "hr",
+    "number": 1998,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1998"
+  },
+  {
+    "billId": "hr4083-119",
+    "title": "Marshall ‘Major’ Taylor Congressional Gold Medal Act",
+    "introducedDate": "2025-06-23",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-06-23",
+    "congress": 119,
+    "type": "hr",
+    "number": 4083,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4083"
+  },
+  {
+    "billId": "hr3685-119",
+    "title": "JUST Act of 2025",
+    "introducedDate": "2025-06-03",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2025-06-03",
+    "congress": 119,
+    "type": "hr",
+    "number": 3685,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3685"
+  },
+  {
+    "billId": "hres315-119",
+    "title": "Recognizing the 159th anniversary of the Civil Rights Act of 1866.",
+    "introducedDate": "2025-04-09",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-04-09",
+    "congress": 119,
+    "type": "hres",
+    "number": 315,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/315"
+  },
+  {
+    "billId": "hr9973-118",
+    "title": "COINTELPRO Full Disclosure Act",
+    "introducedDate": "2024-10-11",
+    "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+    "latestActionDate": "2024-10-12",
+    "congress": 118,
+    "type": "hr",
+    "number": 9973,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9973"
+  },
+  {
+    "billId": "hr8934-118",
+    "title": "Sanction Sea Pirates Act of 2024",
+    "introducedDate": "2024-07-05",
+    "latestAction": "Ordered to be Reported by Voice Vote.",
+    "latestActionDate": "2024-07-11",
+    "congress": 118,
+    "type": "hr",
+    "number": 8934,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8934"
+  },
+  {
+    "billId": "hr8354-118",
+    "title": "Blair Holt Firearm Owner Licensing and Record of Sale Act of 2024",
+    "introducedDate": "2024-05-10",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2024-05-10",
+    "congress": 118,
+    "type": "hr",
+    "number": 8354,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8354"
+  },
+  {
+    "billId": "hres1121-118",
+    "title": "Recognizing the 158th anniversary of the Civil Rights Act of 1866.",
+    "introducedDate": "2024-04-09",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2024-04-09",
+    "congress": 118,
+    "type": "hres",
+    "number": 1121,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1121"
+  },
+  {
+    "billId": "hr6672-118",
+    "title": "Marshall ‘Major’ Taylor Congressional Gold Medal Act",
+    "introducedDate": "2023-12-07",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2023-12-07",
+    "congress": 118,
+    "type": "hr",
+    "number": 6672,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6672"
+  },
+  {
+    "billId": "hr6527-118",
+    "title": "JUST Act of 2023",
+    "introducedDate": "2023-11-30",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2023-11-30",
+    "congress": 118,
+    "type": "hr",
+    "number": 6527,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6527"
+  }
+]

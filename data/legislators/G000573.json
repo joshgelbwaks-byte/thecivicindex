@@ -1,0 +1,56 @@
+{
+  "bioguideId": "G000573",
+  "ids": {
+    "thomas": "02120",
+    "govtrack": 412530,
+    "opensecrets": "N00029908",
+    "votesmart": 124355,
+    "fec": [
+      "H8FL25015",
+      "H2FL26057"
+    ],
+    "cspan": 623086,
+    "icpsr": 21322,
+    "wikipedia": "Joe Garcia",
+    "ballotpedia": "Joe Garcia"
+  },
+  "name": {
+    "first": "Joe",
+    "last": "Garcia",
+    "officialFull": "Joe Garcia"
+  },
+  "bio": {
+    "birthday": "1963-10-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000573.jpg",
+  "websiteUrl": "http://garcia.house.gov",
+  "contactForm": "http://garciaforms.house.gov/email-me/",
+  "office": "1440 Longworth House Office Building",
+  "phone": "202-225-2778",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 26,
+      "url": "http://garcia.house.gov",
+      "office": "1440 Longworth House Office Building",
+      "phone": "202-225-2778",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000573",
+    "congressGov": "https://www.congress.gov/member/joe-garcia/G000573",
+    "govtrack": "https://www.govtrack.us/congress/members/412530"
+  }
+}

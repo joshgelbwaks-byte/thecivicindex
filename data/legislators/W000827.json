@@ -1,0 +1,74 @@
+{
+  "bioguideId": "W000827",
+  "ids": {
+    "govtrack": 412823,
+    "opensecrets": "N00042240",
+    "votesmart": 78666,
+    "fec": [
+      "H8TX06233"
+    ],
+    "icpsr": 21984,
+    "wikipedia": "Ron Wright (politician)",
+    "ballotpedia": "Ronald Wright"
+  },
+  "name": {
+    "first": "Ron",
+    "last": "Wright",
+    "officialFull": "Ron Wright"
+  },
+  "bio": {
+    "birthday": "1953-04-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000827.jpg",
+  "websiteUrl": "https://wright.house.gov",
+  "office": "1725 Longworth House Office Building",
+  "phone": "202-225-2002",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://wright.house.gov",
+      "office": "428 Cannon House Office Building",
+      "phone": "202-225-2002",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2021-02-07",
+      "state": "TX",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://wright.house.gov",
+      "office": "1725 Longworth House Office Building",
+      "phone": "202-225-2002",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 14,
+    "votesWithParty": 14,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.711,
+    "nominateDim2": -0.09,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000827",
+    "congressGov": "https://www.congress.gov/member/ron-wright/W000827",
+    "govtrack": "https://www.govtrack.us/congress/members/412823"
+  }
+}

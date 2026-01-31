@@ -1,0 +1,88 @@
+{
+  "bioguideId": "P000606",
+  "ids": {
+    "thomas": "02141",
+    "govtrack": 412551,
+    "opensecrets": "N00034416",
+    "votesmart": 41272,
+    "fec": [
+      "H2NC09134"
+    ],
+    "cspan": 9265861,
+    "icpsr": 21347,
+    "wikipedia": "Robert Pittenger",
+    "ballotpedia": "Robert Pittenger"
+  },
+  "name": {
+    "first": "Robert",
+    "last": "Pittenger",
+    "officialFull": "Robert Pittenger"
+  },
+  "bio": {
+    "birthday": "1948-08-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000606.jpg",
+  "websiteUrl": "https://pittenger.house.gov",
+  "office": "224 Cannon House Office Building",
+  "phone": "202-225-1976",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://pittenger.house.gov",
+      "office": "224 Cannon House Office Building",
+      "phone": "202-225-1976",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://pittenger.house.gov",
+      "office": "224 Cannon House Office Building",
+      "phone": "202-225-1976",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://pittenger.house.gov",
+      "office": "224 Cannon House Office Building",
+      "phone": "202-225-1976",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 907,
+    "votesWithParty": 860,
+    "votesAgainstParty": 47,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.8180815876516,
+    "attendancePercent": 100,
+    "nominateDim1": 0.561,
+    "nominateDim2": 0.333,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000606",
+    "congressGov": "https://www.congress.gov/member/robert-pittenger/P000606",
+    "govtrack": "https://www.govtrack.us/congress/members/412551"
+  }
+}

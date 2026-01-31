@@ -1,0 +1,343 @@
+{
+  "bioguideId": "G000597",
+  "ids": {
+    "govtrack": 456836,
+    "opensecrets": "N00046030",
+    "fec": [
+      "H0NY02234"
+    ],
+    "wikipedia": "Andrew Garbarino"
+  },
+  "name": {
+    "first": "Andrew",
+    "middle": "R.",
+    "last": "Garbarino",
+    "officialFull": "Andrew R. Garbarino"
+  },
+  "bio": {
+    "birthday": "1984-09-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000597.jpg",
+  "websiteUrl": "https://garbarino.house.gov",
+  "office": "2344 Rayburn House Office Building",
+  "phone": "202-225-7896",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://garbarino.house.gov",
+      "office": "1516 Longworth House Office Building",
+      "phone": "202-225-7896",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://garbarino.house.gov",
+      "office": "2344 Rayburn House Office Building",
+      "phone": "202-225-7896",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://garbarino.house.gov",
+      "office": "2344 Rayburn House Office Building",
+      "phone": "202-225-7896",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSO",
+      "committeeName": "House Committee on Ethics",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA09",
+      "committeeName": "House Committee on Financial Services - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA16",
+      "committeeName": "House Committee on Financial Services - Capital Markets",
+      "role": "Vice Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 332,
+    "votesWithParty": 323,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.28915662650603,
+    "attendancePercent": 100,
+    "nominateDim1": 0.244,
+    "nominateDim2": 0.236,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6961-119",
+      "title": "USMMA Athletics Act of 2026",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 6961,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6961"
+    },
+    {
+      "billId": "hr6858-119",
+      "title": "Veteran Suicide Prevention Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6858,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6858"
+    },
+    {
+      "billId": "hres831-119",
+      "title": "Expressing support for the designation of October 2025 as \"National Down Syndrome Awareness Month\".",
+      "introducedDate": "2025-10-24",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-10-24",
+      "congress": 119,
+      "type": "hres",
+      "number": 831,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/831"
+    },
+    {
+      "billId": "hres789-119",
+      "title": "Expressing support for the recognition of Christopher Columbus and his impact on the Italian-American community, and recognizing the second Monday in October as \"Columbus Day\".",
+      "introducedDate": "2025-10-06",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-10-06",
+      "congress": 119,
+      "type": "hres",
+      "number": 789,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/789"
+    },
+    {
+      "billId": "hr5577-119",
+      "title": "NFIP Extension Act of 2026",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 391.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 5577,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5577"
+    },
+    {
+      "billId": "hres737-119",
+      "title": "Supporting the designation of September 22 as \"National Veterans Suicide Awareness and Remembrance Day\" and recognizing the Suicide Awareness and Remembrance Flag.",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hres",
+      "number": 737,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/737"
+    },
+    {
+      "billId": "hres692-119",
+      "title": "Expressing the sense of the House of Representatives that all 50 States should include the events of the September 11th terrorist attacks in the curriculum of elementary and secondary schools so that people in the United States may never forget that fateful day.",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 692,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/692"
+    },
+    {
+      "billId": "hr5079-119",
+      "title": "Widespread Information Management for the Welfare of Infrastructure and Government Act",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 25 - 0.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5079,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5079"
+    },
+    {
+      "billId": "hr5061-119",
+      "title": "Counter-UAS Authority Security, Safety, and Reauthorization Act",
+      "introducedDate": "2025-08-29",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 60 - 0.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5061,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5061"
+    },
+    {
+      "billId": "hr4663-119",
+      "title": "Saving Vet Halls Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Subcommittee on Oversight and Investigations.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 4663,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4663"
+    },
+    {
+      "billId": "hr4171-119",
+      "title": "SEED Act of 2025",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4171,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4171"
+    },
+    {
+      "billId": "hr4130-119",
+      "title": "Small Business Relief Act",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 28 - 24.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4130,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4130"
+    },
+    {
+      "billId": "hr4129-119",
+      "title": "Tailoring for Main Street’s Investors Act",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4129,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4129"
+    },
+    {
+      "billId": "hr3538-119",
+      "title": "Wildlife Confiscations Network Act of 2025",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 3538,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3538"
+    },
+    {
+      "billId": "hres395-119",
+      "title": "Establishing a \"Bill of Rights\" to support United States law enforcement personnel nationwide in their work to protect our communities.",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hres",
+      "number": 395,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/395"
+    },
+    {
+      "billId": "hr3226-119",
+      "title": "Law Enforcement Officers Equity Act",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3226,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3226"
+    },
+    {
+      "billId": "hr3206-119",
+      "title": "Protecting America's Property Rights Act",
+      "introducedDate": "2025-05-06",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-05-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 3206,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3206"
+    },
+    {
+      "billId": "hr2772-119",
+      "title": "Brianna Lieneck Boating Safety Act of 2025",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2772,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2772"
+    },
+    {
+      "billId": "hr2549-119",
+      "title": "Fire Island AIDS Memorial Act",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-04-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 2549,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2549"
+    },
+    {
+      "billId": "hr2429-119",
+      "title": "To direct the Secretary of Transportation to develop and implement a comprehensive Campus Modernization Plan for the United States Merchant Marine Academy, and for other purposes.",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2429,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2429"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000597",
+    "congressGov": "https://www.congress.gov/member/andrew-garbarino/G000597",
+    "govtrack": "https://www.govtrack.us/congress/members/456836",
+    "house": "https://garbarino.house.gov"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "bioguideId": "C001105",
+  "ids": {
+    "thomas": "02273",
+    "govtrack": 412658,
+    "opensecrets": "N00036023",
+    "votesmart": 112252,
+    "fec": [
+      "H4VA10089"
+    ],
+    "cspan": 57186,
+    "icpsr": 21555,
+    "wikipedia": "Barbara Comstock",
+    "ballotpedia": "Barbara Comstock"
+  },
+  "name": {
+    "first": "Barbara",
+    "last": "Comstock",
+    "officialFull": "Barbara Comstock"
+  },
+  "bio": {
+    "birthday": "1959-06-30",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001105.jpg",
+  "websiteUrl": "https://comstock.house.gov",
+  "office": "229 Cannon House Office Building",
+  "phone": "202-225-5136",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://comstock.house.gov",
+      "office": "226 Cannon House Office Building",
+      "phone": "202-225-5136",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://comstock.house.gov",
+      "office": "229 Cannon House Office Building",
+      "phone": "202-225-5136",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 918,
+    "votesWithParty": 882,
+    "votesAgainstParty": 36,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.07843137254902,
+    "attendancePercent": 100,
+    "nominateDim1": 0.276,
+    "nominateDim2": 0.389,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001105",
+    "congressGov": "https://www.congress.gov/member/barbara-comstock/C001105",
+    "govtrack": "https://www.govtrack.us/congress/members/412658"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "bioguideId": "H000338",
+  "ids": {
+    "thomas": "01351",
+    "govtrack": 300052,
+    "opensecrets": "N00009869",
+    "votesmart": 53352,
+    "fec": [
+      "S6UT00063",
+      "P00003806"
+    ],
+    "cspan": 189,
+    "icpsr": 14503,
+    "wikipedia": "Orrin Hatch",
+    "ballotpedia": "Orrin Hatch"
+  },
+  "name": {
+    "first": "Orrin",
+    "middle": "G.",
+    "last": "Hatch",
+    "officialFull": "Orrin G. Hatch"
+  },
+  "bio": {
+    "birthday": "1934-03-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H000338.jpg",
+  "websiteUrl": "https://www.hatch.senate.gov",
+  "contactForm": "http://www.hatch.senate.gov/public/index.cfm/contact?p=Email-Orrin",
+  "office": "104 Hart Senate Office Building",
+  "phone": "202-224-5251",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "1977-01-04",
+      "end": "1983-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "congress": 95
+    },
+    {
+      "type": "sen",
+      "start": "1983-01-03",
+      "end": "1989-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "congress": 98
+    },
+    {
+      "type": "sen",
+      "start": "1989-01-03",
+      "end": "1995-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "congress": 101
+    },
+    {
+      "type": "sen",
+      "start": "1995-01-04",
+      "end": "2001-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "congress": 104
+    },
+    {
+      "type": "sen",
+      "start": "2001-01-03",
+      "end": "2007-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "url": "http://hatch.senate.gov/",
+      "congress": 107
+    },
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "url": "http://hatch.senate.gov/",
+      "office": "104 Hart Senate Office Building",
+      "phone": "202-224-5251",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.hatch.senate.gov",
+      "office": "104 Hart Senate Office Building",
+      "phone": "202-224-5251",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 519,
+    "votesWithParty": 507,
+    "votesAgainstParty": 12,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.6878612716763,
+    "attendancePercent": 100,
+    "nominateDim1": 0.382,
+    "nominateDim2": -0.004,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H000338",
+    "congressGov": "https://www.congress.gov/member/orrin-hatch/H000338",
+    "govtrack": "https://www.govtrack.us/congress/members/300052"
+  }
+}

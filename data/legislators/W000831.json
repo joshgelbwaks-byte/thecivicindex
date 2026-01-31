@@ -1,0 +1,121 @@
+{
+  "bioguideId": "W000831",
+  "ids": {
+    "govtrack": 457036,
+    "fec": [
+      "H6VA11066"
+    ],
+    "wikipedia": "James Walkinshaw",
+    "ballotpedia": "James Walkinshaw"
+  },
+  "name": {
+    "first": "James",
+    "middle": "R.",
+    "last": "Walkinshaw",
+    "officialFull": "James R. Walkinshaw"
+  },
+  "bio": {
+    "birthday": "1982-10-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000831.jpg",
+  "office": "2265 Rayburn House Office Building",
+  "phone": "202-225-1492",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-09-10",
+      "end": "2027-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 11,
+      "office": "2265 Rayburn House Office Building",
+      "phone": "202-225-1492",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 148,
+    "votesWithParty": 146,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.64864864864865,
+    "attendancePercent": 100,
+    "nominateDim1": -0.393,
+    "nominateDim2": 0.156,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6483-119",
+      "title": "NeighborWorks Accountability Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6483,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6483"
+    },
+    {
+      "billId": "hr6332-119",
+      "title": "To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6332,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6332"
+    },
+    {
+      "billId": "hres854-119",
+      "title": "Commemorating the seventh anniversary of the murder of Jamal Khashoggi and calling for accountability.",
+      "introducedDate": "2025-10-31",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-10-31",
+      "congress": 119,
+      "type": "hres",
+      "number": 854,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/854"
+    },
+    {
+      "billId": "hr5724-119",
+      "title": "FAST Justice Act",
+      "introducedDate": "2025-10-08",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5724,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5724"
+    },
+    {
+      "billId": "hr5249-119",
+      "title": "Limit on Sweeping Executive Reorganization Act",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5249,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5249"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000831",
+    "congressGov": "https://www.congress.gov/member/james-walkinshaw/W000831",
+    "govtrack": "https://www.govtrack.us/congress/members/457036"
+  }
+}

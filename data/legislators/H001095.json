@@ -1,0 +1,333 @@
+{
+  "bioguideId": "H001095",
+  "ids": {
+    "govtrack": 456946,
+    "opensecrets": "N00044362",
+    "votesmart": 188147,
+    "fec": [
+      "H0TX07170"
+    ],
+    "wikipedia": "Wesley Hunt",
+    "ballotpedia": "Wesley Hunt (Texas Congress)"
+  },
+  "name": {
+    "first": "Wesley",
+    "middle": "Parish",
+    "last": "Hunt",
+    "officialFull": "Wesley Hunt"
+  },
+  "bio": {
+    "birthday": "1981-11-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001095.jpg",
+  "websiteUrl": "https://hunt.house.gov",
+  "office": "1520 Longworth House Office Building",
+  "phone": "202-225-5646",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 38,
+      "url": "https://hunt.house.gov",
+      "office": "1520 Longworth House Office Building",
+      "phone": "202-225-5646",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 38,
+      "url": "https://hunt.house.gov",
+      "office": "1520 Longworth House Office Building",
+      "phone": "202-225-5646",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII06",
+      "committeeName": "House Committee on Natural Resources - Energy and Mineral Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII10",
+      "committeeName": "House Committee on Natural Resources - Federal Lands",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU10",
+      "committeeName": "House Committee on the Judiciary - The Constitution and Limited Government",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 245,
+    "votesWithParty": 243,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.18367346938776,
+    "attendancePercent": 100,
+    "nominateDim1": 0.596,
+    "nominateDim2": -0.285,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hjres146-119",
+      "title": "Proposing an amendment to the Constitution of the United States requiring Members of Congress to demonstrate competence in American civics.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hjres",
+      "number": 146,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/146"
+    },
+    {
+      "billId": "hr7105-119",
+      "title": "To amend the Immigration and Nationality Act to provide authority to suspend entry and immigration benefits during a declared invasion at the southern border of the United States, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7105,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7105"
+    },
+    {
+      "billId": "hr6946-119",
+      "title": "Temporary Protected Status Reform Act of 2026.",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 6946,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6946"
+    },
+    {
+      "billId": "hr6865-119",
+      "title": "American Dream Protection Act of 2025",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Education and Workforce, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6865,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6865"
+    },
+    {
+      "billId": "hr6525-119",
+      "title": "National Educator Safety and Accountability Act of 2025",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6525,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6525"
+    },
+    {
+      "billId": "hr6443-119",
+      "title": "Afghan SIV Termination and Security Review Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6443,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6443"
+    },
+    {
+      "billId": "hr6194-119",
+      "title": "Protecting Americans from Russian Litigation Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6194,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6194"
+    },
+    {
+      "billId": "hr6035-119",
+      "title": "Second Amendment Restoration Act of 2025",
+      "introducedDate": "2025-11-12",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6035,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6035"
+    },
+    {
+      "billId": "hres563-119",
+      "title": "Expressing support for the designation of July as \"American Pride Month\".",
+      "introducedDate": "2025-06-30",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-30",
+      "congress": 119,
+      "type": "hres",
+      "number": 563,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/563"
+    },
+    {
+      "billId": "hr3591-119",
+      "title": "Carla Walker Act",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 3591,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3591"
+    },
+    {
+      "billId": "hr3592-119",
+      "title": "Protect LNG Act of 2025",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 14 - 9.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 3592,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3592"
+    },
+    {
+      "billId": "hr3041-119",
+      "title": "RIGED Act of 2025",
+      "introducedDate": "2025-04-28",
+      "latestAction": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "latestActionDate": "2025-04-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 3041,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3041"
+    },
+    {
+      "billId": "hr2599-119",
+      "title": "POWER Act of 2025",
+      "introducedDate": "2025-04-02",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 2599,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2599"
+    },
+    {
+      "billId": "hr2556-119",
+      "title": "CORE Act of 2025",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 25 - 18.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 2556,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2556"
+    },
+    {
+      "billId": "hr1926-119",
+      "title": "To amend the Mineral Leasing Act to provide for commingling.",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-03-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1926,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1926"
+    },
+    {
+      "billId": "hr10393-118",
+      "title": "Carla Walker Act",
+      "introducedDate": "2024-12-12",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-12-12",
+      "congress": 118,
+      "type": "hr",
+      "number": 10393,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10393"
+    },
+    {
+      "billId": "hr10008-118",
+      "title": "Protect LNG Act of 2024",
+      "introducedDate": "2024-10-18",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-10-18",
+      "congress": 118,
+      "type": "hr",
+      "number": 10008,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10008"
+    },
+    {
+      "billId": "hres1511-118",
+      "title": "Expressing support for the designation of September 2024 as \"National Prostate Cancer Awareness Month\".",
+      "introducedDate": "2024-09-25",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-09-25",
+      "congress": 118,
+      "type": "hres",
+      "number": 1511,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1511"
+    },
+    {
+      "billId": "hr9563-118",
+      "title": "Protecting Americans from Russian Litigation Act of 2024",
+      "introducedDate": "2024-09-12",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2024-12-04",
+      "congress": 118,
+      "type": "hr",
+      "number": 9563,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9563"
+    },
+    {
+      "billId": "hr9472-118",
+      "title": "CORE Act",
+      "introducedDate": "2024-09-06",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committees on Energy and Commerce, Armed Services, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-09-06",
+      "congress": 118,
+      "type": "hr",
+      "number": 9472,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9472"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001095",
+    "congressGov": "https://www.congress.gov/member/wesley-hunt/H001095",
+    "govtrack": "https://www.govtrack.us/congress/members/456946",
+    "house": "https://hunt.house.gov"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "bioguideId": "C001048",
+  "ids": {
+    "thomas": "01670",
+    "govtrack": 400089,
+    "opensecrets": "N00009738",
+    "votesmart": 5488,
+    "fec": [
+      "H0TX07055"
+    ],
+    "cspan": 88078,
+    "icpsr": 20139,
+    "wikipedia": "John Culberson",
+    "ballotpedia": "John Culberson"
+  },
+  "name": {
+    "first": "John",
+    "middle": "Abney",
+    "last": "Culberson",
+    "officialFull": "John Abney Culberson"
+  },
+  "bio": {
+    "birthday": "1956-08-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001048.jpg",
+  "websiteUrl": "https://culberson.house.gov",
+  "office": "2161 Rayburn House Office Building",
+  "phone": "202-225-2571",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.culberson.house.gov",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.culberson.house.gov",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://culberson.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://culberson.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://culberson.house.gov",
+      "office": "2352 Rayburn House Office Building",
+      "phone": "202-225-2571",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://culberson.house.gov",
+      "office": "2352 Rayburn House Office Building",
+      "phone": "202-225-2571",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://culberson.house.gov",
+      "office": "2372 Rayburn House Office Building",
+      "phone": "202-225-2571",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://culberson.house.gov",
+      "office": "2161 Rayburn House Office Building",
+      "phone": "202-225-2571",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 943,
+    "votesWithParty": 921,
+    "votesAgainstParty": 22,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.66702014846236,
+    "attendancePercent": 100,
+    "nominateDim1": 0.503,
+    "nominateDim2": 0.366,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001048",
+    "congressGov": "https://www.congress.gov/member/john-culberson/C001048",
+    "govtrack": "https://www.govtrack.us/congress/members/400089"
+  }
+}

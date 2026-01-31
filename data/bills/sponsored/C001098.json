@@ -1,0 +1,35 @@
+[
+  {
+    "billId": "s3639-119",
+    "title": "A bill to expedite processing of satellite and space licenses, and for other purposes.",
+    "introducedDate": "2026-01-14",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2026-01-14",
+    "congress": 119,
+    "type": "s",
+    "number": 3639,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3639"
+  },
+  {
+    "billId": "s3418-119",
+    "title": "COMPETE Act",
+    "introducedDate": "2025-12-10",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2025-12-10",
+    "congress": 119,
+    "type": "s",
+    "number": 3418,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3418"
+  },
+  {
+    "billId": "s3263-119",
+    "title": "Stop TSP ESG Act",
+    "introducedDate": "2025-11-20",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-11-20",
+    "congress": 119,
+    "type": "s",
+    "number": 3263,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3263"
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "bioguideId": "K000362",
+  "ids": {
+    "thomas": "01724",
+    "govtrack": 400220,
+    "opensecrets": "N00025237",
+    "votesmart": 10853,
+    "fec": [
+      "H2IA05072"
+    ],
+    "cspan": 1003590,
+    "icpsr": 20325,
+    "wikipedia": "Steve King",
+    "ballotpedia": "Steve King"
+  },
+  "name": {
+    "first": "Steve",
+    "middle": "A.",
+    "last": "King",
+    "officialFull": "Steve King"
+  },
+  "bio": {
+    "birthday": "1949-05-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000362.jpg",
+  "websiteUrl": "https://steveking.house.gov",
+  "office": "2210 Rayburn House Office Building",
+  "phone": "202-225-4426",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/steveking",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/steveking",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/steveking",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/steveking",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/steveking",
+      "office": "1131 Longworth House Office Building",
+      "phone": "202-225-4426",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://steveking.house.gov",
+      "office": "2210 Rayburn House Office Building",
+      "phone": "202-225-4426",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://steveking.house.gov",
+      "office": "2210 Rayburn House Office Building",
+      "phone": "202-225-4426",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://steveking.house.gov",
+      "office": "2210 Rayburn House Office Building",
+      "phone": "202-225-4426",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://steveking.house.gov",
+      "office": "2210 Rayburn House Office Building",
+      "phone": "202-225-4426",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 743,
+    "votesWithParty": 656,
+    "votesAgainstParty": 87,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 88.29071332436071,
+    "attendancePercent": 100,
+    "nominateDim1": 0.613,
+    "nominateDim2": 0.171,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000362",
+    "congressGov": "https://www.congress.gov/member/steve-king/K000362",
+    "govtrack": "https://www.govtrack.us/congress/members/400220"
+  }
+}

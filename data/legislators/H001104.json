@@ -1,0 +1,321 @@
+{
+  "bioguideId": "H001104",
+  "ids": {
+    "govtrack": 457032,
+    "fec": [
+      "S6OH00304"
+    ],
+    "wikipedia": "Jon Husted"
+  },
+  "name": {
+    "first": "Jon",
+    "middle": "Allen",
+    "last": "Husted",
+    "officialFull": "Jon Husted"
+  },
+  "bio": {
+    "birthday": "1967-08-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001104.jpg",
+  "websiteUrl": "https://www.husted.senate.gov",
+  "office": "304 Russell Senate Office Building",
+  "phone": "202-224-3353",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2025-01-21",
+      "end": "2026-11-03",
+      "state": "OH",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.husted.senate.gov",
+      "office": "304 Russell Senate Office Building",
+      "phone": "202-224-3353",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSEV",
+      "committeeName": "Senate Committee on Environment and Public Works",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV09",
+      "committeeName": "Senate Committee on Environment and Public Works - Chemical Safety, Waste Management, Environmental Justice, and Regulatory Oversight",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV10",
+      "committeeName": "Senate Committee on Environment and Public Works - Clean Air, Climate, and Nuclear Innovation and Safety",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV15",
+      "committeeName": "Senate Committee on Environment and Public Works - Fisheries, Wildlife, and Water",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR09",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions - Education and the American Family",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR11",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions - Employment and Workplace Safety",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR12",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions - Primary Health and Retirement Security",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSSB",
+      "committeeName": "Senate Committee on Small Business and Entrepreneurship",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SPAG",
+      "committeeName": "Senate Special Committee on Aging",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 660,
+    "votesWithParty": 658,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.69696969696969,
+    "attendancePercent": 100,
+    "nominateDim1": 0.69,
+    "nominateDim2": 0.607,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3703-119",
+      "title": "A bill to amend the Veterans' Benefits Improvements Act of 1996 and the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 to improve the temporary licensure requirements for contract health care professionals who perform medical disability examinations for the Department of Veterans Affairs, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "s",
+      "number": 3703,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3703"
+    },
+    {
+      "billId": "s3618-119",
+      "title": "A bill to require the Federal Trade Commission to submit to Congress a report on the ability of minors to access fentanyl through social media platforms, and for other purposes.",
+      "introducedDate": "2026-01-13",
+      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "s",
+      "number": 3618,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618"
+    },
+    {
+      "billId": "s3583-119",
+      "title": "Upward Mobility Act of 2026",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "s",
+      "number": 3583,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3583"
+    },
+    {
+      "billId": "s3391-119",
+      "title": "Accountability for Better Care Act of 2025",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "s",
+      "number": 3391,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3391"
+    },
+    {
+      "billId": "s3316-119",
+      "title": "WATER Act of 2025",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Read twice and referred to the Committee on Environment and Public Works.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "s",
+      "number": 3316,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3316"
+    },
+    {
+      "billId": "s3317-119",
+      "title": "Water Resources Technical Assistance Review Act of 2025",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Read twice and referred to the Committee on Environment and Public Works.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "s",
+      "number": 3317,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3317"
+    },
+    {
+      "billId": "sres516-119",
+      "title": "A resolution ensuring that the adoption and foster care system in the United States is child-centered and compassionate and that young people aging out of foster care are provided with adequate support and resources to transition successfully to independent adulthood.",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S8487)",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "sres",
+      "number": 516,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/516"
+    },
+    {
+      "billId": "sjres97-119",
+      "title": "A joint resolution proposing a balanced budget amendment to the Constitution of the United States.",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "sjres",
+      "number": 97,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/97"
+    },
+    {
+      "billId": "s3223-119",
+      "title": "Hospital Adoption Education Act of 2025",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "s",
+      "number": 3223,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3223"
+    },
+    {
+      "billId": "sres499-119",
+      "title": "A resolution supporting the goals and ideals of \"Creutzfeldt-Jakob Disease (CJD) Awareness Day\".",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S8207)",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "sres",
+      "number": 499,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/499"
+    },
+    {
+      "billId": "s2874-119",
+      "title": "A bill to provide for the reliquidation of certain entries of golf cart tires.",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "s",
+      "number": 2874,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2874"
+    },
+    {
+      "billId": "s2802-119",
+      "title": "Student Debt Alternative and CTE Awareness Act",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "s",
+      "number": 2802,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2802"
+    },
+    {
+      "billId": "s2790-119",
+      "title": "Resilient Tire Supply and Jobs Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "s",
+      "number": 2790,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2790"
+    },
+    {
+      "billId": "s2740-119",
+      "title": "RAISE Act of 2025",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-09-09",
+      "congress": 119,
+      "type": "s",
+      "number": 2740,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2740"
+    },
+    {
+      "billId": "sres375-119",
+      "title": "A resolution recognizing September 8 through 14, 2025, as \"Interscholastic Athletic Administrators' Week\".",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S6403)",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "sres",
+      "number": 375,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/375"
+    },
+    {
+      "billId": "s2714-119",
+      "title": "CHAT Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "s",
+      "number": 2714,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2714"
+    },
+    {
+      "billId": "s2707-119",
+      "title": "FEED Act of 2025",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "s",
+      "number": 2707,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2707"
+    },
+    {
+      "billId": "s2700-119",
+      "title": "DECIDE Act",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "s",
+      "number": 2700,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2700"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001104",
+    "congressGov": "https://www.congress.gov/member/jon-husted/H001104",
+    "govtrack": "https://www.govtrack.us/congress/members/457032",
+    "senate": "https://www.husted.senate.gov"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "bioguideId": "C001106",
+  "ids": {
+    "thomas": "02266",
+    "govtrack": 412651,
+    "opensecrets": "N00031064",
+    "votesmart": 133557,
+    "fec": [
+      "H0PA06076"
+    ],
+    "cspan": 95125,
+    "icpsr": 21547,
+    "wikipedia": "Ryan Costello"
+  },
+  "name": {
+    "first": "Ryan",
+    "last": "Costello",
+    "officialFull": "Ryan A. Costello"
+  },
+  "bio": {
+    "birthday": "1976-09-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001106.jpg",
+  "websiteUrl": "https://costello.house.gov",
+  "office": "326 Cannon House Office Building",
+  "phone": "202-225-4315",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://costello.house.gov",
+      "office": "427 Cannon House Office Building",
+      "phone": "202-225-4315",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://costello.house.gov",
+      "office": "326 Cannon House Office Building",
+      "phone": "202-225-4315",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 917,
+    "votesWithParty": 825,
+    "votesAgainstParty": 92,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.96728462377317,
+    "attendancePercent": 100,
+    "nominateDim1": 0.217,
+    "nominateDim2": -0.055,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001106",
+    "congressGov": "https://www.congress.gov/member/ryan-costello/C001106",
+    "govtrack": "https://www.govtrack.us/congress/members/412651"
+  }
+}

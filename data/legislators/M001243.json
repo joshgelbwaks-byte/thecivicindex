@@ -1,0 +1,275 @@
+{
+  "bioguideId": "M001243",
+  "ids": {
+    "govtrack": 456968,
+    "opensecrets": "N00050244",
+    "fec": [
+      "S2PA00661"
+    ],
+    "wikipedia": "Dave McCormick"
+  },
+  "name": {
+    "first": "Dave",
+    "middle": "Harold",
+    "last": "McCormick",
+    "officialFull": "David McCormick"
+  },
+  "bio": {
+    "birthday": "1965-08-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001243.jpg",
+  "websiteUrl": "https://www.mccormick.senate.gov",
+  "contactForm": "https://mccormick.senate.gov/",
+  "office": "702 Hart Senate Office Building",
+  "phone": "202-224-6324",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2025-01-03",
+      "end": "2031-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "class": 1,
+      "stateRank": "junior",
+      "url": "https://www.mccormick.senate.gov",
+      "office": "702 Hart Senate Office Building",
+      "phone": "202-224-6324",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSBK",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK09",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Housing, Transportation, and Community Development",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK05",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - National Security and International Trade and Finance",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEG",
+      "committeeName": "Senate Committee on Energy and Natural Resources",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEG01",
+      "committeeName": "Senate Committee on Energy and Natural Resources - Energy",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEG07",
+      "committeeName": "Senate Committee on Energy and Natural Resources - Water and Power",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR",
+      "committeeName": "Senate Committee on Foreign Relations",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR02",
+      "committeeName": "Senate Committee on Foreign Relations - East Asia, the Pacific, and International Cybersecurity Policy",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR15",
+      "committeeName": "Senate Committee on Foreign Relations - Multilateral International Development, Multilateral Institutions, and International Economic, Energy, and Environmental Policy",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR07",
+      "committeeName": "Senate Committee on Foreign Relations - Near East, South Asia, Central Asia, and Counterterrorism",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "JSEC",
+      "committeeName": "Joint Economic Committee",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "SPAG",
+      "committeeName": "Senate Special Committee on Aging",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK13",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Digital Assets",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 647,
+    "votesWithParty": 646,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.84544049459042,
+    "attendancePercent": 100,
+    "nominateDim1": 0.576,
+    "nominateDim2": 0.575,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3749-119",
+      "title": "A bill to lower the aggregate market value of voting and non-voting common equity necessary for an issuer to qualify as a well-known seasoned issuer.",
+      "introducedDate": "2026-01-29",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2026-01-29",
+      "congress": 119,
+      "type": "s",
+      "number": 3749,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3749"
+    },
+    {
+      "billId": "s3662-119",
+      "title": "A bill to amend the Securities Act of 1933 to raise the offering amount threshold for when issuers using the crowdfunding exemption are required to file financial statements reviewed by a public accountant who is independent of the issuer, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "s",
+      "number": 3662,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3662"
+    },
+    {
+      "billId": "s3519-119",
+      "title": "Remote Access Security Act",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "s",
+      "number": 3519,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3519"
+    },
+    {
+      "billId": "s3524-119",
+      "title": "American Battlefield Protection Program Amendments Act of 2025",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "s",
+      "number": 3524,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3524"
+    },
+    {
+      "billId": "s3513-119",
+      "title": "Decreasing Russian Oil Profits Act of 2025",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "s",
+      "number": 3513,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3513"
+    },
+    {
+      "billId": "s3447-119",
+      "title": "Fortifying United States Markets Against PRC Military Escalation Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "s",
+      "number": 3447,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3447"
+    },
+    {
+      "billId": "s3405-119",
+      "title": "PRC Financial Intermediary Review Act",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "s",
+      "number": 3405,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3405"
+    },
+    {
+      "billId": "s3269-119",
+      "title": "Liquid Cooling for AI Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "s",
+      "number": 3269,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3269"
+    },
+    {
+      "billId": "s3130-119",
+      "title": "Veterans TBI Adaptive Care Opportunities Nationwide Act of 2025",
+      "introducedDate": "2025-11-06",
+      "latestAction": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-11-06",
+      "congress": 119,
+      "type": "s",
+      "number": 3130,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3130"
+    },
+    {
+      "billId": "s3076-119",
+      "title": "Nitazene Control Act",
+      "introducedDate": "2025-10-30",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-10-30",
+      "congress": 119,
+      "type": "s",
+      "number": 3076,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3076"
+    },
+    {
+      "billId": "sres461-119",
+      "title": "A resolution expressing support for the designation of the week of October 20 to October 24, 2025, as \"Careers in Energy Week\".",
+      "introducedDate": "2025-10-21",
+      "latestAction": "Referred to the Committee on Energy and Natural Resources. (text: CR S7188)",
+      "latestActionDate": "2025-10-21",
+      "congress": 119,
+      "type": "sres",
+      "number": 461,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/461"
+    },
+    {
+      "billId": "s2861-119",
+      "title": "Protecting the USMCA from Harmful Chinese Investment Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "s",
+      "number": 2861,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2861"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001243",
+    "congressGov": "https://www.congress.gov/member/dave-mccormick/M001243",
+    "govtrack": "https://www.govtrack.us/congress/members/456968",
+    "senate": "https://www.mccormick.senate.gov"
+  }
+}

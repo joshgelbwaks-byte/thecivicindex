@@ -1,0 +1,192 @@
+{
+  "bioguideId": "K000188",
+  "ids": {
+    "thomas": "01498",
+    "govtrack": 400218,
+    "opensecrets": "N00004403",
+    "votesmart": 630,
+    "fec": [
+      "H6WI03099"
+    ],
+    "cspan": 45870,
+    "icpsr": 29769,
+    "wikipedia": "Ron Kind",
+    "ballotpedia": "Ron Kind"
+  },
+  "name": {
+    "first": "Ron",
+    "middle": "James",
+    "last": "Kind",
+    "officialFull": "Ron Kind"
+  },
+  "bio": {
+    "birthday": "1963-03-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000188.jpg",
+  "websiteUrl": "https://kind.house.gov",
+  "office": "1502 Longworth House Office Building",
+  "phone": "202-225-5506",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.house.gov/kind",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.house.gov/kind",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.house.gov/kind",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.house.gov/kind",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.house.gov/kind",
+      "office": "1406 Longworth House Office Building",
+      "phone": "202-225-5506",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://kind.house.gov",
+      "office": "1502 Longworth House Office Building",
+      "phone": "202-225-5506",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://kind.house.gov",
+      "office": "1502 Longworth House Office Building",
+      "phone": "202-225-5506",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://kind.house.gov",
+      "office": "1502 Longworth House Office Building",
+      "phone": "202-225-5506",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://kind.house.gov",
+      "office": "1502 Longworth House Office Building",
+      "phone": "202-225-5506",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WI",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://kind.house.gov",
+      "office": "1502 Longworth House Office Building",
+      "phone": "202-225-5506",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 837,
+    "votesWithParty": 817,
+    "votesAgainstParty": 20,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.61051373954601,
+    "attendancePercent": 100,
+    "nominateDim1": -0.26,
+    "nominateDim2": -0.08,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000188",
+    "congressGov": "https://www.congress.gov/member/ron-kind/K000188",
+    "govtrack": "https://www.govtrack.us/congress/members/400218"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "bioguideId": "C001109",
+  "ids": {
+    "govtrack": 412732,
+    "opensecrets": "N00035504",
+    "votesmart": 171319,
+    "fec": [
+      "H6WY00159"
+    ],
+    "cspan": 86147,
+    "icpsr": 21710,
+    "wikipedia": "Liz Cheney",
+    "ballotpedia": "Liz Cheney"
+  },
+  "name": {
+    "first": "Liz",
+    "last": "Cheney",
+    "officialFull": "Liz Cheney"
+  },
+  "bio": {
+    "birthday": "1966-07-28",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001109.jpg",
+  "websiteUrl": "https://cheney.house.gov",
+  "office": "416 Cannon House Office Building",
+  "phone": "202-225-2311",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WY",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://cheney.house.gov",
+      "office": "416 Cannon House Office Building",
+      "phone": "202-225-2311",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WY",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://cheney.house.gov",
+      "office": "416 Cannon House Office Building",
+      "phone": "202-225-2311",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WY",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://cheney.house.gov",
+      "office": "416 Cannon House Office Building",
+      "phone": "202-225-2311",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 682,
+    "votesWithParty": 612,
+    "votesAgainstParty": 70,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.73607038123167,
+    "attendancePercent": 100,
+    "nominateDim1": 0.405,
+    "nominateDim2": 0.82,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001109",
+    "congressGov": "https://www.congress.gov/member/liz-cheney/C001109",
+    "govtrack": "https://www.govtrack.us/congress/members/412732"
+  }
+}

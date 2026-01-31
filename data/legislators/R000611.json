@@ -1,0 +1,62 @@
+{
+  "bioguideId": "R000611",
+  "ids": {
+    "govtrack": 412831,
+    "opensecrets": "N00043541",
+    "votesmart": 181445,
+    "fec": [
+      "H8VA05171"
+    ],
+    "icpsr": 21957,
+    "wikipedia": "Denver Riggleman",
+    "ballotpedia": "Denver Riggleman"
+  },
+  "name": {
+    "first": "Denver",
+    "last": "Riggleman",
+    "officialFull": "Denver Riggleman"
+  },
+  "bio": {
+    "birthday": "1970-03-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000611.jpg",
+  "websiteUrl": "https://riggleman.house.gov",
+  "office": "1022 Longworth House Office Building",
+  "phone": "202-225-4711",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://riggleman.house.gov",
+      "office": "1022 Longworth House Office Building",
+      "phone": "202-225-4711",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 764,
+    "votesWithParty": 724,
+    "votesAgainstParty": 40,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.76439790575915,
+    "attendancePercent": 100,
+    "nominateDim1": 0.476,
+    "nominateDim2": -0.018,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000611",
+    "congressGov": "https://www.congress.gov/member/denver-riggleman/R000611",
+    "govtrack": "https://www.govtrack.us/congress/members/412831"
+  }
+}

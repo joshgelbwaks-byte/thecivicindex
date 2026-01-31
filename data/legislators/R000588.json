@@ -1,0 +1,125 @@
+{
+  "bioguideId": "R000588",
+  "ids": {
+    "thomas": "02023",
+    "govtrack": 412432,
+    "opensecrets": "N00030184",
+    "votesmart": 35384,
+    "fec": [
+      "H8LA02054"
+    ],
+    "cspan": 62391,
+    "icpsr": 21137,
+    "wikipedia": "Cedric Richmond",
+    "ballotpedia": "Cedric Richmond"
+  },
+  "name": {
+    "first": "Cedric",
+    "middle": "L.",
+    "last": "Richmond",
+    "officialFull": "Cedric L. Richmond"
+  },
+  "bio": {
+    "birthday": "1973-09-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000588.jpg",
+  "websiteUrl": "https://richmond.house.gov",
+  "office": "506 Cannon House Office Building",
+  "phone": "202-225-6636",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://richmond.house.gov/",
+      "office": "415 Cannon House Office Building",
+      "phone": "202-225-6636",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://richmond.house.gov",
+      "office": "240 Cannon House Office Building",
+      "phone": "202-225-6636",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://richmond.house.gov",
+      "office": "240 Cannon House Office Building",
+      "phone": "202-225-6636",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://richmond.house.gov",
+      "office": "420 Cannon House Office Building",
+      "phone": "202-225-6636",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "LA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://richmond.house.gov",
+      "office": "506 Cannon House Office Building",
+      "phone": "202-225-6636",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2021-01-15",
+      "state": "LA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://richmond.house.gov",
+      "office": "506 Cannon House Office Building",
+      "phone": "202-225-6636",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 14,
+    "votesWithParty": 14,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.486,
+    "nominateDim2": 0.332,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000588",
+    "congressGov": "https://www.congress.gov/member/cedric-richmond/R000588",
+    "govtrack": "https://www.govtrack.us/congress/members/412432"
+  }
+}

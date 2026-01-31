@@ -1,0 +1,143 @@
+{
+  "bioguideId": "L000606",
+  "ids": {
+    "govtrack": 457011,
+    "opensecrets": "N00054136",
+    "fec": [
+      "H4NY16087"
+    ],
+    "wikipedia": "George Latimer (New York politician)"
+  },
+  "name": {
+    "first": "George",
+    "middle": "Stephen",
+    "last": "Latimer",
+    "officialFull": "George Latimer"
+  },
+  "bio": {
+    "birthday": "1953-11-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000606.jpg",
+  "websiteUrl": "https://latimer.house.gov",
+  "office": "1507 Longworth House Office Building",
+  "phone": "202-225-2464",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 16,
+      "url": "https://latimer.house.gov",
+      "office": "1507 Longworth House Office Building",
+      "phone": "202-225-2464",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM23",
+      "committeeName": "House Committee on Small Business - Contracting and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM27",
+      "committeeName": "House Committee on Small Business - Economic Growth, Tax, and Capital Access",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA19",
+      "committeeName": "House Committee on Foreign Affairs - South and Central Asia",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA13",
+      "committeeName": "House Committee on Foreign Affairs - Middle East and North Africa",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 342,
+    "votesWithParty": 337,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.53801169590643,
+    "attendancePercent": 100,
+    "nominateDim1": -0.384,
+    "nominateDim2": 0.224,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7217-119",
+      "title": "To amend the Small Business Act to extend and modify the assistance for administrative, oversight, and contract processing costs for the SBIR and STTR programs, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the Committee on Small Business, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7217,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7217"
+    },
+    {
+      "billId": "hr6948-119",
+      "title": "To amend title 49, United States Code, to require each new electric and hybrid vehicle to be equipped with technology that allows the timely extinguishment of an electric vehicle battery fire, and for other purposes.",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 6948,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6948"
+    },
+    {
+      "billId": "hr6531-119",
+      "title": "Bridges not Bumpers Act of 2025",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6531,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6531"
+    },
+    {
+      "billId": "hr789-119",
+      "title": "Transparency and Predictability in Small Business Opportunities Act",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 789,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/789"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000606",
+    "congressGov": "https://www.congress.gov/member/george-latimer/L000606",
+    "govtrack": "https://www.govtrack.us/congress/members/457011",
+    "house": "https://latimer.house.gov"
+  }
+}

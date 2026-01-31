@@ -1,0 +1,101 @@
+[
+  {
+    "billId": "hr7157-119",
+    "title": "To amend the Internal Revenue Code of 1986 to exclude from gross income up to the first $50,000 wages from employment as a K-12 public school teacher.",
+    "introducedDate": "2026-01-20",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2026-01-20",
+    "congress": 119,
+    "type": "hr",
+    "number": 7157,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7157"
+  },
+  {
+    "billId": "hr6634-119",
+    "title": "To amend the Internal Revenue Code of 1986 to establish a refundable childhood education tax credit with monthly advance payments.",
+    "introducedDate": "2025-12-11",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-12-11",
+    "congress": 119,
+    "type": "hr",
+    "number": 6634,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6634"
+  },
+  {
+    "billId": "hr6135-119",
+    "title": "Snap Delivery Modernization Act of 2025",
+    "introducedDate": "2025-11-19",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2025-11-19",
+    "congress": 119,
+    "type": "hr",
+    "number": 6135,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6135"
+  },
+  {
+    "billId": "hr5083-119",
+    "title": "To require the Bureau of Consumer Financial Protection and the Federal Trade Commission to conduct a study on use of additional key factors in credit scoring models, and for other purposes.",
+    "introducedDate": "2025-09-02",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-09-02",
+    "congress": 119,
+    "type": "hr",
+    "number": 5083,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5083"
+  },
+  {
+    "billId": "hr5084-119",
+    "title": "Teacher Loan Forgiveness Enhancement Act",
+    "introducedDate": "2025-09-02",
+    "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-09-02",
+    "congress": 119,
+    "type": "hr",
+    "number": 5084,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5084"
+  },
+  {
+    "billId": "hr4043-103",
+    "title": "Lower Mississippi Delta Initiatives Act of 1994",
+    "introducedDate": "1994-03-16",
+    "latestAction": "See S.21.",
+    "latestActionDate": "1994-07-27",
+    "congress": 103,
+    "type": "hr",
+    "number": 4043,
+    "url": "https://www.congress.gov/bill/103th-congress/house-bill/4043"
+  },
+  {
+    "billId": "hr3639-103",
+    "title": "Stolen Guns Act of 1994",
+    "introducedDate": "1993-11-22",
+    "latestAction": "Referred to the Subcommittee on Crime and Criminal Justice.",
+    "latestActionDate": "1993-11-30",
+    "congress": 103,
+    "type": "hr",
+    "number": 3639,
+    "url": "https://www.congress.gov/bill/103th-congress/house-bill/3639"
+  },
+  {
+    "billId": "hr1448-103",
+    "title": "Check Cashing Act of 1993",
+    "introducedDate": "1993-03-24",
+    "latestAction": "Subcommittee Hearings Held.",
+    "latestActionDate": "1993-06-29",
+    "congress": 103,
+    "type": "hr",
+    "number": 1448,
+    "url": "https://www.congress.gov/bill/103th-congress/house-bill/1448"
+  },
+  {
+    "billId": "hr3042-104",
+    "title": "Tax-Free Savings and Investment Income Act",
+    "introducedDate": "1996-03-07",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "1996-03-07",
+    "congress": 104,
+    "type": "hr",
+    "number": 3042,
+    "url": "https://www.congress.gov/bill/104th-congress/house-bill/3042"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "bioguideId": "S000320",
+  "ids": {
+    "thomas": "01049",
+    "govtrack": 300089,
+    "opensecrets": "N00009920",
+    "votesmart": 53266,
+    "fec": [
+      "S6AL00013"
+    ],
+    "cspan": 1859,
+    "icpsr": 94659,
+    "wikipedia": "Richard Shelby",
+    "ballotpedia": "Richard Shelby"
+  },
+  "name": {
+    "first": "Richard",
+    "middle": "C.",
+    "last": "Shelby",
+    "officialFull": "Richard C. Shelby"
+  },
+  "bio": {
+    "birthday": "1934-05-06",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S000320.jpg",
+  "websiteUrl": "https://www.shelby.senate.gov",
+  "contactForm": "https://www.shelby.senate.gov/public/index.cfm/emailsenatorshelby",
+  "office": "304 Russell Senate Office Building",
+  "phone": "202-224-5744",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1979-01-15",
+      "end": "1981-01-03",
+      "state": "AL",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 96
+    },
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "AL",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "AL",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "AL",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 99
+    },
+    {
+      "type": "sen",
+      "start": "1987-01-06",
+      "end": "1993-01-03",
+      "state": "AL",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 100
+    },
+    {
+      "type": "sen",
+      "start": "1993-01-05",
+      "end": "1999-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "class": 3,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1999-01-06",
+      "end": "2005-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "class": 3,
+      "url": "http://shelby.senate.gov/",
+      "congress": 106
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "class": 3,
+      "url": "http://shelby.senate.gov/",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "http://www.shelby.senate.gov",
+      "office": "304 Russell Senate Office Building",
+      "phone": "202-224-5744",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2023-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.shelby.senate.gov",
+      "office": "304 Russell Senate Office Building",
+      "phone": "202-224-5744",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 840,
+    "votesWithParty": 750,
+    "votesAgainstParty": 90,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.28571428571429,
+    "attendancePercent": 100,
+    "nominateDim1": 0.446,
+    "nominateDim2": 0.57,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S000320",
+    "congressGov": "https://www.congress.gov/member/richard-shelby/S000320",
+    "govtrack": "https://www.govtrack.us/congress/members/300089"
+  }
+}

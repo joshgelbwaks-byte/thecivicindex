@@ -1,0 +1,61 @@
+{
+  "bioguideId": "A000373",
+  "ids": {
+    "thomas": "02257",
+    "govtrack": 412642,
+    "opensecrets": "N00005293",
+    "votesmart": 56766,
+    "fec": [
+      "H4NE02054"
+    ],
+    "wikipedia": "Brad Ashford"
+  },
+  "name": {
+    "first": "Brad",
+    "last": "Ashford",
+    "officialFull": "Brad Ashford"
+  },
+  "bio": {
+    "birthday": "1949-11-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000373.jpg",
+  "websiteUrl": "https://ashford.house.gov",
+  "office": "107 Cannon House Office Building",
+  "phone": "202-225-4155",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NE",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://ashford.house.gov",
+      "office": "107 Cannon House Office Building",
+      "phone": "202-225-4155",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1112,
+    "votesWithParty": 975,
+    "votesAgainstParty": 137,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 87.67985611510791,
+    "attendancePercent": 100,
+    "nominateDim1": -0.185,
+    "nominateDim2": 0.441,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000373",
+    "congressGov": "https://www.congress.gov/member/brad-ashford/A000373",
+    "govtrack": "https://www.govtrack.us/congress/members/412642"
+  }
+}

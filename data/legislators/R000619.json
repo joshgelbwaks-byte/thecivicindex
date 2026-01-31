@@ -1,0 +1,240 @@
+{
+  "bioguideId": "R000619",
+  "ids": {
+    "govtrack": 456959,
+    "opensecrets": "N00054190",
+    "votesmart": 179016,
+    "fec": [
+      "H4OH06165"
+    ],
+    "wikipedia": "Michael Rulli",
+    "ballotpedia": "Michael Rulli"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "A.",
+    "last": "Rulli",
+    "officialFull": "Michael A. Rulli"
+  },
+  "bio": {
+    "birthday": "1969-03-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000619.jpg",
+  "websiteUrl": "https://rulli.house.gov",
+  "office": "421 Cannon House Office Building",
+  "phone": "202-225-5705",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2024-06-11",
+      "end": "2025-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://rulli.house.gov",
+      "office": "2082 Rayburn House Office Building",
+      "phone": "202-225-5705",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://rulli.house.gov",
+      "office": "421 Cannon House Office Building",
+      "phone": "202-225-5705",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF02",
+      "committeeName": "House Committee on Energy and Commerce - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED14",
+      "committeeName": "House Committee on Education and Workforce - Early Childhood, Elementary, and Secondary Education",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED02",
+      "committeeName": "House Committee on Education and Workforce - Health, Employment, Labor, and Pensions",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF14",
+      "committeeName": "House Committee on Energy and Commerce - Health",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 322,
+    "votesWithParty": 315,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.82608695652173,
+    "attendancePercent": 100,
+    "nominateDim1": 0.43,
+    "nominateDim2": -0.017,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6724-119",
+      "title": "Protecting Supplemental Security Income for Disaster Victims Act",
+      "introducedDate": "2025-12-15",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 6724,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6724"
+    },
+    {
+      "billId": "hr6592-119",
+      "title": "Continuous Skilled Nursing Quality Improvement Act of 2025",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 6592,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6592"
+    },
+    {
+      "billId": "hr5739-119",
+      "title": "Italian Heroes and Heritage Act",
+      "introducedDate": "2025-10-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-10-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5739,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5739"
+    },
+    {
+      "billId": "hres574-119",
+      "title": "A resolution expressing support for the designation of a \"Faith and Defiance Day,\" honoring the victims of the July 13th, 2024 shooting, condemning political violence, and acknowledging the positive impact President Donald J. Trump has had on America.",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 574,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/574"
+    },
+    {
+      "billId": "hr3929-119",
+      "title": "GAMBLER Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3929,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3929"
+    },
+    {
+      "billId": "hres497-119",
+      "title": "Expressing support for the designation of a \"Veterans Appreciation Month\".",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 497,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/497"
+    },
+    {
+      "billId": "hr3079-119",
+      "title": "Medicaid Empowerment Act of 2025",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3079,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3079"
+    },
+    {
+      "billId": "hr3015-119",
+      "title": "National Coal Council Reestablishment Act",
+      "introducedDate": "2025-04-24",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-09-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 3015,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3015"
+    },
+    {
+      "billId": "hr2958-119",
+      "title": "Balance the Scales Act",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2958,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2958"
+    },
+    {
+      "billId": "hr1541-119",
+      "title": "Wireless Broadband Competition and Efficient Deployment Act",
+      "introducedDate": "2025-02-24",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1541,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1541"
+    },
+    {
+      "billId": "hr886-119",
+      "title": "Beat Bad Bureaucrats Act",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 886,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/886"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000619",
+    "congressGov": "https://www.congress.gov/member/michael-rulli/R000619",
+    "govtrack": "https://www.govtrack.us/congress/members/456959",
+    "house": "https://rulli.house.gov"
+  }
+}

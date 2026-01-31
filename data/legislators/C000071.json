@@ -1,0 +1,162 @@
+{
+  "bioguideId": "C000071",
+  "ids": {
+    "thomas": "00166",
+    "govtrack": 400058,
+    "opensecrets": "N00008086",
+    "votesmart": 26911,
+    "fec": [
+      "H0MI10071"
+    ],
+    "cspan": 23039,
+    "icpsr": 29124,
+    "wikipedia": "Dave Camp",
+    "ballotpedia": "Dave Camp"
+  },
+  "name": {
+    "first": "Dave",
+    "middle": "Lee",
+    "last": "Camp",
+    "officialFull": "Dave Camp"
+  },
+  "bio": {
+    "birthday": "1953-07-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000071.jpg",
+  "websiteUrl": "http://camp.house.gov",
+  "contactForm": "http://camp.house.gov/contact/",
+  "office": "341 Cannon House Office Building",
+  "phone": "202-225-3561",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://www.house.gov/camp",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://www.house.gov/camp",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://camp.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://camp.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://camp.house.gov",
+      "office": "341 Cannon House Office Building",
+      "phone": "202-225-3561",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://camp.house.gov",
+      "office": "341 Cannon House Office Building",
+      "phone": "202-225-3561",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000071",
+    "congressGov": "https://www.congress.gov/member/dave-camp/C000071",
+    "govtrack": "https://www.govtrack.us/congress/members/400058"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "bioguideId": "S001179",
+  "ids": {
+    "thomas": "01920",
+    "govtrack": 412314,
+    "opensecrets": "N00029273",
+    "votesmart": 33428,
+    "fec": [
+      "H8IL18043"
+    ],
+    "cspan": 1030003,
+    "icpsr": 20914,
+    "wikipedia": "Aaron Schock",
+    "ballotpedia": "Aaron Schock"
+  },
+  "name": {
+    "first": "Aaron",
+    "last": "Schock",
+    "officialFull": "Aaron Schock"
+  },
+  "bio": {
+    "birthday": "1981-05-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001179.jpg",
+  "websiteUrl": "http://schock.house.gov",
+  "contactForm": "https://schock.house.gov/contact/contactform.htm?zip5=",
+  "office": "2464 Rayburn House Office Building",
+  "phone": "202-225-6201",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://schock.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://schock.house.gov",
+      "office": "328 Cannon House Office Building",
+      "phone": "202-225-6201",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://schock.house.gov",
+      "office": "328 Cannon House Office Building",
+      "phone": "202-225-6201",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2015-03-31",
+      "state": "IL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://schock.house.gov",
+      "office": "2464 Rayburn House Office Building",
+      "phone": "202-225-6201",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 110,
+    "votesWithParty": 101,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.81818181818183,
+    "attendancePercent": 100,
+    "nominateDim1": 0.311,
+    "nominateDim2": 0.185,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001179",
+    "congressGov": "https://www.congress.gov/member/aaron-schock/S001179",
+    "govtrack": "https://www.govtrack.us/congress/members/412314"
+  }
+}

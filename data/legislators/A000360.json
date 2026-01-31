@@ -1,0 +1,90 @@
+{
+  "bioguideId": "A000360",
+  "ids": {
+    "thomas": "01695",
+    "govtrack": 300002,
+    "opensecrets": "N00009888",
+    "votesmart": 15691,
+    "fec": [
+      "S2TN00058",
+      "P60003225"
+    ],
+    "cspan": 5,
+    "icpsr": 40304,
+    "wikipedia": "Lamar Alexander",
+    "ballotpedia": "Lamar Alexander"
+  },
+  "name": {
+    "first": "Lamar",
+    "last": "Alexander",
+    "officialFull": "Lamar Alexander"
+  },
+  "bio": {
+    "birthday": "1940-07-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000360.jpg",
+  "websiteUrl": "https://www.alexander.senate.gov/public",
+  "contactForm": "http://www.alexander.senate.gov/public/index.cfm?p=Email",
+  "office": "455 Dirksen Senate Office Building",
+  "phone": "202-224-4944",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "class": 2,
+      "url": "http://alexander.senate.gov/",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.alexander.senate.gov",
+      "office": "455 Dirksen Senate Office Building",
+      "phone": "202-224-4944",
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2015-01-06",
+      "end": "2021-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "https://www.alexander.senate.gov/public",
+      "office": "455 Dirksen Senate Office Building",
+      "phone": "202-224-4944",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 540,
+    "votesWithParty": 531,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.33333333333333,
+    "attendancePercent": 100,
+    "nominateDim1": 0.324,
+    "nominateDim2": -0.176,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000360",
+    "congressGov": "https://www.congress.gov/member/lamar-alexander/A000360",
+    "govtrack": "https://www.govtrack.us/congress/members/300002"
+  }
+}

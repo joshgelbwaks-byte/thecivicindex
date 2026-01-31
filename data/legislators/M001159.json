@@ -1,0 +1,166 @@
+{
+  "bioguideId": "M001159",
+  "ids": {
+    "thomas": "01809",
+    "govtrack": 400659,
+    "opensecrets": "N00026314",
+    "votesmart": 3217,
+    "fec": [
+      "H4WA05077"
+    ],
+    "cspan": 1013063,
+    "icpsr": 20535,
+    "wikipedia": "Cathy McMorris Rodgers",
+    "ballotpedia": "Cathy McMorris Rodgers"
+  },
+  "name": {
+    "first": "Cathy",
+    "middle": "Anne",
+    "last": "McMorris Rodgers",
+    "officialFull": "Cathy McMorris Rodgers"
+  },
+  "bio": {
+    "birthday": "1969-05-22",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001159.jpg",
+  "websiteUrl": "https://mcmorris.house.gov",
+  "office": "2188 Rayburn House Office Building",
+  "phone": "202-225-2006",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mcmorris.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mcmorris.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mcmorris.house.gov",
+      "office": "2421 Rayburn House Office Building",
+      "phone": "202-225-2006",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mcmorris.house.gov",
+      "office": "203 Cannon House Office Building",
+      "phone": "202-225-2006",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mcmorris.house.gov",
+      "office": "203 Cannon House Office Building",
+      "phone": "202-225-2006",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://mcmorris.house.gov",
+      "office": "1314 Longworth House Office Building",
+      "phone": "202-225-2006",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://mcmorris.house.gov",
+      "office": "1035 Longworth House Office Building",
+      "phone": "202-225-2006",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://mcmorris.house.gov",
+      "office": "1035 Longworth House Office Building",
+      "phone": "202-225-2006",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://mcmorris.house.gov",
+      "office": "2188 Rayburn House Office Building",
+      "phone": "202-225-2006",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1056,
+    "votesWithParty": 1001,
+    "votesAgainstParty": 55,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.79166666666666,
+    "attendancePercent": 100,
+    "nominateDim1": 0.436,
+    "nominateDim2": 0.098,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001159",
+    "congressGov": "https://www.congress.gov/member/cathy-mcmorris rodgers/M001159",
+    "govtrack": "https://www.govtrack.us/congress/members/400659"
+  }
+}

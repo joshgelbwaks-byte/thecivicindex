@@ -1,0 +1,91 @@
+{
+  "bioguideId": "T000464",
+  "ids": {
+    "thomas": "01829",
+    "govtrack": 412244,
+    "opensecrets": "N00027605",
+    "votesmart": 20928,
+    "fec": [
+      "S6MT00162"
+    ],
+    "cspan": 1020176,
+    "icpsr": 40702,
+    "wikipedia": "Jon Tester",
+    "ballotpedia": "Jon Tester"
+  },
+  "name": {
+    "first": "Jon",
+    "last": "Tester",
+    "officialFull": "Jon Tester"
+  },
+  "bio": {
+    "birthday": "1956-08-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000464.jpg",
+  "websiteUrl": "https://www.tester.senate.gov",
+  "contactForm": "https://www.tester.senate.gov/?p=email_senator",
+  "office": "311 Hart Senate Office Building",
+  "phone": "202-224-2644",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "MT",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://tester.senate.gov/",
+      "office": "724 Hart Senate Office Building",
+      "phone": "202-224-2644",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "MT",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.tester.senate.gov",
+      "office": "311 Hart Senate Office Building",
+      "phone": "202-224-2644",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "MT",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.tester.senate.gov",
+      "office": "311 Hart Senate Office Building",
+      "phone": "202-224-2644",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 635,
+    "votesWithParty": 602,
+    "votesAgainstParty": 33,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.80314960629921,
+    "attendancePercent": 100,
+    "nominateDim1": -0.213,
+    "nominateDim2": 0.153,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000464",
+    "congressGov": "https://www.congress.gov/member/jon-tester/T000464",
+    "govtrack": "https://www.govtrack.us/congress/members/412244"
+  }
+}

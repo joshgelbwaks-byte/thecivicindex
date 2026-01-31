@@ -1,0 +1,56 @@
+{
+  "bioguideId": "B001265",
+  "ids": {
+    "thomas": "01898",
+    "govtrack": 412326,
+    "opensecrets": "N00029901",
+    "votesmart": 79426,
+    "fec": [
+      "S8AK00090"
+    ],
+    "cspan": 1030732,
+    "icpsr": 40900,
+    "wikipedia": "Mark Begich",
+    "ballotpedia": "Mark Begich"
+  },
+  "name": {
+    "first": "Mark",
+    "last": "Begich",
+    "officialFull": "Mark Begich"
+  },
+  "bio": {
+    "birthday": "1962-03-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001265.jpg",
+  "websiteUrl": "http://www.begich.senate.gov",
+  "contactForm": "http://www.begich.senate.gov/public/index.cfm?p=EmailSenator",
+  "office": "111 Russell Senate Office Building",
+  "phone": "202-224-3004",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "AK",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "http://www.begich.senate.gov",
+      "office": "111 Russell Senate Office Building",
+      "phone": "202-224-3004",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001265",
+    "congressGov": "https://www.congress.gov/member/mark-begich/B001265",
+    "govtrack": "https://www.govtrack.us/congress/members/412326"
+  }
+}

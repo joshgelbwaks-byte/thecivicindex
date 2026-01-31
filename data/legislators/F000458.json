@@ -1,0 +1,89 @@
+{
+  "bioguideId": "F000458",
+  "ids": {
+    "thomas": "02064",
+    "govtrack": 412479,
+    "opensecrets": "N00031141",
+    "votesmart": 124659,
+    "fec": [
+      "H0TN08246"
+    ],
+    "cspan": 9268967,
+    "icpsr": 21181,
+    "wikipedia": "Stephen Fincher"
+  },
+  "name": {
+    "first": "Stephen",
+    "middle": "Lee",
+    "last": "Fincher",
+    "officialFull": "Stephen Lee Fincher"
+  },
+  "bio": {
+    "birthday": "1973-02-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000458.jpg",
+  "websiteUrl": "http://fincher.house.gov",
+  "contactForm": "https://fincher.house.gov/contact/email-me#.U06uR_ldWVo",
+  "office": "2452 Rayburn House Office Building",
+  "phone": "202-225-4714",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://fincher.house.gov/",
+      "office": "1118 Longworth House Office Building",
+      "phone": "202-225-4714",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://fincher.house.gov",
+      "office": "1118 Longworth House Office Building",
+      "phone": "202-225-4714",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://fincher.house.gov",
+      "office": "2452 Rayburn House Office Building",
+      "phone": "202-225-4714",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 845,
+    "votesWithParty": 802,
+    "votesAgainstParty": 43,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.91124260355029,
+    "attendancePercent": 100,
+    "nominateDim1": 0.526,
+    "nominateDim2": 0.181,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000458",
+    "congressGov": "https://www.congress.gov/member/stephen-fincher/F000458",
+    "govtrack": "https://www.govtrack.us/congress/members/412479"
+  }
+}

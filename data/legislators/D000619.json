@@ -1,0 +1,112 @@
+{
+  "bioguideId": "D000619",
+  "ids": {
+    "thomas": "02126",
+    "govtrack": 412536,
+    "opensecrets": "N00034784",
+    "votesmart": 9622,
+    "fec": [
+      "H2IL13120"
+    ],
+    "cspan": 68337,
+    "icpsr": 21328,
+    "wikipedia": "Rodney Davis (politician)",
+    "ballotpedia": "Rodney Davis (Illinois)"
+  },
+  "name": {
+    "first": "Rodney",
+    "last": "Davis",
+    "officialFull": "Rodney Davis"
+  },
+  "bio": {
+    "birthday": "1970-01-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000619.jpg",
+  "websiteUrl": "https://rodneydavis.house.gov",
+  "office": "2079 Rayburn House Office Building",
+  "phone": "202-225-2371",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 13,
+      "url": "http://rodneydavis.house.gov",
+      "office": "1740 Longworth House Office Building",
+      "phone": "202-225-2371",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 13,
+      "url": "http://rodneydavis.house.gov",
+      "office": "1740 Longworth House Office Building",
+      "phone": "202-225-2371",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 13,
+      "url": "https://rodneydavis.house.gov",
+      "office": "1740 Longworth House Office Building",
+      "phone": "202-225-2371",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 13,
+      "url": "https://rodneydavis.house.gov",
+      "office": "1740 Longworth House Office Building",
+      "phone": "202-225-2371",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 13,
+      "url": "https://rodneydavis.house.gov",
+      "office": "2079 Rayburn House Office Building",
+      "phone": "202-225-2371",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 807,
+    "votesWithParty": 769,
+    "votesAgainstParty": 38,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.2912019826518,
+    "attendancePercent": 100,
+    "nominateDim1": 0.279,
+    "nominateDim2": 0.17,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000619",
+    "congressGov": "https://www.congress.gov/member/rodney-davis/D000619",
+    "govtrack": "https://www.govtrack.us/congress/members/412536"
+  }
+}

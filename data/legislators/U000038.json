@@ -1,0 +1,106 @@
+{
+  "bioguideId": "U000038",
+  "ids": {
+    "thomas": "01595",
+    "govtrack": 400412,
+    "opensecrets": "N00008051",
+    "votesmart": 12329,
+    "fec": [
+      "H8CO02087",
+      "S8CO00172"
+    ],
+    "cspan": 7634,
+    "icpsr": 29906,
+    "wikipedia": "Mark Udall",
+    "ballotpedia": "Mark Udall"
+  },
+  "name": {
+    "first": "Mark",
+    "middle": "E.",
+    "last": "Udall",
+    "officialFull": "Mark Udall"
+  },
+  "bio": {
+    "birthday": "1950-07-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/U/U000038.jpg",
+  "websiteUrl": "http://www.markudall.senate.gov",
+  "contactForm": "http://www.markudall.senate.gov/?p=contact_us",
+  "office": "730 Hart Senate Office Building",
+  "phone": "202-224-5941",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 2,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 2,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/markudall",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/markudall",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://markudall.house.gov/HoR/CO02/Home.htm",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.markudall.senate.gov",
+      "office": "730 Hart Senate Office Building",
+      "phone": "202-224-5941",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/U000038",
+    "congressGov": "https://www.congress.gov/member/mark-udall/U000038",
+    "govtrack": "https://www.govtrack.us/congress/members/400412"
+  }
+}

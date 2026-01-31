@@ -1,0 +1,189 @@
+{
+  "bioguideId": "C000984",
+  "ids": {
+    "thomas": "00256",
+    "govtrack": 400090,
+    "opensecrets": "N00001971",
+    "votesmart": 345,
+    "fec": [
+      "H6MD07160"
+    ],
+    "cspan": 43300,
+    "icpsr": 29587,
+    "wikipedia": "Elijah Cummings",
+    "ballotpedia": "Elijah Cummings"
+  },
+  "name": {
+    "first": "Elijah",
+    "middle": "E.",
+    "last": "Cummings",
+    "officialFull": "Elijah E. Cummings"
+  },
+  "bio": {
+    "birthday": "1951-01-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000984.jpg",
+  "websiteUrl": "https://cummings.house.gov",
+  "office": "2163 Rayburn House Office Building",
+  "phone": "202-225-4741",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1996-04-16",
+      "end": "1997-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/cummings",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/cummings",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/cummings",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/cummings",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/cummings",
+      "office": "2235 Rayburn House Office Building",
+      "phone": "202-225-4741",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://cummings.house.gov",
+      "office": "2235 Rayburn House Office Building",
+      "phone": "202-225-4741",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://cummings.house.gov",
+      "office": "2230 Rayburn House Office Building",
+      "phone": "202-225-4741",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://cummings.house.gov",
+      "office": "2163 Rayburn House Office Building",
+      "phone": "202-225-4741",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2019-10-17",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://cummings.house.gov",
+      "office": "2163 Rayburn House Office Building",
+      "phone": "202-225-4741",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 431,
+    "votesWithParty": 424,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.37587006960557,
+    "attendancePercent": 100,
+    "nominateDim1": -0.438,
+    "nominateDim2": -0.148,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000984",
+    "congressGov": "https://www.congress.gov/member/elijah-cummings/C000984",
+    "govtrack": "https://www.govtrack.us/congress/members/400090"
+  }
+}

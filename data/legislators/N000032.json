@@ -1,0 +1,142 @@
+{
+  "bioguideId": "N000032",
+  "ids": {
+    "thomas": "00859",
+    "govtrack": 300078,
+    "opensecrets": "N00009926",
+    "votesmart": 1606,
+    "fec": [
+      "S8FL00166"
+    ],
+    "cspan": 1931,
+    "icpsr": 14651,
+    "wikipedia": "Bill Nelson",
+    "ballotpedia": "Bill Nelson (Florida)"
+  },
+  "name": {
+    "first": "Bill",
+    "last": "Nelson",
+    "officialFull": "Bill Nelson"
+  },
+  "bio": {
+    "birthday": "1942-09-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000032.jpg",
+  "websiteUrl": "https://www.billnelson.senate.gov",
+  "contactForm": "https://www.billnelson.senate.gov/contact-bill",
+  "office": "716 Hart Senate Office Building",
+  "phone": "202-224-5274",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1979-01-15",
+      "end": "1981-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 9,
+      "congress": 96
+    },
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 9,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 11,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 11,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 11,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 11,
+      "congress": 101
+    },
+    {
+      "type": "sen",
+      "start": "2001-01-03",
+      "end": "2007-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://billnelson.senate.gov/",
+      "congress": 107
+    },
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://billnelson.senate.gov/",
+      "office": "716 Hart Senate Office Building",
+      "phone": "202-224-5274",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.billnelson.senate.gov",
+      "office": "716 Hart Senate Office Building",
+      "phone": "202-224-5274",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 487,
+    "votesWithParty": 471,
+    "votesAgainstParty": 16,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.71457905544148,
+    "attendancePercent": 100,
+    "nominateDim1": -0.193,
+    "nominateDim2": 0.337,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000032",
+    "congressGov": "https://www.congress.gov/member/bill-nelson/N000032",
+    "govtrack": "https://www.govtrack.us/congress/members/300078"
+  }
+}

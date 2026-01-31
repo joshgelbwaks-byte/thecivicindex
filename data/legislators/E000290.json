@@ -1,0 +1,109 @@
+{
+  "bioguideId": "E000290",
+  "ids": {
+    "thomas": "01894",
+    "govtrack": 412263,
+    "opensecrets": "N00028249",
+    "votesmart": 65085,
+    "fec": [
+      "H6MD04183"
+    ],
+    "cspan": 38535,
+    "icpsr": 20763,
+    "wikipedia": "Donna Edwards"
+  },
+  "name": {
+    "first": "Donna",
+    "middle": "F.",
+    "last": "Edwards",
+    "officialFull": "Donna F. Edwards"
+  },
+  "bio": {
+    "birthday": "1958-06-28",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/E/E000290.jpg",
+  "websiteUrl": "http://donnaedwards.house.gov",
+  "contactForm": "https://forms.house.gov/formdonnaedwards/issue_subscribe.shtml",
+  "office": "2445 Rayburn House Office Building",
+  "phone": "202-225-8699",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2008-06-19",
+      "end": "2009-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://donnaedwards.house.gov/",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://donnaedwards.house.gov/",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://donnaedwards.house.gov/",
+      "office": "318 Cannon House Office Building",
+      "phone": "202-225-8699",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://donnaedwards.house.gov",
+      "office": "2445 Rayburn House Office Building",
+      "phone": "202-225-8699",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://donnaedwards.house.gov",
+      "office": "2445 Rayburn House Office Building",
+      "phone": "202-225-8699",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1097,
+    "votesWithParty": 1064,
+    "votesAgainstParty": 33,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.99179580674567,
+    "attendancePercent": 100,
+    "nominateDim1": -0.562,
+    "nominateDim2": -0.294,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/E000290",
+    "congressGov": "https://www.congress.gov/member/donna-edwards/E000290",
+    "govtrack": "https://www.govtrack.us/congress/members/412263"
+  }
+}

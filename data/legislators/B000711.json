@@ -1,0 +1,142 @@
+{
+  "bioguideId": "B000711",
+  "ids": {
+    "thomas": "00116",
+    "govtrack": 300011,
+    "opensecrets": "N00006692",
+    "votesmart": 53274,
+    "fec": [
+      "S2CA00286",
+      "H2CA06028",
+      "P80003247"
+    ],
+    "cspan": 2470,
+    "icpsr": 15011,
+    "wikipedia": "Barbara Boxer",
+    "ballotpedia": "Barbara Boxer"
+  },
+  "name": {
+    "first": "Barbara",
+    "last": "Boxer",
+    "officialFull": "Barbara Boxer"
+  },
+  "bio": {
+    "birthday": "1940-11-11",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000711.jpg",
+  "websiteUrl": "https://www.boxer.senate.gov",
+  "contactForm": "https://www.boxer.senate.gov/contact/shareyourviews.html",
+  "office": "112 Hart Senate Office Building",
+  "phone": "202-224-3553",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 6,
+      "congress": 102
+    },
+    {
+      "type": "sen",
+      "start": "1993-01-05",
+      "end": "1999-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1999-01-06",
+      "end": "2005-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://boxer.senate.gov/",
+      "congress": 106
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://boxer.senate.gov",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.boxer.senate.gov",
+      "office": "112 Hart Senate Office Building",
+      "phone": "202-224-3553",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 368,
+    "votesWithParty": 346,
+    "votesAgainstParty": 22,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.02173913043478,
+    "attendancePercent": 100,
+    "nominateDim1": -0.45,
+    "nominateDim2": -0.423,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B000711",
+    "congressGov": "https://www.congress.gov/member/barbara-boxer/B000711",
+    "govtrack": "https://www.govtrack.us/congress/members/300011"
+  }
+}

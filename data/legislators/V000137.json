@@ -1,0 +1,64 @@
+{
+  "bioguideId": "V000137",
+  "ids": {
+    "govtrack": 456876,
+    "opensecrets": "N00048832",
+    "votesmart": 201794,
+    "fec": [
+      "S2OH00436"
+    ],
+    "wikipedia": "JD Vance",
+    "ballotpedia": "J.D. Vance"
+  },
+  "name": {
+    "first": "James David",
+    "last": "Vance",
+    "nickname": "J.D.",
+    "officialFull": "J.D. Vance"
+  },
+  "bio": {
+    "birthday": "1984-08-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/V/V000137.jpg",
+  "websiteUrl": "https://www.vance.senate.gov",
+  "contactForm": "https://www.vance.senate.gov/contact/",
+  "office": "288 Russell Senate Office Building",
+  "phone": "202-224-3353",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2023-01-03",
+      "end": "2025-01-09",
+      "state": "OH",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.vance.senate.gov",
+      "office": "288 Russell Senate Office Building",
+      "phone": "202-224-3353",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1,
+    "votesWithParty": 1,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.85,
+    "nominateDim2": -0.527,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/V000137",
+    "congressGov": "https://www.congress.gov/member/james david-vance/V000137",
+    "govtrack": "https://www.govtrack.us/congress/members/456876"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "bioguideId": "P000588",
+  "ids": {
+    "thomas": "01738",
+    "govtrack": 400313,
+    "opensecrets": "N00012672",
+    "votesmart": 10655,
+    "fec": [
+      "H2NM02126",
+      "S0NM00041"
+    ],
+    "cspan": 12063,
+    "icpsr": 20337,
+    "wikipedia": "Steve Pearce (politician)",
+    "ballotpedia": "Steve Pearce"
+  },
+  "name": {
+    "first": "Stevan",
+    "middle": "E.",
+    "last": "Pearce",
+    "nickname": "Steve",
+    "officialFull": "Stevan Pearce"
+  },
+  "bio": {
+    "birthday": "1947-08-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000588.jpg",
+  "websiteUrl": "https://pearce.house.gov",
+  "office": "2432 Rayburn House Office Building",
+  "phone": "202-225-2365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/pearce",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/pearce",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/pearce",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://pearce.house.gov/",
+      "office": "2432 Rayburn House Office Building",
+      "phone": "202-225-2365",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://pearce.house.gov",
+      "office": "2432 Rayburn House Office Building",
+      "phone": "202-225-2365",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://pearce.house.gov",
+      "office": "2432 Rayburn House Office Building",
+      "phone": "202-225-2365",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://pearce.house.gov",
+      "office": "2432 Rayburn House Office Building",
+      "phone": "202-225-2365",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 899,
+    "votesWithParty": 823,
+    "votesAgainstParty": 76,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.54616240266962,
+    "attendancePercent": 100,
+    "nominateDim1": 0.472,
+    "nominateDim2": 0.064,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000588",
+    "congressGov": "https://www.congress.gov/member/stevan-pearce/P000588",
+    "govtrack": "https://www.govtrack.us/congress/members/400313"
+  }
+}

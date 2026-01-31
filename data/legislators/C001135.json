@@ -1,0 +1,61 @@
+{
+  "bioguideId": "C001135",
+  "ids": {
+    "govtrack": 456933,
+    "opensecrets": "N00048900",
+    "votesmart": 202792,
+    "fec": [
+      "H2OR05209"
+    ],
+    "wikipedia": "Lori Chavez-DeRemer"
+  },
+  "name": {
+    "first": "Lori",
+    "middle": "Michelle",
+    "last": "Chavez-DeRemer",
+    "officialFull": "Lori Chavez-DeRemer"
+  },
+  "bio": {
+    "birthday": "1968-04-07",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001135.jpg",
+  "websiteUrl": "https://chavez-deremer.house.gov",
+  "office": "1722 Longworth House Office Building",
+  "phone": "202-225-5711",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "OR",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://chavez-deremer.house.gov",
+      "office": "1722 Longworth House Office Building",
+      "phone": "202-225-5711",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1098,
+    "votesWithParty": 1056,
+    "votesAgainstParty": 42,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.17486338797814,
+    "attendancePercent": 100,
+    "nominateDim1": 0.167,
+    "nominateDim2": 0.426,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001135",
+    "congressGov": "https://www.congress.gov/member/lori-chavez-deremer/C001135",
+    "govtrack": "https://www.govtrack.us/congress/members/456933"
+  }
+}

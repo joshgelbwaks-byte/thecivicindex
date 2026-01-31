@@ -1,0 +1,86 @@
+{
+  "bioguideId": "A000377",
+  "ids": {
+    "govtrack": 412794,
+    "opensecrets": "N00042868",
+    "votesmart": 139338,
+    "fec": [
+      "H8ND00096"
+    ],
+    "icpsr": 21901,
+    "wikipedia": "Kelly Armstrong",
+    "ballotpedia": "Kelly Armstrong"
+  },
+  "name": {
+    "first": "Kelly",
+    "last": "Armstrong",
+    "officialFull": "Kelly Armstrong"
+  },
+  "bio": {
+    "birthday": "1976-10-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000377.jpg",
+  "websiteUrl": "https://armstrong.house.gov",
+  "office": "2235 Rayburn House Office Building",
+  "phone": "202-225-2611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "ND",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://armstrong.house.gov",
+      "office": "1004 Longworth House Office Building",
+      "phone": "202-225-2611",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "ND",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://armstrong.house.gov",
+      "office": "1740 Longworth House Office Building",
+      "phone": "202-225-2611",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2024-12-14",
+      "state": "ND",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://armstrong.house.gov",
+      "office": "2235 Rayburn House Office Building",
+      "phone": "202-225-2611",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1055,
+    "votesWithParty": 983,
+    "votesAgainstParty": 72,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.17535545023696,
+    "attendancePercent": 100,
+    "nominateDim1": 0.449,
+    "nominateDim2": 0.064,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000377",
+    "congressGov": "https://www.congress.gov/member/kelly-armstrong/A000377",
+    "govtrack": "https://www.govtrack.us/congress/members/412794"
+  }
+}

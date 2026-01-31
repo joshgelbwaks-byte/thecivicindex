@@ -1,0 +1,113 @@
+{
+  "bioguideId": "B001297",
+  "ids": {
+    "thomas": "02233",
+    "govtrack": 412619,
+    "opensecrets": "N00030829",
+    "votesmart": 125319,
+    "fec": [
+      "S0CO00237",
+      "H4CO04090"
+    ],
+    "cspan": 78285,
+    "icpsr": 21510,
+    "wikipedia": "Ken Buck",
+    "ballotpedia": "Ken Buck"
+  },
+  "name": {
+    "first": "Ken",
+    "last": "Buck",
+    "officialFull": "Ken Buck"
+  },
+  "bio": {
+    "birthday": "1959-02-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001297.jpg",
+  "websiteUrl": "https://buck.house.gov",
+  "office": "2455 Rayburn House Office Building",
+  "phone": "202-225-4676",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://buck.house.gov",
+      "office": "416 Cannon House Office Building",
+      "phone": "202-225-4676",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://buck.house.gov",
+      "office": "1130 Longworth House Office Building",
+      "phone": "202-225-4676",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://buck.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-4676",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://buck.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-4676",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2024-03-22",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://buck.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-4676",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 695,
+    "votesWithParty": 591,
+    "votesAgainstParty": 104,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 85.03597122302158,
+    "attendancePercent": 100,
+    "nominateDim1": 0.655,
+    "nominateDim2": -0.432,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001297",
+    "congressGov": "https://www.congress.gov/member/ken-buck/B001297",
+    "govtrack": "https://www.govtrack.us/congress/members/412619"
+  }
+}

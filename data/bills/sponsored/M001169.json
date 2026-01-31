@@ -1,0 +1,35 @@
+[
+  {
+    "billId": "s3668-119",
+    "title": "A bill to direct the United States Postal Service to designate a single, unique ZIP Code for Scotland, Connecticut.",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3668,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3668"
+  },
+  {
+    "billId": "s3646-119",
+    "title": "A bill to stop the Government from attacking individuals and organizations for their political speech or participation.",
+    "introducedDate": "2026-01-14",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2026-01-14",
+    "congress": 119,
+    "type": "s",
+    "number": 3646,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3646"
+  },
+  {
+    "billId": "s3571-119",
+    "title": "Keeping Our Agents on the Line Act",
+    "introducedDate": "2025-12-18",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-12-18",
+    "congress": 119,
+    "type": "s",
+    "number": 3571,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3571"
+  }
+]

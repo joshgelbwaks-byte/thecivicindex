@@ -1,0 +1,62 @@
+{
+  "bioguideId": "H001070",
+  "ids": {
+    "thomas": "02260",
+    "govtrack": 412645,
+    "opensecrets": "N00035628",
+    "votesmart": 121872,
+    "fec": [
+      "H4NV04017"
+    ],
+    "wikipedia": "Cresent Hardy",
+    "ballotpedia": "Cresent Hardy"
+  },
+  "name": {
+    "first": "Cresent",
+    "last": "Hardy",
+    "officialFull": "Cresent Hardy"
+  },
+  "bio": {
+    "birthday": "1957-06-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001070.jpg",
+  "websiteUrl": "https://hardy.house.gov",
+  "office": "430 Cannon House Office Building",
+  "phone": "202-225-9894",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NV",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://hardy.house.gov",
+      "office": "430 Cannon House Office Building",
+      "phone": "202-225-9894",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1099,
+    "votesWithParty": 1048,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.35941765241128,
+    "attendancePercent": 100,
+    "nominateDim1": 0.353,
+    "nominateDim2": 0.209,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001070",
+    "congressGov": "https://www.congress.gov/member/cresent-hardy/H001070",
+    "govtrack": "https://www.govtrack.us/congress/members/412645"
+  }
+}

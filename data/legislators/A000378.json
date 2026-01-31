@@ -1,0 +1,74 @@
+{
+  "bioguideId": "A000378",
+  "ids": {
+    "govtrack": 412772,
+    "opensecrets": "N00041104",
+    "votesmart": 179226,
+    "fec": [
+      "H8IA03124"
+    ],
+    "icpsr": 21902,
+    "wikipedia": "Cindy Axne",
+    "ballotpedia": "Cindy Axne"
+  },
+  "name": {
+    "first": "Cynthia",
+    "last": "Axne",
+    "officialFull": "Cynthia Axne"
+  },
+  "bio": {
+    "birthday": "1965-04-20",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000378.jpg",
+  "websiteUrl": "https://axne.house.gov",
+  "office": "1034 Longworth House Office Building",
+  "phone": "202-225-5476",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://axne.house.gov",
+      "office": "330 Cannon House Office Building",
+      "phone": "202-225-5476",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://axne.house.gov",
+      "office": "1034 Longworth House Office Building",
+      "phone": "202-225-5476",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 838,
+    "votesWithParty": 833,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.40334128878283,
+    "attendancePercent": 100,
+    "nominateDim1": -0.25,
+    "nominateDim2": 0.528,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000378",
+    "congressGov": "https://www.congress.gov/member/cynthia-axne/A000378",
+    "govtrack": "https://www.govtrack.us/congress/members/412772"
+  }
+}

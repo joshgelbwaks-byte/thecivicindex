@@ -1,0 +1,120 @@
+{
+  "bioguideId": "I000055",
+  "ids": {
+    "thomas": "01608",
+    "govtrack": 400194,
+    "opensecrets": "N00002593",
+    "votesmart": 1721,
+    "fec": [
+      "S6GA00119",
+      "H8GA06146"
+    ],
+    "cspan": 59135,
+    "icpsr": 29909,
+    "wikipedia": "Johnny Isakson",
+    "ballotpedia": "Johnny Isakson"
+  },
+  "name": {
+    "first": "John",
+    "middle": "H.",
+    "last": "Isakson",
+    "nickname": "Johnny",
+    "officialFull": "Johnny Isakson"
+  },
+  "bio": {
+    "birthday": "1944-12-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/I/I000055.jpg",
+  "websiteUrl": "https://www.isakson.senate.gov",
+  "contactForm": "https://www.isakson.senate.gov/public/index.cfm/email-me",
+  "office": "131 Russell Senate Office Building",
+  "phone": "202-224-3643",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://isakson.house.gov",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "class": 3,
+      "url": "http://isakson.senate.gov",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "http://www.isakson.senate.gov",
+      "office": "131 Russell Senate Office Building",
+      "phone": "202-224-3643",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2019-12-31",
+      "state": "GA",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.isakson.senate.gov",
+      "office": "131 Russell Senate Office Building",
+      "phone": "202-224-3643",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 271,
+    "votesWithParty": 269,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.2619926199262,
+    "attendancePercent": 100,
+    "nominateDim1": 0.402,
+    "nominateDim2": -0.011,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/I000055",
+    "congressGov": "https://www.congress.gov/member/john-isakson/I000055",
+    "govtrack": "https://www.govtrack.us/congress/members/400194"
+  }
+}

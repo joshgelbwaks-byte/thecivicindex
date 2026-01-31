@@ -1,0 +1,124 @@
+{
+  "bioguideId": "K000378",
+  "ids": {
+    "thomas": "02014",
+    "govtrack": 412421,
+    "opensecrets": "N00030667",
+    "votesmart": 116559,
+    "fec": [
+      "H0IL11052"
+    ],
+    "cspan": 62573,
+    "icpsr": 21128,
+    "wikipedia": "Adam Kinzinger",
+    "ballotpedia": "Adam Kinzinger"
+  },
+  "name": {
+    "first": "Adam",
+    "last": "Kinzinger",
+    "officialFull": "Adam Kinzinger"
+  },
+  "bio": {
+    "birthday": "1978-02-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000378.jpg",
+  "websiteUrl": "https://kinzinger.house.gov",
+  "office": "2245 Rayburn House Office Building",
+  "phone": "202-225-3635",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://kinzinger.house.gov/",
+      "office": "1218 Longworth House Office Building",
+      "phone": "202-225-3635",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://kinzinger.house.gov",
+      "office": "1221 Longworth House Office Building",
+      "phone": "202-225-3635",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://kinzinger.house.gov",
+      "office": "1221 Longworth House Office Building",
+      "phone": "202-225-3635",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 16,
+      "url": "https://kinzinger.house.gov",
+      "office": "2245 Rayburn House Office Building",
+      "phone": "202-225-3635",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 16,
+      "url": "https://kinzinger.house.gov",
+      "office": "2245 Rayburn House Office Building",
+      "phone": "202-225-3635",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 16,
+      "url": "https://kinzinger.house.gov",
+      "office": "2245 Rayburn House Office Building",
+      "phone": "202-225-3635",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 553,
+    "votesWithParty": 472,
+    "votesAgainstParty": 81,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 85.35262206148282,
+    "attendancePercent": 100,
+    "nominateDim1": 0.234,
+    "nominateDim2": 0.382,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000378",
+    "congressGov": "https://www.congress.gov/member/adam-kinzinger/K000378",
+    "govtrack": "https://www.govtrack.us/congress/members/412421"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "bioguideId": "C001054",
+  "ids": {
+    "govtrack": 456799,
+    "opensecrets": "N00044245",
+    "votesmart": 143749,
+    "fec": [
+      "H0AL01055"
+    ],
+    "wikipedia": "Jerry Carl",
+    "ballotpedia": "Jerry Carl"
+  },
+  "name": {
+    "first": "Jerry",
+    "middle": "Lee",
+    "last": "Carl",
+    "suffix": "Jr.",
+    "officialFull": "Jerry L. Carl"
+  },
+  "bio": {
+    "birthday": "1958-06-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001054.jpg",
+  "websiteUrl": "https://carl.house.gov",
+  "office": "1330 Longworth House Office Building",
+  "phone": "202-225-4931",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://carl.house.gov",
+      "office": "1330 Longworth House Office Building",
+      "phone": "202-225-4931",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://carl.house.gov",
+      "office": "1330 Longworth House Office Building",
+      "phone": "202-225-4931",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1115,
+    "votesWithParty": 1057,
+    "votesAgainstParty": 58,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.79820627802691,
+    "attendancePercent": 100,
+    "nominateDim1": 0.55,
+    "nominateDim2": 0.239,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001054",
+    "congressGov": "https://www.congress.gov/member/jerry-carl/C001054",
+    "govtrack": "https://www.govtrack.us/congress/members/456799"
+  }
+}

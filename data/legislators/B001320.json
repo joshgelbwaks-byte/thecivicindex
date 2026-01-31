@@ -1,0 +1,60 @@
+{
+  "bioguideId": "B001320",
+  "ids": {
+    "govtrack": 456954,
+    "votesmart": 212818,
+    "wikipedia": "Laphonza Butler",
+    "ballotpedia": "Laphonza Butler"
+  },
+  "name": {
+    "first": "Laphonza",
+    "middle": "Romanique",
+    "last": "Butler",
+    "officialFull": "Laphonza R. Butler"
+  },
+  "bio": {
+    "birthday": "1979-05-11",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001320.jpg",
+  "websiteUrl": "https://www.butler.senate.gov",
+  "contactForm": "https://www.butler.senate.gov/share-your-opinion/",
+  "office": "112 Hart Senate Office Building",
+  "phone": "202-224-3841",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2023-10-03",
+      "end": "2024-12-08",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "junior",
+      "url": "https://www.butler.senate.gov",
+      "office": "112 Hart Senate Office Building",
+      "phone": "202-224-3841",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 385,
+    "votesWithParty": 378,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.18181818181819,
+    "attendancePercent": 100,
+    "nominateDim1": -0.447,
+    "nominateDim2": -0.073,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001320",
+    "congressGov": "https://www.congress.gov/member/laphonza-butler/B001320",
+    "govtrack": "https://www.govtrack.us/congress/members/456954"
+  }
+}

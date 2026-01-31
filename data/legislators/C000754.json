@@ -1,0 +1,220 @@
+{
+  "bioguideId": "C000754",
+  "ids": {
+    "thomas": "00231",
+    "govtrack": 400081,
+    "opensecrets": "N00003132",
+    "votesmart": 48891,
+    "fec": [
+      "H2TN05131",
+      "H2TN04027",
+      "S4TN00096"
+    ],
+    "cspan": 1201,
+    "icpsr": 15019,
+    "wikipedia": "Jim Cooper",
+    "ballotpedia": "Jim Cooper"
+  },
+  "name": {
+    "first": "Jim",
+    "last": "Cooper",
+    "officialFull": "Jim Cooper"
+  },
+  "bio": {
+    "birthday": "1954-06-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000754.jpg",
+  "websiteUrl": "https://cooper.house.gov",
+  "office": "1536 Longworth House Office Building",
+  "phone": "202-225-4311",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://www.house.gov/cooper",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://www.house.gov/cooper",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://cooper.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://cooper.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://cooper.house.gov",
+      "office": "1536 Longworth House Office Building",
+      "phone": "202-225-4311",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://cooper.house.gov",
+      "office": "1536 Longworth House Office Building",
+      "phone": "202-225-4311",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://cooper.house.gov",
+      "office": "1536 Longworth House Office Building",
+      "phone": "202-225-4311",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://cooper.house.gov",
+      "office": "1536 Longworth House Office Building",
+      "phone": "202-225-4311",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://cooper.house.gov",
+      "office": "1536 Longworth House Office Building",
+      "phone": "202-225-4311",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TN",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://cooper.house.gov",
+      "office": "1536 Longworth House Office Building",
+      "phone": "202-225-4311",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 831,
+    "votesWithParty": 817,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.31528279181708,
+    "attendancePercent": 100,
+    "nominateDim1": -0.164,
+    "nominateDim2": -0.033,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000754",
+    "congressGov": "https://www.congress.gov/member/jim-cooper/C000754",
+    "govtrack": "https://www.govtrack.us/congress/members/400081"
+  }
+}

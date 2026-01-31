@@ -1,0 +1,74 @@
+{
+  "bioguideId": "G000588",
+  "ids": {
+    "govtrack": 412807,
+    "opensecrets": "N00041690",
+    "votesmart": 178867,
+    "fec": [
+      "H8OH16124"
+    ],
+    "icpsr": 21924,
+    "wikipedia": "Anthony Gonzalez (politician)",
+    "ballotpedia": "Anthony Gonzalez"
+  },
+  "name": {
+    "first": "Anthony",
+    "last": "Gonzalez",
+    "officialFull": "Anthony Gonzalez"
+  },
+  "bio": {
+    "birthday": "1984-09-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000588.jpg",
+  "websiteUrl": "https://anthonygonzalez.house.gov",
+  "office": "2458 Rayburn House Office Building",
+  "phone": "202-225-3876",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 16,
+      "url": "https://anthonygonzalez.house.gov",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-3876",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 16,
+      "url": "https://anthonygonzalez.house.gov",
+      "office": "2458 Rayburn House Office Building",
+      "phone": "202-225-3876",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 793,
+    "votesWithParty": 739,
+    "votesAgainstParty": 54,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.19041614123581,
+    "attendancePercent": 100,
+    "nominateDim1": 0.24,
+    "nominateDim2": 0.315,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000588",
+    "congressGov": "https://www.congress.gov/member/anthony-gonzalez/G000588",
+    "govtrack": "https://www.govtrack.us/congress/members/412807"
+  }
+}

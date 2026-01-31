@@ -1,0 +1,350 @@
+{
+  "bioguideId": "M001219",
+  "ids": {
+    "govtrack": 456896,
+    "opensecrets": "N00050604",
+    "fec": [
+      "H2GU01031"
+    ],
+    "wikipedia": "James Moylan",
+    "ballotpedia": "James Moylan"
+  },
+  "name": {
+    "first": "James (Jim)",
+    "middle": "Camacho",
+    "last": "Moylan",
+    "officialFull": "James C. Moylan"
+  },
+  "bio": {
+    "birthday": "1962-07-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001219.jpg",
+  "websiteUrl": "https://moylan.house.gov",
+  "office": "228 Cannon House Office Building",
+  "phone": "202-225-1188",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "GU",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://moylan.house.gov",
+      "office": "1628 Longworth House Office Building",
+      "phone": "202-225-1188",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "GU",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://moylan.house.gov",
+      "office": "228 Cannon House Office Building",
+      "phone": "202-225-1188",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA05",
+      "committeeName": "House Committee on Foreign Affairs - East Asia and Pacific",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED13",
+      "committeeName": "House Committee on Education and Workforce - Higher Education and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED14",
+      "committeeName": "House Committee on Education and Workforce - Early Childhood, Elementary, and Secondary Education",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA19",
+      "committeeName": "House Committee on Foreign Affairs - South and Central Asia",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS03",
+      "committeeName": "House Committee on Armed Services - Readiness",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS28",
+      "committeeName": "House Committee on Armed Services - Seapower and Projection Forces",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 37,
+    "votesWithParty": 29,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 78.37837837837837,
+    "attendancePercent": 100,
+    "nominateDim1": 0.362,
+    "nominateDim2": 0.166,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7229-119",
+      "title": "To amend the Small Business Act to provide for loan guarantees to certain small businesses, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7229,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7229"
+    },
+    {
+      "billId": "hr7073-119",
+      "title": "To permit the territories and commonwealths of the United States to provide and furnish statues to the National Statuary Hall Collection.",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 7073,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7073"
+    },
+    {
+      "billId": "hr6472-119",
+      "title": "To amend the Higher Education Act of 1965 to provide for in-state tuition rates for certain residents of Guam, the Commonwealth of the Northern Mariana Islands, American Samoa, and the United States Virgin Islands, and for other purposes.",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 32 - 1.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6472,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6472"
+    },
+    {
+      "billId": "hr6275-119",
+      "title": "China AI Power Report Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6275,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6275"
+    },
+    {
+      "billId": "hr6063-119",
+      "title": "Designating the Guam and Western Pacific USDA Rural Development Office Act",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6063,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6063"
+    },
+    {
+      "billId": "hr4955-119",
+      "title": "CLEAN Pacific Act of 2025",
+      "introducedDate": "2025-08-12",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-08-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 4955,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4955"
+    },
+    {
+      "billId": "hr4813-119",
+      "title": "Noncontiguous Disaster Shipping Act",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "latestActionDate": "2025-07-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 4813,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4813"
+    },
+    {
+      "billId": "hr4814-119",
+      "title": "Supplemental Security Income Equality Act",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 4814,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4814"
+    },
+    {
+      "billId": "hres552-119",
+      "title": "Supporting the designation of Guam War Survivors Remembrance Day.",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hres",
+      "number": 552,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/552"
+    },
+    {
+      "billId": "hres545-119",
+      "title": "Supporting the designation of Guam War Survivors Remembrance Day.",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hres",
+      "number": 545,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/545"
+    },
+    {
+      "billId": "hres541-119",
+      "title": "Supporting the designation of July 21, 2025, as \"Guam Liberation Day\".",
+      "introducedDate": "2025-06-24",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hres",
+      "number": 541,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/541"
+    },
+    {
+      "billId": "hres505-119",
+      "title": "Recognizing June 12, 2025, as this year's observance of \"Philippines Independence Day\" to honor the 127th anniversary of the independence of the Philippines.",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hres",
+      "number": 505,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/505"
+    },
+    {
+      "billId": "hres463-119",
+      "title": "Condemning the illegal, international use of flag-of-convenience practices.",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 463,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/463"
+    },
+    {
+      "billId": "hr3646-119",
+      "title": "Guam Temporary Workforce Act",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3646,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3646"
+    },
+    {
+      "billId": "hr2216-119",
+      "title": "To amend title 49, United States Code, to except from certain requirements relating to eligibility for essential air service Guam and the Northern Mariana Islands, and for other purposes.",
+      "introducedDate": "2025-03-18",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-03-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2216,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2216"
+    },
+    {
+      "billId": "hr2149-119",
+      "title": "Correcting Guam’s History in the PACT Act",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2149,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2149"
+    },
+    {
+      "billId": "hres183-119",
+      "title": "Supporting the designation of March as National CHamoru Heritage and Culture Month.",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hres",
+      "number": 183,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/183"
+    },
+    {
+      "billId": "hres156-119",
+      "title": "Honoring the 25th anniversary of the partnership between Guam and the Republic of the Philippines under the State Partnership Program.",
+      "introducedDate": "2025-02-24",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-24",
+      "congress": 119,
+      "type": "hres",
+      "number": 156,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/156"
+    },
+    {
+      "billId": "hr1536-119",
+      "title": "PIFAA",
+      "introducedDate": "2025-02-24",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-02-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1536,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1536"
+    },
+    {
+      "billId": "hr878-119",
+      "title": "Katrina and Leslie Schaller Act",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 878,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/878"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001219",
+    "congressGov": "https://www.congress.gov/member/james (jim)-moylan/M001219",
+    "govtrack": "https://www.govtrack.us/congress/members/456896",
+    "house": "https://moylan.house.gov"
+  }
+}

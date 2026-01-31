@@ -1,0 +1,332 @@
+{
+  "bioguideId": "L000599",
+  "ids": {
+    "govtrack": 456924,
+    "opensecrets": "N00051208",
+    "votesmart": 192271,
+    "fec": [
+      "H2NY17162"
+    ],
+    "wikipedia": "Mike Lawler"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "Vincent",
+    "last": "Lawler",
+    "officialFull": "Michael Lawler"
+  },
+  "bio": {
+    "birthday": "1986-09-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000599.jpg",
+  "websiteUrl": "https://lawler.house.gov",
+  "office": "324 Cannon House Office Building",
+  "phone": "202-225-6506",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 17,
+      "url": "https://lawler.house.gov",
+      "office": "1013 Longworth House Office Building",
+      "phone": "202-225-6506",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 17,
+      "url": "https://lawler.house.gov",
+      "office": "324 Cannon House Office Building",
+      "phone": "202-225-6506",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA07",
+      "committeeName": "House Committee on Foreign Affairs - Western Hemisphere",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA16",
+      "committeeName": "House Committee on Financial Services - Capital Markets",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA13",
+      "committeeName": "House Committee on Foreign Affairs - Middle East and North Africa",
+      "role": "Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 340,
+    "votesWithParty": 332,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.6470588235294,
+    "attendancePercent": 100,
+    "nominateDim1": 0.19,
+    "nominateDim2": 0.231,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7291-119",
+      "title": "To direct the Secretary of Health and Human Services, acting through the Commissioner of Food and Drugs, to establish a board to review certain designations that a substance used in food is generally recognized as safe, with respect to the intended use of such substance, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7291,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7291"
+    },
+    {
+      "billId": "hr7292-119",
+      "title": "To amend the National Quantum Initiative Act to require a biennial report on the progress of the Subcommittee on Quantum Information Science of the National Science and Technology Council in implementing the national workforce strategic plan, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7292,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7292"
+    },
+    {
+      "billId": "hr7219-119",
+      "title": "To require the congressional districts established by a State to meet certain requirements, to prohibit States from carrying out more than one congressional redistricting after a decennial census and apportionment, to exclude aliens without lawful status under the immigration laws from number of persons used to determine apportionment of representatives and number of electoral votes, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7219,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7219"
+    },
+    {
+      "billId": "hr7218-119",
+      "title": "To require artificial intelligence chatbots to implement age verification measures and establish certain protections for minor users, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7218,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7218"
+    },
+    {
+      "billId": "hr7107-119",
+      "title": "To require the Inspector General of the Department of Housing and Urban Development to provide a report to the Congress on the non-compliance of the New York City Housing Authority, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7107,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7107"
+    },
+    {
+      "billId": "hr7108-119",
+      "title": "To improve public housing agency accountability.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7108,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7108"
+    },
+    {
+      "billId": "hr7018-119",
+      "title": "To limit funding for United States participation in the United Nations if Israel is illegally expelled.",
+      "introducedDate": "2026-01-12",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2026-01-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 7018,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7018"
+    },
+    {
+      "billId": "hr6718-119",
+      "title": "Professional Student Degree Act",
+      "introducedDate": "2025-12-15",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 6718,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6718"
+    },
+    {
+      "billId": "hr6653-119",
+      "title": "Dye Free Procurement Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6653,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6653"
+    },
+    {
+      "billId": "hres942-119",
+      "title": "Expressing support for the recognition of September 2025 as \"National Childhood Cancer Awareness Month\".",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 942,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/942"
+    },
+    {
+      "billId": "hr6453-119",
+      "title": "ADA 30 Days to Comply Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6453,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6453"
+    },
+    {
+      "billId": "hr6452-119",
+      "title": "To amend title 5, United States code, to require certain officials to provide an annual briefing to certain congressional committees.",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6452,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6452"
+    },
+    {
+      "billId": "hr6403-119",
+      "title": "Homeless Children and Youth Act of 2025",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6403,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6403"
+    },
+    {
+      "billId": "hr6203-119",
+      "title": "United States Cadet Nurse Corps Service Recognition Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6203,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6203"
+    },
+    {
+      "billId": "hr6095-119",
+      "title": "Gulf Diplomacy Act",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6095,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6095"
+    },
+    {
+      "billId": "hr5913-119",
+      "title": "Community Investment and Prosperity Act",
+      "introducedDate": "2025-11-04",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-11-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5913,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5913"
+    },
+    {
+      "billId": "hr5803-119",
+      "title": "REACT Act",
+      "introducedDate": "2025-10-21",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-10-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 5803,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5803"
+    },
+    {
+      "billId": "hres796-119",
+      "title": "Expressing support for the designation of October 9 through October 16, 2025, as \"National Dyspraxia/Developmental Coordination Disorder (DCD) Awareness Week\" and a commitment to raise awareness of dyspraxia/DCD in the United States.",
+      "introducedDate": "2025-10-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-10-08",
+      "congress": 119,
+      "type": "hres",
+      "number": 796,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/796"
+    },
+    {
+      "billId": "hres778-119",
+      "title": "Expressing support for the recognition of September 29, 2025, as \"International Day of Awareness of Food Loss and Waste\".",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hres",
+      "number": 778,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/778"
+    },
+    {
+      "billId": "hr5590-119",
+      "title": "SWAT Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5590,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5590"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000599",
+    "congressGov": "https://www.congress.gov/member/michael-lawler/L000599",
+    "govtrack": "https://www.govtrack.us/congress/members/456924",
+    "house": "https://lawler.house.gov"
+  }
+}

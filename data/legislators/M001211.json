@@ -1,0 +1,276 @@
+{
+  "bioguideId": "M001211",
+  "ids": {
+    "govtrack": 456820,
+    "opensecrets": "N00045703",
+    "votesmart": 187988,
+    "fec": [
+      "H0IL15129"
+    ],
+    "wikipedia": "Mary Miller (politician)",
+    "ballotpedia": "Mary Miller (Illinois)"
+  },
+  "name": {
+    "first": "Mary",
+    "middle": "E.",
+    "last": "Miller",
+    "officialFull": "Mary E. Miller"
+  },
+  "bio": {
+    "birthday": "1959-08-27",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001211.jpg",
+  "websiteUrl": "https://marymiller.house.gov",
+  "office": "1740 Longworth House Office Building",
+  "phone": "202-225-5271",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://marymiller.house.gov",
+      "office": "1529 Longworth House Office Building",
+      "phone": "202-225-5271",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://marymiller.house.gov",
+      "office": "1740 Longworth House Office Building",
+      "phone": "202-225-5271",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://marymiller.house.gov",
+      "office": "1740 Longworth House Office Building",
+      "phone": "202-225-5271",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "JSPR",
+      "committeeName": "Joint Committee on Printing",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHA",
+      "committeeName": "House Committee on House Administration",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG16",
+      "committeeName": "House Committee on Agriculture - General Farm Commodities, Risk Management, and Credit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG29",
+      "committeeName": "House Committee on Agriculture - Livestock, Dairy, and Poultry",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG03",
+      "committeeName": "House Committee on Agriculture - Nutrition and Foreign Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG14",
+      "committeeName": "House Committee on Agriculture - Conservation, Research, and Biotechnology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHA08",
+      "committeeName": "House Committee on House Administration - Elections",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED14",
+      "committeeName": "House Committee on Education and Workforce - Early Childhood, Elementary, and Secondary Education",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED10",
+      "committeeName": "House Committee on Education and Workforce - Workforce Protections",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 339,
+    "votesWithParty": 332,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.93510324483776,
+    "attendancePercent": 100,
+    "nominateDim1": 0.791,
+    "nominateDim2": -0.154,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7186-119",
+      "title": "To amend the Investment Company Act of 1940 to prohibit certain large-scale companies from purchasing single family residences.",
+      "introducedDate": "2026-01-21",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 7186,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7186"
+    },
+    {
+      "billId": "hr5968-119",
+      "title": "Promoting Classical Learning Act of 2025",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Committee on Armed Services, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5968,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5968"
+    },
+    {
+      "billId": "hr5646-119",
+      "title": "Restoring Safeguards for Dangerous Abortion Drugs Act",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5646,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5646"
+    },
+    {
+      "billId": "hjres127-119",
+      "title": "Proposing an amendment to the Constitution of the United States relating to parental rights.",
+      "introducedDate": "2025-09-19",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-19",
+      "congress": 119,
+      "type": "hjres",
+      "number": 127,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/127"
+    },
+    {
+      "billId": "hres702-119",
+      "title": "Condemning in the strongest possible terms the September 10, 2025, assassination of Charlie Kirk.",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hres",
+      "number": 702,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/702"
+    },
+    {
+      "billId": "hr5330-119",
+      "title": "SAFE Driving Laws Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-09-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 5330,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5330"
+    },
+    {
+      "billId": "hr5116-119",
+      "title": "Empower Parents to Protect their Kids Act",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5116,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5116"
+    },
+    {
+      "billId": "hr5050-119",
+      "title": "Safety and Opportunity for Girls Act of 2025",
+      "introducedDate": "2025-08-26",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-08-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5050,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5050"
+    },
+    {
+      "billId": "hr4986-119",
+      "title": "Parents Opt-in Protection Act",
+      "introducedDate": "2025-08-15",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-08-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 4986,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4986"
+    },
+    {
+      "billId": "hr4706-119",
+      "title": "Protecting Our Farms and Homes from China Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4706,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4706"
+    },
+    {
+      "billId": "hres475-119",
+      "title": "Supporting the designation of Family Month.",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 475,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/475"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001211",
+    "congressGov": "https://www.congress.gov/member/mary-miller/M001211",
+    "govtrack": "https://www.govtrack.us/congress/members/456820",
+    "house": "https://marymiller.house.gov"
+  }
+}

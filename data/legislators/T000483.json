@@ -1,0 +1,87 @@
+{
+  "bioguideId": "T000483",
+  "ids": {
+    "govtrack": 412783,
+    "opensecrets": "N00039122",
+    "votesmart": 167336,
+    "fec": [
+      "H6MD08549"
+    ],
+    "icpsr": 21978,
+    "wikipedia": "David Trone",
+    "ballotpedia": "David Trone"
+  },
+  "name": {
+    "first": "David",
+    "middle": "J.",
+    "last": "Trone",
+    "officialFull": "David J. Trone"
+  },
+  "bio": {
+    "birthday": "1955-09-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000483.jpg",
+  "websiteUrl": "https://trone.house.gov",
+  "office": "2404 Rayburn House Office Building",
+  "phone": "202-225-2721",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://trone.house.gov",
+      "office": "1213 Longworth House Office Building",
+      "phone": "202-225-2721",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://trone.house.gov",
+      "office": "1110 Longworth House Office Building",
+      "phone": "202-225-2721",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://trone.house.gov",
+      "office": "2404 Rayburn House Office Building",
+      "phone": "202-225-2721",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 975,
+    "votesWithParty": 958,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.25641025641025,
+    "attendancePercent": 100,
+    "nominateDim1": -0.348,
+    "nominateDim2": 0.23,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000483",
+    "congressGov": "https://www.congress.gov/member/david-trone/T000483",
+    "govtrack": "https://www.govtrack.us/congress/members/412783"
+  }
+}

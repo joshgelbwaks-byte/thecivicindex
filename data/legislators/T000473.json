@@ -1,0 +1,60 @@
+{
+  "bioguideId": "T000473",
+  "ids": {
+    "thomas": "02240",
+    "govtrack": 412626,
+    "opensecrets": "N00035535",
+    "fec": [
+      "H4HI01134"
+    ],
+    "wikipedia": "Mark Takai"
+  },
+  "name": {
+    "first": "Mark",
+    "last": "Takai",
+    "officialFull": "Mark Takai"
+  },
+  "bio": {
+    "birthday": "1967-07-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000473.jpg",
+  "websiteUrl": "https://takai.house.gov",
+  "office": "422 Cannon House Office Building",
+  "phone": "202-225-2726",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2016-07-20",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://takai.house.gov",
+      "office": "422 Cannon House Office Building",
+      "phone": "202-225-2726",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 646,
+    "votesWithParty": 627,
+    "votesAgainstParty": 19,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.05882352941177,
+    "attendancePercent": 100,
+    "nominateDim1": -0.363,
+    "nominateDim2": -0.038,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000473",
+    "congressGov": "https://www.congress.gov/member/mark-takai/T000473",
+    "govtrack": "https://www.govtrack.us/congress/members/412626"
+  }
+}

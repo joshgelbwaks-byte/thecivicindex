@@ -1,0 +1,125 @@
+{
+  "bioguideId": "K000382",
+  "ids": {
+    "thomas": "02145",
+    "govtrack": 412557,
+    "opensecrets": "N00030875",
+    "votesmart": 122256,
+    "fec": [
+      "H0NH02181"
+    ],
+    "cspan": 62650,
+    "icpsr": 21340,
+    "wikipedia": "Annie Kuster",
+    "ballotpedia": "Annie Kuster"
+  },
+  "name": {
+    "first": "Ann",
+    "middle": "M.",
+    "last": "Kuster",
+    "officialFull": "Ann M. Kuster"
+  },
+  "bio": {
+    "birthday": "1956-09-05",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000382.jpg",
+  "websiteUrl": "https://kuster.house.gov",
+  "office": "2201 Rayburn House Office Building",
+  "phone": "202-225-5206",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NH",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://kuster.house.gov",
+      "office": "137 Cannon House Office Building",
+      "phone": "202-225-5206",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NH",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://kuster.house.gov",
+      "office": "137 Cannon House Office Building",
+      "phone": "202-225-5206",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NH",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://kuster.house.gov",
+      "office": "137 Cannon House Office Building",
+      "phone": "202-225-5206",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NH",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://kuster.house.gov",
+      "office": "320 Cannon House Office Building",
+      "phone": "202-225-5206",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NH",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://kuster.house.gov",
+      "office": "320 Cannon House Office Building",
+      "phone": "202-225-5206",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NH",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://kuster.house.gov",
+      "office": "2201 Rayburn House Office Building",
+      "phone": "202-225-5206",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1060,
+    "votesWithParty": 1038,
+    "votesAgainstParty": 22,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.9245283018868,
+    "attendancePercent": 100,
+    "nominateDim1": -0.264,
+    "nominateDim2": -0.086,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000382",
+    "congressGov": "https://www.congress.gov/member/ann-kuster/K000382",
+    "govtrack": "https://www.govtrack.us/congress/members/412557"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "bioguideId": "M001142",
+  "ids": {
+    "thomas": "01671",
+    "govtrack": 400255,
+    "opensecrets": "N00009753",
+    "votesmart": 50722,
+    "fec": [
+      "H0UT02096"
+    ],
+    "cspan": 89172,
+    "icpsr": 20140,
+    "wikipedia": "Jim Matheson",
+    "ballotpedia": "Jim Matheson"
+  },
+  "name": {
+    "first": "Jim",
+    "last": "Matheson",
+    "officialFull": "Jim Matheson"
+  },
+  "bio": {
+    "birthday": "1960-03-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001142.jpg",
+  "websiteUrl": "http://matheson.house.gov",
+  "contactForm": "https://mathesonforms.house.gov/contact-form",
+  "office": "2211 Rayburn House Office Building",
+  "phone": "202-225-3011",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "UT",
+      "party": "Democrat",
+      "district": 2,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "UT",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/matheson",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "UT",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/matheson",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "UT",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/matheson",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "UT",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/matheson",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "UT",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/matheson",
+      "office": "2434 Rayburn House Office Building",
+      "phone": "202-225-3011",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "UT",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://matheson.house.gov",
+      "office": "2211 Rayburn House Office Building",
+      "phone": "202-225-3011",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001142",
+    "congressGov": "https://www.congress.gov/member/jim-matheson/M001142",
+    "govtrack": "https://www.govtrack.us/congress/members/400255"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "bioguideId": "R000607",
+  "ids": {
+    "govtrack": 412699,
+    "opensecrets": "N00040007",
+    "votesmart": 172678,
+    "fec": [
+      "H6FL19087"
+    ],
+    "cspan": 73021,
+    "icpsr": 21742,
+    "wikipedia": "Francis Rooney",
+    "ballotpedia": "Francis Rooney"
+  },
+  "name": {
+    "first": "Francis",
+    "last": "Rooney",
+    "officialFull": "Francis Rooney"
+  },
+  "bio": {
+    "birthday": "1953-12-04",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000607.jpg",
+  "websiteUrl": "https://francisrooney.house.gov",
+  "office": "120 Cannon House Office Building",
+  "phone": "202-225-2536",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 19,
+      "url": "https://francisrooney.house.gov",
+      "office": "120 Cannon House Office Building",
+      "phone": "202-225-2536",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 19,
+      "url": "https://francisrooney.house.gov",
+      "office": "120 Cannon House Office Building",
+      "phone": "202-225-2536",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 537,
+    "votesWithParty": 404,
+    "votesAgainstParty": 133,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 75.23277467411546,
+    "attendancePercent": 100,
+    "nominateDim1": 0.501,
+    "nominateDim2": -0.494,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000607",
+    "congressGov": "https://www.congress.gov/member/francis-rooney/R000607",
+    "govtrack": "https://www.govtrack.us/congress/members/412699"
+  }
+}

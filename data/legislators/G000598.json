@@ -1,0 +1,327 @@
+{
+  "bioguideId": "G000598",
+  "ids": {
+    "govtrack": 456885,
+    "opensecrets": "N00049470",
+    "votesmart": 29749,
+    "fec": [
+      "H2CA47188"
+    ],
+    "wikipedia": "Robert Garcia (California congressman)",
+    "ballotpedia": "Robert Garcia (California)"
+  },
+  "name": {
+    "first": "Robert",
+    "middle": "Julio",
+    "last": "Garcia",
+    "officialFull": "Robert Garcia"
+  },
+  "bio": {
+    "birthday": "1977-12-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000598.jpg",
+  "websiteUrl": "https://robertgarcia.house.gov",
+  "office": "109 Cannon House Office Building",
+  "phone": "202-225-7924",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 42,
+      "url": "https://robertgarcia.house.gov",
+      "office": "1305 Longworth House Office Building",
+      "phone": "202-225-7924",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 42,
+      "url": "https://robertgarcia.house.gov",
+      "office": "109 Cannon House Office Building",
+      "phone": "202-225-7924",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW07",
+      "committeeName": "House Committee on Transportation and Infrastructure - Coast Guard and Maritime Transportation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 336,
+    "votesWithParty": 334,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.40476190476191,
+    "attendancePercent": 100,
+    "nominateDim1": -0.373,
+    "nominateDim2": -0.601,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6085-119",
+      "title": "Stop Ballroom Bribery Act",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Natural Resources, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6085,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6085"
+    },
+    {
+      "billId": "hr6056-119",
+      "title": "International Human Rights Defense Act of 2025",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6056,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6056"
+    },
+    {
+      "billId": "hr5799-119",
+      "title": "FALCON Act of 2025",
+      "introducedDate": "2025-10-21",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-10-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 5799,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5799"
+    },
+    {
+      "billId": "hr5578-119",
+      "title": "Expanding Whistleblower Protections for Contractors Act of 2025",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 44 - 0.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 5578,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5578"
+    },
+    {
+      "billId": "hr5231-119",
+      "title": "Safe Airspace for Americans Act",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5231,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5231"
+    },
+    {
+      "billId": "hres599-119",
+      "title": "Recognizing the immense capacity of the popular arts to bring people together, inspire creativity and imagination, promote critical thinking, and instill the universal values of truth, justice, and equality.",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-07-21",
+      "congress": 119,
+      "type": "hres",
+      "number": 599,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/599"
+    },
+    {
+      "billId": "hr4325-119",
+      "title": "Clean Shipping Act of 2025",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4325,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4325"
+    },
+    {
+      "billId": "hr4227-119",
+      "title": "AMMO Act",
+      "introducedDate": "2025-06-27",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 4227,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4227"
+    },
+    {
+      "billId": "hr3101-119",
+      "title": "SHIELD Act",
+      "introducedDate": "2025-04-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3101,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3101"
+    },
+    {
+      "billId": "hr2932-119",
+      "title": "CLEAR Skies Act",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2932,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2932"
+    },
+    {
+      "billId": "hr2710-119",
+      "title": "People Over Parking Act of 2025",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 2710,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2710"
+    },
+    {
+      "billId": "hres264-119",
+      "title": "Of inquiry requesting the President transmit certain documents in his possession to the House of Representatives relating to the security clearances held by Elon Musk, members of the United States Department of Government Efficiency Service, and any other individual considered to be a member of the DOGE team.",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Committee Consideration and Mark-up Session Held",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hres",
+      "number": 264,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/264"
+    },
+    {
+      "billId": "hr1688-119",
+      "title": "Hatch Act Enforcement Transparency and Accountability Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1688,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1688"
+    },
+    {
+      "billId": "hr1164-119",
+      "title": "Fair Disaster Assistance Act of 2025",
+      "introducedDate": "2025-02-10",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-02-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1164,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1164"
+    },
+    {
+      "billId": "hr767-119",
+      "title": "FLASH Act of 2025",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-01-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 767,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/767"
+    },
+    {
+      "billId": "hr766-119",
+      "title": "SEWER Act",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-01-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 766,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/766"
+    },
+    {
+      "billId": "hr673-119",
+      "title": "ICE Security Reform Act of 2025",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "latestActionDate": "2025-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 673,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/673"
+    },
+    {
+      "billId": "hr9896-118",
+      "title": "ICE Security Reform Act of 2024",
+      "introducedDate": "2024-10-01",
+      "latestAction": "Referred to the Subcommittee on Trade.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 9896,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9896"
+    },
+    {
+      "billId": "hr9469-118",
+      "title": "Pipeline Security Act",
+      "introducedDate": "2024-09-06",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2024-09-25",
+      "congress": 118,
+      "type": "hr",
+      "number": 9469,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9469"
+    },
+    {
+      "billId": "hr9008-118",
+      "title": "SEWER Act",
+      "introducedDate": "2024-07-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-07-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 9008,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9008"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000598",
+    "congressGov": "https://www.congress.gov/member/robert-garcia/G000598",
+    "govtrack": "https://www.govtrack.us/congress/members/456885",
+    "house": "https://robertgarcia.house.gov"
+  }
+}

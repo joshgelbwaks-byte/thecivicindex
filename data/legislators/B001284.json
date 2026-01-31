@@ -1,0 +1,101 @@
+{
+  "bioguideId": "B001284",
+  "ids": {
+    "thomas": "02129",
+    "govtrack": 412539,
+    "opensecrets": "N00033495",
+    "votesmart": 135988,
+    "fec": [
+      "H2IN05082"
+    ],
+    "cspan": 623720,
+    "icpsr": 21331,
+    "wikipedia": "Susan Brooks",
+    "ballotpedia": "Susan Brooks"
+  },
+  "name": {
+    "first": "Susan",
+    "middle": "W.",
+    "last": "Brooks",
+    "officialFull": "Susan W. Brooks"
+  },
+  "bio": {
+    "birthday": "1960-08-25",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001284.jpg",
+  "websiteUrl": "https://susanwbrooks.house.gov",
+  "office": "2211 Rayburn House Office Building",
+  "phone": "202-225-2276",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://susanwbrooks.house.gov",
+      "office": "1505 Longworth House Office Building",
+      "phone": "202-225-2276",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://susanwbrooks.house.gov",
+      "office": "1505 Longworth House Office Building",
+      "phone": "202-225-2276",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://susanwbrooks.house.gov",
+      "office": "1030 Longworth House Office Building",
+      "phone": "202-225-2276",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://susanwbrooks.house.gov",
+      "office": "2211 Rayburn House Office Building",
+      "phone": "202-225-2276",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 775,
+    "votesWithParty": 710,
+    "votesAgainstParty": 65,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.61290322580645,
+    "attendancePercent": 100,
+    "nominateDim1": 0.352,
+    "nominateDim2": 0.217,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001284",
+    "congressGov": "https://www.congress.gov/member/susan-brooks/B001284",
+    "govtrack": "https://www.govtrack.us/congress/members/412539"
+  }
+}

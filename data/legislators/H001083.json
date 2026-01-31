@@ -1,0 +1,63 @@
+{
+  "bioguideId": "H001083",
+  "ids": {
+    "govtrack": 412808,
+    "opensecrets": "N00041394",
+    "votesmart": 180018,
+    "fec": [
+      "H8OK05109"
+    ],
+    "icpsr": 21933,
+    "wikipedia": "Kendra Horn",
+    "ballotpedia": "Kendra Horn"
+  },
+  "name": {
+    "first": "Kendra",
+    "middle": "S.",
+    "last": "Horn",
+    "officialFull": "Kendra S. Horn"
+  },
+  "bio": {
+    "birthday": "1976-06-09",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001083.jpg",
+  "websiteUrl": "https://horn.house.gov",
+  "office": "415 Cannon House Office Building",
+  "phone": "202-225-2132",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OK",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://horn.house.gov",
+      "office": "415 Cannon House Office Building",
+      "phone": "202-225-2132",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 809,
+    "votesWithParty": 759,
+    "votesAgainstParty": 50,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.8195302843016,
+    "attendancePercent": 100,
+    "nominateDim1": -0.169,
+    "nominateDim2": 0.519,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001083",
+    "congressGov": "https://www.congress.gov/member/kendra-horn/H001083",
+    "govtrack": "https://www.govtrack.us/congress/members/412808"
+  }
+}

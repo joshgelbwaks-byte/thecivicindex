@@ -1,0 +1,140 @@
+{
+  "bioguideId": "H001036",
+  "ids": {
+    "thomas": "01749",
+    "govtrack": 400175,
+    "opensecrets": "N00024922",
+    "votesmart": 49827,
+    "fec": [
+      "H2TX05121"
+    ],
+    "cspan": 1003619,
+    "icpsr": 20352,
+    "wikipedia": "Jeb Hensarling",
+    "ballotpedia": "Jeb Hensarling"
+  },
+  "name": {
+    "first": "Jeb",
+    "last": "Hensarling",
+    "officialFull": "Jeb Hensarling"
+  },
+  "bio": {
+    "birthday": "1957-05-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001036.jpg",
+  "websiteUrl": "https://hensarling.house.gov",
+  "office": "2228 Rayburn House Office Building",
+  "phone": "202-225-3484",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/hensarling",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/hensarling",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/hensarling",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/hensarling",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/hensarling",
+      "office": "129 Cannon House Office Building",
+      "phone": "202-225-3484",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://hensarling.house.gov",
+      "office": "2228 Rayburn House Office Building",
+      "phone": "202-225-3484",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://hensarling.house.gov",
+      "office": "2228 Rayburn House Office Building",
+      "phone": "202-225-3484",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://hensarling.house.gov",
+      "office": "2228 Rayburn House Office Building",
+      "phone": "202-225-3484",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 943,
+    "votesWithParty": 927,
+    "votesAgainstParty": 16,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.30328738069989,
+    "attendancePercent": 100,
+    "nominateDim1": 0.703,
+    "nominateDim2": 0.04,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001036",
+    "congressGov": "https://www.congress.gov/member/jeb-hensarling/H001036",
+    "govtrack": "https://www.govtrack.us/congress/members/400175"
+  }
+}

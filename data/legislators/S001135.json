@@ -1,0 +1,74 @@
+{
+  "bioguideId": "S001135",
+  "ids": {
+    "govtrack": 456803,
+    "opensecrets": "N00044501",
+    "votesmart": 157194,
+    "fec": [
+      "H0CA48198"
+    ],
+    "wikipedia": "Michelle Steel",
+    "ballotpedia": "Michelle Steel"
+  },
+  "name": {
+    "first": "Michelle",
+    "middle": "Eunjoo",
+    "last": "Steel",
+    "officialFull": "Michelle Steel"
+  },
+  "bio": {
+    "birthday": "1955-06-21",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001135.jpg",
+  "websiteUrl": "https://steel.house.gov",
+  "office": "1127 Longworth House Office Building",
+  "phone": "202-225-2415",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 48,
+      "url": "https://steel.house.gov",
+      "office": "1113 Longworth House Office Building",
+      "phone": "202-225-2415",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 45,
+      "url": "https://steel.house.gov",
+      "office": "1127 Longworth House Office Building",
+      "phone": "202-225-2415",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1109,
+    "votesWithParty": 1053,
+    "votesAgainstParty": 56,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.95040577096484,
+    "attendancePercent": 100,
+    "nominateDim1": 0.37,
+    "nominateDim2": 0.275,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001135",
+    "congressGov": "https://www.congress.gov/member/michelle-steel/S001135",
+    "govtrack": "https://www.govtrack.us/congress/members/456803"
+  }
+}

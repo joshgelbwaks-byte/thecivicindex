@@ -1,0 +1,160 @@
+{
+  "bioguideId": "C001037",
+  "ids": {
+    "thomas": "01564",
+    "govtrack": 400063,
+    "opensecrets": "N00000267",
+    "votesmart": 18883,
+    "fec": [
+      "H8MA08071",
+      "S0MA00117"
+    ],
+    "cspan": 56760,
+    "icpsr": 29919,
+    "wikipedia": "Mike Capuano",
+    "ballotpedia": "Michael Capuano"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "E.",
+    "last": "Capuano",
+    "officialFull": "Michael E. Capuano"
+  },
+  "bio": {
+    "birthday": "1952-01-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001037.jpg",
+  "websiteUrl": "http://capuano.house.gov",
+  "office": "1414 Longworth House Office Building",
+  "phone": "202-225-5111",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 8,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 8,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://www.house.gov/capuano",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://www.house.gov/capuano",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://www.house.gov/capuano",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://www.house.gov/capuano",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://www.house.gov/capuano",
+      "office": "1414 Longworth House Office Building",
+      "phone": "202-225-5111",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://www.house.gov/capuano",
+      "office": "1414 Longworth House Office Building",
+      "phone": "202-225-5111",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://capuano.house.gov",
+      "office": "1414 Longworth House Office Building",
+      "phone": "202-225-5111",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://capuano.house.gov",
+      "office": "1414 Longworth House Office Building",
+      "phone": "202-225-5111",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 912,
+    "votesWithParty": 889,
+    "votesAgainstParty": 23,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.47807017543859,
+    "attendancePercent": 100,
+    "nominateDim1": -0.58,
+    "nominateDim2": -0.082,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001037",
+    "congressGov": "https://www.congress.gov/member/michael-capuano/C001037",
+    "govtrack": "https://www.govtrack.us/congress/members/400063"
+  }
+}

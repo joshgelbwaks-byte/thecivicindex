@@ -1,0 +1,79 @@
+[
+  {
+    "billId": "sres524-119",
+    "title": "A resolution recognizing the 90th anniversary of the Alabama Highway Patrol and commemorating its history of excellence.",
+    "introducedDate": "2025-12-03",
+    "latestAction": "Referred to the Committee on the Judiciary. (text: CR S8485)",
+    "latestActionDate": "2025-12-03",
+    "congress": 119,
+    "type": "sres",
+    "number": 524,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/524"
+  },
+  {
+    "billId": "s3121-119",
+    "title": "UBER Act",
+    "introducedDate": "2025-11-06",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-11-06",
+    "congress": 119,
+    "type": "s",
+    "number": 3121,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3121"
+  },
+  {
+    "billId": "s3124-119",
+    "title": "Protection on the Picket Line Act",
+    "introducedDate": "2025-11-06",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2025-11-06",
+    "congress": 119,
+    "type": "s",
+    "number": 3124,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3124"
+  },
+  {
+    "billId": "s3009-119",
+    "title": "Preserving a Sharia-Free America Act",
+    "introducedDate": "2025-10-15",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-10-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3009,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3009"
+  },
+  {
+    "billId": "s3008-119",
+    "title": "No Shari’a Act",
+    "introducedDate": "2025-10-15",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-10-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3008,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3008"
+  },
+  {
+    "billId": "s2737-119",
+    "title": "Veterans National Traumatic Brain Injury Treatment Act",
+    "introducedDate": "2025-09-09",
+    "latestAction": "Committee on Veterans' Affairs. Hearings held.",
+    "latestActionDate": "2025-12-10",
+    "congress": 119,
+    "type": "s",
+    "number": 2737,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2737"
+  },
+  {
+    "billId": "s2555-119",
+    "title": "Student Visa Integrity Act of 2025",
+    "introducedDate": "2025-07-30",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-07-30",
+    "congress": 119,
+    "type": "s",
+    "number": 2555,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2555"
+  }
+]

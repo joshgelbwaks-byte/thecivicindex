@@ -1,0 +1,75 @@
+{
+  "bioguideId": "M001193",
+  "ids": {
+    "thomas": "02258",
+    "govtrack": 412643,
+    "opensecrets": "N00036155",
+    "votesmart": 152113,
+    "fec": [
+      "H4NJ03130"
+    ],
+    "cspan": 76315,
+    "icpsr": 21537,
+    "wikipedia": "Tom MacArthur"
+  },
+  "name": {
+    "first": "Tom",
+    "last": "MacArthur",
+    "officialFull": "Thomas MacArthur"
+  },
+  "bio": {
+    "birthday": "1960-10-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001193.jpg",
+  "websiteUrl": "https://macarthur.house.gov",
+  "office": "506 Cannon House Office Building",
+  "phone": "202-225-4765",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://macarthur.house.gov",
+      "office": "506 Cannon House Office Building",
+      "phone": "202-225-4765",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://macarthur.house.gov",
+      "office": "506 Cannon House Office Building",
+      "phone": "202-225-4765",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 948,
+    "votesWithParty": 872,
+    "votesAgainstParty": 76,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.9831223628692,
+    "attendancePercent": 100,
+    "nominateDim1": 0.206,
+    "nominateDim2": 0.274,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001193",
+    "congressGov": "https://www.congress.gov/member/tom-macarthur/M001193",
+    "govtrack": "https://www.govtrack.us/congress/members/412643"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "bioguideId": "M001203",
+  "ids": {
+    "govtrack": 412798,
+    "opensecrets": "N00041843",
+    "votesmart": 179645,
+    "fec": [
+      "H8NJ07223"
+    ],
+    "icpsr": 21942,
+    "wikipedia": "Tom Malinowski",
+    "ballotpedia": "Tom Malinowski"
+  },
+  "name": {
+    "first": "Tom",
+    "last": "Malinowski",
+    "officialFull": "Tom Malinowski"
+  },
+  "bio": {
+    "birthday": "1965-09-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001203.jpg",
+  "websiteUrl": "https://malinowski.house.gov",
+  "office": "1318 Longworth House Office Building",
+  "phone": "202-225-5361",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://malinowski.house.gov",
+      "office": "426 Cannon House Office Building",
+      "phone": "202-225-5361",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://malinowski.house.gov",
+      "office": "1318 Longworth House Office Building",
+      "phone": "202-225-5361",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 835,
+    "votesWithParty": 812,
+    "votesAgainstParty": 23,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.24550898203593,
+    "attendancePercent": 100,
+    "nominateDim1": -0.272,
+    "nominateDim2": 0.121,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001203",
+    "congressGov": "https://www.congress.gov/member/tom-malinowski/M001203",
+    "govtrack": "https://www.govtrack.us/congress/members/412798"
+  }
+}

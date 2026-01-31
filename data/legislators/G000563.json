@@ -1,0 +1,124 @@
+{
+  "bioguideId": "G000563",
+  "ids": {
+    "thomas": "02049",
+    "govtrack": 412463,
+    "opensecrets": "N00031128",
+    "votesmart": 45466,
+    "fec": [
+      "H0OH18077"
+    ],
+    "cspan": 1033844,
+    "icpsr": 21165,
+    "wikipedia": "Bob Gibbs",
+    "ballotpedia": "Bob Gibbs"
+  },
+  "name": {
+    "first": "Bob",
+    "last": "Gibbs",
+    "officialFull": "Bob Gibbs"
+  },
+  "bio": {
+    "birthday": "1954-06-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000563.jpg",
+  "websiteUrl": "https://gibbs.house.gov",
+  "office": "2217 Rayburn House Office Building",
+  "phone": "202-225-6265",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://gibbs.house.gov/",
+      "office": "329 Cannon House Office Building",
+      "phone": "202-225-6265",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://gibbs.house.gov",
+      "office": "329 Cannon House Office Building",
+      "phone": "202-225-6265",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://gibbs.house.gov",
+      "office": "329 Cannon House Office Building",
+      "phone": "202-225-6265",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://gibbs.house.gov",
+      "office": "2446 Rayburn House Office Building",
+      "phone": "202-225-6265",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://gibbs.house.gov",
+      "office": "2446 Rayburn House Office Building",
+      "phone": "202-225-6265",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://gibbs.house.gov",
+      "office": "2217 Rayburn House Office Building",
+      "phone": "202-225-6265",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 791,
+    "votesWithParty": 756,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.57522123893806,
+    "attendancePercent": 100,
+    "nominateDim1": 0.484,
+    "nominateDim2": 0.284,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000563",
+    "congressGov": "https://www.congress.gov/member/bob-gibbs/G000563",
+    "govtrack": "https://www.govtrack.us/congress/members/412463"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "bioguideId": "L000605",
+  "ids": {
+    "govtrack": 456964,
+    "fec": [
+      "H4TX18245"
+    ],
+    "wikipedia": "Erica Lee Carter",
+    "ballotpedia": "Erica Lee Carter"
+  },
+  "name": {
+    "first": "Erica",
+    "last": "Lee Carter",
+    "officialFull": "Erica Lee Carter"
+  },
+  "bio": {
+    "birthday": "1980-02-02",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000605.jpg",
+  "office": "2314 Rayburn House Office Building",
+  "phone": "202-225-3816",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2024-11-05",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 18,
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-3816",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 50,
+    "votesWithParty": 50,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.331,
+    "nominateDim2": -0.379,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000605",
+    "congressGov": "https://www.congress.gov/member/erica-lee carter/L000605",
+    "govtrack": "https://www.govtrack.us/congress/members/456964"
+  }
+}

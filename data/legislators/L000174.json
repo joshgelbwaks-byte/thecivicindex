@@ -1,0 +1,136 @@
+{
+  "bioguideId": "L000174",
+  "ids": {
+    "thomas": "01383",
+    "govtrack": 300065,
+    "opensecrets": "N00009918",
+    "votesmart": 53353,
+    "fec": [
+      "S4VT00017"
+    ],
+    "cspan": 1552,
+    "icpsr": 14307,
+    "wikipedia": "Patrick Leahy",
+    "ballotpedia": "Patrick Leahy"
+  },
+  "name": {
+    "first": "Patrick",
+    "middle": "J.",
+    "last": "Leahy",
+    "officialFull": "Patrick J. Leahy"
+  },
+  "bio": {
+    "birthday": "1940-03-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000174.jpg",
+  "websiteUrl": "https://www.leahy.senate.gov",
+  "contactForm": "https://www.leahy.senate.gov/contact/",
+  "office": "437 Russell Senate Office Building",
+  "phone": "202-224-4242",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "1975-01-14",
+      "end": "1981-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 94
+    },
+    {
+      "type": "sen",
+      "start": "1981-01-05",
+      "end": "1987-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 97
+    },
+    {
+      "type": "sen",
+      "start": "1987-01-06",
+      "end": "1993-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 100
+    },
+    {
+      "type": "sen",
+      "start": "1993-01-05",
+      "end": "1999-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1999-01-06",
+      "end": "2005-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://leahy.senate.gov/",
+      "congress": 106
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://leahy.senate.gov/",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.leahy.senate.gov",
+      "office": "437 Russell Senate Office Building",
+      "phone": "202-224-4242",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2023-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.leahy.senate.gov",
+      "office": "437 Russell Senate Office Building",
+      "phone": "202-224-4242",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 847,
+    "votesWithParty": 844,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.64580873671783,
+    "attendancePercent": 100,
+    "nominateDim1": -0.36,
+    "nominateDim2": -0.121,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000174",
+    "congressGov": "https://www.congress.gov/member/patrick-leahy/L000174",
+    "govtrack": "https://www.govtrack.us/congress/members/300065"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "totalVotes": 0,
+  "votesWithParty": 0,
+  "votesAgainstParty": 0,
+  "missedVotes": 0,
+  "partyLoyaltyPercent": 0,
+  "attendancePercent": 100,
+  "nominateDim1": 0.513,
+  "nominateDim2": 0.04,
+  "congressNumber": 114
+}

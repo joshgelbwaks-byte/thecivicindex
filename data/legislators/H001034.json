@@ -1,0 +1,139 @@
+{
+  "bioguideId": "H001034",
+  "ids": {
+    "thomas": "01634",
+    "govtrack": 400185,
+    "opensecrets": "N00012611",
+    "votesmart": 9674,
+    "fec": [
+      "H0CA15148"
+    ],
+    "cspan": 85565,
+    "icpsr": 20103,
+    "wikipedia": "Mike Honda"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "M.",
+    "last": "Honda",
+    "nickname": "Mike",
+    "officialFull": "Michael M. Honda"
+  },
+  "bio": {
+    "birthday": "1941-06-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001034.jpg",
+  "websiteUrl": "https://honda.house.gov",
+  "contactForm": "http://honda.house.gov/contact",
+  "office": "1713 Longworth House Office Building",
+  "phone": "202-225-2631",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/honda",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/honda",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/honda",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/honda",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/honda",
+      "office": "1713 Longworth House Office Building",
+      "phone": "202-225-2631",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://honda.house.gov",
+      "office": "1713 Longworth House Office Building",
+      "phone": "202-225-2631",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://honda.house.gov",
+      "office": "1713 Longworth House Office Building",
+      "phone": "202-225-2631",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1113,
+    "votesWithParty": 1086,
+    "votesAgainstParty": 27,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.57412398921834,
+    "attendancePercent": 100,
+    "nominateDim1": -0.529,
+    "nominateDim2": -0.482,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001034",
+    "congressGov": "https://www.congress.gov/member/michael-honda/H001034",
+    "govtrack": "https://www.govtrack.us/congress/members/400185"
+  }
+}

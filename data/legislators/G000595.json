@@ -1,0 +1,75 @@
+{
+  "bioguideId": "G000595",
+  "ids": {
+    "govtrack": 456853,
+    "opensecrets": "N00045557",
+    "votesmart": 190745,
+    "fec": [
+      "H0VA05160"
+    ],
+    "wikipedia": "Bob Good",
+    "ballotpedia": "Bob Good"
+  },
+  "name": {
+    "first": "Robert",
+    "middle": "G.",
+    "last": "Good",
+    "nickname": "Bob",
+    "officialFull": "Bob Good"
+  },
+  "bio": {
+    "birthday": "1965-09-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000595.jpg",
+  "websiteUrl": "https://good.house.gov",
+  "office": "461 Cannon House Office Building",
+  "phone": "202-225-4711",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://good.house.gov",
+      "office": "1213 Longworth House Office Building",
+      "phone": "202-225-4711",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://good.house.gov",
+      "office": "461 Cannon House Office Building",
+      "phone": "202-225-4711",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1094,
+    "votesWithParty": 1059,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.80073126142597,
+    "attendancePercent": 100,
+    "nominateDim1": 0.8,
+    "nominateDim2": -0.6,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000595",
+    "congressGov": "https://www.congress.gov/member/robert-good/G000595",
+    "govtrack": "https://www.govtrack.us/congress/members/456853"
+  }
+}

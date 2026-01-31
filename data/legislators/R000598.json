@@ -1,0 +1,89 @@
+{
+  "bioguideId": "R000598",
+  "ids": {
+    "thomas": "02158",
+    "govtrack": 412570,
+    "opensecrets": "N00031253",
+    "votesmart": 119466,
+    "fec": [
+      "H0PA04220"
+    ],
+    "cspan": 61949,
+    "icpsr": 21357,
+    "wikipedia": "Keith Rothfus",
+    "ballotpedia": "Keith Rothfus"
+  },
+  "name": {
+    "first": "Keith",
+    "middle": "J.",
+    "last": "Rothfus",
+    "officialFull": "Keith J. Rothfus"
+  },
+  "bio": {
+    "birthday": "1962-04-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000598.jpg",
+  "websiteUrl": "https://rothfus.house.gov",
+  "office": "1205 Longworth House Office Building",
+  "phone": "202-225-2065",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 12,
+      "url": "http://rothfus.house.gov",
+      "office": "503 Cannon House Office Building",
+      "phone": "202-225-2065",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 12,
+      "url": "https://rothfus.house.gov",
+      "office": "1205 Longworth House Office Building",
+      "phone": "202-225-2065",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 12,
+      "url": "https://rothfus.house.gov",
+      "office": "1205 Longworth House Office Building",
+      "phone": "202-225-2065",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 954,
+    "votesWithParty": 918,
+    "votesAgainstParty": 36,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.22641509433963,
+    "attendancePercent": 100,
+    "nominateDim1": 0.498,
+    "nominateDim2": 0.044,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000598",
+    "congressGov": "https://www.congress.gov/member/keith-rothfus/R000598",
+    "govtrack": "https://www.govtrack.us/congress/members/412570"
+  }
+}

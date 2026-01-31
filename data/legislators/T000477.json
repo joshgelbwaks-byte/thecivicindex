@@ -1,0 +1,62 @@
+{
+  "bioguideId": "T000477",
+  "ids": {
+    "govtrack": 412727,
+    "opensecrets": "N00031263",
+    "votesmart": 144514,
+    "fec": [
+      "H0VA02118"
+    ],
+    "cspan": 96047,
+    "icpsr": 21748,
+    "wikipedia": "Scott Taylor (politician)"
+  },
+  "name": {
+    "first": "Scott",
+    "last": "Taylor",
+    "officialFull": "Scott Taylor"
+  },
+  "bio": {
+    "birthday": "1979-06-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000477.jpg",
+  "websiteUrl": "https://taylor.house.gov",
+  "office": "412 Cannon House Office Building",
+  "phone": "202-225-4215",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://taylor.house.gov",
+      "office": "412 Cannon House Office Building",
+      "phone": "202-225-4215",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 912,
+    "votesWithParty": 876,
+    "votesAgainstParty": 36,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.05263157894737,
+    "attendancePercent": 100,
+    "nominateDim1": 0.456,
+    "nominateDim2": 0.021,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000477",
+    "congressGov": "https://www.congress.gov/member/scott-taylor/T000477",
+    "govtrack": "https://www.govtrack.us/congress/members/412727"
+  }
+}

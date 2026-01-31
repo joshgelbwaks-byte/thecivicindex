@@ -1,0 +1,101 @@
+{
+  "bioguideId": "R000593",
+  "ids": {
+    "thomas": "02003",
+    "govtrack": 412411,
+    "opensecrets": "N00030645",
+    "votesmart": 12813,
+    "fec": [
+      "H0FL12101"
+    ],
+    "cspan": 62532,
+    "icpsr": 21117,
+    "wikipedia": "Dennis Ross (politician)",
+    "ballotpedia": "Dennis A. Ross"
+  },
+  "name": {
+    "first": "Dennis",
+    "middle": "A.",
+    "last": "Ross",
+    "officialFull": "Dennis A. Ross"
+  },
+  "bio": {
+    "birthday": "1959-10-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000593.jpg",
+  "websiteUrl": "https://dennisross.house.gov",
+  "office": "436 Cannon House Office Building",
+  "phone": "202-225-1252",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 12,
+      "url": "http://dennisross.house.gov/",
+      "office": "404 Cannon House Office Building",
+      "phone": "202-225-1252",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://dennisross.house.gov",
+      "office": "229 Cannon House Office Building",
+      "phone": "202-225-1252",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://dennisross.house.gov",
+      "office": "229 Cannon House Office Building",
+      "phone": "202-225-1252",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://dennisross.house.gov",
+      "office": "436 Cannon House Office Building",
+      "phone": "202-225-1252",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 840,
+    "votesWithParty": 827,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.45238095238096,
+    "attendancePercent": 100,
+    "nominateDim1": 0.531,
+    "nominateDim2": 0.099,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000593",
+    "congressGov": "https://www.congress.gov/member/dennis-ross/R000593",
+    "govtrack": "https://www.govtrack.us/congress/members/412411"
+  }
+}

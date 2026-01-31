@@ -1,0 +1,125 @@
+{
+  "bioguideId": "M001180",
+  "ids": {
+    "thomas": "02074",
+    "govtrack": 412487,
+    "opensecrets": "N00031681",
+    "votesmart": 117396,
+    "fec": [
+      "H0WV01072"
+    ],
+    "cspan": 9269013,
+    "icpsr": 21188,
+    "wikipedia": "David McKinley",
+    "ballotpedia": "David McKinley"
+  },
+  "name": {
+    "first": "David",
+    "middle": "B.",
+    "last": "McKinley",
+    "officialFull": "David B. McKinley"
+  },
+  "bio": {
+    "birthday": "1947-03-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001180.jpg",
+  "websiteUrl": "https://mckinley.house.gov",
+  "office": "2239 Rayburn House Office Building",
+  "phone": "202-225-4172",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://mckinley.house.gov/",
+      "office": "313 Cannon House Office Building",
+      "phone": "202-225-4172",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://mckinley.house.gov",
+      "office": "412 Cannon House Office Building",
+      "phone": "202-225-4172",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://mckinley.house.gov",
+      "office": "412 Cannon House Office Building",
+      "phone": "202-225-4172",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mckinley.house.gov",
+      "office": "2239 Rayburn House Office Building",
+      "phone": "202-225-4172",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mckinley.house.gov",
+      "office": "2239 Rayburn House Office Building",
+      "phone": "202-225-4172",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mckinley.house.gov",
+      "office": "2239 Rayburn House Office Building",
+      "phone": "202-225-4172",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 748,
+    "votesWithParty": 700,
+    "votesAgainstParty": 48,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.58288770053476,
+    "attendancePercent": 100,
+    "nominateDim1": 0.3,
+    "nominateDim2": 0.178,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001180",
+    "congressGov": "https://www.congress.gov/member/david-mckinley/M001180",
+    "govtrack": "https://www.govtrack.us/congress/members/412487"
+  }
+}

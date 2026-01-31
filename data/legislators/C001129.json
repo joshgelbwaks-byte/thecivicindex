@@ -1,0 +1,312 @@
+{
+  "bioguideId": "C001129",
+  "ids": {
+    "govtrack": 456895,
+    "opensecrets": "N00035370",
+    "votesmart": 151225,
+    "fec": [
+      "H4GA10071"
+    ],
+    "wikipedia": "Mike Collins (politician)"
+  },
+  "name": {
+    "first": "Mike",
+    "middle": "Allen",
+    "last": "Collins",
+    "suffix": "Jr.",
+    "officialFull": "Mike Collins"
+  },
+  "bio": {
+    "birthday": "1967-07-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001129.jpg",
+  "websiteUrl": "https://collins.house.gov",
+  "office": "2351 Rayburn House Office Building",
+  "phone": "202-225-4101",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://collins.house.gov",
+      "office": "1223 Longworth House Office Building",
+      "phone": "202-225-4101",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://collins.house.gov",
+      "office": "2351 Rayburn House Office Building",
+      "phone": "202-225-4101",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII06",
+      "committeeName": "House Committee on Natural Resources - Energy and Mineral Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII15",
+      "committeeName": "House Committee on Natural Resources - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY16",
+      "committeeName": "House Committee on Science, Space, and Technology - Space and Aeronautics",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 342,
+    "votesWithParty": 332,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.07602339181285,
+    "attendancePercent": 100,
+    "nominateDim1": 0.682,
+    "nominateDim2": -0.242,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr5258-119",
+      "title": "Lawsuit Abuse Reduction Act of 2025",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5258,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5258"
+    },
+    {
+      "billId": "hr4068-119",
+      "title": "Streamlining NEPA for Coal Act",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 4068,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4068"
+    },
+    {
+      "billId": "hr3898-119",
+      "title": "PERMIT Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3898,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3898"
+    },
+    {
+      "billId": "hr3900-119",
+      "title": "Water Quality Technology Availability Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-06-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3900,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3900"
+    },
+    {
+      "billId": "hr3899-119",
+      "title": "Clarifying Federal General Permits Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-06-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3899,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3899"
+    },
+    {
+      "billId": "hr3679-119",
+      "title": "Small Business Artificial Intelligence Advancement Act",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 35 - 0.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3679,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3679"
+    },
+    {
+      "billId": "hr2662-119",
+      "title": "Staged Accident Fraud Prevention Act of 2025",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2662,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2662"
+    },
+    {
+      "billId": "hr1818-119",
+      "title": "Aviation Workforce Development Act",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1818,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1818"
+    },
+    {
+      "billId": "hr1241-119",
+      "title": "SAFE for America Act of 2025",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 1241,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1241"
+    },
+    {
+      "billId": "hr1057-119",
+      "title": "Safe Passage on Interstates Act of 2025",
+      "introducedDate": "2025-02-06",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1057,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1057"
+    },
+    {
+      "billId": "hr29-119",
+      "title": "Laken Riley Act",
+      "introducedDate": "2025-01-03",
+      "latestAction": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 10.",
+      "latestActionDate": "2025-02-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 29,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/29"
+    },
+    {
+      "billId": "hres1438-118",
+      "title": "Condemning the horrific shooting at Apalachee High School in Winder, Georgia, recognizing the victims, and expressing condolences and support to their families and their communities.",
+      "introducedDate": "2024-09-11",
+      "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+      "latestActionDate": "2024-09-11",
+      "congress": 118,
+      "type": "hres",
+      "number": 1438,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1438"
+    },
+    {
+      "billId": "hr9197-118",
+      "title": "Small Business Artificial Intelligence Advancement Act",
+      "introducedDate": "2024-07-30",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2024-09-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 9197,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9197"
+    },
+    {
+      "billId": "hr8603-118",
+      "title": "ROAM Act",
+      "introducedDate": "2024-06-04",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2024-07-24",
+      "congress": 118,
+      "type": "hr",
+      "number": 8603,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8603"
+    },
+    {
+      "billId": "hjres151-118",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Supplemental Effluent Limitations Guidelines and Standards for the Steam Electric Power Generating Point Source Category\".",
+      "introducedDate": "2024-05-21",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2024-05-22",
+      "congress": 118,
+      "type": "hjres",
+      "number": 151,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/151"
+    },
+    {
+      "billId": "hr7511-118",
+      "title": "Laken Riley Act",
+      "introducedDate": "2024-03-01",
+      "latestAction": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 341.",
+      "latestActionDate": "2024-03-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 7511,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7511"
+    },
+    {
+      "billId": "hr7349-118",
+      "title": "Safe Passage on Interstates Act of 2024",
+      "introducedDate": "2024-02-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-02-14",
+      "congress": 118,
+      "type": "hr",
+      "number": 7349,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7349"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001129",
+    "congressGov": "https://www.congress.gov/member/mike-collins/C001129",
+    "govtrack": "https://www.govtrack.us/congress/members/456895",
+    "house": "https://collins.house.gov"
+  }
+}

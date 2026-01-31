@@ -1,0 +1,112 @@
+{
+  "bioguideId": "R000597",
+  "ids": {
+    "thomas": "02160",
+    "govtrack": 412572,
+    "opensecrets": "N00033832",
+    "votesmart": 132382,
+    "fec": [
+      "H2SC07066"
+    ],
+    "cspan": 79473,
+    "icpsr": 21359,
+    "wikipedia": "Tom Rice",
+    "ballotpedia": "Tom Rice (South Carolina)"
+  },
+  "name": {
+    "first": "Tom",
+    "last": "Rice",
+    "officialFull": "Tom Rice"
+  },
+  "bio": {
+    "birthday": "1957-08-04",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000597.jpg",
+  "websiteUrl": "https://rice.house.gov",
+  "office": "460 Cannon House Office Building",
+  "phone": "202-225-9895",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://rice.house.gov",
+      "office": "325 Cannon House Office Building",
+      "phone": "202-225-9895",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://rice.house.gov",
+      "office": "223 Cannon House Office Building",
+      "phone": "202-225-9895",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://rice.house.gov",
+      "office": "223 Cannon House Office Building",
+      "phone": "202-225-9895",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://rice.house.gov",
+      "office": "512 Cannon House Office Building",
+      "phone": "202-225-9895",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://rice.house.gov",
+      "office": "460 Cannon House Office Building",
+      "phone": "202-225-9895",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 830,
+    "votesWithParty": 739,
+    "votesAgainstParty": 91,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.03614457831324,
+    "attendancePercent": 100,
+    "nominateDim1": 0.558,
+    "nominateDim2": -0.217,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000597",
+    "congressGov": "https://www.congress.gov/member/tom-rice/R000597",
+    "govtrack": "https://www.govtrack.us/congress/members/412572"
+  }
+}

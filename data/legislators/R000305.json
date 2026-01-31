@@ -1,0 +1,350 @@
+{
+  "bioguideId": "R000305",
+  "ids": {
+    "govtrack": 456831,
+    "opensecrets": "N00038565",
+    "fec": [
+      "H0NC02125"
+    ],
+    "wikipedia": "Deborah Ross (politician)",
+    "ballotpedia": "Deborah Ross"
+  },
+  "name": {
+    "first": "Deborah",
+    "middle": "Koff",
+    "last": "Ross",
+    "officialFull": "Deborah K. Ross"
+  },
+  "bio": {
+    "birthday": "1963-06-20",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000305.jpg",
+  "websiteUrl": "https://ross.house.gov",
+  "office": "1221 Longworth House Office Building",
+  "phone": "202-225-3032",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://ross.house.gov",
+      "office": "1208 Longworth House Office Building",
+      "phone": "202-225-3032",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://ross.house.gov",
+      "office": "1221 Longworth House Office Building",
+      "phone": "202-225-3032",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://ross.house.gov",
+      "office": "1221 Longworth House Office Building",
+      "phone": "202-225-3032",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSO",
+      "committeeName": "House Committee on Ethics",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY18",
+      "committeeName": "House Committee on Science, Space, and Technology - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY20",
+      "committeeName": "House Committee on Science, Space, and Technology - Energy",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU03",
+      "committeeName": "House Committee on the Judiciary - Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 341,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.84057971014492,
+    "attendancePercent": 100,
+    "nominateDim1": -0.383,
+    "nominateDim2": -0.001,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6891-119",
+      "title": "Buy Now, Pay Later Protection Act of 2025",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6891,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6891"
+    },
+    {
+      "billId": "hr6816-119",
+      "title": "Shadow Docket Sunlight Act of 2025",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6816,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6816"
+    },
+    {
+      "billId": "hr6762-119",
+      "title": "FEMA Administrative Reform Act",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H6028-6029)",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6762,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6762"
+    },
+    {
+      "billId": "hjres134-119",
+      "title": "Terminating the national emergency declared to impose duties on articles imported from India.",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hjres",
+      "number": 134,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/134"
+    },
+    {
+      "billId": "hr5921-119",
+      "title": "Redistricting Transparency and Accountability Act of 2025",
+      "introducedDate": "2025-11-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5921,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5921"
+    },
+    {
+      "billId": "hr5528-119",
+      "title": "America’s CHILDREN Act of 2025",
+      "introducedDate": "2025-09-19",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 5528,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5528"
+    },
+    {
+      "billId": "hr5444-119",
+      "title": "Medical Laboratory Personnel Shortage Relief Act of 2025",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5444,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5444"
+    },
+    {
+      "billId": "hr4959-119",
+      "title": "Land of the Free Act of 2025",
+      "introducedDate": "2025-08-12",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-08-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 4959,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4959"
+    },
+    {
+      "billId": "hr4612-119",
+      "title": "Inspector General Access Act of 2025",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 4612,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4612"
+    },
+    {
+      "billId": "hr4525-119",
+      "title": "Right to FDA-Approved Medicines Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4525,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4525"
+    },
+    {
+      "billId": "hr4416-119",
+      "title": "To establish in the National Oceanic and Atmospheric Administration a program to improve precipitation forecasts, and for other purposes.",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-07-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 4416,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4416"
+    },
+    {
+      "billId": "hr3994-119",
+      "title": "Understanding Student Parent Outcomes Act of 2025",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3994,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3994"
+    },
+    {
+      "billId": "hr2980-119",
+      "title": "Energy Cybersecurity University Leadership Act of 2025",
+      "introducedDate": "2025-04-21",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-04-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 2980,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2980"
+    },
+    {
+      "billId": "hconres28-119",
+      "title": "Expressing the sense of Congress that the votes of overseas servicemembers must be counted and honored as required under the Uniformed and Overseas Citizens Absentee Voting Act.",
+      "introducedDate": "2025-04-14",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-04-14",
+      "congress": 119,
+      "type": "hconres",
+      "number": 28,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/28"
+    },
+    {
+      "billId": "hr2886-119",
+      "title": "Defend our Coast Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2886,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2886"
+    },
+    {
+      "billId": "hr2079-119",
+      "title": "Insurance Fraud Accountability Act",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2079,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2079"
+    },
+    {
+      "billId": "hr10326-118",
+      "title": "Safer Sports for Athletes Act of 2024",
+      "introducedDate": "2024-12-06",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-12-06",
+      "congress": 118,
+      "type": "hr",
+      "number": 10326,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10326"
+    },
+    {
+      "billId": "hres1575-118",
+      "title": "Expressing support for designating the week of November 4 through November 10, 2024, as \"Forensic Nursing Week\".",
+      "introducedDate": "2024-11-15",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-11-15",
+      "congress": 118,
+      "type": "hres",
+      "number": 1575,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1575"
+    },
+    {
+      "billId": "hr10095-118",
+      "title": "Insurance Fraud Accountability Act",
+      "introducedDate": "2024-11-01",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-11-01",
+      "congress": 118,
+      "type": "hr",
+      "number": 10095,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10095"
+    },
+    {
+      "billId": "hres1529-118",
+      "title": "Expressing support for the designation of October 1 as \"National Science Day\".",
+      "introducedDate": "2024-10-01",
+      "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+      "latestActionDate": "2024-10-01",
+      "congress": 118,
+      "type": "hres",
+      "number": 1529,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1529"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000305",
+    "congressGov": "https://www.congress.gov/member/deborah-ross/R000305",
+    "govtrack": "https://www.govtrack.us/congress/members/456831",
+    "house": "https://ross.house.gov"
+  }
+}

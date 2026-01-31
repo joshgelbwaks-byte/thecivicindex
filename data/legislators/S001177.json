@@ -1,0 +1,145 @@
+{
+  "bioguideId": "S001177",
+  "ids": {
+    "thomas": "01962",
+    "govtrack": 412312,
+    "opensecrets": "N00030418",
+    "votesmart": 110903,
+    "fec": [
+      "H8MP00041"
+    ],
+    "cspan": 1031366,
+    "wikipedia": "Gregorio Sablan"
+  },
+  "name": {
+    "first": "Gregorio",
+    "middle": "Kilili Camacho",
+    "last": "Sablan",
+    "officialFull": "Gregorio Kilili Camacho Sablan"
+  },
+  "bio": {
+    "birthday": "1955-01-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001177.jpg",
+  "websiteUrl": "https://sablan.house.gov",
+  "office": "2267 Rayburn House Office Building",
+  "phone": "202-225-2646",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MP",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://sablan.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MP",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://sablan.house.gov",
+      "office": "423 Cannon House Office Building",
+      "phone": "202-225-2646",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MP",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://sablan.house.gov",
+      "office": "423 Cannon House Office Building",
+      "phone": "202-225-2646",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MP",
+      "party": "Independent",
+      "district": 0,
+      "url": "http://sablan.house.gov",
+      "office": "423 Cannon House Office Building",
+      "phone": "202-225-2646",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MP",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://sablan.house.gov",
+      "office": "2411 Rayburn House Office Building",
+      "phone": "202-225-2646",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MP",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://sablan.house.gov",
+      "office": "2411 Rayburn House Office Building",
+      "phone": "202-225-2646",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MP",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://sablan.house.gov",
+      "office": "2267 Rayburn House Office Building",
+      "phone": "202-225-2646",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MP",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://sablan.house.gov",
+      "office": "2267 Rayburn House Office Building",
+      "phone": "202-225-2646",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 411,
+    "votesWithParty": 405,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.54014598540147,
+    "attendancePercent": 100,
+    "nominateDim1": -0.419,
+    "nominateDim2": -0.252,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001177",
+    "congressGov": "https://www.congress.gov/member/gregorio-sablan/S001177",
+    "govtrack": "https://www.govtrack.us/congress/members/412312"
+  }
+}

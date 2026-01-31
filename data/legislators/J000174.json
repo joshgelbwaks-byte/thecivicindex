@@ -1,0 +1,194 @@
+{
+  "bioguideId": "J000174",
+  "ids": {
+    "thomas": "00603",
+    "govtrack": 400206,
+    "opensecrets": "N00008028",
+    "votesmart": 27079,
+    "fec": [
+      "H2TX03118"
+    ],
+    "cspan": 18711,
+    "icpsr": 29143,
+    "wikipedia": "Sam Johnson"
+  },
+  "name": {
+    "first": "Sam",
+    "middle": "Robert",
+    "last": "Johnson",
+    "officialFull": "Sam Johnson"
+  },
+  "bio": {
+    "birthday": "1930-10-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000174.jpg",
+  "websiteUrl": "https://samjohnson.house.gov",
+  "office": "2304 Rayburn House Office Building",
+  "phone": "202-225-4201",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://www.house.gov/samjohnson",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://www.house.gov/samjohnson",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://www.house.gov/samjohnson",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://www.house.gov/samjohnson",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://www.house.gov/samjohnson",
+      "office": "1211 Longworth House Office Building",
+      "phone": "202-225-4201",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://samjohnson.house.gov",
+      "office": "1211 Longworth House Office Building",
+      "phone": "202-225-4201",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://samjohnson.house.gov",
+      "office": "2304 Rayburn House Office Building",
+      "phone": "202-225-4201",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://samjohnson.house.gov",
+      "office": "2304 Rayburn House Office Building",
+      "phone": "202-225-4201",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 827,
+    "votesWithParty": 814,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.42805320435308,
+    "attendancePercent": 100,
+    "nominateDim1": 0.61,
+    "nominateDim2": 0.277,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000174",
+    "congressGov": "https://www.congress.gov/member/sam-johnson/J000174",
+    "govtrack": "https://www.govtrack.us/congress/members/400206"
+  }
+}

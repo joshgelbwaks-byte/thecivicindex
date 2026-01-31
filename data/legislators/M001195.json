@@ -1,0 +1,113 @@
+{
+  "bioguideId": "M001195",
+  "ids": {
+    "thomas": "02277",
+    "govtrack": 412662,
+    "opensecrets": "N00033814",
+    "votesmart": 145943,
+    "fec": [
+      "H4WV02080"
+    ],
+    "cspan": 76588,
+    "icpsr": 21557,
+    "wikipedia": "Alex Mooney",
+    "ballotpedia": "Alexander Mooney"
+  },
+  "name": {
+    "first": "Alexander",
+    "middle": "X.",
+    "last": "Mooney",
+    "officialFull": "Alexander X. Mooney"
+  },
+  "bio": {
+    "birthday": "1971-06-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001195.jpg",
+  "websiteUrl": "https://mooney.house.gov",
+  "office": "2228 Rayburn House Office Building",
+  "phone": "202-225-2711",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://mooney.house.gov",
+      "office": "1232 Longworth House Office Building",
+      "phone": "202-225-2711",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://mooney.house.gov",
+      "office": "1232 Longworth House Office Building",
+      "phone": "202-225-2711",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://mooney.house.gov",
+      "office": "2440 Rayburn House Office Building",
+      "phone": "202-225-2711",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://mooney.house.gov",
+      "office": "2228 Rayburn House Office Building",
+      "phone": "202-225-2711",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://mooney.house.gov",
+      "office": "2228 Rayburn House Office Building",
+      "phone": "202-225-2711",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1012,
+    "votesWithParty": 982,
+    "votesAgainstParty": 30,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.03557312252964,
+    "attendancePercent": 100,
+    "nominateDim1": 0.568,
+    "nominateDim2": -0.241,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001195",
+    "congressGov": "https://www.congress.gov/member/alexander-mooney/M001195",
+    "govtrack": "https://www.govtrack.us/congress/members/412662"
+  }
+}

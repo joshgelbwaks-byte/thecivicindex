@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.govtrack.us)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.loc.gov)",
+      "WebFetch(domain:blogs.loc.gov)",
+      "WebFetch(domain:www.senate.gov)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init --yes)",
+      "Bash(npx shadcn@latest init:*)",
+      "Bash(npx shadcn@latest add card button input badge separator tabs toggle-group tooltip dialog scroll-area skeleton --yes)",
+      "Bash(npx next build)",
+      "Bash(npx tsx:*)",
+      "Bash(curl:*)",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "Bash(npm run dwv:*)",
+      "Bash(npm run dev:*)",
+      "Bash(taskkill:*)",
+      "Bash(set CONGRESS_API_KEY=mhPzK35m4Kb5otfiXVqleMmtRfbYnvyW7G9NfvYb)",
+      "Bash(node:*)",
+      "Bash(npx cross-env:*)",
+      "Bash(git status:*)",
+      "Bash(gh auth status:*)",
+      "Bash(where:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

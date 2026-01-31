@@ -1,0 +1,293 @@
+{
+  "bioguideId": "M001216",
+  "ids": {
+    "govtrack": 456889,
+    "opensecrets": "N00048179",
+    "votesmart": 209085,
+    "fec": [
+      "H2FL07156"
+    ],
+    "wikipedia": "Cory Mills"
+  },
+  "name": {
+    "first": "Cory",
+    "last": "Mills",
+    "officialFull": "Cory Mills"
+  },
+  "bio": {
+    "birthday": "1980-07-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001216.jpg",
+  "websiteUrl": "https://mills.house.gov",
+  "office": "346 Cannon House Office Building",
+  "phone": "202-225-4035",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://mills.house.gov",
+      "office": "1237 Longworth House Office Building",
+      "phone": "202-225-4035",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://mills.house.gov",
+      "office": "346 Cannon House Office Building",
+      "phone": "202-225-4035",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA07",
+      "committeeName": "House Committee on Foreign Affairs - Western Hemisphere",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS26",
+      "committeeName": "House Committee on Armed Services - Intelligence and Special Operations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS03",
+      "committeeName": "House Committee on Armed Services - Readiness",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS02",
+      "committeeName": "House Committee on Armed Services - Military Personnel",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA17",
+      "committeeName": "House Committee on Foreign Affairs - Oversight and Intelligence",
+      "role": "Chair",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 341,
+    "votesWithParty": 329,
+    "votesAgainstParty": 12,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.48093841642229,
+    "attendancePercent": 100,
+    "nominateDim1": 0.602,
+    "nominateDim2": -0.316,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7113-119",
+      "title": "To redesignate the Congressional Budget Office as the \"China Budget Office\".",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on the Budget.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7113,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7113"
+    },
+    {
+      "billId": "hres1006-119",
+      "title": "Removing the Director of the Congressional Budget Office.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on the Budget.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hres",
+      "number": 1006,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1006"
+    },
+    {
+      "billId": "hr6882-119",
+      "title": "SAFE Services Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6882,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6882"
+    },
+    {
+      "billId": "hr6692-119",
+      "title": "FUBAR Act",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the Committee on House Administration, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6692,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6692"
+    },
+    {
+      "billId": "hr6492-119",
+      "title": "ESOP Act",
+      "introducedDate": "2025-12-05",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-12-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 6492,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6492"
+    },
+    {
+      "billId": "hres695-119",
+      "title": "Honoring Charlie Kirk following his assassination on September 10, 2025, in Orem, Utah.",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 695,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/695"
+    },
+    {
+      "billId": "hr5279-119",
+      "title": "THE DON-ument Act",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5279,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5279"
+    },
+    {
+      "billId": "hr5244-119",
+      "title": "To provide for the authorities of the Secretary of State.",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 27 - 20.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5244,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5244"
+    },
+    {
+      "billId": "hr5117-119",
+      "title": "SPIN Act",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5117,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5117"
+    },
+    {
+      "billId": "hr4236-119",
+      "title": "FADS Act of 2025",
+      "introducedDate": "2025-06-27",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 4236,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4236"
+    },
+    {
+      "billId": "hr3848-119",
+      "title": "CLOUD Aircraft Act",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-06-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 3848,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3848"
+    },
+    {
+      "billId": "hr2454-119",
+      "title": "No Citizenship for Alien Invaders Act of 2025",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2454,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2454"
+    },
+    {
+      "billId": "hr2337-119",
+      "title": "PARENT Act of 2025",
+      "introducedDate": "2025-03-25",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 2337,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2337"
+    },
+    {
+      "billId": "hr2006-119",
+      "title": "DOGE Act",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2006,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2006"
+    },
+    {
+      "billId": "hr1489-119",
+      "title": "Reinforcing Sanctions on Iranian Terrorists Act",
+      "introducedDate": "2025-02-21",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-02-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 1489,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1489"
+    },
+    {
+      "billId": "hr1386-119",
+      "title": "To establish a Department of State Domestic Protection Mission relating to unmanned aircraft system and unmanned aircraft.",
+      "introducedDate": "2025-02-14",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-02-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 1386,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1386"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001216",
+    "congressGov": "https://www.congress.gov/member/cory-mills/M001216",
+    "govtrack": "https://www.govtrack.us/congress/members/456889",
+    "house": "https://mills.house.gov"
+  }
+}

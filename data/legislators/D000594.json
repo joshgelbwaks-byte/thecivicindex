@@ -1,0 +1,332 @@
+{
+  "bioguideId": "D000594",
+  "ids": {
+    "govtrack": 456943,
+    "opensecrets": "N00045793",
+    "votesmart": 188292,
+    "fec": [
+      "H0TX15124"
+    ],
+    "wikipedia": "Monica De La Cruz",
+    "ballotpedia": "Monica De La Cruz"
+  },
+  "name": {
+    "first": "Mónica",
+    "last": "De La Cruz",
+    "officialFull": "Monica De La Cruz"
+  },
+  "bio": {
+    "birthday": "1974-11-11",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000594.jpg",
+  "websiteUrl": "https://delacruz.house.gov",
+  "office": "1415 Longworth House Office Building",
+  "phone": "202-225-9901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://delacruz.house.gov",
+      "office": "1415 Longworth House Office Building",
+      "phone": "202-225-9901",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://delacruz.house.gov",
+      "office": "1415 Longworth House Office Building",
+      "phone": "202-225-9901",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG16",
+      "committeeName": "House Committee on Agriculture - General Farm Commodities, Risk Management, and Credit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG03",
+      "committeeName": "House Committee on Agriculture - Nutrition and Foreign Agriculture",
+      "role": "Vice Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA20",
+      "committeeName": "House Committee on Financial Services - Financial Institutions",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Vice Chairwoman",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 326,
+    "votesWithParty": 315,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.62576687116564,
+    "attendancePercent": 100,
+    "nominateDim1": 0.467,
+    "nominateDim2": 0.112,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6922-119",
+      "title": "Texas Dreamer Work Authorization Act of 2025",
+      "introducedDate": "2025-12-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 6922,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6922"
+    },
+    {
+      "billId": "hr6847-119",
+      "title": "Fair Wages for Farmworkers Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6847,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6847"
+    },
+    {
+      "billId": "hr6554-119",
+      "title": "Community Bank Representation Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 22.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6554,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6554"
+    },
+    {
+      "billId": "hr6386-119",
+      "title": "Ensuring Predictable and Reliable Water Deliveries Act of 2025",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6386,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6386"
+    },
+    {
+      "billId": "hr6132-119",
+      "title": "Housing Affordability Act",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6132,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6132"
+    },
+    {
+      "billId": "hr6004-119",
+      "title": "Sgt. Alfredo Freddy Gonzalez Memorial Veterans’ Hospital Act",
+      "introducedDate": "2025-11-10",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6004,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6004"
+    },
+    {
+      "billId": "hr5429-119",
+      "title": "HUD-USDA-VA Interagency Coordination Act",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-10-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 5429,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5429"
+    },
+    {
+      "billId": "hr5260-119",
+      "title": "Pay Our Border Patrol and Customs Agents Act",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on Appropriations.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5260,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5260"
+    },
+    {
+      "billId": "hr4646-119",
+      "title": "Whistleblower Protection Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 51 - 0.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4646,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4646"
+    },
+    {
+      "billId": "hres583-119",
+      "title": "Denouncing the attack on a U.S. Border Patrol facility in McAllen, Texas, on July 7, 2025.",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2025-07-15",
+      "congress": 119,
+      "type": "hres",
+      "number": 583,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/583"
+    },
+    {
+      "billId": "hr225-119",
+      "title": "HUD Transparency Act of 2025",
+      "introducedDate": "2025-01-07",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 225,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/225"
+    },
+    {
+      "billId": "hr4367-119",
+      "title": "Bracero Program 2.0 Act",
+      "introducedDate": "2025-07-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 4367,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4367"
+    },
+    {
+      "billId": "hr3806-119",
+      "title": "New World Screwworm Preparedness Act of 2025",
+      "introducedDate": "2025-06-06",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-06-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 3806,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3806"
+    },
+    {
+      "billId": "hr3531-119",
+      "title": "Sergeant Alfredo ‘Freddy’ Gonzalez Congressional Gold Medal Act",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 3531,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3531"
+    },
+    {
+      "billId": "hr3390-119",
+      "title": "Bringing the Discount Window into the 21st Century Act",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 191.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 3390,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3390"
+    },
+    {
+      "billId": "hr3233-119",
+      "title": "Healthy Babies Act of 2025",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3233,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3233"
+    },
+    {
+      "billId": "hr2834-119",
+      "title": "Selena Commemorative Coin Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2834,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2834"
+    },
+    {
+      "billId": "hres273-119",
+      "title": "Expressing support for the diplomatic relations required to encourage the Government of Mexico to fulfill its water deliveries on an annual basis to the United States under the treaty between the United States and Mexico regarding the utilization of the Colorado and Tijuana Rivers and of the Rio Grande.",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hres",
+      "number": 273,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273"
+    },
+    {
+      "billId": "hr2362-119",
+      "title": "VA Home Loan Awareness Act of 2025",
+      "introducedDate": "2025-03-26",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-03-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 2362,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2362"
+    },
+    {
+      "billId": "hr2092-119",
+      "title": "SPEAK Act of 2025",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2092,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2092"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000594",
+    "congressGov": "https://www.congress.gov/member/mónica-de la cruz/D000594",
+    "govtrack": "https://www.govtrack.us/congress/members/456943",
+    "house": "https://delacruz.house.gov"
+  }
+}

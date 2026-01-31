@@ -1,0 +1,338 @@
+{
+  "bioguideId": "L000598",
+  "ids": {
+    "govtrack": 456920,
+    "opensecrets": "N00050419",
+    "votesmart": 191957,
+    "fec": [
+      "H2NY01190"
+    ],
+    "wikipedia": "Nick LaLota"
+  },
+  "name": {
+    "first": "Nicolas",
+    "middle": "Joseph",
+    "last": "LaLota",
+    "officialFull": "Nick LaLota"
+  },
+  "bio": {
+    "birthday": "1978-06-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000598.jpg",
+  "websiteUrl": "https://lalota.house.gov",
+  "office": "122 Cannon House Office Building",
+  "phone": "202-225-3826",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://lalota.house.gov",
+      "office": "1530 Longworth House Office Building",
+      "phone": "202-225-3826",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://lalota.house.gov",
+      "office": "122 Cannon House Office Building",
+      "phone": "202-225-3826",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM23",
+      "committeeName": "House Committee on Small Business - Contracting and Infrastructure",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM27",
+      "committeeName": "House Committee on Small Business - Economic Growth, Tax, and Capital Access",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP24",
+      "committeeName": "House Committee on Appropriations - Legislative Branch",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP23",
+      "committeeName": "House Committee on Appropriations - Financial Services and General Government",
+      "role": "Vice Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP18",
+      "committeeName": "House Committee on Appropriations - Military Construction, Veterans Affairs, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 340,
+    "votesWithParty": 330,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.05882352941177,
+    "attendancePercent": 100,
+    "nominateDim1": 0.25,
+    "nominateDim2": 0.088,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres991-119",
+      "title": "Requesting return of official papers on H.R. 1834.",
+      "introducedDate": "2026-01-13",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hres",
+      "number": 991,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/991"
+    },
+    {
+      "billId": "hr5643-119",
+      "title": "To name the Department of Veterans Affairs medical center located in Northport, New York, as the Navy (SEAL) Lieutenant Michael P. Murphy VA Medical Center, and for other purposes.",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5643,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5643"
+    },
+    {
+      "billId": "hr5641-119",
+      "title": "To designate the facility of the United States Postal Service located at 240 Main Street in Northport, New York, as the \"Coast Guard Petty Officer 3rd Class Nate Bruckenthal Post Office Building\".",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5641,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5641"
+    },
+    {
+      "billId": "hr5642-119",
+      "title": "To designate the facility of the United States Postal Service located at 47 Echo Avenue in Miller Place, New York, as the \"Christopher Pendergast Post Office Building\".",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5642,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5642"
+    },
+    {
+      "billId": "hr5588-119",
+      "title": "To designate the facility of the United States Postal Service located at 170 Main Street in Westhampton Beach, New York, as the \"Jolly 51 Memorial Post Office Building\".",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5588,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5588"
+    },
+    {
+      "billId": "hr5589-119",
+      "title": "To name the Department of Veterans Affairs clinic located in Riverhead, New York, as the \"Private First Class Garfield M. Langhorn VA Clinic\", and for other purposes.",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-10-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 5589,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5589"
+    },
+    {
+      "billId": "hr5471-119",
+      "title": "Advancing Quality U.S. Aquaculture Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5471,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5471"
+    },
+    {
+      "billId": "hres742-119",
+      "title": "Recognizing the 250th birthday of the United States Navy.",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hres",
+      "number": 742,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/742"
+    },
+    {
+      "billId": "hr5321-119",
+      "title": "To amend title 23, United States Code, with respect to the special rule for low emission and energy efficient vehicles facilities, and for other purposes.",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5321,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5321"
+    },
+    {
+      "billId": "hr5064-119",
+      "title": "Save our Safety-Net Hospitals Act of 2025",
+      "introducedDate": "2025-08-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-08-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 5064,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5064"
+    },
+    {
+      "billId": "hconres41-119",
+      "title": "Expressing the sense of Congress regarding the execution-style murders of United States citizens Ylli, Agron, and Mehmet Bytyqi in the Republic of Serbia in July 1999.",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hconres",
+      "number": 41,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/41"
+    },
+    {
+      "billId": "hr835-119",
+      "title": "9/11 Memorial and Museum Act",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-02-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 835,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/835"
+    },
+    {
+      "billId": "hr865-119",
+      "title": "Service-Disabled Veteran Opportunities in Small Business Act",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2025-01-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 865,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/865"
+    },
+    {
+      "billId": "hr787-119",
+      "title": "Plain Language in Contracting Act",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 787,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/787"
+    },
+    {
+      "billId": "hr788-119",
+      "title": "DOE and SBA Research Act",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-02-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 788,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/788"
+    },
+    {
+      "billId": "hr586-119",
+      "title": "Vietnam Veterans Liver Fluke Cancer Study Act",
+      "introducedDate": "2025-01-21",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 586,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/586"
+    },
+    {
+      "billId": "hr585-119",
+      "title": "Supporting Veteran Families in Need Act",
+      "introducedDate": "2025-01-21",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-02-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 585,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/585"
+    },
+    {
+      "billId": "hr518-119",
+      "title": "Troops Before Politicians Act",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 518,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/518"
+    },
+    {
+      "billId": "hr438-119",
+      "title": "PFC Joseph P. Dwyer Peer Support Program Act",
+      "introducedDate": "2025-01-15",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-02-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 438,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/438"
+    },
+    {
+      "billId": "hr439-119",
+      "title": "Veterans Foreign Medical Coverage Equality and Modernization Act of 2025",
+      "introducedDate": "2025-01-15",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-02-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 439,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/439"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000598",
+    "congressGov": "https://www.congress.gov/member/nicolas-lalota/L000598",
+    "govtrack": "https://www.govtrack.us/congress/members/456920",
+    "house": "https://lalota.house.gov"
+  }
+}

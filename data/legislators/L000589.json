@@ -1,0 +1,98 @@
+{
+  "bioguideId": "L000589",
+  "ids": {
+    "govtrack": 412745,
+    "opensecrets": "N00042056",
+    "votesmart": 106483,
+    "fec": [
+      "H8AZ08158"
+    ],
+    "icpsr": 21757,
+    "wikipedia": "Debbie Lesko",
+    "ballotpedia": "Debbie Lesko"
+  },
+  "name": {
+    "first": "Debbie",
+    "last": "Lesko",
+    "officialFull": "Debbie Lesko"
+  },
+  "bio": {
+    "birthday": "1958-11-14",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000589.jpg",
+  "websiteUrl": "https://lesko.house.gov",
+  "office": "1214 Longworth House Office Building",
+  "phone": "202-225-4576",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2018-05-07",
+      "end": "2019-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://lesko.house.gov/",
+      "office": "2435 Rayburn House Office Building",
+      "phone": "202-225-4576",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://lesko.house.gov",
+      "office": "1113 Longworth House Office Building",
+      "phone": "202-225-4576",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://lesko.house.gov",
+      "office": "1214 Longworth House Office Building",
+      "phone": "202-225-4576",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://lesko.house.gov",
+      "office": "1214 Longworth House Office Building",
+      "phone": "202-225-4576",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1022,
+    "votesWithParty": 971,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.00978473581213,
+    "attendancePercent": 100,
+    "nominateDim1": 0.616,
+    "nominateDim2": -0.104,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000589",
+    "congressGov": "https://www.congress.gov/member/debbie-lesko/L000589",
+    "govtrack": "https://www.govtrack.us/congress/members/412745"
+  }
+}

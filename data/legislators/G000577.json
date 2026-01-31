@@ -1,0 +1,112 @@
+{
+  "bioguideId": "G000577",
+  "ids": {
+    "thomas": "02245",
+    "govtrack": 412631,
+    "opensecrets": "N00036135",
+    "votesmart": 155424,
+    "fec": [
+      "H4LA06153"
+    ],
+    "cspan": 9274609,
+    "icpsr": 21523,
+    "wikipedia": "Garret Graves",
+    "ballotpedia": "Daddy Graves"
+  },
+  "name": {
+    "first": "Garret",
+    "last": "Graves",
+    "officialFull": "Garret Graves"
+  },
+  "bio": {
+    "birthday": "1972-01-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000577.jpg",
+  "websiteUrl": "https://garretgraves.house.gov",
+  "office": "2402 Rayburn House Office Building",
+  "phone": "202-225-3901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://garretgraves.house.gov",
+      "office": "204 Cannon House Office Building",
+      "phone": "202-225-3901",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://garretgraves.house.gov",
+      "office": "430 Cannon House Office Building",
+      "phone": "202-225-3901",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://garretgraves.house.gov",
+      "office": "2402 Rayburn House Office Building",
+      "phone": "202-225-3901",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://garretgraves.house.gov",
+      "office": "2402 Rayburn House Office Building",
+      "phone": "202-225-3901",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://garretgraves.house.gov",
+      "office": "2402 Rayburn House Office Building",
+      "phone": "202-225-3901",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1102,
+    "votesWithParty": 1028,
+    "votesAgainstParty": 74,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.28493647912886,
+    "attendancePercent": 100,
+    "nominateDim1": 0.425,
+    "nominateDim2": 0.049,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000577",
+    "congressGov": "https://www.congress.gov/member/garret-graves/G000577",
+    "govtrack": "https://www.govtrack.us/congress/members/412631"
+  }
+}

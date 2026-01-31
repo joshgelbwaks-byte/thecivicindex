@@ -1,0 +1,147 @@
+{
+  "bioguideId": "B000575",
+  "ids": {
+    "thomas": "01464",
+    "govtrack": 400034,
+    "opensecrets": "N00005195",
+    "votesmart": 418,
+    "fec": [
+      "H6MO07128",
+      "S0MO00183"
+    ],
+    "cspan": 45465,
+    "icpsr": 29735,
+    "wikipedia": "Roy Blunt",
+    "ballotpedia": "Roy Blunt"
+  },
+  "name": {
+    "first": "Roy",
+    "last": "Blunt",
+    "officialFull": "Roy Blunt"
+  },
+  "bio": {
+    "birthday": "1950-01-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000575.jpg",
+  "websiteUrl": "https://www.blunt.senate.gov",
+  "contactForm": "https://www.blunt.senate.gov/public/index.cfm/contact-roy",
+  "office": "260 Russell Senate Office Building",
+  "phone": "202-224-5721",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.house.gov/blunt",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.house.gov/blunt",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.house.gov/blunt",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://blunt.house.gov/",
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "http://www.blunt.senate.gov",
+      "office": "260 Russell Senate Office Building",
+      "phone": "202-224-5721",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2023-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.blunt.senate.gov",
+      "office": "260 Russell Senate Office Building",
+      "phone": "202-224-5721",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 826,
+    "votesWithParty": 700,
+    "votesAgainstParty": 126,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 84.7457627118644,
+    "attendancePercent": 100,
+    "nominateDim1": 0.398,
+    "nominateDim2": 0.18,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B000575",
+    "congressGov": "https://www.congress.gov/member/roy-blunt/B000575",
+    "govtrack": "https://www.govtrack.us/congress/members/400034"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "bioguideId": "M001185",
+  "ids": {
+    "thomas": "02150",
+    "govtrack": 412562,
+    "opensecrets": "N00034277",
+    "votesmart": 139760,
+    "fec": [
+      "H2NY22139"
+    ],
+    "cspan": 79760,
+    "icpsr": 21344,
+    "wikipedia": "Sean Patrick Maloney",
+    "ballotpedia": "Sean Maloney"
+  },
+  "name": {
+    "first": "Sean",
+    "middle": "Patrick",
+    "last": "Maloney",
+    "officialFull": "Sean Patrick Maloney"
+  },
+  "bio": {
+    "birthday": "1966-07-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001185.jpg",
+  "websiteUrl": "https://seanmaloney.house.gov",
+  "office": "464 Cannon House Office Building",
+  "phone": "202-225-5441",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://seanmaloney.house.gov",
+      "office": "1529 Longworth House Office Building",
+      "phone": "202-225-5441",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://seanmaloney.house.gov",
+      "office": "1529 Longworth House Office Building",
+      "phone": "202-225-5441",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "https://seanmaloney.house.gov",
+      "office": "1027 Longworth House Office Building",
+      "phone": "202-225-5441",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "https://seanmaloney.house.gov",
+      "office": "2331 Rayburn House Office Building",
+      "phone": "202-225-5441",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "https://seanmaloney.house.gov",
+      "office": "464 Cannon House Office Building",
+      "phone": "202-225-5441",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 832,
+    "votesWithParty": 824,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.03846153846155,
+    "attendancePercent": 100,
+    "nominateDim1": -0.239,
+    "nominateDim2": 0.114,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001185",
+    "congressGov": "https://www.congress.gov/member/sean-maloney/M001185",
+    "govtrack": "https://www.govtrack.us/congress/members/412562"
+  }
+}

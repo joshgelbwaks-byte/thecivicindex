@@ -1,0 +1,75 @@
+{
+  "bioguideId": "L000584",
+  "ids": {
+    "thomas": "02271",
+    "govtrack": 412656,
+    "opensecrets": "N00033842",
+    "votesmart": 135957,
+    "fec": [
+      "H2UT04023"
+    ],
+    "cspan": 67205,
+    "icpsr": 21552,
+    "wikipedia": "Mia Love"
+  },
+  "name": {
+    "first": "Mia",
+    "last": "Love",
+    "officialFull": "Mia B. Love"
+  },
+  "bio": {
+    "birthday": "1975-12-06",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000584.jpg",
+  "websiteUrl": "https://love.house.gov",
+  "office": "217 Cannon House Office Building",
+  "phone": "202-225-3011",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://love.house.gov",
+      "office": "217 Cannon House Office Building",
+      "phone": "202-225-3011",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://love.house.gov",
+      "office": "217 Cannon House Office Building",
+      "phone": "202-225-3011",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 926,
+    "votesWithParty": 887,
+    "votesAgainstParty": 39,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.78833693304536,
+    "attendancePercent": 100,
+    "nominateDim1": 0.542,
+    "nominateDim2": -0.056,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000584",
+    "congressGov": "https://www.congress.gov/member/mia-love/L000584",
+    "govtrack": "https://www.govtrack.us/congress/members/412656"
+  }
+}

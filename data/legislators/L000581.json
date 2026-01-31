@@ -1,0 +1,101 @@
+{
+  "bioguideId": "L000581",
+  "ids": {
+    "thomas": "02252",
+    "govtrack": 412638,
+    "opensecrets": "N00034068",
+    "votesmart": 78851,
+    "fec": [
+      "H2MI14111"
+    ],
+    "cspan": 79924,
+    "icpsr": 21530,
+    "wikipedia": "Brenda Lawrence",
+    "ballotpedia": "Brenda Lawrence (Michigan)"
+  },
+  "name": {
+    "first": "Brenda",
+    "middle": "L.",
+    "last": "Lawrence",
+    "officialFull": "Brenda L. Lawrence"
+  },
+  "bio": {
+    "birthday": "1954-10-18",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000581.jpg",
+  "websiteUrl": "https://lawrence.house.gov",
+  "office": "2463 Rayburn House Office Building",
+  "phone": "202-225-5802",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://lawrence.house.gov",
+      "office": "1237 Longworth House Office Building",
+      "phone": "202-225-5802",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://lawrence.house.gov",
+      "office": "1213 Longworth House Office Building",
+      "phone": "202-225-5802",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://lawrence.house.gov",
+      "office": "2463 Rayburn House Office Building",
+      "phone": "202-225-5802",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://lawrence.house.gov",
+      "office": "2463 Rayburn House Office Building",
+      "phone": "202-225-5802",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 838,
+    "votesWithParty": 830,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.0453460620525,
+    "attendancePercent": 100,
+    "nominateDim1": -0.448,
+    "nominateDim2": -0.039,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000581",
+    "congressGov": "https://www.congress.gov/member/brenda-lawrence/L000581",
+    "govtrack": "https://www.govtrack.us/congress/members/412638"
+  }
+}

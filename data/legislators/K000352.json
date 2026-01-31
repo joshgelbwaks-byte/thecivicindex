@@ -1,0 +1,132 @@
+{
+  "bioguideId": "K000352",
+  "ids": {
+    "thomas": "00655",
+    "govtrack": 300062,
+    "opensecrets": "N00006406",
+    "votesmart": 26721,
+    "fec": [
+      "S4AZ00030"
+    ],
+    "icpsr": 15429,
+    "wikipedia": "Jon Kyl",
+    "ballotpedia": "Jon Kyl"
+  },
+  "name": {
+    "first": "Jon",
+    "last": "Kyl",
+    "officialFull": "Jon Kyl"
+  },
+  "bio": {
+    "birthday": "1942-04-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000352.jpg",
+  "websiteUrl": "https://www.kyl.senate.gov",
+  "contactForm": "https://www.kyl.senate.gov/content/contact-senator-kyl",
+  "office": "G12 Dirksen Senate Office Building",
+  "phone": "202-224-2235",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 4,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 4,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 4,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 4,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1995-01-04",
+      "end": "2001-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "class": 1,
+      "congress": 104
+    },
+    {
+      "type": "sen",
+      "start": "2001-01-03",
+      "end": "2007-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "class": 1,
+      "url": "http://kyl.senate.gov/",
+      "congress": 107
+    },
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "class": 1,
+      "url": "http://kyl.senate.gov/",
+      "office": "730 Hart Senate Office Building",
+      "phone": "202-224-4521",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2018-09-05",
+      "end": "2018-12-31",
+      "state": "AZ",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.kyl.senate.gov",
+      "office": "G12 Dirksen Senate Office Building",
+      "phone": "202-224-2235",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 64,
+    "votesWithParty": 62,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.875,
+    "attendancePercent": 100,
+    "nominateDim1": 0.548,
+    "nominateDim2": -0.413,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000352",
+    "congressGov": "https://www.congress.gov/member/jon-kyl/K000352",
+    "govtrack": "https://www.govtrack.us/congress/members/300062"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "bioguideId": "M001186",
+  "ids": {
+    "govtrack": 456826,
+    "opensecrets": "N00044884",
+    "fec": [
+      "H0MI03308"
+    ],
+    "wikipedia": "Peter Meijer"
+  },
+  "name": {
+    "first": "Peter",
+    "middle": "James",
+    "last": "Meijer",
+    "officialFull": "Peter Meijer"
+  },
+  "bio": {
+    "birthday": "1988-01-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001186.jpg",
+  "websiteUrl": "https://meijer.house.gov",
+  "office": "1508 Longworth House Office Building",
+  "phone": "202-225-3831",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://meijer.house.gov",
+      "office": "1508 Longworth House Office Building",
+      "phone": "202-225-3831",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 836,
+    "votesWithParty": 785,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.89952153110048,
+    "attendancePercent": 100,
+    "nominateDim1": 0.245,
+    "nominateDim2": 0.213,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001186",
+    "congressGov": "https://www.congress.gov/member/peter-meijer/M001186",
+    "govtrack": "https://www.govtrack.us/congress/members/456826"
+  }
+}

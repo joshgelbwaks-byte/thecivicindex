@@ -1,0 +1,79 @@
+{
+  "bioguideId": "M001170",
+  "ids": {
+    "thomas": "01820",
+    "govtrack": 412243,
+    "opensecrets": "N00027694",
+    "votesmart": 2109,
+    "fec": [
+      "S6MO00305",
+      "P80005721"
+    ],
+    "cspan": 44501,
+    "icpsr": 40701,
+    "wikipedia": "Claire McCaskill",
+    "ballotpedia": "Claire McCaskill"
+  },
+  "name": {
+    "first": "Claire",
+    "last": "McCaskill",
+    "officialFull": "Claire McCaskill"
+  },
+  "bio": {
+    "birthday": "1953-07-24",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001170.jpg",
+  "websiteUrl": "https://www.mccaskill.senate.gov",
+  "contactForm": "http://www.mccaskill.senate.gov/contact",
+  "office": "503 Hart Senate Office Building",
+  "phone": "202-224-6154",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://mccaskill.senate.gov/",
+      "office": "506 Hart Senate Office Building",
+      "phone": "202-224-6154",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.mccaskill.senate.gov",
+      "office": "503 Hart Senate Office Building",
+      "phone": "202-224-6154",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 506,
+    "votesWithParty": 469,
+    "votesAgainstParty": 37,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.68774703557312,
+    "attendancePercent": 100,
+    "nominateDim1": -0.143,
+    "nominateDim2": 0.023,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001170",
+    "congressGov": "https://www.congress.gov/member/claire-mccaskill/M001170",
+    "govtrack": "https://www.govtrack.us/congress/members/412243"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "bioguideId": "G000579",
+  "ids": {
+    "govtrack": 412731,
+    "opensecrets": "N00039330",
+    "votesmart": 171843,
+    "fec": [
+      "H6WI08155"
+    ],
+    "cspan": 104067,
+    "icpsr": 21720,
+    "wikipedia": "Mike Gallagher (American politician)",
+    "ballotpedia": "Michael Gallagher (Wisconsin)"
+  },
+  "name": {
+    "first": "Mike",
+    "last": "Gallagher",
+    "officialFull": "Mike Gallagher"
+  },
+  "bio": {
+    "birthday": "1984-03-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000579.jpg",
+  "websiteUrl": "https://gallagher.house.gov",
+  "office": "1211 Longworth House Office Building",
+  "phone": "202-225-5665",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://gallagher.house.gov",
+      "office": "1007 Longworth House Office Building",
+      "phone": "202-225-5665",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://gallagher.house.gov",
+      "office": "1230 Longworth House Office Building",
+      "phone": "202-225-5665",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://gallagher.house.gov",
+      "office": "1230 Longworth House Office Building",
+      "phone": "202-225-5665",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2024-04-24",
+      "state": "WI",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://gallagher.house.gov",
+      "office": "1211 Longworth House Office Building",
+      "phone": "202-225-5665",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 777,
+    "votesWithParty": 736,
+    "votesAgainstParty": 41,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.72329472329473,
+    "attendancePercent": 100,
+    "nominateDim1": 0.437,
+    "nominateDim2": 0.033,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000579",
+    "congressGov": "https://www.congress.gov/member/mike-gallagher/G000579",
+    "govtrack": "https://www.govtrack.us/congress/members/412731"
+  }
+}

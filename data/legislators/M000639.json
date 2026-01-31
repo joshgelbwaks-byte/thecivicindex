@@ -1,0 +1,168 @@
+{
+  "bioguideId": "M000639",
+  "ids": {
+    "thomas": "00791",
+    "govtrack": 400272,
+    "opensecrets": "N00000699",
+    "votesmart": 26961,
+    "fec": [
+      "H2NJ13075",
+      "S6NJ00289"
+    ],
+    "cspan": 29608,
+    "icpsr": 29373,
+    "wikipedia": "Bob Menendez",
+    "ballotpedia": "Bob Menendez"
+  },
+  "name": {
+    "first": "Robert",
+    "last": "Menendez",
+    "nickname": "Bob",
+    "officialFull": "Robert Menendez"
+  },
+  "bio": {
+    "birthday": "1954-01-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M000639.jpg",
+  "websiteUrl": "https://www.menendez.senate.gov",
+  "contactForm": "https://www.menendez.senate.gov/contact",
+  "office": "528 Hart Senate Office Building",
+  "phone": "202-224-4744",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 13,
+      "url": "http://menendez.house.gov",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2006-01-16",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 13,
+      "url": "http://menendez.house.gov",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2006-01-18",
+      "end": "2007-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://menendez.senate.gov/",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://menendez.senate.gov/",
+      "office": "528 Hart Senate Office Building",
+      "phone": "202-224-4744",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.menendez.senate.gov",
+      "office": "528 Hart Senate Office Building",
+      "phone": "202-224-4744",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2024-08-20",
+      "state": "NJ",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.menendez.senate.gov",
+      "office": "528 Hart Senate Office Building",
+      "phone": "202-224-4744",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 472,
+    "votesWithParty": 455,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.39830508474576,
+    "attendancePercent": 100,
+    "nominateDim1": -0.366,
+    "nominateDim2": -0.126,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M000639",
+    "congressGov": "https://www.congress.gov/member/robert-menendez/M000639",
+    "govtrack": "https://www.govtrack.us/congress/members/400272"
+  }
+}

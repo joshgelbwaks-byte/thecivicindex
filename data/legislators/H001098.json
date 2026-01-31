@@ -1,0 +1,325 @@
+{
+  "bioguideId": "H001098",
+  "ids": {
+    "govtrack": 456973,
+    "opensecrets": "N00053795",
+    "fec": [
+      "H4AZ08108"
+    ],
+    "wikipedia": "Abraham Hamadeh"
+  },
+  "name": {
+    "first": "Abraham",
+    "middle": "Jamal",
+    "last": "Hamadeh",
+    "officialFull": "Abraham J. Hamadeh"
+  },
+  "bio": {
+    "birthday": "1991-05-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001098.jpg",
+  "websiteUrl": "https://hamadeh.house.gov",
+  "office": "1722 Longworth House Office Building",
+  "phone": "202-225-4576",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://hamadeh.house.gov",
+      "office": "1722 Longworth House Office Building",
+      "phone": "202-225-4576",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR10",
+      "committeeName": "House Committee on Veterans' Affairs - Economic Opportunity",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS25",
+      "committeeName": "House Committee on Armed Services - Tactical Air and Land Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS26",
+      "committeeName": "House Committee on Armed Services - Intelligence and Special Operations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS29",
+      "committeeName": "House Committee on Armed Services - Strategic Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR03",
+      "committeeName": "House Committee on Veterans' Affairs - Health",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 329,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.91836734693877,
+    "attendancePercent": 100,
+    "nominateDim1": 0.673,
+    "nominateDim2": -0.062,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7102-119",
+      "title": "To amend title 5, United States Code, to require Federal civilian career employees to pass a citizenship test as a condition of employment, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7102,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7102"
+    },
+    {
+      "billId": "hr7103-119",
+      "title": "Improving Emerging Tech Opportunities for Veterans Act",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7103,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7103"
+    },
+    {
+      "billId": "hr6861-119",
+      "title": "Consolidating Veteran Employment Services for Improved Performance Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6861,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6861"
+    },
+    {
+      "billId": "hr6794-119",
+      "title": "VA Medical Center Facility Transparency Act",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6794,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6794"
+    },
+    {
+      "billId": "hr6643-119",
+      "title": "American Border Story Memorial Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6643,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6643"
+    },
+    {
+      "billId": "hr6522-119",
+      "title": "CARING for Our Veterans Health Act of 2025",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2026-01-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 6522,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6522"
+    },
+    {
+      "billId": "hr6486-119",
+      "title": "MACA Act",
+      "introducedDate": "2025-12-05",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 6486,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6486"
+    },
+    {
+      "billId": "hr6189-119",
+      "title": "Service Members Tax Relief Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6189,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6189"
+    },
+    {
+      "billId": "hr6190-119",
+      "title": "Tax Cuts for Veterans Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6190,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6190"
+    },
+    {
+      "billId": "hr5580-119",
+      "title": "Charlie Kirk Commemorative Coin Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5580,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5580"
+    },
+    {
+      "billId": "hr4851-119",
+      "title": "PROVE Act",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4851,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4851"
+    },
+    {
+      "billId": "hr3767-119",
+      "title": "Health Professionals Scholarship Program Improvement Act of 2025",
+      "introducedDate": "2025-06-05",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 3767,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3767"
+    },
+    {
+      "billId": "hr3393-119",
+      "title": "To designate the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the \"Officer Zane T. Coolidge Post Office\".",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 3393,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3393"
+    },
+    {
+      "billId": "hr3040-119",
+      "title": "Preventing Ranked Choice Corruption Act",
+      "introducedDate": "2025-04-28",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-04-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 3040,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3040"
+    },
+    {
+      "billId": "hr2499-119",
+      "title": "To codify Executive Order 14248, entitled \"Preserving and Protecting the Integrity of American Elections\".",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the Committee on House Administration, and in addition to the Committees on the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2499,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2499"
+    },
+    {
+      "billId": "hconres20-119",
+      "title": "Establishing the Congressional Fitness Challenge, and for other purposes.",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-03-24",
+      "congress": 119,
+      "type": "hconres",
+      "number": 20,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/20"
+    },
+    {
+      "billId": "hr2054-119",
+      "title": "VOTE Act",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2054,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2054"
+    },
+    {
+      "billId": "hr1793-119",
+      "title": "Veterans Readiness and Employment Transparency Act of 2025",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 1793,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1793"
+    },
+    {
+      "billId": "hres167-119",
+      "title": "To establish uniform standards for flag displays in the House of Representatives facilities.",
+      "introducedDate": "2025-02-26",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-02-26",
+      "congress": 119,
+      "type": "hres",
+      "number": 167,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/167"
+    },
+    {
+      "billId": "hr1250-119",
+      "title": "To require the imposition of sanctions with respect to Ansarallah and its officials, agents, or affiliates for acts of international terrorism.",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 1250,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1250"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001098",
+    "congressGov": "https://www.congress.gov/member/abraham-hamadeh/H001098",
+    "govtrack": "https://www.govtrack.us/congress/members/456973",
+    "house": "https://hamadeh.house.gov"
+  }
+}

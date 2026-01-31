@@ -1,0 +1,147 @@
+{
+  "bioguideId": "C000174",
+  "ids": {
+    "thomas": "00179",
+    "govtrack": 300019,
+    "opensecrets": "N00012508",
+    "votesmart": 22421,
+    "fec": [
+      "S8DE00079"
+    ],
+    "cspan": 663,
+    "icpsr": 15015,
+    "wikipedia": "Tom Carper",
+    "ballotpedia": "Tom Carper"
+  },
+  "name": {
+    "first": "Thomas",
+    "middle": "Richard",
+    "last": "Carper",
+    "officialFull": "Thomas R. Carper"
+  },
+  "bio": {
+    "birthday": "1947-01-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000174.jpg",
+  "websiteUrl": "https://www.carper.senate.gov",
+  "contactForm": "https://www.carper.senate.gov/contact/",
+  "office": "513 Hart Senate Office Building",
+  "phone": "202-224-2441",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 102
+    },
+    {
+      "type": "sen",
+      "start": "2001-01-03",
+      "end": "2007-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://carper.senate.gov",
+      "congress": 107
+    },
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://carper.senate.gov",
+      "office": "513 Hart Senate Office Building",
+      "phone": "202-224-2441",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.carper.senate.gov/public",
+      "office": "513 Hart Senate Office Building",
+      "phone": "202-224-2441",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.carper.senate.gov",
+      "office": "513 Hart Senate Office Building",
+      "phone": "202-224-2441",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 655,
+    "votesWithParty": 646,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.62595419847328,
+    "attendancePercent": 100,
+    "nominateDim1": -0.179,
+    "nominateDim2": -0.225,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000174",
+    "congressGov": "https://www.congress.gov/member/thomas-carper/C000174",
+    "govtrack": "https://www.govtrack.us/congress/members/300019"
+  }
+}

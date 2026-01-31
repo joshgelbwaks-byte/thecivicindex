@@ -1,0 +1,312 @@
+{
+  "bioguideId": "M001242",
+  "ids": {
+    "govtrack": 456967,
+    "opensecrets": "N00048437",
+    "fec": [
+      "S4OH00192"
+    ],
+    "wikipedia": "Bernie Moreno"
+  },
+  "name": {
+    "first": "Bernie",
+    "last": "Moreno",
+    "officialFull": "Bernie Moreno"
+  },
+  "bio": {
+    "birthday": "1967-02-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001242.jpg",
+  "websiteUrl": "https://www.moreno.senate.gov",
+  "office": "284 Russell Senate Office Building",
+  "phone": "202-224-2315",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2025-01-03",
+      "end": "2031-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.moreno.senate.gov",
+      "office": "284 Russell Senate Office Building",
+      "phone": "202-224-2315",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSBK",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK09",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Housing, Transportation, and Community Development",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK04",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Securities, Insurance, and Investment",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM34",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Telecommunications and Media",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM36",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Coast Guard, Maritime, and Fisheries",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM37",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Science, Manufacturing, and Competitiveness",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM38",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Surface Transportation, Freight, Pipelines, and Safety",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSGA",
+      "committeeName": "Senate Committee on Homeland Security and Governmental Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSGA01",
+      "committeeName": "Senate Committee on Homeland Security and Governmental Affairs - Permanent Subcommittee on Investigations",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSGA22",
+      "committeeName": "Senate Committee on Homeland Security and Governmental Affairs - Border Management, Federal Workforce, and Regulatory Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBU",
+      "committeeName": "Senate Committee on the Budget",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SCNC",
+      "committeeName": "United States Senate Caucus on International Narcotics Control",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK13",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Digital Assets",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 667,
+    "votesWithParty": 665,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.70014992503748,
+    "attendancePercent": 100,
+    "nominateDim1": 0.738,
+    "nominateDim2": 0.231,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3746-119",
+      "title": "A bill to prohibit individuals receiving public assistance from conducting remittance transfers.",
+      "introducedDate": "2026-01-29",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2026-01-29",
+      "congress": 119,
+      "type": "s",
+      "number": 3746,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3746"
+    },
+    {
+      "billId": "s3283-119",
+      "title": "Exclusive Citizenship Act of 2025",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "s",
+      "number": 3283,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3283"
+    },
+    {
+      "billId": "s3089-119",
+      "title": "STOP Act",
+      "introducedDate": "2025-10-30",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-10-30",
+      "congress": 119,
+      "type": "s",
+      "number": 3089,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3089"
+    },
+    {
+      "billId": "sres445-119",
+      "title": "A resolution congratulating President Donald J. Trump for achieving peace in the Middle East.",
+      "introducedDate": "2025-10-09",
+      "latestAction": "Referred to the Committee on Foreign Relations.",
+      "latestActionDate": "2025-10-09",
+      "congress": 119,
+      "type": "sres",
+      "number": 445,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/445"
+    },
+    {
+      "billId": "s2976-119",
+      "title": "HIRE Act",
+      "introducedDate": "2025-10-06",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-10-06",
+      "congress": 119,
+      "type": "s",
+      "number": 2976,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2976"
+    },
+    {
+      "billId": "s2973-119",
+      "title": "SHUTDOWN Act",
+      "introducedDate": "2025-10-03",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-10-03",
+      "congress": 119,
+      "type": "s",
+      "number": 2973,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2973"
+    },
+    {
+      "billId": "sres347-119",
+      "title": "A resolution expressing the sense of the Senate that the Board of Governors of the Federal Reserve System and the Federal Open Market Committee should take immediate steps to lower interest rates to support economic growth, job creation, and affordability for American families and businesses.",
+      "introducedDate": "2025-07-30",
+      "latestAction": "Referred to the Committee on Banking, Housing, and Urban Affairs. (text: CR S4909)",
+      "latestActionDate": "2025-07-30",
+      "congress": 119,
+      "type": "sres",
+      "number": 347,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/347"
+    },
+    {
+      "billId": "s2359-119",
+      "title": "SAFE HIRE Act",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-07-21",
+      "congress": 119,
+      "type": "s",
+      "number": 2359,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2359"
+    },
+    {
+      "billId": "s2320-119",
+      "title": "Compressed Gas Cylinder Safety and Oversight Improvements Act of 2025",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "s",
+      "number": 2320,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2320"
+    },
+    {
+      "billId": "sres305-119",
+      "title": "A resolution expressing the sense of the Senate concerning the nomination of President Donald John Trump for the Nobel Peace Prize.",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the Committee on Foreign Relations. (text: CR S3535-3536)",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "sres",
+      "number": 305,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/305"
+    },
+    {
+      "billId": "s1771-119",
+      "title": "Larry Henderson Act",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-05-14",
+      "congress": 119,
+      "type": "s",
+      "number": 1771,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1771"
+    },
+    {
+      "billId": "s1653-119",
+      "title": "USA CAR Act",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "s",
+      "number": 1653,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1653"
+    },
+    {
+      "billId": "s1492-119",
+      "title": "Deploying American Blockchains Act of 2025",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 195.",
+      "latestActionDate": "2025-10-21",
+      "congress": 119,
+      "type": "s",
+      "number": 1492,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1492"
+    },
+    {
+      "billId": "s1388-119",
+      "title": "PROTECT Act of 2025",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "s",
+      "number": 1388,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1388"
+    },
+    {
+      "billId": "s1219-119",
+      "title": "USA CAR Act",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-04-01",
+      "congress": 119,
+      "type": "s",
+      "number": 1219,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1219"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001242",
+    "congressGov": "https://www.congress.gov/member/bernie-moreno/M001242",
+    "govtrack": "https://www.govtrack.us/congress/members/456967",
+    "senate": "https://www.moreno.senate.gov"
+  }
+}

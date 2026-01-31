@@ -1,0 +1,89 @@
+{
+  "bioguideId": "D000620",
+  "ids": {
+    "thomas": "02133",
+    "govtrack": 412544,
+    "opensecrets": "N00033897",
+    "votesmart": 135143,
+    "fec": [
+      "H2MD06195"
+    ],
+    "cspan": 68432,
+    "icpsr": 21334,
+    "wikipedia": "John Delaney (Maryland politician)",
+    "ballotpedia": "John Delaney"
+  },
+  "name": {
+    "first": "John",
+    "middle": "K.",
+    "last": "Delaney",
+    "officialFull": "John K. Delaney"
+  },
+  "bio": {
+    "birthday": "1963-04-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000620.jpg",
+  "websiteUrl": "https://delaney.house.gov",
+  "office": "1632 Longworth House Office Building",
+  "phone": "202-225-2721",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 6,
+      "url": "http://delaney.house.gov",
+      "office": "1632 Longworth House Office Building",
+      "phone": "202-225-2721",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 6,
+      "url": "http://delaney.house.gov",
+      "office": "1632 Longworth House Office Building",
+      "phone": "202-225-2721",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://delaney.house.gov",
+      "office": "1632 Longworth House Office Building",
+      "phone": "202-225-2721",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 933,
+    "votesWithParty": 882,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.53376205787781,
+    "attendancePercent": 100,
+    "nominateDim1": -0.276,
+    "nominateDim2": 0.041,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000620",
+    "congressGov": "https://www.congress.gov/member/john-delaney/D000620",
+    "govtrack": "https://www.govtrack.us/congress/members/412544"
+  }
+}

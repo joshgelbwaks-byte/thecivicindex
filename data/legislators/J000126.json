@@ -1,0 +1,210 @@
+{
+  "bioguideId": "J000126",
+  "ids": {
+    "thomas": "00599",
+    "govtrack": 400204,
+    "opensecrets": "N00008122",
+    "votesmart": 27098,
+    "fec": [
+      "H2TX00015"
+    ],
+    "cspan": 23352,
+    "icpsr": 39305,
+    "wikipedia": "Eddie Bernice Johnson",
+    "ballotpedia": "Eddie Bernice Johnson"
+  },
+  "name": {
+    "first": "Eddie",
+    "middle": "Bernice",
+    "last": "Johnson",
+    "officialFull": "Eddie Bernice Johnson"
+  },
+  "bio": {
+    "birthday": "1935-12-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000126.jpg",
+  "websiteUrl": "https://ebjohnson.house.gov",
+  "office": "2306 Rayburn House Office Building",
+  "phone": "202-225-8885",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.house.gov/ebjohnson",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.house.gov/ebjohnson",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.house.gov/ebjohnson",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.house.gov/ebjohnson",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.house.gov/ebjohnson",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-8885",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://ebjohnson.house.gov",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-8885",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://ebjohnson.house.gov",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-8885",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "https://ebjohnson.house.gov",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-8885",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "https://ebjohnson.house.gov",
+      "office": "2306 Rayburn House Office Building",
+      "phone": "202-225-8885",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 30,
+      "url": "https://ebjohnson.house.gov",
+      "office": "2306 Rayburn House Office Building",
+      "phone": "202-225-8885",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 832,
+    "votesWithParty": 821,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.67788461538461,
+    "attendancePercent": 100,
+    "nominateDim1": -0.485,
+    "nominateDim2": 0.198,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000126",
+    "congressGov": "https://www.congress.gov/member/eddie-johnson/J000126",
+    "govtrack": "https://www.govtrack.us/congress/members/400204"
+  }
+}

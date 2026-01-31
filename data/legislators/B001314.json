@@ -1,0 +1,299 @@
+{
+  "bioguideId": "B001314",
+  "ids": {
+    "govtrack": 456888,
+    "opensecrets": "N00051369",
+    "votesmart": 53932,
+    "fec": [
+      "H2FL04211"
+    ],
+    "wikipedia": "Aaron Bean",
+    "ballotpedia": "Aaron Bean"
+  },
+  "name": {
+    "first": "Aaron",
+    "middle": "Paul",
+    "last": "Bean",
+    "officialFull": "Aaron Bean"
+  },
+  "bio": {
+    "birthday": "1967-01-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001314.jpg",
+  "websiteUrl": "https://bean.house.gov",
+  "office": "2459 Rayburn House Office Building",
+  "phone": "202-225-0123",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://bean.house.gov",
+      "office": "1239 Longworth House Office Building",
+      "phone": "202-225-0123",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://bean.house.gov",
+      "office": "2459 Rayburn House Office Building",
+      "phone": "202-225-0123",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSWM",
+      "committeeName": "House Committee on Ways and Means",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM01",
+      "committeeName": "House Committee on Ways and Means - Social Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM06",
+      "committeeName": "House Committee on Ways and Means - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM03",
+      "committeeName": "House Committee on Ways and Means - Work and Welfare",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 333,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.96541786743515,
+    "attendancePercent": 100,
+    "nominateDim1": 0.69,
+    "nominateDim2": -0.154,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6708-119",
+      "title": "ICHRA Permanency Act",
+      "introducedDate": "2025-12-15",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 6708,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6708"
+    },
+    {
+      "billId": "hr5873-119",
+      "title": "PROMPT Act",
+      "introducedDate": "2025-10-31",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 5873,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5873"
+    },
+    {
+      "billId": "hr5872-119",
+      "title": "Medical License Verification Act",
+      "introducedDate": "2025-10-31",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 5872,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5872"
+    },
+    {
+      "billId": "hr5871-119",
+      "title": "We Want Our Healthcare Money Back Act of 2025",
+      "introducedDate": "2025-10-31",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 5871,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5871"
+    },
+    {
+      "billId": "hr5455-119",
+      "title": "Aviation Funding Stability Act of 2025",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-09-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 5455,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5455"
+    },
+    {
+      "billId": "hr4755-119",
+      "title": "LEO K9 Protection Act",
+      "introducedDate": "2025-07-25",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4755,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4755"
+    },
+    {
+      "billId": "hr4311-119",
+      "title": "Delivering On Government Efficiency in Spending Act",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Ways and Means, and Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4311,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4311"
+    },
+    {
+      "billId": "hr4093-119",
+      "title": "Apples to Apples Comparison Act of 2025",
+      "introducedDate": "2025-06-24",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 4093,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4093"
+    },
+    {
+      "billId": "hr3057-119",
+      "title": "National POW/MIA Memorial and Museum Act",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3057,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3057"
+    },
+    {
+      "billId": "hr2925-119",
+      "title": "Maritime Fuel Tax Parity Act",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2925,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2925"
+    },
+    {
+      "billId": "hr2667-119",
+      "title": "Flexible Savings Arrangements for a Healthy Robust America Act",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2667,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2667"
+    },
+    {
+      "billId": "hr2030-119",
+      "title": "Maintaining Cooperative Permitting Act of 2025",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2030,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2030"
+    },
+    {
+      "billId": "hres178-119",
+      "title": "Put Your Money Where Your Mouth Is Resolution",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hres",
+      "number": 178,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/178"
+    },
+    {
+      "billId": "hr1654-119",
+      "title": "CUTS Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1654,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1654"
+    },
+    {
+      "billId": "hr1554-119",
+      "title": "Freedom from Government Competition Act of 2025",
+      "introducedDate": "2025-02-25",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-02-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 1554,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1554"
+    },
+    {
+      "billId": "hr1280-119",
+      "title": "DRAIN THE SWAMP Act",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1280,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1280"
+    },
+    {
+      "billId": "hr1279-119",
+      "title": "To amend title XIX of the Social Security Act to establish a community engagement requirement for certain individuals under the Medicaid program.",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1279,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1279"
+    },
+    {
+      "billId": "hr1049-119",
+      "title": "Transparency in Reporting of Adversarial Contributions to Education Act",
+      "introducedDate": "2025-02-06",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 1049,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1049"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001314",
+    "congressGov": "https://www.congress.gov/member/aaron-bean/B001314",
+    "govtrack": "https://www.govtrack.us/congress/members/456888",
+    "house": "https://bean.house.gov"
+  }
+}

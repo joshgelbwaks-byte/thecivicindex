@@ -1,0 +1,87 @@
+{
+  "bioguideId": "A000376",
+  "ids": {
+    "govtrack": 412828,
+    "opensecrets": "N00040989",
+    "votesmart": 177357,
+    "fec": [
+      "H8TX32098"
+    ],
+    "icpsr": 21900,
+    "wikipedia": "Colin Allred",
+    "ballotpedia": "Colin Allred"
+  },
+  "name": {
+    "first": "Colin",
+    "middle": "Z.",
+    "last": "Allred",
+    "officialFull": "Colin Z. Allred"
+  },
+  "bio": {
+    "birthday": "1983-04-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000376.jpg",
+  "websiteUrl": "https://allred.house.gov",
+  "office": "348 Cannon House Office Building",
+  "phone": "202-225-2231",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 32,
+      "url": "https://allred.house.gov",
+      "office": "328 Cannon House Office Building",
+      "phone": "202-225-2231",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 32,
+      "url": "https://allred.house.gov",
+      "office": "114 Cannon House Office Building",
+      "phone": "202-225-2231",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 32,
+      "url": "https://allred.house.gov",
+      "office": "348 Cannon House Office Building",
+      "phone": "202-225-2231",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1109,
+    "votesWithParty": 1058,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.40126239855726,
+    "attendancePercent": 100,
+    "nominateDim1": -0.422,
+    "nominateDim2": 0.723,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000376",
+    "congressGov": "https://www.congress.gov/member/colin-allred/A000376",
+    "govtrack": "https://www.govtrack.us/congress/members/412828"
+  }
+}

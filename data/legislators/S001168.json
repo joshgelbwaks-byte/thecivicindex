@@ -1,0 +1,157 @@
+{
+  "bioguideId": "S001168",
+  "ids": {
+    "thomas": "01854",
+    "govtrack": 412212,
+    "opensecrets": "N00027751",
+    "votesmart": 66575,
+    "fec": [
+      "H6MD03292"
+    ],
+    "cspan": 1022884,
+    "icpsr": 20724,
+    "wikipedia": "John Sarbanes",
+    "ballotpedia": "John Sarbanes"
+  },
+  "name": {
+    "first": "John",
+    "middle": "P.",
+    "last": "Sarbanes",
+    "officialFull": "John P. Sarbanes"
+  },
+  "bio": {
+    "birthday": "1962-05-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001168.jpg",
+  "websiteUrl": "https://sarbanes.house.gov",
+  "office": "2370 Rayburn House Office Building",
+  "phone": "202-225-4016",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://sarbanes.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://sarbanes.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://sarbanes.house.gov",
+      "office": "2444 Rayburn House Office Building",
+      "phone": "202-225-4016",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://sarbanes.house.gov",
+      "office": "2444 Rayburn House Office Building",
+      "phone": "202-225-4016",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://sarbanes.house.gov",
+      "office": "2444 Rayburn House Office Building",
+      "phone": "202-225-4016",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://sarbanes.house.gov",
+      "office": "2444 Rayburn House Office Building",
+      "phone": "202-225-4016",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://sarbanes.house.gov",
+      "office": "2370 Rayburn House Office Building",
+      "phone": "202-225-4016",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://sarbanes.house.gov",
+      "office": "2370 Rayburn House Office Building",
+      "phone": "202-225-4016",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://sarbanes.house.gov",
+      "office": "2370 Rayburn House Office Building",
+      "phone": "202-225-4016",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1086,
+    "votesWithParty": 1067,
+    "votesAgainstParty": 19,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.25046040515653,
+    "attendancePercent": 100,
+    "nominateDim1": -0.466,
+    "nominateDim2": -0.078,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001168",
+    "congressGov": "https://www.congress.gov/member/john-sarbanes/S001168",
+    "govtrack": "https://www.govtrack.us/congress/members/412212"
+  }
+}

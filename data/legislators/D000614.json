@@ -1,0 +1,113 @@
+{
+  "bioguideId": "D000614",
+  "ids": {
+    "thomas": "02072",
+    "govtrack": 412488,
+    "opensecrets": "N00030967",
+    "votesmart": 126238,
+    "fec": [
+      "H0WI07051"
+    ],
+    "cspan": 623570,
+    "icpsr": 21189,
+    "wikipedia": "Sean Duffy",
+    "ballotpedia": "Sean Duffy"
+  },
+  "name": {
+    "first": "Sean",
+    "middle": "P.",
+    "last": "Duffy",
+    "officialFull": "Sean P. Duffy"
+  },
+  "bio": {
+    "birthday": "1971-10-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000614.jpg",
+  "websiteUrl": "https://duffy.house.gov",
+  "office": "1714 Longworth House Office Building",
+  "phone": "202-225-3365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://duffy.house.gov/",
+      "office": "1208 Longworth House Office Building",
+      "phone": "202-225-3365",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://duffy.house.gov",
+      "office": "1208 Longworth House Office Building",
+      "phone": "202-225-3365",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://duffy.house.gov",
+      "office": "1208 Longworth House Office Building",
+      "phone": "202-225-3365",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://duffy.house.gov",
+      "office": "2330 Rayburn House Office Building",
+      "phone": "202-225-3365",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2019-09-23",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://duffy.house.gov",
+      "office": "1714 Longworth House Office Building",
+      "phone": "202-225-3365",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 439,
+    "votesWithParty": 393,
+    "votesAgainstParty": 46,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.52164009111617,
+    "attendancePercent": 100,
+    "nominateDim1": 0.511,
+    "nominateDim2": -0.109,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000614",
+    "congressGov": "https://www.congress.gov/member/sean-duffy/D000614",
+    "govtrack": "https://www.govtrack.us/congress/members/412488"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "bioguideId": "S001186",
+  "ids": {
+    "thomas": "02000",
+    "govtrack": 412408,
+    "opensecrets": "N00031204",
+    "votesmart": 124329,
+    "fec": [
+      "H0FL02110"
+    ],
+    "cspan": 61775,
+    "icpsr": 21114,
+    "wikipedia": "Steve Southerland (Florida politician)",
+    "ballotpedia": "Steve Southerland II"
+  },
+  "name": {
+    "first": "Steve",
+    "last": "Southerland",
+    "officialFull": "Steve Southerland II"
+  },
+  "bio": {
+    "birthday": "1965-10-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001186.jpg",
+  "websiteUrl": "http://southerland.house.gov",
+  "contactForm": "https://southerland.house.gov/index.cfm/email-me",
+  "office": "1229 Longworth House Office Building",
+  "phone": "202-225-5235",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://southerland.house.gov/",
+      "office": "1229 Longworth House Office Building",
+      "phone": "202-225-5235",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://southerland.house.gov",
+      "office": "1229 Longworth House Office Building",
+      "phone": "202-225-5235",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001186",
+    "congressGov": "https://www.congress.gov/member/steve-southerland/S001186",
+    "govtrack": "https://www.govtrack.us/congress/members/412408"
+  }
+}

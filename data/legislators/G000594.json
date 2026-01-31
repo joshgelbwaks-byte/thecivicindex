@@ -1,0 +1,350 @@
+{
+  "bioguideId": "G000594",
+  "ids": {
+    "govtrack": 456849,
+    "opensecrets": "N00044592",
+    "fec": [
+      "H0TX35015"
+    ],
+    "wikipedia": "Tony Gonzales"
+  },
+  "name": {
+    "first": "Ernest",
+    "middle": "Anthony",
+    "last": "Gonzales",
+    "nickname": "Tony",
+    "officialFull": "Tony Gonzales"
+  },
+  "bio": {
+    "birthday": "1980-10-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000594.jpg",
+  "websiteUrl": "https://gonzales.house.gov",
+  "office": "2239 Rayburn House Office Building",
+  "phone": "202-225-4511",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://gonzales.house.gov",
+      "office": "1009 Longworth House Office Building",
+      "phone": "202-225-4511",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://gonzales.house.gov",
+      "office": "2244 Rayburn House Office Building",
+      "phone": "202-225-4511",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://gonzales.house.gov",
+      "office": "2239 Rayburn House Office Building",
+      "phone": "202-225-4511",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP19",
+      "committeeName": "House Committee on Appropriations - Commerce, Justice, Science, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP20",
+      "committeeName": "House Committee on Appropriations - Transportation, Housing and Urban Development, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM11",
+      "committeeName": "House Committee on Homeland Security - Border Security and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP15",
+      "committeeName": "House Committee on Appropriations - Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM05",
+      "committeeName": "House Committee on Homeland Security - Counterterrorism and Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 335,
+    "votesWithParty": 326,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.31343283582089,
+    "attendancePercent": 100,
+    "nominateDim1": 0.35,
+    "nominateDim2": 0.229,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7285-119",
+      "title": "To amend the Homeland Security Act of 2002 to authorize the use of certain financial assistance for vehicle security enhancement upgrades, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7285,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7285"
+    },
+    {
+      "billId": "hr7098-119",
+      "title": "To amend the Homeland Security Act of 2002 to authorize the deployment and assistance of CBP relating to investigations of certain violent acts, shootings, and mass killings, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7098,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7098"
+    },
+    {
+      "billId": "hr6791-119",
+      "title": "To authorize the Land Port of Entry Community Infrastructure Program to address deficiencies in community infrastructure supportive of land ports of entry, and for other purposes.",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Ways and Means, the Judiciary, Homeland Security, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6791,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6791"
+    },
+    {
+      "billId": "hr6439-119",
+      "title": "Border Patrol Supervisors Retention Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6439,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6439"
+    },
+    {
+      "billId": "hr5948-119",
+      "title": "To designate the facility of the United States Postal Service located at 500 Sergeant Gonzales Drive in Fort Davis, Texas, as the \"Sergeant Manuel Sillas Gonzales Post Office\".",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5948,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5948"
+    },
+    {
+      "billId": "hr5949-119",
+      "title": "Rural Veterans Dental Care Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5949,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5949"
+    },
+    {
+      "billId": "hr5430-119",
+      "title": "FORTIFY Act",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5430,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5430"
+    },
+    {
+      "billId": "hr4923-119",
+      "title": "Stop Foreign Propaganda Act",
+      "introducedDate": "2025-08-08",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Financial Services, Oversight and Government Reform, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 4923,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4923"
+    },
+    {
+      "billId": "hr4848-119",
+      "title": "No Tax Treaties for Foreign Aggressors Act of 2025",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4848,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4848"
+    },
+    {
+      "billId": "hr4498-119",
+      "title": "Ensuring Continued Access to Funding for Colonias Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4498,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4498"
+    },
+    {
+      "billId": "hres570-119",
+      "title": "Commending Petty Officer 3d Class Scott Ruskan for his heroic efforts to rescue victims during the devastating flooding in central Texas.",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+      "latestActionDate": "2025-07-11",
+      "congress": 119,
+      "type": "hres",
+      "number": 570,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/570"
+    },
+    {
+      "billId": "hr4254-119",
+      "title": "Iranian Campaign Medal Act",
+      "introducedDate": "2025-06-30",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-06-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 4254,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4254"
+    },
+    {
+      "billId": "hr4177-119",
+      "title": "COPS Act",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4177,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4177"
+    },
+    {
+      "billId": "hr4034-119",
+      "title": "Protect the Permian Act of 2025",
+      "introducedDate": "2025-06-17",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4034,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4034"
+    },
+    {
+      "billId": "hr3965-119",
+      "title": "PEARL Act",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 3965,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3965"
+    },
+    {
+      "billId": "hr3844-119",
+      "title": "Texas is the New Hollywood Act of 2025",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-06-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 3844,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3844"
+    },
+    {
+      "billId": "hr3630-119",
+      "title": "IBEM Act of 2025",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3630,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3630"
+    },
+    {
+      "billId": "hr3392-119",
+      "title": "STOP Screwworms Act",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-05-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 3392,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3392"
+    },
+    {
+      "billId": "hres399-119",
+      "title": "Congratulating Gregg Popovich, former Head Coach of the San Antonio Spurs and the winningest head coach in National Basketball Association history, on his retirement.",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hres",
+      "number": 399,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/399"
+    },
+    {
+      "billId": "hr3236-119",
+      "title": "UNMASK Act",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3236,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3236"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000594",
+    "congressGov": "https://www.congress.gov/member/ernest-gonzales/G000594",
+    "govtrack": "https://www.govtrack.us/congress/members/456849",
+    "house": "https://gonzales.house.gov"
+  }
+}

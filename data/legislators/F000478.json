@@ -1,0 +1,316 @@
+{
+  "bioguideId": "F000478",
+  "ids": {
+    "govtrack": 456938,
+    "opensecrets": "N00049165",
+    "votesmart": 157265,
+    "fec": [
+      "H2SC07280"
+    ],
+    "wikipedia": "Russell Fry (politician)"
+  },
+  "name": {
+    "first": "Russell",
+    "middle": "William",
+    "last": "Fry",
+    "officialFull": "Russell Fry"
+  },
+  "bio": {
+    "birthday": "1985-01-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000478.jpg",
+  "websiteUrl": "https://fry.house.gov",
+  "office": "345 Cannon House Office Building",
+  "phone": "202-225-9895",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://fry.house.gov",
+      "office": "1626 Longworth House Office Building",
+      "phone": "202-225-9895",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://fry.house.gov",
+      "office": "345 Cannon House Office Building",
+      "phone": "202-225-9895",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU03",
+      "committeeName": "House Committee on the Judiciary - Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF17",
+      "committeeName": "House Committee on Energy and Commerce - Commerce, Manufacturing, and Trade",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 328,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.07246376811594,
+    "attendancePercent": 100,
+    "nominateDim1": 0.545,
+    "nominateDim2": -0.265,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6437-119",
+      "title": "Kids Internet Safety Partnership Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6437,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6437"
+    },
+    {
+      "billId": "hres767-119",
+      "title": "Expressing the sense of the House of Representatives that violent attacks against United States Immigration and Customs Enforcement (ICE) facilities and officers are unacceptable, must be fully condemned, and that Congress stands in support of ICE's mission to protect national security, public safety, and the enforcement of immigration laws.",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Homeland Security, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hres",
+      "number": 767,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/767"
+    },
+    {
+      "billId": "hr5358-119",
+      "title": "TRUSTED Broadband Networks Act",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 5358,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5358"
+    },
+    {
+      "billId": "hr5313-119",
+      "title": "App Store Freedom Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5313,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5313"
+    },
+    {
+      "billId": "hres624-119",
+      "title": "Honoring the life and heroic sacrifice of Mr. Anderson \"Chase\" Childers, a former Georgia police officer who selflessly sacrificed his life rescuing swimmers from a deadly rip current off the coast of South Carolina.",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hres",
+      "number": 624,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/624"
+    },
+    {
+      "billId": "hr4593-119",
+      "title": "SHOWER Act",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 4593,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4593"
+    },
+    {
+      "billId": "hr4371-119",
+      "title": "Kayla Hamilton Act",
+      "introducedDate": "2025-07-14",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4371,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4371"
+    },
+    {
+      "billId": "hr4323-119",
+      "title": "Trafficking Survivors Relief Act",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Became Public Law No: 119-73.",
+      "latestActionDate": "2026-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4323,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4323"
+    },
+    {
+      "billId": "hr4128-119",
+      "title": "CIRCUIT Act",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4128,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4128"
+    },
+    {
+      "billId": "hr3537-119",
+      "title": "Targeting Child Predators Act of 2025",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 3537,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3537"
+    },
+    {
+      "billId": "hr3340-119",
+      "title": "Modernizing Access to Our Public Oceans Act",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Ordered to be Reported by Unanimous Consent.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 3340,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3340"
+    },
+    {
+      "billId": "hr3100-119",
+      "title": "To amend the National Child Protection Act of 1993 to ensure that businesses and organizations that work with vulnerable populations are able to request background checks for their contractors who work with those populations, as well as for individuals that the businesses or organizations license or certify to provide care for those populations.",
+      "introducedDate": "2025-04-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3100,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100"
+    },
+    {
+      "billId": "hr2255-119",
+      "title": "Federal Law Enforcement Officer Service Weapon Purchase Act of 2025",
+      "introducedDate": "2025-03-21",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-05-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 2255,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2255"
+    },
+    {
+      "billId": "hr1789-119",
+      "title": "Promptly Ending Political Prosecutions and Executive Retaliation Act of 2025",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 18.",
+      "latestActionDate": "2025-03-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 1789,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1789"
+    },
+    {
+      "billId": "hr1379-119",
+      "title": "Trafficking Survivors Relief Act of 2025",
+      "introducedDate": "2025-02-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 1379,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1379"
+    },
+    {
+      "billId": "hr934-119",
+      "title": "Chinese Spy Balloon Assessment Act",
+      "introducedDate": "2025-02-04",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-02-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 934,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/934"
+    },
+    {
+      "billId": "hres1533-118",
+      "title": "Reaffirming United States support of the State of Israel one year after the October 7, 2023, attacks.",
+      "introducedDate": "2024-10-04",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2024-10-04",
+      "congress": 118,
+      "type": "hres",
+      "number": 1533,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1533"
+    },
+    {
+      "billId": "hr8304-118",
+      "title": "Protect the BALL Act of 2024",
+      "introducedDate": "2024-05-08",
+      "latestAction": "Referred to the House Committee on Education and the Workforce.",
+      "latestActionDate": "2024-05-08",
+      "congress": 118,
+      "type": "hr",
+      "number": 8304,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8304"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000478",
+    "congressGov": "https://www.congress.gov/member/russell-fry/F000478",
+    "govtrack": "https://www.govtrack.us/congress/members/456938",
+    "house": "https://fry.house.gov"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "bioguideId": "W000823",
+  "ids": {
+    "govtrack": 412764,
+    "opensecrets": "N00042403",
+    "votesmart": 182261,
+    "fec": [
+      "H8FL06148"
+    ],
+    "icpsr": 21981,
+    "wikipedia": "Michael Waltz",
+    "ballotpedia": "Michael Waltz"
+  },
+  "name": {
+    "first": "Michael",
+    "last": "Waltz",
+    "officialFull": "Michael Waltz"
+  },
+  "bio": {
+    "birthday": "1974-01-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000823.jpg",
+  "websiteUrl": "https://clerk.house.gov",
+  "office": "244 Cannon House Office Building",
+  "phone": "202-225-2706",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://waltz.house.gov",
+      "office": "216 Cannon House Office Building",
+      "phone": "202-225-2706",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://waltz.house.gov",
+      "office": "213 Cannon House Office Building",
+      "phone": "202-225-2706",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://waltz.house.gov",
+      "office": "244 Cannon House Office Building",
+      "phone": "202-225-2706",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2025-01-20",
+      "state": "FL",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://clerk.house.gov",
+      "office": "244 Cannon House Office Building",
+      "phone": "202-225-2706",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 6,
+    "votesWithParty": 6,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.452,
+    "nominateDim2": -0.113,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000823",
+    "congressGov": "https://www.congress.gov/member/michael-waltz/W000823",
+    "govtrack": "https://www.govtrack.us/congress/members/412764"
+  }
+}

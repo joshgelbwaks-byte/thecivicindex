@@ -1,0 +1,192 @@
+{
+  "bioguideId": "B000755",
+  "ids": {
+    "thomas": "01468",
+    "govtrack": 400046,
+    "opensecrets": "N00005883",
+    "votesmart": 361,
+    "fec": [
+      "H6TX08100"
+    ],
+    "cspan": 45749,
+    "icpsr": 29760,
+    "wikipedia": "Kevin Brady",
+    "ballotpedia": "Kevin Brady (Texas)"
+  },
+  "name": {
+    "first": "Kevin",
+    "middle": "P.",
+    "last": "Brady",
+    "officialFull": "Kevin Brady"
+  },
+  "bio": {
+    "birthday": "1955-04-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000755.jpg",
+  "websiteUrl": "https://kevinbrady.house.gov",
+  "office": "1011 Longworth House Office Building",
+  "phone": "202-225-4901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/brady",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/brady",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/brady",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/brady",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/brady",
+      "office": "301 Cannon House Office Building",
+      "phone": "202-225-4901",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://kevinbrady.house.gov",
+      "office": "301 Cannon House Office Building",
+      "phone": "202-225-4901",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://kevinbrady.house.gov",
+      "office": "301 Cannon House Office Building",
+      "phone": "202-225-4901",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://kevinbrady.house.gov",
+      "office": "1011 Longworth House Office Building",
+      "phone": "202-225-4901",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://kevinbrady.house.gov",
+      "office": "1011 Longworth House Office Building",
+      "phone": "202-225-4901",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://kevinbrady.house.gov",
+      "office": "1011 Longworth House Office Building",
+      "phone": "202-225-4901",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 685,
+    "votesWithParty": 658,
+    "votesAgainstParty": 27,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.05839416058394,
+    "attendancePercent": 100,
+    "nominateDim1": 0.52,
+    "nominateDim2": 0.239,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B000755",
+    "congressGov": "https://www.congress.gov/member/kevin-brady/B000755",
+    "govtrack": "https://www.govtrack.us/congress/members/400046"
+  }
+}

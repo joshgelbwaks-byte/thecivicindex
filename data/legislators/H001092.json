@@ -1,0 +1,60 @@
+{
+  "bioguideId": "H001092",
+  "ids": {
+    "govtrack": 456795,
+    "fec": [
+      "H0GA05327"
+    ],
+    "wikipedia": "Kwanza Hall",
+    "ballotpedia": "Kwanza Hall"
+  },
+  "name": {
+    "first": "Kwanza",
+    "last": "Hall",
+    "officialFull": "Kwanza Hall"
+  },
+  "bio": {
+    "birthday": "1971-05-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001092.jpg",
+  "websiteUrl": "https://hall.house.gov/",
+  "contactForm": "https://hall.house.gov/contact",
+  "office": "300 Cannon House Office Building",
+  "phone": "202-225-3801",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2020-12-03",
+      "end": "2021-01-03",
+      "state": "GA",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://hall.house.gov/",
+      "office": "300 Cannon House Office Building",
+      "phone": "202-225-3801",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 0,
+    "votesWithParty": 0,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 0,
+    "attendancePercent": 100,
+    "nominateDim1": null,
+    "nominateDim2": null,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001092",
+    "congressGov": "https://www.congress.gov/member/kwanza-hall/H001092",
+    "govtrack": "https://www.govtrack.us/congress/members/456795"
+  }
+}

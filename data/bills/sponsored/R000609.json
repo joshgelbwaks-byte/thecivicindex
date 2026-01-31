@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hr6068-119",
+    "title": "PROTECT Florida Act",
+    "introducedDate": "2025-11-17",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2025-11-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 6068,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6068"
+  },
+  {
+    "billId": "hr5699-119",
+    "title": "Fisheries Data Modernization and Accuracy Act of 2025",
+    "introducedDate": "2025-10-06",
+    "latestAction": "Subcommittee Hearings Held",
+    "latestActionDate": "2025-11-19",
+    "congress": 119,
+    "type": "hr",
+    "number": 5699,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5699"
+  },
+  {
+    "billId": "hr2577-119",
+    "title": "PLAN for School Safety Act of 2025",
+    "introducedDate": "2025-04-01",
+    "latestAction": "Referred to the House Committee on Education and Workforce.",
+    "latestActionDate": "2025-04-01",
+    "congress": 119,
+    "type": "hr",
+    "number": 2577,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2577"
+  },
+  {
+    "billId": "hr2094-119",
+    "title": "HELPER Act of 2025",
+    "introducedDate": "2025-03-14",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-03-14",
+    "congress": 119,
+    "type": "hr",
+    "number": 2094,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2094"
+  },
+  {
+    "billId": "hr1773-119",
+    "title": "Federal Firearms Licensee Protection Act of 2025",
+    "introducedDate": "2025-03-03",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-03-03",
+    "congress": 119,
+    "type": "hr",
+    "number": 1773,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1773"
+  },
+  {
+    "billId": "hr1551-119",
+    "title": "Protect and Serve Act of 2025",
+    "introducedDate": "2025-02-25",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-02-25",
+    "congress": 119,
+    "type": "hr",
+    "number": 1551,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1551"
+  },
+  {
+    "billId": "hr470-119",
+    "title": "Red Snapper Act of 2025",
+    "introducedDate": "2025-01-16",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2025-01-16",
+    "congress": 119,
+    "type": "hr",
+    "number": 470,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/470"
+  },
+  {
+    "billId": "hr6955-118",
+    "title": "Investing in Uniformed Division Leadership Act",
+    "introducedDate": "2024-01-11",
+    "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+    "latestActionDate": "2024-01-11",
+    "congress": 118,
+    "type": "hr",
+    "number": 6955,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6955"
+  },
+  {
+    "billId": "hr6613-118",
+    "title": "PLAN for School Safety Act of 2023",
+    "introducedDate": "2023-12-06",
+    "latestAction": "Referred to the House Committee on Education and the Workforce.",
+    "latestActionDate": "2023-12-06",
+    "congress": 118,
+    "type": "hr",
+    "number": 6613,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6613"
+  },
+  {
+    "billId": "hr6212-118",
+    "title": "PROTECT Florida Act",
+    "introducedDate": "2023-11-03",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2023-11-03",
+    "congress": 118,
+    "type": "hr",
+    "number": 6212,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6212"
+  },
+  {
+    "billId": "hr4587-118",
+    "title": "Red Snapper Act",
+    "introducedDate": "2023-07-12",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 606.",
+    "latestActionDate": "2024-10-25",
+    "congress": 118,
+    "type": "hr",
+    "number": 4587,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/4587"
+  },
+  {
+    "billId": "hr3458-118",
+    "title": "Reinstate Our Troops Act",
+    "introducedDate": "2023-05-18",
+    "latestAction": "Referred to the House Committee on Armed Services.",
+    "latestActionDate": "2023-05-18",
+    "congress": 118,
+    "type": "hr",
+    "number": 3458,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/3458"
+  },
+  {
+    "billId": "hr3170-118",
+    "title": "HELPER Act of 2023",
+    "introducedDate": "2023-05-10",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2023-05-10",
+    "congress": 118,
+    "type": "hr",
+    "number": 3170,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/3170"
+  },
+  {
+    "billId": "hr2620-118",
+    "title": "Federal Firearms Licensee Protection Act of 2023",
+    "introducedDate": "2023-04-13",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2023-04-13",
+    "congress": 118,
+    "type": "hr",
+    "number": 2620,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/2620"
+  },
+  {
+    "billId": "hr1366-118",
+    "title": "Keep Children and Families Safe from Lead Hazards Act of 2023",
+    "introducedDate": "2023-03-03",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2023-03-03",
+    "congress": 118,
+    "type": "hr",
+    "number": 1366,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1366"
+  },
+  {
+    "billId": "hr1044-118",
+    "title": "Maritime Fuel Tax Parity Act",
+    "introducedDate": "2023-02-14",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2023-02-14",
+    "congress": 118,
+    "type": "hr",
+    "number": 1044,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1044"
+  },
+  {
+    "billId": "hr743-118",
+    "title": "Protect and Serve Act of 2023",
+    "introducedDate": "2023-02-02",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2023-02-02",
+    "congress": 118,
+    "type": "hr",
+    "number": 743,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/743"
+  },
+  {
+    "billId": "hr9373-117",
+    "title": "To provide that the Administrator of the National Oceanic and Atmospheric Administration shall not issue an interim or final rule that includes an area closure in the South Atlantic for species managed under the Snapper-Grouper Fishery Management Plan until the South Atlantic Great Red Snapper Count study is complete and the data related to that study is integrated into the stock assessment.",
+    "introducedDate": "2022-12-01",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2022-12-01",
+    "congress": 117,
+    "type": "hr",
+    "number": 9373,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/9373"
+  },
+  {
+    "billId": "hr7809-117",
+    "title": "Communities Deserve Cops Act",
+    "introducedDate": "2022-05-18",
+    "latestAction": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+    "latestActionDate": "2022-11-01",
+    "congress": 117,
+    "type": "hr",
+    "number": 7809,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/7809"
+  },
+  {
+    "billId": "hr5707-117",
+    "title": "PROTECT Florida Act",
+    "introducedDate": "2021-10-25",
+    "latestAction": "Referred to the Subcommittee on Energy and Mineral Resources.",
+    "latestActionDate": "2021-10-29",
+    "congress": 117,
+    "type": "hr",
+    "number": 5707,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/5707"
+  }
+]

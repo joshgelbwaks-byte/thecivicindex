@@ -1,0 +1,277 @@
+{
+  "bioguideId": "H001100",
+  "ids": {
+    "govtrack": 456982,
+    "opensecrets": "N00053367",
+    "fec": [
+      "H4CO03357"
+    ],
+    "wikipedia": "Jeff Hurd (politician)"
+  },
+  "name": {
+    "first": "Jeff",
+    "middle": "Stephen",
+    "last": "Hurd",
+    "officialFull": "Jeff Hurd"
+  },
+  "bio": {
+    "birthday": "1979-08-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001100.jpg",
+  "websiteUrl": "https://hurd.house.gov",
+  "office": "1641 Longworth House Office Building",
+  "phone": "202-225-4676",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://hurd.house.gov",
+      "office": "1641 Longworth House Office Building",
+      "phone": "202-225-4676",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII06",
+      "committeeName": "House Committee on Natural Resources - Energy and Mineral Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII24",
+      "committeeName": "House Committee on Natural Resources - Indian and Insular Affairs",
+      "role": "Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY18",
+      "committeeName": "House Committee on Science, Space, and Technology - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY20",
+      "committeeName": "House Committee on Science, Space, and Technology - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 337,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.96511627906976,
+    "attendancePercent": 100,
+    "nominateDim1": 0.311,
+    "nominateDim2": 0.27,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6168-119",
+      "title": "Airport TIFIA Financing Certainty Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6168,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6168"
+    },
+    {
+      "billId": "hr5911-119",
+      "title": "Crystal Reservoir Conveyance Act",
+      "introducedDate": "2025-11-04",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-11-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5911,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5911"
+    },
+    {
+      "billId": "hr5631-119",
+      "title": "Geothermal Ombudsman for National Deployment and Optimal Reviews Act",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5631,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5631"
+    },
+    {
+      "billId": "hr5515-119",
+      "title": "Indian Trust Asset Reform Amendment Act",
+      "introducedDate": "2025-09-19",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 5515,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5515"
+    },
+    {
+      "billId": "hr4501-119",
+      "title": "Holy Sovereignty Protection Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4501,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4501"
+    },
+    {
+      "billId": "hr4500-119",
+      "title": "HELP Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-07-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 4500,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4500"
+    },
+    {
+      "billId": "hr3901-119",
+      "title": "Jurisdictional Determination Backlog Reduction Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-06-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3901,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3901"
+    },
+    {
+      "billId": "hr3857-119",
+      "title": "Snow Water Supply Forecasting Reauthorization Act of 2025",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3857,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3857"
+    },
+    {
+      "billId": "hr3421-119",
+      "title": "Gunnison Outdoor Resources Protection Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3421,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3421"
+    },
+    {
+      "billId": "hr2600-119",
+      "title": "ASCEND Act",
+      "introducedDate": "2025-04-02",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 2600,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2600"
+    },
+    {
+      "billId": "hr2316-119",
+      "title": "Wetlands Conservation and Access Improvement Act of 2025",
+      "introducedDate": "2025-03-25",
+      "latestAction": "Became Public Law No: 119-40.",
+      "latestActionDate": "2025-11-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 2316,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2316"
+    },
+    {
+      "billId": "hr1997-119",
+      "title": "Productive Public Lands Act",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-03-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1997,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1997"
+    },
+    {
+      "billId": "hr1315-119",
+      "title": "Gold King Mine Spill Compensation Act of 2025",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1315,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1315"
+    },
+    {
+      "billId": "hr1125-119",
+      "title": "LOCAL Act",
+      "introducedDate": "2025-02-07",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-02-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 1125,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1125"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001100",
+    "congressGov": "https://www.congress.gov/member/jeff-hurd/H001100",
+    "govtrack": "https://www.govtrack.us/congress/members/456982",
+    "house": "https://hurd.house.gov"
+  }
+}

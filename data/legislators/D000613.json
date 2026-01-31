@@ -1,0 +1,75 @@
+{
+  "bioguideId": "D000613",
+  "ids": {
+    "thomas": "02013",
+    "govtrack": 412420,
+    "opensecrets": "N00031103",
+    "votesmart": 116548,
+    "fec": [
+      "H0IL10302"
+    ],
+    "icpsr": 21127,
+    "wikipedia": "Bob Dold",
+    "ballotpedia": "Robert Dold"
+  },
+  "name": {
+    "first": "Bob",
+    "last": "Dold",
+    "officialFull": "Robert J. Dold"
+  },
+  "bio": {
+    "birthday": "1969-06-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000613.jpg",
+  "websiteUrl": "https://dold.house.gov",
+  "office": "221 Cannon House Office Building",
+  "phone": "202-225-4835",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://dold.house.gov/",
+      "office": "212 Cannon House Office Building",
+      "phone": "202-225-4835",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://dold.house.gov",
+      "office": "221 Cannon House Office Building",
+      "phone": "202-225-4835",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1112,
+    "votesWithParty": 970,
+    "votesAgainstParty": 142,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 87.23021582733813,
+    "attendancePercent": 100,
+    "nominateDim1": 0.176,
+    "nominateDim2": -0.207,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000613",
+    "congressGov": "https://www.congress.gov/member/bob-dold/D000613",
+    "govtrack": "https://www.govtrack.us/congress/members/412420"
+  }
+}

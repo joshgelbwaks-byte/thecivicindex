@@ -1,0 +1,155 @@
+{
+  "bioguideId": "K000405",
+  "ids": {
+    "govtrack": 457004,
+    "opensecrets": "N00053743",
+    "fec": [
+      "H4NC13116"
+    ],
+    "wikipedia": "Brad Knott"
+  },
+  "name": {
+    "first": "Brad",
+    "last": "Knott",
+    "officialFull": "Brad Knott"
+  },
+  "bio": {
+    "birthday": "1986-04-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000405.jpg",
+  "websiteUrl": "https://knott.house.gov",
+  "office": "1239 Longworth House Office Building",
+  "phone": "202-225-4531",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 13,
+      "url": "https://knott.house.gov",
+      "office": "1239 Longworth House Office Building",
+      "phone": "202-225-4531",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU08",
+      "committeeName": "House Committee on the Judiciary - Crime and Federal Government Surveillance",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM09",
+      "committeeName": "House Committee on Homeland Security - Oversight, Investigations, and Accountability",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM11",
+      "committeeName": "House Committee on Homeland Security - Border Security and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 328,
+    "votesAgainstParty": 16,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.34883720930233,
+    "attendancePercent": 100,
+    "nominateDim1": 0.896,
+    "nominateDim2": 0.256,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6267-119",
+      "title": "Aviation Supply Chain Safety and Security Digitization Act of 2025",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6267,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6267"
+    },
+    {
+      "billId": "hr4070-119",
+      "title": "Tren de Aragua Border Security Threat Assessment Act",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 4070,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4070"
+    },
+    {
+      "billId": "hr3242-119",
+      "title": "Punishing Illegal Immigrant Felons Act of 2025",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3242,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3242"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000405",
+    "congressGov": "https://www.congress.gov/member/brad-knott/K000405",
+    "govtrack": "https://www.govtrack.us/congress/members/457004",
+    "house": "https://knott.house.gov"
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "bioguideId": "D000530",
+  "ids": {
+    "govtrack": 456936,
+    "opensecrets": "N00049160",
+    "votesmart": 202954,
+    "fec": [
+      "H2PA17103"
+    ],
+    "wikipedia": "Chris Deluzio"
+  },
+  "name": {
+    "first": "Chris",
+    "middle": "Raphael",
+    "last": "Deluzio",
+    "officialFull": "Christopher R. Deluzio"
+  },
+  "bio": {
+    "birthday": "1984-07-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000530.jpg",
+  "websiteUrl": "https://deluzio.house.gov",
+  "office": "1222 Longworth House Office Building",
+  "phone": "202-225-2301",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://deluzio.house.gov",
+      "office": "1222 Longworth House Office Building",
+      "phone": "202-225-2301",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://deluzio.house.gov",
+      "office": "1222 Longworth House Office Building",
+      "phone": "202-225-2301",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW14",
+      "committeeName": "House Committee on Transportation and Infrastructure - Railroads, Pipelines, and Hazardous Materials",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS03",
+      "committeeName": "House Committee on Armed Services - Readiness",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS28",
+      "committeeName": "House Committee on Armed Services - Seapower and Projection Forces",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 334,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.25360230547551,
+    "attendancePercent": 100,
+    "nominateDim1": -0.26,
+    "nominateDim2": -0.13,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7249-119",
+      "title": "To amend the Surface Mining Control and Reclamation Act of 1977 to establish additional considerations with regard to the adequacy of permit performance bonds, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7249,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7249"
+    },
+    {
+      "billId": "hr7174-119",
+      "title": "To require the inclusion of an authorization of appropriations for the Department of Veterans Affairs in any authorization for use of military force or declaration of war.",
+      "introducedDate": "2026-01-21",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 7174,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7174"
+    },
+    {
+      "billId": "hr7011-119",
+      "title": "To require the Administrator of the Federal Railroad Administration to submit to Congress a report on the rate and causes of rail tank car pressure relief device failures, and for other purposes.",
+      "introducedDate": "2026-01-12",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 7011,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7011"
+    },
+    {
+      "billId": "hr6960-119",
+      "title": "Thomas M. Conway Veterans Access to Resources in the Workplace Act",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Veterans' Affairs, House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 6960,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6960"
+    },
+    {
+      "billId": "hr6848-119",
+      "title": "Whole Health for Veterans Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6848,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6848"
+    },
+    {
+      "billId": "hr5730-119",
+      "title": "To amend the Federal Water Pollution Control Act to reauthorize sewer overflow and stormwater reuse municipal grants.",
+      "introducedDate": "2025-10-10",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 5730,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5730"
+    },
+    {
+      "billId": "hr5570-119",
+      "title": "Rail Passenger Fairness Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 5570,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5570"
+    },
+    {
+      "billId": "hr5391-119",
+      "title": "Bipartisan Bulletproof Vest Partnership Program Expansion Act",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5391,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5391"
+    },
+    {
+      "billId": "hr5176-119",
+      "title": "Defense Industry Pricing Transparency Act",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5176,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5176"
+    },
+    {
+      "billId": "hr5137-119",
+      "title": "Defense Contractor Competition Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5137,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5137"
+    },
+    {
+      "billId": "hr5082-119",
+      "title": "Best Price for Our Military Act of 2025",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 5082,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5082"
+    },
+    {
+      "billId": "hr4790-119",
+      "title": "All Aboard Act of 2025",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-07-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 4790,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4790"
+    },
+    {
+      "billId": "hr4076-119",
+      "title": "Insurrection Act of 2025",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the Committee on Armed Services, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4076,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4076"
+    },
+    {
+      "billId": "hr3680-119",
+      "title": "No Corporate Crooks Act",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 3680,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3680"
+    },
+    {
+      "billId": "hr3532-119",
+      "title": "Striking and Locked Out Workers Healthcare Protection Act",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 3532,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3532"
+    },
+    {
+      "billId": "hr3336-119",
+      "title": "Depot Investment Reform Act of 2025",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3336,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3336"
+    },
+    {
+      "billId": "hr3139-119",
+      "title": "Public Service Worker Protection Act",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3139,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3139"
+    },
+    {
+      "billId": "hr1987-119",
+      "title": "Saving Our Veterans Lives Act of 2025",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Referred to the Subcommittee on Oversight and Investigations.",
+      "latestActionDate": "2025-05-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 1987,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1987"
+    },
+    {
+      "billId": "hr1461-119",
+      "title": "To designate the facility of the United States Postal Service located at 521 Thorn Street in Sewickley, Pennsylvania, as the \"Mary Elizabeth 'Bettie' Cole Post Office Building\".",
+      "introducedDate": "2025-02-21",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1461,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1461"
+    },
+    {
+      "billId": "hr928-119",
+      "title": "Railway Safety Act of 2025",
+      "introducedDate": "2025-02-04",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-02-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 928,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/928"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000530",
+    "congressGov": "https://www.congress.gov/member/chris-deluzio/D000530",
+    "govtrack": "https://www.govtrack.us/congress/members/456936",
+    "house": "https://deluzio.house.gov"
+  }
+}

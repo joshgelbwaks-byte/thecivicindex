@@ -1,0 +1,161 @@
+{
+  "bioguideId": "D000598",
+  "ids": {
+    "thomas": "01641",
+    "govtrack": 400097,
+    "opensecrets": "N00009604",
+    "votesmart": 8168,
+    "fec": [
+      "H0CA49055"
+    ],
+    "cspan": 85595,
+    "icpsr": 20108,
+    "wikipedia": "Susan Davis (politician)"
+  },
+  "name": {
+    "first": "Susan",
+    "middle": "A.",
+    "last": "Davis",
+    "officialFull": "Susan A. Davis"
+  },
+  "bio": {
+    "birthday": "1944-04-13",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000598.jpg",
+  "websiteUrl": "https://susandavis.house.gov",
+  "office": "1214 Longworth House Office Building",
+  "phone": "202-225-2040",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 49,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "http://www.house.gov/susandavis",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "http://www.house.gov/susandavis",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "http://www.house.gov/susandavis",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "http://www.house.gov/susandavis",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "http://www.house.gov/susandavis",
+      "office": "1526 Longworth House Office Building",
+      "phone": "202-225-2040",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "http://www.house.gov/susandavis",
+      "office": "1526 Longworth House Office Building",
+      "phone": "202-225-2040",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "http://susandavis.house.gov",
+      "office": "1214 Longworth House Office Building",
+      "phone": "202-225-2040",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "https://susandavis.house.gov",
+      "office": "1214 Longworth House Office Building",
+      "phone": "202-225-2040",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 53,
+      "url": "https://susandavis.house.gov",
+      "office": "1214 Longworth House Office Building",
+      "phone": "202-225-2040",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 800,
+    "votesWithParty": 796,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.5,
+    "attendancePercent": 100,
+    "nominateDim1": -0.343,
+    "nominateDim2": -0.103,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000598",
+    "congressGov": "https://www.congress.gov/member/susan-davis/D000598",
+    "govtrack": "https://www.govtrack.us/congress/members/400097"
+  }
+}

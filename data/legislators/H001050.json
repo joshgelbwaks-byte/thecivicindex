@@ -1,0 +1,102 @@
+{
+  "bioguideId": "H001050",
+  "ids": {
+    "thomas": "02010",
+    "govtrack": 412418,
+    "opensecrets": "N00025881",
+    "votesmart": 17745,
+    "fec": [
+      "H2HI02110",
+      "S4HI00144"
+    ],
+    "cspan": 61258,
+    "icpsr": 21124,
+    "wikipedia": "Colleen Hanabusa",
+    "ballotpedia": "Colleen Hanabusa"
+  },
+  "name": {
+    "first": "Colleen",
+    "middle": "W.",
+    "last": "Hanabusa",
+    "officialFull": "Colleen Hanabusa"
+  },
+  "bio": {
+    "birthday": "1951-05-04",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001050.jpg",
+  "websiteUrl": "https://hanabusa.house.gov",
+  "office": "422 Cannon House Office Building",
+  "phone": "202-225-2726",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://hanabusa.house.gov/",
+      "office": "238 Cannon House Office Building",
+      "phone": "202-225-2726",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://hanabusa.house.gov",
+      "office": "238 Cannon House Office Building",
+      "phone": "202-225-2726",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2016-11-14",
+      "end": "2017-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://hanabusa.house.gov/",
+      "office": "422 Cannon House Office Building",
+      "phone": "202-225-2726",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://hanabusa.house.gov",
+      "office": "422 Cannon House Office Building",
+      "phone": "202-225-2726",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 840,
+    "votesWithParty": 798,
+    "votesAgainstParty": 42,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95,
+    "attendancePercent": 100,
+    "nominateDim1": -0.37,
+    "nominateDim2": 0.004,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001050",
+    "congressGov": "https://www.congress.gov/member/colleen-hanabusa/H001050",
+    "govtrack": "https://www.govtrack.us/congress/members/412418"
+  }
+}

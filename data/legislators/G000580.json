@@ -1,0 +1,62 @@
+{
+  "bioguideId": "G000580",
+  "ids": {
+    "govtrack": 412729,
+    "opensecrets": "N00038847",
+    "votesmart": 134493,
+    "fec": [
+      "H6VA05142"
+    ],
+    "cspan": 103625,
+    "icpsr": 21721,
+    "wikipedia": "Tom Garrett (Virginia politician)"
+  },
+  "name": {
+    "first": "Thomas",
+    "last": "Garrett",
+    "officialFull": "Thomas A. Garrett, Jr."
+  },
+  "bio": {
+    "birthday": "1972-03-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000580.jpg",
+  "websiteUrl": "https://tomgarrett.house.gov",
+  "office": "415 Cannon House Office Building",
+  "phone": "202-225-4711",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://tomgarrett.house.gov",
+      "office": "415 Cannon House Office Building",
+      "phone": "202-225-4711",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 840,
+    "votesWithParty": 771,
+    "votesAgainstParty": 69,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.78571428571428,
+    "attendancePercent": 100,
+    "nominateDim1": 0.931,
+    "nominateDim2": -0.365,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000580",
+    "congressGov": "https://www.congress.gov/member/thomas-garrett/G000580",
+    "govtrack": "https://www.govtrack.us/congress/members/412729"
+  }
+}

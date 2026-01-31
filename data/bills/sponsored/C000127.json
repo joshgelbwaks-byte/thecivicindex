@@ -1,0 +1,79 @@
+[
+  {
+    "billId": "s3700-119",
+    "title": "A bill to establish an expert review panel to make recommendations for a comprehensive agency-wide safety management system at the FAA.",
+    "introducedDate": "2026-01-27",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2026-01-27",
+    "congress": 119,
+    "type": "s",
+    "number": 3700,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3700"
+  },
+  {
+    "billId": "sres578-119",
+    "title": "A resolution congratulating the University of Washington men's soccer team on winning the 2025 National Collegiate Athletic Association Division 1 Men's Soccer National Championship.",
+    "introducedDate": "2026-01-08",
+    "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S119; text: CR S118)",
+    "latestActionDate": "2026-01-08",
+    "congress": 119,
+    "type": "sres",
+    "number": 578,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/578"
+  },
+  {
+    "billId": "s2932-119",
+    "title": "Student Athlete Fairness and Enforcement Act",
+    "introducedDate": "2025-09-29",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2025-09-29",
+    "congress": 119,
+    "type": "s",
+    "number": 2932,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2932"
+  },
+  {
+    "billId": "s2581-119",
+    "title": "A bill to reauthorize the National Sea Grant College Program.",
+    "introducedDate": "2025-07-31",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2025-07-31",
+    "congress": 119,
+    "type": "s",
+    "number": 2581,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2581"
+  },
+  {
+    "billId": "s1098-119",
+    "title": "Opioid Overdose Data Collection Enhancement Act",
+    "introducedDate": "2025-03-24",
+    "latestAction": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 127.",
+    "latestActionDate": "2025-07-28",
+    "congress": 119,
+    "type": "s",
+    "number": 1098,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1098"
+  },
+  {
+    "billId": "s1985-119",
+    "title": "Safe Operations of Shared Airspace Act of 2025",
+    "introducedDate": "2025-06-05",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2025-06-05",
+    "congress": 119,
+    "type": "s",
+    "number": 1985,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1985"
+  },
+  {
+    "billId": "s2452-119",
+    "title": "Parity for Tribal Law Enforcement Act",
+    "introducedDate": "2025-07-24",
+    "latestAction": "Read twice and referred to the Committee on Indian Affairs.",
+    "latestActionDate": "2025-07-24",
+    "congress": 119,
+    "type": "s",
+    "number": 2452,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2452"
+  }
+]

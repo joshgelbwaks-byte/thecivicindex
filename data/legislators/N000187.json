@@ -1,0 +1,55 @@
+{
+  "bioguideId": "N000187",
+  "ids": {
+    "thomas": "02108",
+    "govtrack": 412518,
+    "opensecrets": "N00033509",
+    "votesmart": 16492,
+    "fec": [
+      "H2CA35118"
+    ],
+    "cspan": 69136,
+    "icpsr": 21310,
+    "wikipedia": "Gloria Negrete McLeod",
+    "ballotpedia": "Gloria Negrete McLeod"
+  },
+  "name": {
+    "first": "Gloria",
+    "last": "Negrete McLeod",
+    "officialFull": "Gloria Negrete McLeod"
+  },
+  "bio": {
+    "birthday": "1941-09-06",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000187.jpg",
+  "websiteUrl": "http://negretemcleod.house.gov",
+  "contactForm": "http://negretemcleod.house.gov/EmailGloria",
+  "office": "1641 Longworth House Office Building",
+  "phone": "202-225-6161",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 35,
+      "url": "http://negretemcleod.house.gov",
+      "office": "1641 Longworth House Office Building",
+      "phone": "202-225-6161",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000187",
+    "congressGov": "https://www.congress.gov/member/gloria-negrete mcleod/N000187",
+    "govtrack": "https://www.govtrack.us/congress/members/412518"
+  }
+}

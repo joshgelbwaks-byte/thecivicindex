@@ -1,0 +1,90 @@
+[
+  {
+    "billId": "s3748-119",
+    "title": "A bill to terminate the United States African Development Foundation.",
+    "introducedDate": "2026-01-29",
+    "latestAction": "Read twice and referred to the Committee on Foreign Relations.",
+    "latestActionDate": "2026-01-29",
+    "congress": 119,
+    "type": "s",
+    "number": 3748,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3748"
+  },
+  {
+    "billId": "s3752-119",
+    "title": "A bill to amend the National Voter Registration Act of 1993 to require proof of United States citizenship to register an individual to vote in elections for Federal office, and for other purposes.",
+    "introducedDate": "2026-01-29",
+    "latestAction": "Read twice and referred to the Committee on Rules and Administration.",
+    "latestActionDate": "2026-01-29",
+    "congress": 119,
+    "type": "s",
+    "number": 3752,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3752"
+  },
+  {
+    "billId": "s3743-119",
+    "title": "A bill to direct the Secretary of the Interior to carry out a feasibility study on a selective water withdrawal system at Glen Canyon Dam, and for other purposes.",
+    "introducedDate": "2026-01-29",
+    "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources.",
+    "latestActionDate": "2026-01-29",
+    "congress": 119,
+    "type": "s",
+    "number": 3743,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3743"
+  },
+  {
+    "billId": "s3648-119",
+    "title": "A bill to amend title II of the Social Security Act to allow disabled individuals with incurable terminal illnesses listed on the Compassionate Allowance list to receive disability insurance benefits without a waiting period, to prohibit concurrent receipt of disability insurance benefits and unemployment insurance, and for other purposes.",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3648,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3648"
+  },
+  {
+    "billId": "s356-114",
+    "title": "Electronic Communications Privacy Act Amendments Act of 2015",
+    "introducedDate": "2015-02-04",
+    "latestAction": "Committee on the Judiciary. Hearings held. Hearings printed: S.Hrg. 114-911.",
+    "latestActionDate": "2015-09-16",
+    "congress": 114,
+    "type": "s",
+    "number": 356,
+    "url": "https://www.congress.gov/bill/114th-congress/senate-bill/356"
+  },
+  {
+    "billId": "s3567-119",
+    "title": "Cartel Marque and Reprisal Authorization Act of 2025",
+    "introducedDate": "2025-12-18",
+    "latestAction": "Read twice and referred to the Committee on Foreign Relations.",
+    "latestActionDate": "2025-12-18",
+    "congress": 119,
+    "type": "s",
+    "number": 3567,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3567"
+  },
+  {
+    "billId": "sres567-119",
+    "title": "A resolution expressing that any attempt by foreign entities to censor or penalize constitutionally protected speech of United States persons shall be opposed.",
+    "introducedDate": "2025-12-17",
+    "latestAction": "Referred to the Committee on Foreign Relations.",
+    "latestActionDate": "2025-12-17",
+    "congress": 119,
+    "type": "sres",
+    "number": 567,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/567"
+  },
+  {
+    "billId": "s3494-119",
+    "title": "Auto Data Privacy and Autonomy Act",
+    "introducedDate": "2025-12-16",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2025-12-16",
+    "congress": 119,
+    "type": "s",
+    "number": 3494,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3494"
+  }
+]

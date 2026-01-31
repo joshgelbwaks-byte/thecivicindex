@@ -1,0 +1,369 @@
+{
+  "bioguideId": "M000194",
+  "ids": {
+    "govtrack": 456843,
+    "opensecrets": "N00035670",
+    "votesmart": 146076,
+    "fec": [
+      "H0SC01394"
+    ],
+    "wikipedia": "Nancy Mace",
+    "ballotpedia": "Nancy Mace"
+  },
+  "name": {
+    "first": "Nancy",
+    "middle": "Ruth",
+    "last": "Mace",
+    "officialFull": "Nancy Mace"
+  },
+  "bio": {
+    "birthday": "1977-12-04",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M000194.jpg",
+  "websiteUrl": "https://mace.house.gov",
+  "office": "1728 Longworth House Office Building",
+  "phone": "202-225-3176",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mace.house.gov",
+      "office": "212 Cannon House Office Building",
+      "phone": "202-225-3176",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mace.house.gov",
+      "office": "1728 Longworth House Office Building",
+      "phone": "202-225-3176",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mace.house.gov",
+      "office": "1728 Longworth House Office Building",
+      "phone": "202-225-3176",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR09",
+      "committeeName": "House Committee on Veterans' Affairs - Disability Assistance and Memorial Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO12",
+      "committeeName": "House Committee on Oversight and Government Reform - Cybersecurity, Information Technology, and Government Innovation",
+      "role": "Chairwoman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO33",
+      "committeeName": "House Committee on Oversight and Government Reform - Federal Law Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS26",
+      "committeeName": "House Committee on Armed Services - Intelligence and Special Operations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS28",
+      "committeeName": "House Committee on Armed Services - Seapower and Projection Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS02",
+      "committeeName": "House Committee on Armed Services - Military Personnel",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR11",
+      "committeeName": "House Committee on Veterans' Affairs - Technology Modernization",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 334,
+    "votesWithParty": 312,
+    "votesAgainstParty": 22,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.41317365269461,
+    "attendancePercent": 100,
+    "nominateDim1": 0.348,
+    "nominateDim2": -0.291,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7293-119",
+      "title": "To prohibit covered sex offenders from obtaining children through surrogacy, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7293,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7293"
+    },
+    {
+      "billId": "hr7222-119",
+      "title": "To amend the Internal Revenue Code of 1986 to include watercraft as applicable passenger vehicles for purpose of deducting personal loan interest.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7222,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7222"
+    },
+    {
+      "billId": "hr7068-119",
+      "title": "No Convicts Running the Capital Act",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 7068,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7068"
+    },
+    {
+      "billId": "hr7067-119",
+      "title": "No Violent Criminals in the Federal Workforce Act",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 7067,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7067"
+    },
+    {
+      "billId": "hr6982-119",
+      "title": "Preventing Prosecutors from Protecting Predators Act of 2026",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 6982,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6982"
+    },
+    {
+      "billId": "hr6871-119",
+      "title": "Preventing the Recognition of Terrorist States Act of 2025",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Armed Services, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6871,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6871"
+    },
+    {
+      "billId": "hr6801-119",
+      "title": "American Citizenship Healthcare Integrity Act of 2025",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6801,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6801"
+    },
+    {
+      "billId": "hr6755-119",
+      "title": "Accountable Leadership for Veterans Act of 2025",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6755,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6755"
+    },
+    {
+      "billId": "hr6654-119",
+      "title": "VAMOSA Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6654,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6654"
+    },
+    {
+      "billId": "hr6578-119",
+      "title": "Charlie Kirk Freedom of Speech Plaza Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 6578,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6578"
+    },
+    {
+      "billId": "hr6457-119",
+      "title": "FAIR Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6457,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6457"
+    },
+    {
+      "billId": "hr6362-119",
+      "title": "Tax Fairness for Abuse Survivors Act",
+      "introducedDate": "2025-12-02",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6362,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6362"
+    },
+    {
+      "billId": "hr6209-119",
+      "title": "American Hemp Protection Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6209,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6209"
+    },
+    {
+      "billId": "hres893-119",
+      "title": "Censuring Representative Cory Mills of Florida and removing him from the Committee on Armed Services and the Committee on Foreign Affairs.",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hres",
+      "number": 893,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/893"
+    },
+    {
+      "billId": "hr6150-119",
+      "title": "Protect American Fisheries Act of 2025",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6150,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6150"
+    },
+    {
+      "billId": "hr5592-119",
+      "title": "Childhood Genital Mutilation Prevention Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5592,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5592"
+    },
+    {
+      "billId": "hr5474-119",
+      "title": "No DEI in DC Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5474,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5474"
+    },
+    {
+      "billId": "hr5405-119",
+      "title": "Government Shutdown Prevention Act of 2025",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Referred to the House Committee on Appropriations.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5405,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5405"
+    },
+    {
+      "billId": "hres713-119",
+      "title": "Censuring Representative Ilhan Omar of Minnesota and removing her from the Committee on Education and Workforce and the Committee on the Budget.",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 713,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/713"
+    },
+    {
+      "billId": "hconres48-119",
+      "title": "Authorizing the use of the rotunda of the Capitol for the lying in honor of the remains of the late Charles James Kirk, a lifelong advocate for freedom of speech, civil political discourse, and the political engagement of youth.",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hconres",
+      "number": 48,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/48"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M000194",
+    "congressGov": "https://www.congress.gov/member/nancy-mace/M000194",
+    "govtrack": "https://www.govtrack.us/congress/members/456843",
+    "house": "https://mace.house.gov"
+  }
+}

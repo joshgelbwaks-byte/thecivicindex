@@ -1,0 +1,191 @@
+{
+  "bioguideId": "C000266",
+  "ids": {
+    "thomas": "00186",
+    "govtrack": 400071,
+    "opensecrets": "N00003689",
+    "votesmart": 21790,
+    "fec": [
+      "H8OH01043"
+    ],
+    "cspan": 36705,
+    "icpsr": 29550,
+    "wikipedia": "Steve Chabot",
+    "ballotpedia": "Steve Chabot"
+  },
+  "name": {
+    "first": "Steve",
+    "middle": "J.",
+    "last": "Chabot",
+    "officialFull": "Steve Chabot"
+  },
+  "bio": {
+    "birthday": "1953-01-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000266.jpg",
+  "websiteUrl": "https://chabot.house.gov",
+  "office": "2408 Rayburn House Office Building",
+  "phone": "202-225-2216",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/chabot",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/chabot",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/chabot",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://chabot.house.gov/",
+      "office": "2351 Rayburn House Office Building",
+      "phone": "202-225-2216",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://chabot.house.gov",
+      "office": "2371 Rayburn House Office Building",
+      "phone": "202-225-2216",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://chabot.house.gov",
+      "office": "2371 Rayburn House Office Building",
+      "phone": "202-225-2216",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://chabot.house.gov",
+      "office": "2371 Rayburn House Office Building",
+      "phone": "202-225-2216",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://chabot.house.gov",
+      "office": "2408 Rayburn House Office Building",
+      "phone": "202-225-2216",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://chabot.house.gov",
+      "office": "2408 Rayburn House Office Building",
+      "phone": "202-225-2216",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 838,
+    "votesWithParty": 773,
+    "votesAgainstParty": 65,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.24343675417661,
+    "attendancePercent": 100,
+    "nominateDim1": 0.542,
+    "nominateDim2": -0.137,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000266",
+    "congressGov": "https://www.congress.gov/member/steve-chabot/C000266",
+    "govtrack": "https://www.govtrack.us/congress/members/400071"
+  }
+}

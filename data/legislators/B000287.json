@@ -1,0 +1,185 @@
+{
+  "bioguideId": "B000287",
+  "ids": {
+    "thomas": "00070",
+    "govtrack": 400021,
+    "opensecrets": "N00009774",
+    "votesmart": 26754,
+    "fec": [
+      "H2CA30143"
+    ],
+    "cspan": 26567,
+    "icpsr": 29316,
+    "wikipedia": "Xavier Becerra",
+    "ballotpedia": "Xavier Becerra"
+  },
+  "name": {
+    "first": "Xavier",
+    "last": "Becerra",
+    "officialFull": "Xavier Becerra"
+  },
+  "bio": {
+    "birthday": "1958-01-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000287.jpg",
+  "websiteUrl": "https://becerra.house.gov",
+  "office": "1226 Longworth House Office Building",
+  "phone": "202-225-6235",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 31,
+      "url": "http://www.house.gov/becerra",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 31,
+      "url": "http://www.house.gov/becerra",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 31,
+      "url": "http://becerra.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 31,
+      "url": "http://becerra.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 31,
+      "url": "http://becerra.house.gov",
+      "office": "1226 Longworth House Office Building",
+      "phone": "202-225-6235",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 34,
+      "url": "http://becerra.house.gov",
+      "office": "1226 Longworth House Office Building",
+      "phone": "202-225-6235",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 34,
+      "url": "http://becerra.house.gov",
+      "office": "1226 Longworth House Office Building",
+      "phone": "202-225-6235",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2017-01-24",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 34,
+      "url": "https://becerra.house.gov",
+      "office": "1226 Longworth House Office Building",
+      "phone": "202-225-6235",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 18,
+    "votesWithParty": 18,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.512,
+    "nominateDim2": -0.283,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B000287",
+    "congressGov": "https://www.congress.gov/member/xavier-becerra/B000287",
+    "govtrack": "https://www.govtrack.us/congress/members/400021"
+  }
+}

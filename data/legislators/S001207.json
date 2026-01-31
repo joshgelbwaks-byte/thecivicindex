@@ -1,0 +1,98 @@
+{
+  "bioguideId": "S001207",
+  "ids": {
+    "govtrack": 412799,
+    "opensecrets": "N00041154",
+    "votesmart": 179651,
+    "fec": [
+      "H8NJ11142"
+    ],
+    "icpsr": 21964,
+    "wikipedia": "Mikie Sherrill",
+    "ballotpedia": "Mikie Sherrill"
+  },
+  "name": {
+    "first": "Mikie",
+    "last": "Sherrill",
+    "officialFull": "Mikie Sherrill"
+  },
+  "bio": {
+    "birthday": "1972-01-19",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001207.jpg",
+  "websiteUrl": "https://sherrill.house.gov",
+  "office": "1427 Longworth House Office Building",
+  "phone": "202-225-5034",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://sherrill.house.gov",
+      "office": "1208 Longworth House Office Building",
+      "phone": "202-225-5034",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://sherrill.house.gov",
+      "office": "1414 Longworth House Office Building",
+      "phone": "202-225-5034",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://sherrill.house.gov",
+      "office": "1427 Longworth House Office Building",
+      "phone": "202-225-5034",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2025-11-20",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://sherrill.house.gov",
+      "office": "1427 Longworth House Office Building",
+      "phone": "202-225-5034",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 116,
+    "votesWithParty": 114,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.27586206896551,
+    "attendancePercent": 100,
+    "nominateDim1": -0.234,
+    "nominateDim2": 0.243,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001207",
+    "congressGov": "https://www.congress.gov/member/mikie-sherrill/S001207",
+    "govtrack": "https://www.govtrack.us/congress/members/412799"
+  }
+}

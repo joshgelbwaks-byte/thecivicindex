@@ -1,0 +1,150 @@
+{
+  "bioguideId": "M000702",
+  "ids": {
+    "thomas": "00802",
+    "govtrack": 300073,
+    "opensecrets": "N00001945",
+    "votesmart": 53304,
+    "fec": [
+      "S6MD00140"
+    ],
+    "cspan": 1396,
+    "icpsr": 14440,
+    "wikipedia": "Barbara Mikulski",
+    "ballotpedia": "Barbara Mikulski"
+  },
+  "name": {
+    "first": "Barbara",
+    "middle": "A.",
+    "last": "Mikulski",
+    "officialFull": "Barbara A. Mikulski"
+  },
+  "bio": {
+    "birthday": "1936-07-20",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M000702.jpg",
+  "websiteUrl": "https://www.mikulski.senate.gov",
+  "contactForm": "http://www.mikulski.senate.gov/contact/shareyouropinion.cfm",
+  "office": "503 Hart Senate Office Building",
+  "phone": "202-224-4654",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1977-01-04",
+      "end": "1979-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 95
+    },
+    {
+      "type": "rep",
+      "start": "1979-01-15",
+      "end": "1981-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 96
+    },
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 99
+    },
+    {
+      "type": "sen",
+      "start": "1987-01-06",
+      "end": "1993-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 100
+    },
+    {
+      "type": "sen",
+      "start": "1993-01-05",
+      "end": "1999-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1999-01-06",
+      "end": "2005-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://mikulski.senate.gov/",
+      "congress": 106
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://mikulski.senate.gov/",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.mikulski.senate.gov",
+      "office": "503 Hart Senate Office Building",
+      "phone": "202-224-4654",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 399,
+    "votesWithParty": 379,
+    "votesAgainstParty": 20,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.9874686716792,
+    "attendancePercent": 100,
+    "nominateDim1": -0.37,
+    "nominateDim2": -0.128,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M000702",
+    "congressGov": "https://www.congress.gov/member/barbara-mikulski/M000702",
+    "govtrack": "https://www.govtrack.us/congress/members/300073"
+  }
+}

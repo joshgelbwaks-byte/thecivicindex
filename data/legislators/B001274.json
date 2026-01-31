@@ -1,0 +1,124 @@
+{
+  "bioguideId": "B001274",
+  "ids": {
+    "thomas": "01987",
+    "govtrack": 412395,
+    "opensecrets": "N00030910",
+    "votesmart": 121610,
+    "fec": [
+      "H0AL05163"
+    ],
+    "cspan": 94888,
+    "icpsr": 21193,
+    "wikipedia": "Mo Brooks",
+    "ballotpedia": "Mo Brooks"
+  },
+  "name": {
+    "first": "Mo",
+    "last": "Brooks",
+    "officialFull": "Mo Brooks"
+  },
+  "bio": {
+    "birthday": "1954-04-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001274.jpg",
+  "websiteUrl": "https://brooks.house.gov",
+  "office": "2185 Rayburn House Office Building",
+  "phone": "202-225-4801",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://brooks.house.gov/",
+      "office": "1641 Longworth House Office Building",
+      "phone": "202-225-4801",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://brooks.house.gov",
+      "office": "1230 Longworth House Office Building",
+      "phone": "202-225-4801",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://brooks.house.gov",
+      "office": "1230 Longworth House Office Building",
+      "phone": "202-225-4801",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://brooks.house.gov",
+      "office": "2400 Rayburn House Office Building",
+      "phone": "202-225-4801",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://brooks.house.gov",
+      "office": "2246 Rayburn House Office Building",
+      "phone": "202-225-4801",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://brooks.house.gov",
+      "office": "2185 Rayburn House Office Building",
+      "phone": "202-225-4801",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 817,
+    "votesWithParty": 737,
+    "votesAgainstParty": 80,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.20807833537332,
+    "attendancePercent": 100,
+    "nominateDim1": 0.652,
+    "nominateDim2": -0.417,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001274",
+    "congressGov": "https://www.congress.gov/member/mo-brooks/B001274",
+    "govtrack": "https://www.govtrack.us/congress/members/412395"
+  }
+}

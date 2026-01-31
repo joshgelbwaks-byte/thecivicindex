@@ -1,0 +1,339 @@
+{
+  "bioguideId": "S001218",
+  "ids": {
+    "govtrack": 456861,
+    "opensecrets": "N00047871",
+    "votesmart": 180789,
+    "fec": [
+      "H2NM01144"
+    ],
+    "wikipedia": "Melanie Stansbury",
+    "ballotpedia": "Melanie Ann Stansbury"
+  },
+  "name": {
+    "first": "Melanie",
+    "middle": "Ann",
+    "last": "Stansbury",
+    "officialFull": "Melanie A. Stansbury"
+  },
+  "bio": {
+    "birthday": "1979-01-31",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001218.jpg",
+  "websiteUrl": "https://stansbury.house.gov",
+  "office": "1421 Longworth House Office Building",
+  "phone": "202-225-6316",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-06-14",
+      "end": "2023-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://stansbury.house.gov",
+      "office": "1421 Longworth House Office Building",
+      "phone": "202-225-6316",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://stansbury.house.gov",
+      "office": "1421 Longworth House Office Building",
+      "phone": "202-225-6316",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://stansbury.house.gov",
+      "office": "1421 Longworth House Office Building",
+      "phone": "202-225-6316",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII13",
+      "committeeName": "House Committee on Natural Resources - Water, Wildlife and Fisheries",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII10",
+      "committeeName": "House Committee on Natural Resources - Federal Lands",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO16",
+      "committeeName": "House Committee on Oversight and Government Reform - Delivering on Government Efficiency",
+      "role": "Ranking Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 337,
+    "votesWithParty": 333,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.81305637982196,
+    "attendancePercent": 100,
+    "nominateDim1": -0.442,
+    "nominateDim2": -0.217,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6989-119",
+      "title": "Public Health Nursing Act",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 6989,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6989"
+    },
+    {
+      "billId": "hr6896-119",
+      "title": "Federal Facilities Protection and Oversight Act of 2025",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6896,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6896"
+    },
+    {
+      "billId": "hr6700-119",
+      "title": "TALENTS Act",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6700,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6700"
+    },
+    {
+      "billId": "hr6674-119",
+      "title": "CLAIM Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6674,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6674"
+    },
+    {
+      "billId": "hr6162-119",
+      "title": "Albuquerque Indian School Act of 2025",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6162,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6162"
+    },
+    {
+      "billId": "hr6070-119",
+      "title": "Community Connect Grant Program Act of 2025",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6070,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6070"
+    },
+    {
+      "billId": "hr5982-119",
+      "title": "Veteran Benefits Enhancement Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-11-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5982,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5982"
+    },
+    {
+      "billId": "hr5983-119",
+      "title": "National Resilience and Recovery Fund Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-11-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5983,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5983"
+    },
+    {
+      "billId": "hr5860-119",
+      "title": "SNAP BACK Act.",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the Committee on Appropriations, and in addition to the Committees on Agriculture, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 5860,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5860"
+    },
+    {
+      "billId": "hr5825-119",
+      "title": "Tribal Housing Innovation Act",
+      "introducedDate": "2025-10-24",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-10-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 5825,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5825"
+    },
+    {
+      "billId": "hr5824-119",
+      "title": "Tribal Affordable Housing Act",
+      "introducedDate": "2025-10-24",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-10-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 5824,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5824"
+    },
+    {
+      "billId": "hr4734-119",
+      "title": "Hands Off Our Social Security Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4734,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4734"
+    },
+    {
+      "billId": "hr3670-119",
+      "title": "IHS Provider Expansion Act",
+      "introducedDate": "2025-06-02",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3670,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3670"
+    },
+    {
+      "billId": "hconres34-119",
+      "title": "Expressing the need for the Senate to provide advice and consent to ratification of the United Nations Convention on Biological Diversity.",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-05-29",
+      "congress": 119,
+      "type": "hconres",
+      "number": 34,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/34"
+    },
+    {
+      "billId": "hr2894-119",
+      "title": "SEER Act of 2025",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2894,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2894"
+    },
+    {
+      "billId": "hr2893-119",
+      "title": "Buffalo Tract Protection Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2893,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2893"
+    },
+    {
+      "billId": "hres286-119",
+      "title": "Of inquiry requesting the President to transmit certain documents relating to the dangerous, unaccountable use of AI by the United States DOGE Service to jeopardize the private information and essential services of the American people.",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Committee Consideration and Mark-up Session Held",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hres",
+      "number": 286,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/286"
+    },
+    {
+      "billId": "hr2467-119",
+      "title": "America's Red Rock Wilderness Act",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2467,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2467"
+    },
+    {
+      "billId": "hr1811-119",
+      "title": "Judicial Ethics Enforcement Act of 2025",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1811,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1811"
+    },
+    {
+      "billId": "hr1145-119",
+      "title": "Nobody Elected Elon Musk Act",
+      "introducedDate": "2025-02-07",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 1145,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1145"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001218",
+    "congressGov": "https://www.congress.gov/member/melanie-stansbury/S001218",
+    "govtrack": "https://www.govtrack.us/congress/members/456861",
+    "house": "https://stansbury.house.gov"
+  }
+}

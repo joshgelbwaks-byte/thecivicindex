@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hr6096-119",
+    "title": "NEST Act",
+    "introducedDate": "2025-11-18",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-11-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 6096,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6096"
+  },
+  {
+    "billId": "hr5473-119",
+    "title": "Farm Rescue Act of 2025",
+    "introducedDate": "2025-09-18",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2025-09-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 5473,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5473"
+  },
+  {
+    "billId": "hr3982-119",
+    "title": "To establish a Tariff Response and Damages to Exports fund, and for other purposes.",
+    "introducedDate": "2025-06-12",
+    "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-06-12",
+    "congress": 119,
+    "type": "hr",
+    "number": 3982,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3982"
+  },
+  {
+    "billId": "hr3453-119",
+    "title": "Empower Charter School Educators to Lead Act",
+    "introducedDate": "2025-05-15",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 379.",
+    "latestActionDate": "2026-01-13",
+    "congress": 119,
+    "type": "hr",
+    "number": 3453,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3453"
+  },
+  {
+    "billId": "hr2728-119",
+    "title": "GREATER Act",
+    "introducedDate": "2025-04-08",
+    "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+    "latestActionDate": "2025-04-08",
+    "congress": 119,
+    "type": "hr",
+    "number": 2728,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2728"
+  },
+  {
+    "billId": "hres218-119",
+    "title": "Recognizing and honoring teachers who have earned or maintained National Board Certification.",
+    "introducedDate": "2025-03-11",
+    "latestAction": "Referred to the House Committee on Education and Workforce.",
+    "latestActionDate": "2025-03-11",
+    "congress": 119,
+    "type": "hres",
+    "number": 218,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/218"
+  },
+  {
+    "billId": "hr1011-119",
+    "title": "Emergency Conservation Program Improvement Act of 2025",
+    "introducedDate": "2025-02-05",
+    "latestAction": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+    "latestActionDate": "2025-03-07",
+    "congress": 119,
+    "type": "hr",
+    "number": 1011,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1011"
+  },
+  {
+    "billId": "hr441-119",
+    "title": "Drought Assistance Improvement Act",
+    "introducedDate": "2025-01-15",
+    "latestAction": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
+    "latestActionDate": "2025-02-14",
+    "congress": 119,
+    "type": "hr",
+    "number": 441,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/441"
+  },
+  {
+    "billId": "hr442-119",
+    "title": "Quality Loss Adjustment Improvement for Farmers Act",
+    "introducedDate": "2025-01-15",
+    "latestAction": "Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.",
+    "latestActionDate": "2025-02-14",
+    "congress": 119,
+    "type": "hr",
+    "number": 442,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/442"
+  },
+  {
+    "billId": "hr8715-118",
+    "title": "NEST Act",
+    "introducedDate": "2024-06-12",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2024-06-12",
+    "congress": 118,
+    "type": "hr",
+    "number": 8715,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8715"
+  },
+  {
+    "billId": "hr8436-118",
+    "title": "Quality Loss Adjustment Improvement for Farmers Act",
+    "introducedDate": "2024-05-16",
+    "latestAction": "Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.",
+    "latestActionDate": "2024-09-03",
+    "congress": 118,
+    "type": "hr",
+    "number": 8436,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8436"
+  },
+  {
+    "billId": "hres977-118",
+    "title": "Recognizing the importance and contributions of National Board Certified Teachers.",
+    "introducedDate": "2024-01-22",
+    "latestAction": "Referred to the House Committee on Education and the Workforce.",
+    "latestActionDate": "2024-01-22",
+    "congress": 118,
+    "type": "hres",
+    "number": 977,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/977"
+  },
+  {
+    "billId": "hr6717-118",
+    "title": "Emergency Conservation Program Improvement Act of 2023",
+    "introducedDate": "2023-12-12",
+    "latestAction": "Referred to the Subcommittee on Forestry.",
+    "latestActionDate": "2024-01-25",
+    "congress": 118,
+    "type": "hr",
+    "number": 6717,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6717"
+  },
+  {
+    "billId": "hr6418-118",
+    "title": "Empower Charter School Educators to Lead Act",
+    "introducedDate": "2023-11-15",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 449.",
+    "latestActionDate": "2024-06-04",
+    "congress": 118,
+    "type": "hr",
+    "number": 6418,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6418"
+  },
+  {
+    "billId": "hr5691-118",
+    "title": "Drought Assistance Improvement Act",
+    "introducedDate": "2023-09-26",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2023-09-26",
+    "congress": 118,
+    "type": "hr",
+    "number": 5691,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/5691"
+  },
+  {
+    "billId": "hr5-118",
+    "title": "Parents Bill of Rights Act",
+    "introducedDate": "2023-03-01",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2023-03-27",
+    "congress": 118,
+    "type": "hr",
+    "number": 5,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/5"
+  },
+  {
+    "billId": "hr6056-117",
+    "title": "Parents Bill of Rights Act",
+    "introducedDate": "2021-11-19",
+    "latestAction": "Referred to the House Committee on Education and Labor.",
+    "latestActionDate": "2021-11-19",
+    "congress": 117,
+    "type": "hr",
+    "number": 6056,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056"
+  },
+  {
+    "billId": "hr4738-117",
+    "title": "COVID–19 American History Project Act",
+    "introducedDate": "2021-07-28",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Rules and Administration.",
+    "latestActionDate": "2022-03-30",
+    "congress": 117,
+    "type": "hr",
+    "number": 4738,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/4738"
+  },
+  {
+    "billId": "hr4913-117",
+    "title": "To amend the Indian Health Care Improvement Act to expand the Purchased/Referred Care Delivery Area for the Tunica-Biloxi Tribe of Louisiana to include Brazoria County and Harris County in the State of Texas, and for other purposes.",
+    "introducedDate": "2021-08-03",
+    "latestAction": "Referred to the Subcommittee for Indigenous Peoples of the United States.",
+    "latestActionDate": "2021-08-18",
+    "congress": 117,
+    "type": "hr",
+    "number": 4913,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/4913"
+  },
+  {
+    "billId": "hr4912-117",
+    "title": "CCP Businesses Registered Agent Act",
+    "introducedDate": "2021-08-03",
+    "latestAction": "Referred to the Subcommittee on Courts, Intellectual Property, and the Internet.",
+    "latestActionDate": "2022-11-01",
+    "congress": 117,
+    "type": "hr",
+    "number": 4912,
+    "url": "https://www.congress.gov/bill/117th-congress/house-bill/4912"
+  }
+]

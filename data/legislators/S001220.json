@@ -1,0 +1,327 @@
+{
+  "bioguideId": "S001220",
+  "ids": {
+    "govtrack": 456878,
+    "opensecrets": "N00048145",
+    "votesmart": 81485,
+    "fec": [
+      "H2AL05102"
+    ],
+    "wikipedia": "Dale Strong",
+    "ballotpedia": "Dale Strong"
+  },
+  "name": {
+    "first": "Dale",
+    "last": "Strong",
+    "officialFull": "Dale W. Strong"
+  },
+  "bio": {
+    "birthday": "1970-05-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001220.jpg",
+  "websiteUrl": "https://strong.house.gov",
+  "office": "449 Cannon House Office Building",
+  "phone": "202-225-4801",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://strong.house.gov",
+      "office": "1337 Longworth House Office Building",
+      "phone": "202-225-4801",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://strong.house.gov",
+      "office": "449 Cannon House Office Building",
+      "phone": "202-225-4801",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP19",
+      "committeeName": "House Committee on Appropriations - Commerce, Justice, Science, and Related Agencies",
+      "role": "Vice Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP20",
+      "committeeName": "House Committee on Appropriations - Transportation, Housing and Urban Development, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP24",
+      "committeeName": "House Committee on Appropriations - Legislative Branch",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM09",
+      "committeeName": "House Committee on Homeland Security - Oversight, Investigations, and Accountability",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM12",
+      "committeeName": "House Committee on Homeland Security - Emergency Management and Technology",
+      "role": "Chairman",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 342,
+    "votesWithParty": 332,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.07602339181285,
+    "attendancePercent": 100,
+    "nominateDim1": 0.602,
+    "nominateDim2": 0.368,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr5447-119",
+      "title": "SPACEPORT Act",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5447,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5447"
+    },
+    {
+      "billId": "hres560-119",
+      "title": "Commemorating the 65th anniversary of the Marshall Space Flight Center and recognizing its continued leadership in the development of the Space Launch System and human space exploration.",
+      "introducedDate": "2025-06-27",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hres",
+      "number": 560,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/560"
+    },
+    {
+      "billId": "hr3312-119",
+      "title": "SERVICE Act of 2025",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3312,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3312"
+    },
+    {
+      "billId": "hr1438-119",
+      "title": "Protecting America’s Agricultural Land from Foreign Harm Act of 2025",
+      "introducedDate": "2025-02-18",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committees on Foreign Affairs, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 1438,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1438"
+    },
+    {
+      "billId": "hr1351-119",
+      "title": "Promoting American Patriotism In Our Schools Act",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1351,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1351"
+    },
+    {
+      "billId": "hr1146-119",
+      "title": "No More Funding for NPR Act of 2025",
+      "introducedDate": "2025-02-07",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-02-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 1146,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1146"
+    },
+    {
+      "billId": "hr901-119",
+      "title": "Research Security and Accountability in DHS Act",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 901,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/901"
+    },
+    {
+      "billId": "hr707-119",
+      "title": "Deport Illegal Voters Act of 2025",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 707,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/707"
+    },
+    {
+      "billId": "hr706-119",
+      "title": "DHS Biodetection Improvement Act",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-03-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 706,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/706"
+    },
+    {
+      "billId": "hr709-119",
+      "title": "National Training Center for Counter-Unmanned Aircraft Systems Act",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-01-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 709,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/709"
+    },
+    {
+      "billId": "hr708-119",
+      "title": "SHIELD Against CCP Act",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 708,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/708"
+    },
+    {
+      "billId": "hres37-119",
+      "title": "Recognizing the 4th anniversary of the Trump administration's Secretary of the Air Force announcing Redstone Arsenal in Huntsville, Alabama, as the preferred location for United States Space Command Headquarters.",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hres",
+      "number": 37,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/37"
+    },
+    {
+      "billId": "hr10464-118",
+      "title": "SPACEPORT Act",
+      "introducedDate": "2024-12-17",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 10464,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10464"
+    },
+    {
+      "billId": "hr10101-118",
+      "title": "Huntsville Federal Courthouse Conveyance Act",
+      "introducedDate": "2024-11-05",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2024-11-06",
+      "congress": 118,
+      "type": "hr",
+      "number": 10101,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10101"
+    },
+    {
+      "billId": "hr10081-118",
+      "title": "Deport Illegal Voters Act of 2024",
+      "introducedDate": "2024-11-01",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-11-01",
+      "congress": 118,
+      "type": "hr",
+      "number": 10081,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10081"
+    },
+    {
+      "billId": "hr9710-118",
+      "title": "Small Modular Reactor Demonstration Act of 2024",
+      "introducedDate": "2024-09-19",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2024-09-25",
+      "congress": 118,
+      "type": "hr",
+      "number": 9710,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9710"
+    },
+    {
+      "billId": "hr9668-118",
+      "title": "SHIELD Against CCP Act",
+      "introducedDate": "2024-09-18",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2024-12-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 9668,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9668"
+    },
+    {
+      "billId": "hr8590-118",
+      "title": "National Training Center for Counter-Unmanned Aircraft Systems Act",
+      "introducedDate": "2024-05-31",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-05-31",
+      "congress": 118,
+      "type": "hr",
+      "number": 8590,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8590"
+    },
+    {
+      "billId": "hr8140-118",
+      "title": "SERVICE Act of 2024",
+      "introducedDate": "2024-04-26",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-04-26",
+      "congress": 118,
+      "type": "hr",
+      "number": 8140,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8140"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001220",
+    "congressGov": "https://www.congress.gov/member/dale-strong/S001220",
+    "govtrack": "https://www.govtrack.us/congress/members/456878",
+    "house": "https://strong.house.gov"
+  }
+}

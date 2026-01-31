@@ -1,0 +1,154 @@
+{
+  "bioguideId": "F000449",
+  "ids": {
+    "thomas": "01793",
+    "govtrack": 400640,
+    "opensecrets": "N00026631",
+    "votesmart": 41929,
+    "fec": [
+      "H4NE01064"
+    ],
+    "cspan": 1013049,
+    "icpsr": 20518,
+    "wikipedia": "Jeff Fortenberry",
+    "ballotpedia": "Jeff Fortenberry"
+  },
+  "name": {
+    "first": "Jeff",
+    "middle": "Lane",
+    "last": "Fortenberry",
+    "officialFull": "Jeff Fortenberry"
+  },
+  "bio": {
+    "birthday": "1960-12-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000449.jpg",
+  "websiteUrl": "https://fortenberry.house.gov",
+  "office": "1514 Longworth House Office Building",
+  "phone": "202-225-4806",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://fortenberry.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://fortenberry.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://fortenberry.house.gov",
+      "office": "1514 Longworth House Office Building",
+      "phone": "202-225-4806",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://fortenberry.house.gov",
+      "office": "1514 Longworth House Office Building",
+      "phone": "202-225-4806",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://fortenberry.house.gov",
+      "office": "1514 Longworth House Office Building",
+      "phone": "202-225-4806",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://fortenberry.house.gov",
+      "office": "1514 Longworth House Office Building",
+      "phone": "202-225-4806",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://fortenberry.house.gov",
+      "office": "1514 Longworth House Office Building",
+      "phone": "202-225-4806",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-03-31",
+      "state": "NE",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://fortenberry.house.gov",
+      "office": "1514 Longworth House Office Building",
+      "phone": "202-225-4806",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 436,
+    "votesWithParty": 415,
+    "votesAgainstParty": 21,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.18348623853211,
+    "attendancePercent": 100,
+    "nominateDim1": 0.304,
+    "nominateDim2": -0.061,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000449",
+    "congressGov": "https://www.congress.gov/member/jeff-fortenberry/F000449",
+    "govtrack": "https://www.govtrack.us/congress/members/400640"
+  }
+}

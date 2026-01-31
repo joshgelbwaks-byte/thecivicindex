@@ -1,0 +1,356 @@
+{
+  "bioguideId": "M001212",
+  "ids": {
+    "govtrack": 456800,
+    "opensecrets": "N00041295",
+    "votesmart": 121792,
+    "fec": [
+      "H8AL02171"
+    ],
+    "wikipedia": "Barry Moore (American politician)",
+    "ballotpedia": "Barry Moore (Alabama)"
+  },
+  "name": {
+    "first": "Barry",
+    "last": "Moore",
+    "officialFull": "Barry Moore"
+  },
+  "bio": {
+    "birthday": "1966-09-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001212.jpg",
+  "websiteUrl": "https://barrymoore.house.gov",
+  "office": "1511 Longworth House Office Building",
+  "phone": "202-225-2901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://barrymoore.house.gov",
+      "office": "1504 Longworth House Office Building",
+      "phone": "202-225-2901",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://barrymoore.house.gov",
+      "office": "1504 Longworth House Office Building",
+      "phone": "202-225-2901",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://barrymoore.house.gov",
+      "office": "1511 Longworth House Office Building",
+      "phone": "202-225-2901",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG15",
+      "committeeName": "House Committee on Agriculture - Forestry and Horticulture",
+      "role": "Vice Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG16",
+      "committeeName": "House Committee on Agriculture - General Farm Commodities, Risk Management, and Credit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG29",
+      "committeeName": "House Committee on Agriculture - Livestock, Dairy, and Poultry",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU08",
+      "committeeName": "House Committee on the Judiciary - Crime and Federal Government Surveillance",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU13",
+      "committeeName": "House Committee on the Judiciary - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 338,
+    "votesWithParty": 322,
+    "votesAgainstParty": 16,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.26627218934911,
+    "attendancePercent": 100,
+    "nominateDim1": 0.643,
+    "nominateDim2": -0.247,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7000-119",
+      "title": "Freedom to Fuel Act",
+      "introducedDate": "2026-01-09",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 7000,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7000"
+    },
+    {
+      "billId": "hr6581-119",
+      "title": "Safeguarding US Rulemaking Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 6581,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6581"
+    },
+    {
+      "billId": "hr6155-119",
+      "title": "Federal Carjacking Enforcement Act",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6155,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6155"
+    },
+    {
+      "billId": "hr5969-119",
+      "title": "LABEL Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5969,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5969"
+    },
+    {
+      "billId": "hr5647-119",
+      "title": "Advocates for Families Act of 2025",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5647,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5647"
+    },
+    {
+      "billId": "hr5331-119",
+      "title": "Auto Bailout Accident Victims Recovery Act of 2025",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5331,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5331"
+    },
+    {
+      "billId": "hr5152-119",
+      "title": "BOP Release Card ID Act of 2025",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5152,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5152"
+    },
+    {
+      "billId": "hr4087-119",
+      "title": "Define to Defeat Act of 2025",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4087,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4087"
+    },
+    {
+      "billId": "hr3921-119",
+      "title": "STOP CSAM Act of 2025",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3921,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3921"
+    },
+    {
+      "billId": "hr3457-119",
+      "title": "To amend the Food Security Act of 1985 with respect to the feral swine eradication and control program, and for other purposes.",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3457,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3457"
+    },
+    {
+      "billId": "hr3406-119",
+      "title": "Readiness Over Wokeness Act",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-05-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 3406,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3406"
+    },
+    {
+      "billId": "hr3195-119",
+      "title": "To amend the Small Business Act to include surviving children in the definition of small business concern owned and controlled by service-disabled veterans, and for other purposes.",
+      "introducedDate": "2025-05-05",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2025-05-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3195,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3195"
+    },
+    {
+      "billId": "hres373-119",
+      "title": "Expressing support for the month of May as \"Fallen Heroes Memorial Month\".",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hres",
+      "number": 373,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/373"
+    },
+    {
+      "billId": "hr2915-119",
+      "title": "Why Does the IRS Need Guns Act",
+      "introducedDate": "2025-04-14",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2915,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2915"
+    },
+    {
+      "billId": "hres330-119",
+      "title": "Commending Volkert, Inc. on the occasion of its 100th anniversary and its century of service to the State of Alabama and the United States.",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 330,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/330"
+    },
+    {
+      "billId": "hr2691-119",
+      "title": "To abolish the Department of Education and to provide funding directly to States for elementary and secondary education, and for other purposes.",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2691,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2691"
+    },
+    {
+      "billId": "hr2379-119",
+      "title": "Farmers’ Market Expansion Act of 2025",
+      "introducedDate": "2025-03-26",
+      "latestAction": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
+      "latestActionDate": "2025-04-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2379,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2379"
+    },
+    {
+      "billId": "hr2307-119",
+      "title": "To establish the Commission on National Agricultural Statistics Service Modernization to modernize the data collection and reporting processes of the National Agricultural Statistics Service, and for other purposes.",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "latestActionDate": "2025-04-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2307,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2307"
+    },
+    {
+      "billId": "hr2069-119",
+      "title": "Stop Secret Spending Act of 2025",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2069,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2069"
+    },
+    {
+      "billId": "hr875-119",
+      "title": "Jeremy and Angel Seay and Sergeant Brandon Mendoza Protect Our Communities from DUIs Act of 2025",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 875,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/875"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001212",
+    "congressGov": "https://www.congress.gov/member/barry-moore/M001212",
+    "govtrack": "https://www.govtrack.us/congress/members/456800",
+    "house": "https://barrymoore.house.gov"
+  }
+}

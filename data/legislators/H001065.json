@@ -1,0 +1,100 @@
+{
+  "bioguideId": "H001065",
+  "ids": {
+    "thomas": "02143",
+    "govtrack": 412553,
+    "opensecrets": "N00033399",
+    "votesmart": 136462,
+    "fec": [
+      "H2NC13110"
+    ],
+    "cspan": 623728,
+    "icpsr": 21349,
+    "wikipedia": "George Holding",
+    "ballotpedia": "George E.B. Holding"
+  },
+  "name": {
+    "first": "George",
+    "last": "Holding",
+    "officialFull": "George Holding"
+  },
+  "bio": {
+    "birthday": "1968-04-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001065.jpg",
+  "websiteUrl": "https://holding.house.gov",
+  "office": "1110 Longworth House Office Building",
+  "phone": "202-225-3032",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 13,
+      "url": "http://holding.house.gov",
+      "office": "507 Cannon House Office Building",
+      "phone": "202-225-3032",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 13,
+      "url": "http://holding.house.gov",
+      "office": "507 Cannon House Office Building",
+      "phone": "202-225-3032",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://holding.house.gov",
+      "office": "1110 Longworth House Office Building",
+      "phone": "202-225-3032",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://holding.house.gov",
+      "office": "1110 Longworth House Office Building",
+      "phone": "202-225-3032",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 702,
+    "votesWithParty": 669,
+    "votesAgainstParty": 33,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.2991452991453,
+    "attendancePercent": 100,
+    "nominateDim1": 0.604,
+    "nominateDim2": 0.165,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001065",
+    "congressGov": "https://www.congress.gov/member/george-holding/H001065",
+    "govtrack": "https://www.govtrack.us/congress/members/412553"
+  }
+}

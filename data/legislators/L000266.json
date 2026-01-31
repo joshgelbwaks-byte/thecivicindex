@@ -1,0 +1,74 @@
+{
+  "bioguideId": "L000266",
+  "ids": {
+    "govtrack": 456824,
+    "opensecrets": "N00044232",
+    "votesmart": 107024,
+    "fec": [
+      "H0KS02188"
+    ],
+    "wikipedia": "Jake LaTurner",
+    "ballotpedia": "Jacob LaTurner"
+  },
+  "name": {
+    "first": "Jacob",
+    "last": "LaTurner",
+    "nickname": "Jake",
+    "officialFull": "Jake LaTurner"
+  },
+  "bio": {
+    "birthday": "1988-02-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000266.jpg",
+  "websiteUrl": "https://laturner.house.gov",
+  "office": "2441 Rayburn House Office Building",
+  "phone": "202-225-6601",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://laturner.house.gov",
+      "office": "1630 Longworth House Office Building",
+      "phone": "202-225-6601",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://laturner.house.gov",
+      "office": "2441 Rayburn House Office Building",
+      "phone": "202-225-6601",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1086,
+    "votesWithParty": 1033,
+    "votesAgainstParty": 53,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.11970534069981,
+    "attendancePercent": 100,
+    "nominateDim1": 0.468,
+    "nominateDim2": 0.445,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000266",
+    "congressGov": "https://www.congress.gov/member/jacob-laturner/L000266",
+    "govtrack": "https://www.govtrack.us/congress/members/456824"
+  }
+}

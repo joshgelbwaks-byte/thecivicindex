@@ -1,0 +1,123 @@
+{
+  "bioguideId": "R000146",
+  "ids": {
+    "thomas": "00952",
+    "govtrack": 300082,
+    "opensecrets": "N00009922",
+    "votesmart": 53320,
+    "fec": [
+      "S6NV00028"
+    ],
+    "cspan": 1683,
+    "icpsr": 15054,
+    "wikipedia": "Harry Reid",
+    "ballotpedia": "Harry Reid"
+  },
+  "name": {
+    "first": "Harry",
+    "middle": "M.",
+    "last": "Reid",
+    "officialFull": "Harry Reid"
+  },
+  "bio": {
+    "birthday": "1939-12-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000146.jpg",
+  "websiteUrl": "http://www.reid.senate.gov",
+  "contactForm": "http://www.reid.senate.gov/contact",
+  "office": "522 Hart Senate Office Building",
+  "phone": "202-224-3542",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 99
+    },
+    {
+      "type": "sen",
+      "start": "1987-01-06",
+      "end": "1993-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 100
+    },
+    {
+      "type": "sen",
+      "start": "1993-01-05",
+      "end": "1999-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "class": 3,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1999-01-06",
+      "end": "2005-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://reid.senate.gov/",
+      "congress": 106
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "class": 3,
+      "url": "http://reid.senate.gov/",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "http://www.reid.senate.gov",
+      "office": "522 Hart Senate Office Building",
+      "phone": "202-224-3542",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 364,
+    "votesWithParty": 329,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.38461538461539,
+    "attendancePercent": 100,
+    "nominateDim1": -0.276,
+    "nominateDim2": 0.258,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000146",
+    "congressGov": "https://www.congress.gov/member/harry-reid/R000146",
+    "govtrack": "https://www.govtrack.us/congress/members/300082"
+  }
+}

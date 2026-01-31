@@ -1,0 +1,66 @@
+{
+  "bioguideId": "H001069",
+  "ids": {
+    "thomas": "02174",
+    "govtrack": 412554,
+    "opensecrets": "N00033782",
+    "votesmart": 41716,
+    "fec": [
+      "S2ND00099"
+    ],
+    "cspan": 95414,
+    "icpsr": 41303,
+    "wikipedia": "Heidi Heitkamp",
+    "ballotpedia": "Heidi Heitkamp"
+  },
+  "name": {
+    "first": "Heidi",
+    "last": "Heitkamp",
+    "officialFull": "Heidi Heitkamp"
+  },
+  "bio": {
+    "birthday": "1955-10-30",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001069.jpg",
+  "websiteUrl": "https://www.heitkamp.senate.gov/public",
+  "contactForm": "http://www.heitkamp.senate.gov/public/index.cfm/contact",
+  "office": "516 Hart Senate Office Building",
+  "phone": "202-224-2043",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "ND",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "junior",
+      "url": "https://www.heitkamp.senate.gov/public",
+      "office": "516 Hart Senate Office Building",
+      "phone": "202-224-2043",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 508,
+    "votesWithParty": 484,
+    "votesAgainstParty": 24,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.2755905511811,
+    "attendancePercent": 100,
+    "nominateDim1": -0.122,
+    "nominateDim2": 0.399,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001069",
+    "congressGov": "https://www.congress.gov/member/heidi-heitkamp/H001069",
+    "govtrack": "https://www.govtrack.us/congress/members/412554"
+  }
+}

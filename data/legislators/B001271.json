@@ -1,0 +1,89 @@
+{
+  "bioguideId": "B001271",
+  "ids": {
+    "thomas": "02027",
+    "govtrack": 412436,
+    "opensecrets": "N00031934",
+    "votesmart": 123056,
+    "fec": [
+      "H0MI01088"
+    ],
+    "cspan": 61860,
+    "icpsr": 21141,
+    "wikipedia": "Dan Benishek",
+    "ballotpedia": "Dan Benishek"
+  },
+  "name": {
+    "first": "Dan",
+    "last": "Benishek",
+    "officialFull": "Dan Benishek"
+  },
+  "bio": {
+    "birthday": "1952-04-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001271.jpg",
+  "websiteUrl": "http://benishek.house.gov",
+  "contactForm": "https://benishek.house.gov/contact-me/email-me",
+  "office": "514 Cannon House Office Building",
+  "phone": "202-225-4735",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://benishek.house.gov/",
+      "office": "514 Cannon House Office Building",
+      "phone": "202-225-4735",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://benishek.house.gov",
+      "office": "514 Cannon House Office Building",
+      "phone": "202-225-4735",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://benishek.house.gov",
+      "office": "514 Cannon House Office Building",
+      "phone": "202-225-4735",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1122,
+    "votesWithParty": 1017,
+    "votesAgainstParty": 105,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.64171122994652,
+    "attendancePercent": 100,
+    "nominateDim1": 0.491,
+    "nominateDim2": -0.15,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001271",
+    "congressGov": "https://www.congress.gov/member/dan-benishek/B001271",
+    "govtrack": "https://www.govtrack.us/congress/members/412436"
+  }
+}

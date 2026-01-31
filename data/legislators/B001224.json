@@ -1,0 +1,73 @@
+{
+  "bioguideId": "B001224",
+  "ids": {
+    "govtrack": 456829,
+    "opensecrets": "N00039373",
+    "votesmart": 169020,
+    "fec": [
+      "H8MO01143"
+    ],
+    "wikipedia": "Cori Bush",
+    "ballotpedia": "Cori Bush"
+  },
+  "name": {
+    "first": "Cori",
+    "last": "Bush",
+    "officialFull": "Cori Bush"
+  },
+  "bio": {
+    "birthday": "1976-07-21",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001224.jpg",
+  "websiteUrl": "https://bush.house.gov",
+  "office": "2463 Rayburn House Office Building",
+  "phone": "202-225-2406",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://bush.house.gov",
+      "office": "563 Cannon House Office Building",
+      "phone": "202-225-2406",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://bush.house.gov",
+      "office": "2463 Rayburn House Office Building",
+      "phone": "202-225-2406",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 897,
+    "votesWithParty": 879,
+    "votesAgainstParty": 18,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.9933110367893,
+    "attendancePercent": 100,
+    "nominateDim1": -0.247,
+    "nominateDim2": -0.969,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001224",
+    "congressGov": "https://www.congress.gov/member/cori-bush/B001224",
+    "govtrack": "https://www.govtrack.us/congress/members/456829"
+  }
+}

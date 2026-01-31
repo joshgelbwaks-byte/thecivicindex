@@ -1,0 +1,160 @@
+{
+  "bioguideId": "C001137",
+  "ids": {
+    "govtrack": 456983,
+    "opensecrets": "N00028132",
+    "fec": [
+      "H6CO05142"
+    ],
+    "wikipedia": "Jeff Crank"
+  },
+  "name": {
+    "first": "Jeff",
+    "middle": "George",
+    "last": "Crank",
+    "officialFull": "Jeff Crank"
+  },
+  "bio": {
+    "birthday": "1967-01-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001137.jpg",
+  "websiteUrl": "https://crank.house.gov",
+  "office": "1029 Longworth House Office Building",
+  "phone": "202-225-4422",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://crank.house.gov",
+      "office": "1029 Longworth House Office Building",
+      "phone": "202-225-4422",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII06",
+      "committeeName": "House Committee on Natural Resources - Energy and Mineral Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII13",
+      "committeeName": "House Committee on Natural Resources - Water, Wildlife and Fisheries",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS29",
+      "committeeName": "House Committee on Armed Services - Strategic Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS35",
+      "committeeName": "House Committee on Armed Services - Cyber, Information Technologies, and Innovation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS02",
+      "committeeName": "House Committee on Armed Services - Military Personnel",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 332,
+    "votesAgainstParty": 15,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.67723342939482,
+    "attendancePercent": 100,
+    "nominateDim1": 0.633,
+    "nominateDim2": -0.216,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7282-119",
+      "title": "To incentivize States not to enact costly, burdensome, and unreasonable energy code housing policies, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7282,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7282"
+    },
+    {
+      "billId": "hr4075-119",
+      "title": "Fire Weather Development Act of 2025",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4075,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4075"
+    },
+    {
+      "billId": "hres295-119",
+      "title": "Expressing Support for the President's Actions to Safeguard National Security and Eliminate Threats from Foreign Terrorist Organizations.",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hres",
+      "number": 295,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/295"
+    },
+    {
+      "billId": "hr1984-119",
+      "title": "BLOC Act",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-03-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1984,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1984"
+    },
+    {
+      "billId": "hr1913-119",
+      "title": "BLOC Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-03-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1913,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1913"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001137",
+    "congressGov": "https://www.congress.gov/member/jeff-crank/C001137",
+    "govtrack": "https://www.govtrack.us/congress/members/456983",
+    "house": "https://crank.house.gov"
+  }
+}

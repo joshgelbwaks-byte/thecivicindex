@@ -1,0 +1,137 @@
+{
+  "bioguideId": "B001135",
+  "ids": {
+    "thomas": "00153",
+    "govtrack": 400054,
+    "opensecrets": "N00002221",
+    "votesmart": 21787,
+    "fec": [
+      "S4NC00089",
+      "H2NC05074"
+    ],
+    "cspan": 31054,
+    "icpsr": 29548,
+    "wikipedia": "Richard Burr",
+    "ballotpedia": "Richard Burr"
+  },
+  "name": {
+    "first": "Richard",
+    "middle": "M.",
+    "last": "Burr",
+    "officialFull": "Richard Burr"
+  },
+  "bio": {
+    "birthday": "1955-11-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001135.jpg",
+  "websiteUrl": "https://www.burr.senate.gov",
+  "contactForm": "https://www.burr.senate.gov/contact",
+  "office": "217 Russell Senate Office Building",
+  "phone": "202-224-3154",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 5,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 5,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 5,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 5,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/burr",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "class": 3,
+      "url": "http://burr.senate.gov",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "http://www.burr.senate.gov",
+      "office": "217 Russell Senate Office Building",
+      "phone": "202-224-3154",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2023-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.burr.senate.gov",
+      "office": "217 Russell Senate Office Building",
+      "phone": "202-224-3154",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 775,
+    "votesWithParty": 675,
+    "votesAgainstParty": 100,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 87.09677419354838,
+    "attendancePercent": 100,
+    "nominateDim1": 0.435,
+    "nominateDim2": -0.07,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001135",
+    "congressGov": "https://www.congress.gov/member/richard-burr/B001135",
+    "govtrack": "https://www.govtrack.us/congress/members/400054"
+  }
+}

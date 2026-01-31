@@ -1,0 +1,124 @@
+{
+  "bioguideId": "S001192",
+  "ids": {
+    "thomas": "02168",
+    "govtrack": 412581,
+    "opensecrets": "N00033932",
+    "votesmart": 135930,
+    "fec": [
+      "H2UT02324"
+    ],
+    "cspan": 68466,
+    "icpsr": 21367,
+    "wikipedia": "Chris Stewart (politician)",
+    "ballotpedia": "Chris Stewart (Utah)"
+  },
+  "name": {
+    "first": "Chris",
+    "last": "Stewart",
+    "officialFull": "Chris Stewart"
+  },
+  "bio": {
+    "birthday": "1960-07-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001192.jpg",
+  "websiteUrl": "https://stewart.house.gov",
+  "office": "166 Cannon House Office Building",
+  "phone": "202-225-9730",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://stewart.house.gov",
+      "office": "323 Cannon House Office Building",
+      "phone": "202-225-9730",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://stewart.house.gov",
+      "office": "323 Cannon House Office Building",
+      "phone": "202-225-9730",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://stewart.house.gov",
+      "office": "323 Cannon House Office Building",
+      "phone": "202-225-9730",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://stewart.house.gov",
+      "office": "2242 Rayburn House Office Building",
+      "phone": "202-225-9730",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://stewart.house.gov",
+      "office": "166 Cannon House Office Building",
+      "phone": "202-225-9730",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2023-09-15",
+      "state": "UT",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://stewart.house.gov",
+      "office": "166 Cannon House Office Building",
+      "phone": "202-225-9730",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 336,
+    "votesWithParty": 327,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.32142857142857,
+    "attendancePercent": 100,
+    "nominateDim1": 0.499,
+    "nominateDim2": 0.167,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001192",
+    "congressGov": "https://www.congress.gov/member/chris-stewart/S001192",
+    "govtrack": "https://www.govtrack.us/congress/members/412581"
+  }
+}

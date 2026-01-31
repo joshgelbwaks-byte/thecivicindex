@@ -1,0 +1,61 @@
+{
+  "bioguideId": "S001222",
+  "ids": {
+    "govtrack": 456921,
+    "votesmart": 191234,
+    "fec": [
+      "H0NY03083"
+    ],
+    "wikipedia": "George Santos",
+    "ballotpedia": "George Devolder-Santos"
+  },
+  "name": {
+    "first": "George",
+    "middle": "Anthony Devolder",
+    "last": "Santos",
+    "officialFull": "George Santos"
+  },
+  "bio": {
+    "birthday": "1988-07-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001222.jpg",
+  "websiteUrl": "https://santos.house.gov/",
+  "office": "1117 Longworth House Office Building",
+  "phone": "202-225-3335",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2023-12-01",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://santos.house.gov/",
+      "office": "1117 Longworth House Office Building",
+      "phone": "202-225-3335",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 580,
+    "votesWithParty": 533,
+    "votesAgainstParty": 47,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.89655172413794,
+    "attendancePercent": 100,
+    "nominateDim1": 0.473,
+    "nominateDim2": -0.421,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001222",
+    "congressGov": "https://www.congress.gov/member/george-santos/S001222",
+    "govtrack": "https://www.govtrack.us/congress/members/456921"
+  }
+}

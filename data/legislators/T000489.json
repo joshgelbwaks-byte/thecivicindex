@@ -1,0 +1,58 @@
+{
+  "bioguideId": "T000489",
+  "ids": {
+    "govtrack": 457022,
+    "fec": [
+      "H4TX18237"
+    ],
+    "wikipedia": "Sylvester Turner"
+  },
+  "name": {
+    "first": "Sylvester",
+    "last": "Turner",
+    "officialFull": "Sylvester Turner"
+  },
+  "bio": {
+    "birthday": "1954-09-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000489.jpg",
+  "websiteUrl": "https://sylvesterturner.house.gov",
+  "office": "1318 Longworth House Office Building",
+  "phone": "202-225-3816",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2025-03-04",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 18,
+      "url": "https://sylvesterturner.house.gov",
+      "office": "1318 Longworth House Office Building",
+      "phone": "202-225-3816",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 39,
+    "votesWithParty": 38,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.43589743589743,
+    "attendancePercent": 100,
+    "nominateDim1": -0.746,
+    "nominateDim2": 0.666,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000489",
+    "congressGov": "https://www.congress.gov/member/sylvester-turner/T000489",
+    "govtrack": "https://www.govtrack.us/congress/members/457022"
+  }
+}

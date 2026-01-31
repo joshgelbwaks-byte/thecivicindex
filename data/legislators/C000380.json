@@ -1,0 +1,133 @@
+{
+  "bioguideId": "C000380",
+  "ids": {
+    "thomas": "01474",
+    "govtrack": 400073,
+    "opensecrets": "N00000133",
+    "votesmart": 1032,
+    "fec": [
+      "H4VI00054"
+    ],
+    "cspan": 48879,
+    "wikipedia": "Donna Christensen",
+    "ballotpedia": "Donna Christensen"
+  },
+  "name": {
+    "first": "Donna",
+    "middle": "M.",
+    "last": "Christensen",
+    "officialFull": "Donna M. Christensen"
+  },
+  "bio": {
+    "birthday": "1945-09-19",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000380.jpg",
+  "websiteUrl": "http://donnachristensen.house.gov",
+  "contactForm": "https://donnachristensen.house.gov/contact-me/email-me",
+  "office": "1510 Longworth House Office Building",
+  "phone": "202-225-1790",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/christian-christensen",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/christian-christensen",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/christian-christensen",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.house.gov/christian-christensen",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://www.donnachristensen.house.gov/",
+      "phone": "202-225-1790",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://donnachristensen.house.gov",
+      "office": "1510 Longworth House Office Building",
+      "phone": "202-225-1790",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000380",
+    "congressGov": "https://www.congress.gov/member/donna-christensen/C000380",
+    "govtrack": "https://www.govtrack.us/congress/members/400073"
+  }
+}

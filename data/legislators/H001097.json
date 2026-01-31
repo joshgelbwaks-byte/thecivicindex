@@ -1,0 +1,58 @@
+{
+  "bioguideId": "H001097",
+  "ids": {
+    "govtrack": 456961,
+    "wikipedia": "George Helmy",
+    "ballotpedia": "George Helmy"
+  },
+  "name": {
+    "first": "George",
+    "middle": "S.",
+    "last": "Helmy",
+    "officialFull": "George S. Helmy"
+  },
+  "bio": {
+    "birthday": "1979-10-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001097.jpg",
+  "websiteUrl": "https://www.helmy.senate.gov",
+  "office": "528 Hart Senate Office Building",
+  "phone": "202-224-4744",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2024-09-09",
+      "end": "2024-12-08",
+      "state": "NJ",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "junior",
+      "url": "https://www.helmy.senate.gov",
+      "office": "528 Hart Senate Office Building",
+      "phone": "202-224-4744",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 86,
+    "votesWithParty": 85,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.83720930232558,
+    "attendancePercent": 100,
+    "nominateDim1": -0.347,
+    "nominateDim2": -0.308,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001097",
+    "congressGov": "https://www.congress.gov/member/george-helmy/H001097",
+    "govtrack": "https://www.govtrack.us/congress/members/456961"
+  }
+}

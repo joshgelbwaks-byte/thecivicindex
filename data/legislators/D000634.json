@@ -1,0 +1,325 @@
+{
+  "bioguideId": "D000634",
+  "ids": {
+    "govtrack": 457000,
+    "opensecrets": "N00041283",
+    "fec": [
+      "H4MT02098"
+    ],
+    "wikipedia": "Troy Downing"
+  },
+  "name": {
+    "first": "Troy",
+    "middle": "Bryan",
+    "last": "Downing",
+    "officialFull": "Troy Downing"
+  },
+  "bio": {
+    "birthday": "1967-03-04",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000634.jpg",
+  "websiteUrl": "https://downing.house.gov",
+  "office": "1529 Longworth House Office Building",
+  "phone": "202-225-3211",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://downing.house.gov",
+      "office": "1529 Longworth House Office Building",
+      "phone": "202-225-3211",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM22",
+      "committeeName": "House Committee on Small Business - Innovation, Entrepreneurship, and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM24",
+      "committeeName": "House Committee on Small Business - Oversight, Investigations, and Regulations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA21",
+      "committeeName": "House Committee on Financial Services - Digital Assets, Financial Technology, and Artificial Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA16",
+      "committeeName": "House Committee on Financial Services - Capital Markets",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 337,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.11815561959655,
+    "attendancePercent": 100,
+    "nominateDim1": 0.842,
+    "nominateDim2": 0.41,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7250-119",
+      "title": "To reauthorize the Fort Peck Reservation Rural Water System Act of 2000.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7250,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7250"
+    },
+    {
+      "billId": "hr7130-119",
+      "title": "To eliminate the Federal Insurance Office of the Department of the Treasury and to establish a United States Insurance Representative within the Department of the Treasury, and for other purposes.",
+      "introducedDate": "2026-01-16",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 7130,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7130"
+    },
+    {
+      "billId": "hr6788-119",
+      "title": "Montana Sportsmen Conservation Act",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6788,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6788"
+    },
+    {
+      "billId": "hr6568-119",
+      "title": "Lower Yellowstone River Native Fish Conservation Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
+      "latestActionDate": "2026-01-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 6568,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6568"
+    },
+    {
+      "billId": "hr6256-119",
+      "title": "Floodplain Enhancement and Recovery Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6256,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6256"
+    },
+    {
+      "billId": "hr5942-119",
+      "title": "National Cemetery Access Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5942,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5942"
+    },
+    {
+      "billId": "hr5748-119",
+      "title": "Retirement Investment Choice Act",
+      "introducedDate": "2025-10-14",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 5748,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5748"
+    },
+    {
+      "billId": "hr5229-119",
+      "title": "IMAGES Act of 2025",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-09-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 5229,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5229"
+    },
+    {
+      "billId": "hr4495-119",
+      "title": "SBA Fraud Enforcement Extension Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 281.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 4495,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4495"
+    },
+    {
+      "billId": "hjres104-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Became Public Law No: 119-48.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hjres",
+      "number": 104,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/104"
+    },
+    {
+      "billId": "hr3959-119",
+      "title": "Protecting Private Job Creators Act",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 41 - 11.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 3959,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3959"
+    },
+    {
+      "billId": "hr3870-119",
+      "title": "COAL POWER Act",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 3870,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3870"
+    },
+    {
+      "billId": "hr3318-119",
+      "title": "SEC Modernization Act",
+      "introducedDate": "2025-05-09",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-05-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 3318,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3318"
+    },
+    {
+      "billId": "hr3141-119",
+      "title": "CFPB Budget Integrity Act",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3141,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3141"
+    },
+    {
+      "billId": "hr2708-119",
+      "title": "Safeguarding American Property Act of 2025",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 2708,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2708"
+    },
+    {
+      "billId": "hr1677-119",
+      "title": "Stop Russian Market Manipulation Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1677,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1677"
+    },
+    {
+      "billId": "hr1190-119",
+      "title": "Expanding Access to Capital for Rural Job Creators Act",
+      "introducedDate": "2025-02-11",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1190,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1190"
+    },
+    {
+      "billId": "hr931-119",
+      "title": "To allow certain Federal minerals to be mined consistent with the Bull Mountains Mining Plan Modification, and for other purposes.",
+      "introducedDate": "2025-02-04",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-05-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 931,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/931"
+    },
+    {
+      "billId": "hr726-119",
+      "title": "Crow Tribe Water Rights Settlement Amendments Act of 2025",
+      "introducedDate": "2025-01-24",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-01-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 726,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/726"
+    },
+    {
+      "billId": "hr725-119",
+      "title": "Crow Revenue Act",
+      "introducedDate": "2025-01-24",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 375.",
+      "latestActionDate": "2026-01-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 725,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/725"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000634",
+    "congressGov": "https://www.congress.gov/member/troy-downing/D000634",
+    "govtrack": "https://www.govtrack.us/congress/members/457000",
+    "house": "https://downing.house.gov"
+  }
+}

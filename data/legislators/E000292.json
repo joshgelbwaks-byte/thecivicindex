@@ -1,0 +1,56 @@
+{
+  "bioguideId": "E000292",
+  "ids": {
+    "thomas": "02125",
+    "govtrack": 412535,
+    "opensecrets": "N00034884",
+    "votesmart": 110744,
+    "fec": [
+      "H2IL12122"
+    ],
+    "cspan": 79286,
+    "icpsr": 21327,
+    "wikipedia": "William Enyart",
+    "ballotpedia": "William Enyart"
+  },
+  "name": {
+    "first": "William",
+    "middle": "L.",
+    "last": "Enyart",
+    "officialFull": "William L. Enyart"
+  },
+  "bio": {
+    "birthday": "1949-09-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/E/E000292.jpg",
+  "websiteUrl": "http://enyart.house.gov",
+  "contactForm": "http://enyart.house.gov/contact",
+  "office": "1722 Longworth House Office Building",
+  "phone": "202-225-5661",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://enyart.house.gov",
+      "office": "1722 Longworth House Office Building",
+      "phone": "202-225-5661",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/E000292",
+    "congressGov": "https://www.congress.gov/member/william-enyart/E000292",
+    "govtrack": "https://www.govtrack.us/congress/members/412535"
+  }
+}

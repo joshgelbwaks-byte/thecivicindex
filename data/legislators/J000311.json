@@ -1,0 +1,172 @@
+{
+  "bioguideId": "J000311",
+  "ids": {
+    "govtrack": 456987,
+    "opensecrets": "N00055118",
+    "fec": [
+      "H4GA03126"
+    ],
+    "wikipedia": "Brian Jack"
+  },
+  "name": {
+    "first": "Brian",
+    "middle": "Timothy",
+    "last": "Jack",
+    "officialFull": "Brian Jack"
+  },
+  "bio": {
+    "birthday": "1988-02-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000311.jpg",
+  "websiteUrl": "https://jack.house.gov",
+  "office": "1320 Longworth House Office Building",
+  "phone": "202-225-5901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jack.house.gov",
+      "office": "1320 Longworth House Office Building",
+      "phone": "202-225-5901",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSRU",
+      "committeeName": "House Committee on Rules",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM22",
+      "committeeName": "House Committee on Small Business - Innovation, Entrepreneurship, and Workforce Development",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM23",
+      "committeeName": "House Committee on Small Business - Contracting and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO24",
+      "committeeName": "House Committee on Oversight and Government Reform - Government Operations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO33",
+      "committeeName": "House Committee on Oversight and Government Reform - Federal Law Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO16",
+      "committeeName": "House Committee on Oversight and Government Reform - Delivering on Government Efficiency",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSRU04",
+      "committeeName": "House Committee on Rules - Rules and Organization of the House",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 336,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.82997118155619,
+    "attendancePercent": 100,
+    "nominateDim1": 0.538,
+    "nominateDim2": 0,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6330-119",
+      "title": "Federal Relocation Payment Improvement Act",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 6.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6330,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6330"
+    },
+    {
+      "billId": "hres668-119",
+      "title": "Directing the Committee on Oversight and Government Reform to continue its ongoing investigation into the possible mismanagement of the Federal government's investigation of Mr. Jeffrey Epstein and Ms. Ghislaine Maxwell, and for other purposes.",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Pursuant to the provisions of H. Res. 672, H. Res. 668 is considered passed House. (consideration: CR H3780; text: CR H3780)",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hres",
+      "number": 668,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/668"
+    },
+    {
+      "billId": "hr4624-119",
+      "title": "Muhammad Ali American Boxing Revival Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 30 - 4.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 4624,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
+    },
+    {
+      "billId": "hres580-119",
+      "title": "Providing for consideration of the bill (H.R. 4016) making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the bill (H.R. 3633) to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes; providing for consideration of the bill (H.R. 1919) to amend the Federal Reserve Act to prohibit the Federal reserve banks from offering certain products or services directly to an individual, to prohibit the use of central bank digital currency for monetary policy, and for other purposes; providing for consideration of the bill (S. 1582) to provide for the regulation of payment stablecoins, and for other purposes; and waiving a requirement of clause 6(a) of rule XIII with respect to consideration of certain resolutions reported from the Committee on Rules.",
+      "introducedDate": "2025-07-15",
+      "latestAction": "On agreeing to the resolution Agreed to by recorded vote: 217 - 212 (Roll no. 198).",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hres",
+      "number": 580,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/580"
+    },
+    {
+      "billId": "hr3148-119",
+      "title": "SALUTE Act",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3148,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3148"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000311",
+    "congressGov": "https://www.congress.gov/member/brian-jack/J000311",
+    "govtrack": "https://www.govtrack.us/congress/members/456987",
+    "house": "https://jack.house.gov"
+  }
+}

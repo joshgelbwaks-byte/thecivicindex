@@ -1,0 +1,113 @@
+{
+  "bioguideId": "T000470",
+  "ids": {
+    "thomas": "01997",
+    "govtrack": 412405,
+    "opensecrets": "N00027509",
+    "votesmart": 65403,
+    "fec": [
+      "H6CO03139"
+    ],
+    "cspan": 60384,
+    "icpsr": 21111,
+    "wikipedia": "Scott Tipton",
+    "ballotpedia": "Scott Tipton"
+  },
+  "name": {
+    "first": "Scott",
+    "middle": "R.",
+    "last": "Tipton",
+    "officialFull": "Scott R. Tipton"
+  },
+  "bio": {
+    "birthday": "1956-11-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000470.jpg",
+  "websiteUrl": "https://tipton.house.gov",
+  "office": "218 Cannon House Office Building",
+  "phone": "202-225-4761",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://tipton.house.gov/",
+      "office": "218 Cannon House Office Building",
+      "phone": "202-225-4761",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://tipton.house.gov",
+      "office": "218 Cannon House Office Building",
+      "phone": "202-225-4761",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://tipton.house.gov",
+      "office": "218 Cannon House Office Building",
+      "phone": "202-225-4761",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://tipton.house.gov",
+      "office": "218 Cannon House Office Building",
+      "phone": "202-225-4761",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://tipton.house.gov",
+      "office": "218 Cannon House Office Building",
+      "phone": "202-225-4761",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 808,
+    "votesWithParty": 757,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.6881188118812,
+    "attendancePercent": 100,
+    "nominateDim1": 0.451,
+    "nominateDim2": -0.023,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000470",
+    "congressGov": "https://www.congress.gov/member/scott-tipton/T000470",
+    "govtrack": "https://www.govtrack.us/congress/members/412405"
+  }
+}

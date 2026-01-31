@@ -1,0 +1,99 @@
+{
+  "bioguideId": "D000612",
+  "ids": {
+    "thomas": "01995",
+    "govtrack": 412403,
+    "opensecrets": "N00031593",
+    "votesmart": 28769,
+    "fec": [
+      "H0CA19173"
+    ],
+    "cspan": 623287,
+    "icpsr": 21109,
+    "wikipedia": "Jeff Denham"
+  },
+  "name": {
+    "first": "Jeff",
+    "last": "Denham",
+    "officialFull": "Jeff Denham"
+  },
+  "bio": {
+    "birthday": "1967-07-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000612.jpg",
+  "websiteUrl": "https://denham.house.gov",
+  "office": "1730 Longworth House Office Building",
+  "phone": "202-225-4540",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://denham.house.gov/",
+      "office": "1605 Longworth House Office Building",
+      "phone": "202-225-4540",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://denham.house.gov",
+      "office": "1730 Longworth House Office Building",
+      "phone": "202-225-4540",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://denham.house.gov",
+      "office": "1730 Longworth House Office Building",
+      "phone": "202-225-4540",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://denham.house.gov",
+      "office": "1730 Longworth House Office Building",
+      "phone": "202-225-4540",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 919,
+    "votesWithParty": 854,
+    "votesAgainstParty": 65,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.92709466811752,
+    "attendancePercent": 100,
+    "nominateDim1": 0.306,
+    "nominateDim2": 0.212,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000612",
+    "congressGov": "https://www.congress.gov/member/jeff-denham/D000612",
+    "govtrack": "https://www.govtrack.us/congress/members/412403"
+  }
+}

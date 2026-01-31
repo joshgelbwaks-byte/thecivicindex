@@ -1,0 +1,86 @@
+{
+  "bioguideId": "L000588",
+  "ids": {
+    "govtrack": 412744,
+    "opensecrets": "N00041870",
+    "votesmart": 177656,
+    "fec": [
+      "H8PA18181"
+    ],
+    "icpsr": 21756,
+    "wikipedia": "Conor Lamb",
+    "ballotpedia": "Conor Lamb"
+  },
+  "name": {
+    "first": "Conor",
+    "last": "Lamb",
+    "officialFull": "Conor Lamb"
+  },
+  "bio": {
+    "birthday": "1984-06-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000588.jpg",
+  "websiteUrl": "https://lamb.house.gov",
+  "office": "1224 Longworth House Office Building",
+  "phone": "202-225-2301",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2018-04-12",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 18,
+      "url": "https://lamb.house.gov/",
+      "office": "2332 Rayburn House Office Building",
+      "phone": "202-225-2301",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://lamb.house.gov",
+      "office": "1224 Longworth House Office Building",
+      "phone": "202-225-2301",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://lamb.house.gov",
+      "office": "1224 Longworth House Office Building",
+      "phone": "202-225-2301",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 837,
+    "votesWithParty": 834,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.6415770609319,
+    "attendancePercent": 100,
+    "nominateDim1": -0.143,
+    "nominateDim2": 0.212,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000588",
+    "congressGov": "https://www.congress.gov/member/conor-lamb/L000588",
+    "govtrack": "https://www.govtrack.us/congress/members/412744"
+  }
+}

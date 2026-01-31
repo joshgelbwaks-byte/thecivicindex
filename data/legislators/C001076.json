@@ -1,0 +1,110 @@
+{
+  "bioguideId": "C001076",
+  "ids": {
+    "thomas": "01956",
+    "govtrack": 412270,
+    "opensecrets": "N00028958",
+    "votesmart": 103482,
+    "fec": [
+      "H8UT03089"
+    ],
+    "cspan": 1031362,
+    "icpsr": 20949,
+    "wikipedia": "Jason Chaffetz",
+    "ballotpedia": "Jason Chaffetz"
+  },
+  "name": {
+    "first": "Jason",
+    "last": "Chaffetz",
+    "officialFull": "Jason Chaffetz"
+  },
+  "bio": {
+    "birthday": "1967-03-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001076.jpg",
+  "websiteUrl": "https://chaffetz.house.gov",
+  "office": "2236 Rayburn House Office Building",
+  "phone": "202-225-7751",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://chaffetz.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://chaffetz.house.gov",
+      "office": "1032 Longworth House Office Building",
+      "phone": "202-225-7751",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://chaffetz.house.gov",
+      "office": "2464 Rayburn House Office Building",
+      "phone": "202-225-7751",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://chaffetz.house.gov",
+      "office": "2236 Rayburn House Office Building",
+      "phone": "202-225-7751",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2017-06-30",
+      "state": "UT",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://chaffetz.house.gov",
+      "office": "2236 Rayburn House Office Building",
+      "phone": "202-225-7751",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 251,
+    "votesWithParty": 246,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.00796812749005,
+    "attendancePercent": 100,
+    "nominateDim1": 0.647,
+    "nominateDim2": -0.278,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001076",
+    "congressGov": "https://www.congress.gov/member/jason-chaffetz/C001076",
+    "govtrack": "https://www.govtrack.us/congress/members/412270"
+  }
+}

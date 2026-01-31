@@ -1,0 +1,62 @@
+{
+  "bioguideId": "C001122",
+  "ids": {
+    "govtrack": 412814,
+    "opensecrets": "N00041400",
+    "votesmart": 179601,
+    "fec": [
+      "H8SC01116"
+    ],
+    "icpsr": 21913,
+    "wikipedia": "Joe Cunningham (American politician)",
+    "ballotpedia": "Joe Cunningham"
+  },
+  "name": {
+    "first": "Joe",
+    "last": "Cunningham",
+    "officialFull": "Joe Cunningham"
+  },
+  "bio": {
+    "birthday": "1982-05-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001122.jpg",
+  "websiteUrl": "https://cunningham.house.gov",
+  "office": "423 Cannon House Office Building",
+  "phone": "202-225-3176",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "SC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://cunningham.house.gov",
+      "office": "423 Cannon House Office Building",
+      "phone": "202-225-3176",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 800,
+    "votesWithParty": 747,
+    "votesAgainstParty": 53,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.375,
+    "attendancePercent": 100,
+    "nominateDim1": -0.131,
+    "nominateDim2": 0.49,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001122",
+    "congressGov": "https://www.congress.gov/member/joe-cunningham/C001122",
+    "govtrack": "https://www.govtrack.us/congress/members/412814"
+  }
+}

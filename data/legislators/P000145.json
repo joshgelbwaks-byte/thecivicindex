@@ -1,0 +1,272 @@
+{
+  "bioguideId": "P000145",
+  "ids": {
+    "govtrack": 456856,
+    "opensecrets": "N00047888",
+    "votesmart": 59742,
+    "fec": [
+      "S2CA00955"
+    ],
+    "wikipedia": "Alex Padilla",
+    "ballotpedia": "Alex Padilla"
+  },
+  "name": {
+    "first": "Alejandro",
+    "last": "Padilla",
+    "nickname": "Alex",
+    "officialFull": "Alex Padilla"
+  },
+  "bio": {
+    "birthday": "1973-03-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000145.jpg",
+  "websiteUrl": "https://www.padilla.senate.gov",
+  "contactForm": "https://www.padilla.senate.gov/contact/",
+  "office": "331 Hart Senate Office Building",
+  "phone": "202-224-3553",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2021-01-20",
+      "end": "2022-12-21",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.padilla.senate.gov",
+      "office": "112 Hart Senate Office Building",
+      "phone": "202-224-3553",
+      "congress": 117
+    },
+    {
+      "type": "sen",
+      "start": "2022-12-22",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.padilla.senate.gov",
+      "office": "112 Hart Senate Office Building",
+      "phone": "202-224-3553",
+      "congress": 117
+    },
+    {
+      "type": "sen",
+      "start": "2023-01-03",
+      "end": "2029-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.padilla.senate.gov",
+      "office": "331 Hart Senate Office Building",
+      "phone": "202-224-3553",
+      "congress": 118
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSEG",
+      "committeeName": "Senate Committee on Energy and Natural Resources",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEG01",
+      "committeeName": "Senate Committee on Energy and Natural Resources - Energy",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEG03",
+      "committeeName": "Senate Committee on Energy and Natural Resources - Public Lands, Forests, and Mining",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEG07",
+      "committeeName": "Senate Committee on Energy and Natural Resources - Water and Power",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV",
+      "committeeName": "Senate Committee on Environment and Public Works",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV10",
+      "committeeName": "Senate Committee on Environment and Public Works - Clean Air, Climate, and Nuclear Innovation and Safety",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV15",
+      "committeeName": "Senate Committee on Environment and Public Works - Fisheries, Wildlife, and Water",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV08",
+      "committeeName": "Senate Committee on Environment and Public Works - Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSRA",
+      "committeeName": "Senate Committee on Rules and Administration",
+      "role": "Ranking Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBU",
+      "committeeName": "Senate Committee on the Budget",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU",
+      "committeeName": "Senate Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU25",
+      "committeeName": "Senate Committee on the Judiciary - Federal Courts, Oversight, Agency Action, and Federal Rights",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU04",
+      "committeeName": "Senate Committee on the Judiciary - Border Security and Immigration",
+      "role": "Ranking Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU28",
+      "committeeName": "Senate Committee on the Judiciary - Privacy, Technology, and the Law",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU21",
+      "committeeName": "Senate Committee on the Judiciary - the Constitution",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "JSPR",
+      "committeeName": "Joint Committee on Printing",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "JSLC",
+      "committeeName": "Joint Committee of Congress on the Library",
+      "role": "Member",
+      "chamber": "joint"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 639,
+    "votesWithParty": 605,
+    "votesAgainstParty": 34,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.67918622848201,
+    "attendancePercent": 100,
+    "nominateDim1": -0.437,
+    "nominateDim2": -0.251,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3738-119",
+      "title": "A bill to amend the Infrastructure Investment and Jobs Act to reauthorize the large-scale water recycling and reuse program, to establish a Water Conveyance Improvement Program, and for other purposes.",
+      "introducedDate": "2026-01-29",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources. (Sponsor introductory remarks on measure: CR S380-381)",
+      "latestActionDate": "2026-01-29",
+      "congress": 119,
+      "type": "s",
+      "number": 3738,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3738"
+    },
+    {
+      "billId": "s3737-119",
+      "title": "A bill to amend the Reclamation States Emergency Drought Relief Act of 1991 to provide financial and technical assistance to eligible entities for the conduct of innovative approaches to voluntary water partnership agreements among multiple water users and projects conducted by individual agricultural entities, and for other purposes.",
+      "introducedDate": "2026-01-29",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources. (Sponsor introductory remarks on measure: CR S380)",
+      "latestActionDate": "2026-01-29",
+      "congress": 119,
+      "type": "s",
+      "number": 3737,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3737"
+    },
+    {
+      "billId": "s3609-119",
+      "title": "Community Protection and Wildfire Resilience Act",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "s",
+      "number": 3609,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3609"
+    },
+    {
+      "billId": "sres574-119",
+      "title": "A resolution observing the fifth anniversary of the attack on the United States Capitol on January 6, 2021, and recognizing the essential work of United States Capitol personnel, including the United States Capitol Police.",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Referred to the Committee on Rules and Administration. (text: CR S51)",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "sres",
+      "number": 574,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/574"
+    },
+    {
+      "billId": "s3582-119",
+      "title": "No Rewards for January 6 Rioters Act",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "s",
+      "number": 3582,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3582"
+    },
+    {
+      "billId": "s3575-119",
+      "title": "NCUA Central Liquidity Facility Enhancements Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "s",
+      "number": 3575,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3575"
+    },
+    {
+      "billId": "s3526-119",
+      "title": "PUBLIC Lands Act",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources. (Sponsor introductory remarks on measure: CR S8836)",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "s",
+      "number": 3526,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3526"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000145",
+    "congressGov": "https://www.congress.gov/member/alejandro-padilla/P000145",
+    "govtrack": "https://www.govtrack.us/congress/members/456856",
+    "senate": "https://www.padilla.senate.gov"
+  }
+}

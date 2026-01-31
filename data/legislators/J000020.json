@@ -1,0 +1,71 @@
+{
+  "bioguideId": "J000020",
+  "ids": {
+    "govtrack": 456793,
+    "opensecrets": "N00044575",
+    "fec": [
+      "H0NY27090"
+    ],
+    "wikipedia": "Chris Jacobs (politician)",
+    "ballotpedia": "Christopher Jacobs"
+  },
+  "name": {
+    "first": "Chris",
+    "last": "Jacobs",
+    "officialFull": "Chris Jacobs"
+  },
+  "bio": {
+    "birthday": "1966-11-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000020.jpg",
+  "websiteUrl": "https://jacobs.house.gov",
+  "office": "214 Cannon House Office Building",
+  "phone": "202-225-5265",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2020-07-21",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 27,
+      "office": "2243 Rayburn House Office Building",
+      "phone": "202-225-5265",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 27,
+      "url": "https://jacobs.house.gov",
+      "office": "214 Cannon House Office Building",
+      "phone": "202-225-5265",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 830,
+    "votesWithParty": 778,
+    "votesAgainstParty": 52,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.73493975903614,
+    "attendancePercent": 100,
+    "nominateDim1": 0.306,
+    "nominateDim2": 0.049,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000020",
+    "congressGov": "https://www.congress.gov/member/chris-jacobs/J000020",
+    "govtrack": "https://www.govtrack.us/congress/members/456793"
+  }
+}

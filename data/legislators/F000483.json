@@ -1,0 +1,204 @@
+{
+  "bioguideId": "F000483",
+  "ids": {
+    "govtrack": 456979,
+    "opensecrets": "N00052209",
+    "fec": [
+      "H4CA30149"
+    ],
+    "wikipedia": "Laura Friedman"
+  },
+  "name": {
+    "first": "Laura",
+    "middle": "Syril",
+    "last": "Friedman",
+    "officialFull": "Laura Friedman"
+  },
+  "bio": {
+    "birthday": "1966-12-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000483.jpg",
+  "websiteUrl": "https://friedman.house.gov",
+  "office": "1517 Longworth House Office Building",
+  "phone": "202-225-4176",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "url": "https://friedman.house.gov",
+      "office": "1517 Longworth House Office Building",
+      "phone": "202-225-4176",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW14",
+      "committeeName": "House Committee on Transportation and Infrastructure - Railroads, Pipelines, and Hazardous Materials",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY20",
+      "committeeName": "House Committee on Science, Space, and Technology - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW13",
+      "committeeName": "House Committee on Transportation and Infrastructure - Economic Development, Public Buildings, and Emergency Management",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 334,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.37609329446065,
+    "attendancePercent": 100,
+    "nominateDim1": -0.346,
+    "nominateDim2": -0.316,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7062-119",
+      "title": "Build HUBS Act",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 7062,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7062"
+    },
+    {
+      "billId": "hr6298-119",
+      "title": "Safe and Affordable Transit Act",
+      "introducedDate": "2025-11-25",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-11-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 6298,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6298"
+    },
+    {
+      "billId": "hr5085-119",
+      "title": "To exempt Federal actions related to the construction of infill housing from the requirements of the National Environmental Policy Act of 1969, and for other purposes.",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5085,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5085"
+    },
+    {
+      "billId": "hr4796-119",
+      "title": "Restoring Essential Healthcare Act",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 4796,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4796"
+    },
+    {
+      "billId": "hr4662-119",
+      "title": "To designate the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the \"Paul Ignatius Post Office\".",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4662,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4662"
+    },
+    {
+      "billId": "hr3874-119",
+      "title": "Rim of the Valley Corridor Preservation Act",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 3874,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3874"
+    },
+    {
+      "billId": "hr2428-119",
+      "title": "Wildfire Homeowner Relief Act",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2428,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2428"
+    },
+    {
+      "billId": "hr2427-119",
+      "title": "Stop Disaster Price Gouging Act",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2427,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2427"
+    },
+    {
+      "billId": "hr2254-119",
+      "title": "Don’t Penalize Victims Act",
+      "introducedDate": "2025-03-21",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-03-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 2254,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2254"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000483",
+    "congressGov": "https://www.congress.gov/member/laura-friedman/F000483",
+    "govtrack": "https://www.govtrack.us/congress/members/456979",
+    "house": "https://friedman.house.gov"
+  }
+}

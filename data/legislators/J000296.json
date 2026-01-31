@@ -1,0 +1,77 @@
+{
+  "bioguideId": "J000296",
+  "ids": {
+    "thomas": "02199",
+    "govtrack": 412603,
+    "opensecrets": "N00035717",
+    "votesmart": 146146,
+    "fec": [
+      "H4FL13101"
+    ],
+    "cspan": 73783,
+    "wikipedia": "David Jolly",
+    "ballotpedia": "David Jolly"
+  },
+  "name": {
+    "first": "David",
+    "middle": "W.",
+    "last": "Jolly",
+    "officialFull": "David W. Jolly"
+  },
+  "bio": {
+    "birthday": "1972-10-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000296.jpg",
+  "websiteUrl": "http://jolly.house.gov",
+  "contactForm": "https://jolly.house.gov/contact/email-me",
+  "office": "1728 Longworth House Office Building",
+  "phone": "202-225-5961",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2014-03-11",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 13,
+      "url": "http://jolly.house.gov",
+      "office": "2407 Rayburn House Office Building",
+      "phone": "202-225-5961",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 13,
+      "url": "http://jolly.house.gov",
+      "office": "1728 Longworth House Office Building",
+      "phone": "202-225-5961",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1065,
+    "votesWithParty": 972,
+    "votesAgainstParty": 93,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.26760563380282,
+    "attendancePercent": 100,
+    "nominateDim1": 0.23,
+    "nominateDim2": 0.058,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000296",
+    "congressGov": "https://www.congress.gov/member/david-jolly/J000296",
+    "govtrack": "https://www.govtrack.us/congress/members/412603"
+  }
+}

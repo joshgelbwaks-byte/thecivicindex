@@ -1,0 +1,63 @@
+{
+  "bioguideId": "F000464",
+  "ids": {
+    "govtrack": 412719,
+    "opensecrets": "N00037288",
+    "votesmart": 4311,
+    "fec": [
+      "H6NY19169"
+    ],
+    "cspan": 1021406,
+    "icpsr": 21716,
+    "wikipedia": "John Faso",
+    "ballotpedia": "John Faso"
+  },
+  "name": {
+    "first": "John",
+    "last": "Faso",
+    "officialFull": "John J. Faso"
+  },
+  "bio": {
+    "birthday": "1952-08-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000464.jpg",
+  "websiteUrl": "https://faso.house.gov",
+  "office": "1616 Longworth House Office Building",
+  "phone": "202-225-5614",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 19,
+      "url": "https://faso.house.gov",
+      "office": "1616 Longworth House Office Building",
+      "phone": "202-225-5614",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 954,
+    "votesWithParty": 876,
+    "votesAgainstParty": 78,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.82389937106919,
+    "attendancePercent": 100,
+    "nominateDim1": 0.234,
+    "nominateDim2": -0.008,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000464",
+    "congressGov": "https://www.congress.gov/member/john-faso/F000464",
+    "govtrack": "https://www.govtrack.us/congress/members/412719"
+  }
+}

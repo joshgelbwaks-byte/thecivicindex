@@ -1,0 +1,145 @@
+{
+  "bioguideId": "Y000062",
+  "ids": {
+    "thomas": "01853",
+    "govtrack": 412211,
+    "opensecrets": "N00028073",
+    "votesmart": 58579,
+    "fec": [
+      "H6KY03124"
+    ],
+    "cspan": 1021662,
+    "icpsr": 20723,
+    "wikipedia": "John Yarmuth",
+    "ballotpedia": "John Yarmuth"
+  },
+  "name": {
+    "first": "John",
+    "middle": "A.",
+    "last": "Yarmuth",
+    "officialFull": "John A. Yarmuth"
+  },
+  "bio": {
+    "birthday": "1947-11-04",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Y/Y000062.jpg",
+  "websiteUrl": "https://yarmuth.house.gov",
+  "office": "402 Cannon House Office Building",
+  "phone": "202-225-5401",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://yarmuth.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://yarmuth.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://yarmuth.house.gov",
+      "office": "435 Cannon House Office Building",
+      "phone": "202-225-5401",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://yarmuth.house.gov",
+      "office": "403 Cannon House Office Building",
+      "phone": "202-225-5401",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://yarmuth.house.gov",
+      "office": "403 Cannon House Office Building",
+      "phone": "202-225-5401",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://yarmuth.house.gov",
+      "office": "131 Cannon House Office Building",
+      "phone": "202-225-5401",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://yarmuth.house.gov",
+      "office": "402 Cannon House Office Building",
+      "phone": "202-225-5401",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "KY",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://yarmuth.house.gov",
+      "office": "402 Cannon House Office Building",
+      "phone": "202-225-5401",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 744,
+    "votesWithParty": 738,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.19354838709677,
+    "attendancePercent": 100,
+    "nominateDim1": -0.378,
+    "nominateDim2": -0.275,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Y000062",
+    "congressGov": "https://www.congress.gov/member/john-yarmuth/Y000062",
+    "govtrack": "https://www.govtrack.us/congress/members/412211"
+  }
+}

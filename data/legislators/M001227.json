@@ -1,0 +1,314 @@
+{
+  "bioguideId": "M001227",
+  "ids": {
+    "govtrack": 456953,
+    "opensecrets": "N00051961",
+    "votesmart": 58655,
+    "fec": [
+      "H4VA04066"
+    ],
+    "wikipedia": "Jennifer McClellan",
+    "ballotpedia": "Jennifer McClellan"
+  },
+  "name": {
+    "first": "Jennifer",
+    "last": "McClellan",
+    "officialFull": "Jennifer L. McClellan"
+  },
+  "bio": {
+    "birthday": "1972-12-28",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001227.jpg",
+  "websiteUrl": "https://mcclellan.house.gov",
+  "office": "1628 Longworth House Office Building",
+  "phone": "202-225-6365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-03-07",
+      "end": "2025-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://mcclellan.house.gov",
+      "office": "2417 Rayburn House Office Building",
+      "phone": "202-225-6365",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://mcclellan.house.gov",
+      "office": "1628 Longworth House Office Building",
+      "phone": "202-225-6365",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 342,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.4186046511628,
+    "attendancePercent": 100,
+    "nominateDim1": -0.548,
+    "nominateDim2": 0.06,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres964-119",
+      "title": "Recognizing the bicentennial of the historic DACOR Bacon House.",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hres",
+      "number": 964,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/964"
+    },
+    {
+      "billId": "hres955-119",
+      "title": "Recognizing the importance of a continued commitment to ending pediatric HIV/AIDS worldwide.",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 955,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/955"
+    },
+    {
+      "billId": "hres877-119",
+      "title": "Expressing support for the designation of \"Prematurity Awareness Month\".",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 877,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/877"
+    },
+    {
+      "billId": "hr5965-119",
+      "title": "Student Veteran Work Study Modernization Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5965,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5965"
+    },
+    {
+      "billId": "hres720-119",
+      "title": "Expressing support for the designation of September 2025 as \"African Diaspora Heritage Month\".",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hres",
+      "number": 720,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/720"
+    },
+    {
+      "billId": "hr5327-119",
+      "title": "Nottoway Indian Tribe of Virginia Federal Recognition Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5327,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5327"
+    },
+    {
+      "billId": "hr5243-119",
+      "title": "To amend title XVIII of the Social Security Act to increase data transparency for supplemental benefits under Medicare Advantage.",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5243,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5243"
+    },
+    {
+      "billId": "hr4894-119",
+      "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4894,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4894"
+    },
+    {
+      "billId": "hr4703-119",
+      "title": "To establish a system to track, record, and report all instances in which a United States citizen or individual lawfully admitted for permanent resident was, for the purpose of immigration enforcement, detained or removed by the Department of Homeland Security, and for other purposes.",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4703,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4703"
+    },
+    {
+      "billId": "hres585-119",
+      "title": "Recognizing the threat of extreme weather to children's health and well-being, and expressing the sense of Congress that solutions must be rapidly and equitably developed and deployed to address the unique vulnerabilities and needs of children.",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hres",
+      "number": 585,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/585"
+    },
+    {
+      "billId": "hr3574-119",
+      "title": "To amend the Internal Revenue Code of 1986 to permit qualified distributions from section 529 plans for certain transportation and parking expenses.",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-05-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 3574,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3574"
+    },
+    {
+      "billId": "hr3266-119",
+      "title": "Mental Health Infrastructure Improvement Act of 2025",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3266,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3266"
+    },
+    {
+      "billId": "hr3054-119",
+      "title": "RESEARCHER Act",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3054,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3054"
+    },
+    {
+      "billId": "hr2532-119",
+      "title": "To prohibit certain removals of employees of the Department of Health and Human Services and sub-agencies and operating divisions thereof, and for other purposes.",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, Ways and Means, and Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 2532,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2532"
+    },
+    {
+      "billId": "hr2313-119",
+      "title": "Celestial Time Standardization Act",
+      "introducedDate": "2025-03-25",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 2313,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2313"
+    },
+    {
+      "billId": "hr2141-119",
+      "title": "To designate the facility of the United States Postal Service located at 409 South Hicks Street in Lawrenceville, Virginia, as the \"James Solomon Russell Post Office\".",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2141,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2141"
+    },
+    {
+      "billId": "hr1938-119",
+      "title": "Department of Defense PFAS Discharge Prevention Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-03-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1938,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1938"
+    },
+    {
+      "billId": "hr1331-119",
+      "title": "Teacher and School Leader Quality Partnership Grants Act",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1331,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1331"
+    },
+    {
+      "billId": "hr641-119",
+      "title": "Coordination for Soil Carbon Research and Monitoring Act",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "latestActionDate": "2025-02-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 641,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/641"
+    },
+    {
+      "billId": "hr10382-118",
+      "title": "To amend title 49, United States Code, to allow Amtrak to use grant funds to satisfy non-Federal share requirements of certain grant programs, and for other purposes.",
+      "introducedDate": "2024-12-12",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2024-12-12",
+      "congress": 118,
+      "type": "hr",
+      "number": 10382,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10382"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001227",
+    "congressGov": "https://www.congress.gov/member/jennifer-mcclellan/M001227",
+    "govtrack": "https://www.govtrack.us/congress/members/456953",
+    "house": "https://mcclellan.house.gov"
+  }
+}

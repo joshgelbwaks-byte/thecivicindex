@@ -1,0 +1,136 @@
+{
+  "bioguideId": "B001275",
+  "ids": {
+    "thomas": "02018",
+    "govtrack": 412427,
+    "opensecrets": "N00031227",
+    "votesmart": 120335,
+    "fec": [
+      "H0IN08114"
+    ],
+    "cspan": 61837,
+    "icpsr": 21132,
+    "wikipedia": "Larry Bucshon",
+    "ballotpedia": "Larry Bucshon"
+  },
+  "name": {
+    "first": "Larry",
+    "last": "Bucshon",
+    "officialFull": "Larry Bucshon"
+  },
+  "bio": {
+    "birthday": "1962-05-31",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001275.jpg",
+  "websiteUrl": "https://bucshon.house.gov",
+  "office": "2313 Rayburn House Office Building",
+  "phone": "202-225-4636",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://bucshon.house.gov/",
+      "office": "1123 Longworth House Office Building",
+      "phone": "202-225-4636",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://bucshon.house.gov",
+      "office": "1005 Longworth House Office Building",
+      "phone": "202-225-4636",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://bucshon.house.gov",
+      "office": "1005 Longworth House Office Building",
+      "phone": "202-225-4636",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://bucshon.house.gov",
+      "office": "1005 Longworth House Office Building",
+      "phone": "202-225-4636",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://bucshon.house.gov",
+      "office": "2313 Rayburn House Office Building",
+      "phone": "202-225-4636",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://bucshon.house.gov",
+      "office": "2313 Rayburn House Office Building",
+      "phone": "202-225-4636",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://bucshon.house.gov",
+      "office": "2313 Rayburn House Office Building",
+      "phone": "202-225-4636",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1074,
+    "votesWithParty": 1040,
+    "votesAgainstParty": 34,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.8342644320298,
+    "attendancePercent": 100,
+    "nominateDim1": 0.38,
+    "nominateDim2": 0.385,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001275",
+    "congressGov": "https://www.congress.gov/member/larry-bucshon/B001275",
+    "govtrack": "https://www.govtrack.us/congress/members/412427"
+  }
+}

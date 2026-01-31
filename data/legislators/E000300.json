@@ -1,0 +1,302 @@
+{
+  "bioguideId": "E000300",
+  "ids": {
+    "govtrack": 456984,
+    "opensecrets": "N00053312",
+    "fec": [
+      "H4CO08034"
+    ],
+    "wikipedia": "Gabe Evans"
+  },
+  "name": {
+    "first": "Gabe",
+    "last": "Evans",
+    "officialFull": "Gabe Evans"
+  },
+  "bio": {
+    "birthday": "1986-07-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/E/E000300.jpg",
+  "websiteUrl": "https://gabeevans.house.gov",
+  "office": "1229 Longworth House Office Building",
+  "phone": "202-225-5625",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://gabeevans.house.gov",
+      "office": "1229 Longworth House Office Building",
+      "phone": "202-225-5625",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM12",
+      "committeeName": "House Committee on Homeland Security - Emergency Management and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF18",
+      "committeeName": "House Committee on Energy and Commerce - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF17",
+      "committeeName": "House Committee on Energy and Commerce - Commerce, Manufacturing, and Trade",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM05",
+      "committeeName": "House Committee on Homeland Security - Counterterrorism and Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 334,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.25360230547551,
+    "attendancePercent": 100,
+    "nominateDim1": 0.328,
+    "nominateDim2": -0.034,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6943-119",
+      "title": "Veterans Burial Allowance and Reimbursement Act of 2026",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 6943,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6943"
+    },
+    {
+      "billId": "hr6852-119",
+      "title": "Advanced Wound Care and Regenerative Medicine Access and Reform Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6852,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6852"
+    },
+    {
+      "billId": "hr6387-119",
+      "title": "FIRE Act",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 27 - 23.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6387,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6387"
+    },
+    {
+      "billId": "hr6259-119",
+      "title": "No Fentanyl on Social Media Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6259,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6259"
+    },
+    {
+      "billId": "hr5734-119",
+      "title": "Hiring Preference for Veterans and Americans With Disabilities Act",
+      "introducedDate": "2025-10-10",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-10-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5734,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5734"
+    },
+    {
+      "billId": "hr5573-119",
+      "title": "Combatting Fentanyl Poisonings Act of 2025",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5573,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5573"
+    },
+    {
+      "billId": "hres620-119",
+      "title": "Celebrating the 60th anniversary of Medicaid.",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hres",
+      "number": 620,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/620"
+    },
+    {
+      "billId": "hres488-119",
+      "title": "Denouncing the antisemitic terrorist attack in Boulder, Colorado.",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-06-09",
+      "congress": 119,
+      "type": "hres",
+      "number": 488,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/488"
+    },
+    {
+      "billId": "hres485-119",
+      "title": "Denouncing the antisemitic terrorist attack in Boulder, Colorado.",
+      "introducedDate": "2025-06-06",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-06",
+      "congress": 119,
+      "type": "hres",
+      "number": 485,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/485"
+    },
+    {
+      "billId": "hr3628-119",
+      "title": "State Planning for Reliability and Affordability Act",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3628,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3628"
+    },
+    {
+      "billId": "hr3337-119",
+      "title": "To designate the facility of the United States Postal Service located at 3344 11th Avenue in Evans, Colorado, as the \"Deputy Samuel Kent Brownlee Post Office\".",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3337,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3337"
+    },
+    {
+      "billId": "hr3143-119",
+      "title": "State Planning for Reliability and Affordability Act",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3143,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3143"
+    },
+    {
+      "billId": "hres274-119",
+      "title": "Expressing support for the designation of the week of April 6 through April 12, 2025, as \"National Water Week\".",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hres",
+      "number": 274,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/274"
+    },
+    {
+      "billId": "hr2116-119",
+      "title": "Law Enforcement Support and Counter Transnational Repression Act",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2116,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2116"
+    },
+    {
+      "billId": "hr1681-119",
+      "title": "Expediting Federal Broadband Deployment Reviews Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Reported by the Committee on Natural Resources. H. Rept. 119-439, Part I.",
+      "latestActionDate": "2026-01-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 1681,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1681"
+    },
+    {
+      "billId": "hr1679-119",
+      "title": "Global Investment in American Jobs Act of 2025",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1679,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1679"
+    },
+    {
+      "billId": "hr1682-119",
+      "title": "BELO’S Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-05-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 1682,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1682"
+    },
+    {
+      "billId": "hr1680-119",
+      "title": "UPLIFT Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1680,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1680"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/E000300",
+    "congressGov": "https://www.congress.gov/member/gabe-evans/E000300",
+    "govtrack": "https://www.govtrack.us/congress/members/456984",
+    "house": "https://gabeevans.house.gov"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "bioguideId": "B001312",
+  "ids": {
+    "govtrack": 456812,
+    "opensecrets": "N00041791",
+    "votesmart": 178540,
+    "fec": [
+      "H8GA07201"
+    ],
+    "wikipedia": "Carolyn Bourdeaux"
+  },
+  "name": {
+    "first": "Carolyn",
+    "last": "Bourdeaux",
+    "officialFull": "Carolyn Bourdeaux"
+  },
+  "bio": {
+    "birthday": "1970-06-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001312.jpg",
+  "websiteUrl": "https://bourdeaux.house.gov",
+  "office": "1319 Longworth House Office Building",
+  "phone": "202-225-4272",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "GA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://bourdeaux.house.gov",
+      "office": "1319 Longworth House Office Building",
+      "phone": "202-225-4272",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 840,
+    "votesWithParty": 828,
+    "votesAgainstParty": 12,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.57142857142858,
+    "attendancePercent": 100,
+    "nominateDim1": -0.303,
+    "nominateDim2": 0.463,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001312",
+    "congressGov": "https://www.congress.gov/member/carolyn-bourdeaux/B001312",
+    "govtrack": "https://www.govtrack.us/congress/members/456812"
+  }
+}

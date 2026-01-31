@@ -1,0 +1,100 @@
+{
+  "bioguideId": "B001269",
+  "ids": {
+    "thomas": "02054",
+    "govtrack": 412469,
+    "opensecrets": "N00025495",
+    "votesmart": 47143,
+    "fec": [
+      "H2PA11098"
+    ],
+    "cspan": 29618,
+    "icpsr": 21171,
+    "wikipedia": "Lou Barletta",
+    "ballotpedia": "Lou Barletta"
+  },
+  "name": {
+    "first": "Lou",
+    "last": "Barletta",
+    "officialFull": "Lou Barletta"
+  },
+  "bio": {
+    "birthday": "1956-01-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001269.jpg",
+  "websiteUrl": "https://barletta.house.gov",
+  "office": "2049 Rayburn House Office Building",
+  "phone": "202-225-6511",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://barletta.house.gov/",
+      "office": "510 Cannon House Office Building",
+      "phone": "202-225-6511",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://barletta.house.gov",
+      "office": "115 Cannon House Office Building",
+      "phone": "202-225-6511",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://barletta.house.gov",
+      "office": "115 Cannon House Office Building",
+      "phone": "202-225-6511",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://barletta.house.gov",
+      "office": "2049 Rayburn House Office Building",
+      "phone": "202-225-6511",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 863,
+    "votesWithParty": 842,
+    "votesAgainstParty": 21,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.56662804171495,
+    "attendancePercent": 100,
+    "nominateDim1": 0.278,
+    "nominateDim2": 0.393,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001269",
+    "congressGov": "https://www.congress.gov/member/lou-barletta/B001269",
+    "govtrack": "https://www.govtrack.us/congress/members/412469"
+  }
+}

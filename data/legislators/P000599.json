@@ -1,0 +1,146 @@
+{
+  "bioguideId": "P000599",
+  "ids": {
+    "thomas": "01915",
+    "govtrack": 412309,
+    "opensecrets": "N00029662",
+    "votesmart": 24280,
+    "fec": [
+      "H8FL15107"
+    ],
+    "cspan": 88959,
+    "icpsr": 20909,
+    "wikipedia": "Bill Posey",
+    "ballotpedia": "Bill Posey"
+  },
+  "name": {
+    "first": "Bill",
+    "last": "Posey",
+    "officialFull": "Bill Posey"
+  },
+  "bio": {
+    "birthday": "1947-12-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000599.jpg",
+  "websiteUrl": "https://posey.house.gov",
+  "office": "2150 Rayburn House Office Building",
+  "phone": "202-225-3671",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://posey.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://posey.house.gov",
+      "office": "120 Cannon House Office Building",
+      "phone": "202-225-3671",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://posey.house.gov",
+      "office": "120 Cannon House Office Building",
+      "phone": "202-225-3671",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://posey.house.gov",
+      "office": "120 Cannon House Office Building",
+      "phone": "202-225-3671",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://posey.house.gov",
+      "office": "2150 Rayburn House Office Building",
+      "phone": "202-225-3671",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://posey.house.gov",
+      "office": "2150 Rayburn House Office Building",
+      "phone": "202-225-3671",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://posey.house.gov",
+      "office": "2150 Rayburn House Office Building",
+      "phone": "202-225-3671",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://posey.house.gov",
+      "office": "2150 Rayburn House Office Building",
+      "phone": "202-225-3671",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1093,
+    "votesWithParty": 1044,
+    "votesAgainstParty": 49,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.51692589204026,
+    "attendancePercent": 100,
+    "nominateDim1": 0.533,
+    "nominateDim2": -0.353,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000599",
+    "congressGov": "https://www.congress.gov/member/bill-posey/P000599",
+    "govtrack": "https://www.govtrack.us/congress/members/412309"
+  }
+}

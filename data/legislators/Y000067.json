@@ -1,0 +1,332 @@
+{
+  "bioguideId": "Y000067",
+  "ids": {
+    "govtrack": 456873,
+    "opensecrets": "N00051733",
+    "votesmart": 210545,
+    "fec": [
+      "H2IN02295"
+    ],
+    "wikipedia": "Rudy Yakym",
+    "ballotpedia": "Rudy Yakym"
+  },
+  "name": {
+    "first": "Rudy",
+    "last": "Yakym",
+    "officialFull": "Rudy Yakym III"
+  },
+  "bio": {
+    "birthday": "1984-02-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Y/Y000067.jpg",
+  "websiteUrl": "https://yakym.house.gov",
+  "office": "349 Cannon House Office Building",
+  "phone": "202-225-3915",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2022-11-14",
+      "end": "2023-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://yakym.house.gov/",
+      "office": "466 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://yakym.house.gov",
+      "office": "349 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://yakym.house.gov",
+      "office": "349 Cannon House Office Building",
+      "phone": "202-225-3915",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSWM",
+      "committeeName": "House Committee on Ways and Means",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM01",
+      "committeeName": "House Committee on Ways and Means - Social Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM06",
+      "committeeName": "House Committee on Ways and Means - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM03",
+      "committeeName": "House Committee on Ways and Means - Work and Welfare",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 343,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.84726224783861,
+    "attendancePercent": 100,
+    "nominateDim1": 0.516,
+    "nominateDim2": 0.14,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7025-119",
+      "title": "Evidence-Based Grantmaking Act",
+      "introducedDate": "2026-01-13",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 7025,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7025"
+    },
+    {
+      "billId": "hr6509-119",
+      "title": "SAFE Drugs Act of 2025",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6509,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6509"
+    },
+    {
+      "billId": "hres588-119",
+      "title": "Condemning the slogan \"Globalize the Intifada\" as a call to violence against Israeli and Jewish people across the world and urging United States national, State, and local leaders to condemn it as such.",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 588,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/588"
+    },
+    {
+      "billId": "hr4424-119",
+      "title": "SHIELD Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 4424,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4424"
+    },
+    {
+      "billId": "hres529-119",
+      "title": "Honoring and celebrating National Boys and Girls Club Week of 2025.",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hres",
+      "number": 529,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/529"
+    },
+    {
+      "billId": "hres468-119",
+      "title": "Expressing support for the designation of the week of June 1 through June 7, 2025, as \"National Trailer Safety Week\" in the United States, and supporting the goals and ideals of National Trailer Safety Week to educate American motorists about the importance of proper towing techniques and maintenance.",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 468,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/468"
+    },
+    {
+      "billId": "hr3479-119",
+      "title": "SECURE American Telecommunications Act",
+      "introducedDate": "2025-05-19",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Transportation and Infrastructure, Natural Resources, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 3479,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3479"
+    },
+    {
+      "billId": "hr2970-119",
+      "title": "National Veterans Advocate Act of 2025",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-05-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 2970,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2970"
+    },
+    {
+      "billId": "hr2284-119",
+      "title": "Reduce Bureaucracy to Uplift Families Act",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 2284,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2284"
+    },
+    {
+      "billId": "hr2239-119",
+      "title": "Strengthen Wood Product Supply Chains Act of 2025",
+      "introducedDate": "2025-03-18",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-03-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2239,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2239"
+    },
+    {
+      "billId": "hr2168-119",
+      "title": "BO’s Act",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2168,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2168"
+    },
+    {
+      "billId": "hr2022-119",
+      "title": "To provide for the reliquidation of certain entries of golf cart tires.",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2022,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2022"
+    },
+    {
+      "billId": "hr1771-119",
+      "title": "Improper Payments Transparency Act",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on the Budget.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1771,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1771"
+    },
+    {
+      "billId": "hr647-119",
+      "title": "Ensuring Veterans’ Final Resting Place Act of 2025",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 295.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 647,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/647"
+    },
+    {
+      "billId": "hr573-119",
+      "title": "Studying NEPA’s Impact on Projects Act",
+      "introducedDate": "2025-01-21",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 573,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/573"
+    },
+    {
+      "billId": "hr406-119",
+      "title": "PROTECT Jewish Student and Faculty Act",
+      "introducedDate": "2025-01-15",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 406,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/406"
+    },
+    {
+      "billId": "hr332-119",
+      "title": "Travel Trailer and Camper Tax Parity Act",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 332,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/332"
+    },
+    {
+      "billId": "hr241-119",
+      "title": "Sergeant Ted Grubbs Mental Healthcare for Disabled Veterans Act",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-02-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 241,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/241"
+    },
+    {
+      "billId": "hr37-119",
+      "title": "Proposing a Federal debt limit amendment to the Constitution of the United States.",
+      "introducedDate": "2025-01-03",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 37,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/37"
+    },
+    {
+      "billId": "hr9996-118",
+      "title": "National Veterans Advocate Act of 2024",
+      "introducedDate": "2024-10-15",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2024-11-08",
+      "congress": 118,
+      "type": "hr",
+      "number": 9996,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9996"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Y000067",
+    "congressGov": "https://www.congress.gov/member/rudy-yakym/Y000067",
+    "govtrack": "https://www.govtrack.us/congress/members/456873",
+    "house": "https://yakym.house.gov"
+  }
+}

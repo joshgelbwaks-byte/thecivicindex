@@ -1,0 +1,56 @@
+{
+  "bioguideId": "G000572",
+  "ids": {
+    "thomas": "02164",
+    "govtrack": 412577,
+    "opensecrets": "N00033541",
+    "votesmart": 5505,
+    "fec": [
+      "H2TX23124"
+    ],
+    "cspan": 79696,
+    "icpsr": 21363,
+    "wikipedia": "Pete Gallego",
+    "ballotpedia": "Pete Gallego"
+  },
+  "name": {
+    "first": "Pete",
+    "middle": "P.",
+    "last": "Gallego",
+    "officialFull": "Pete P. Gallego"
+  },
+  "bio": {
+    "birthday": "1961-12-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000572.jpg",
+  "websiteUrl": "http://gallego.house.gov",
+  "contactForm": "https://gallego.house.gov/contact/email-me",
+  "office": "431 Cannon House Office Building",
+  "phone": "202-225-4511",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 23,
+      "url": "http://gallego.house.gov",
+      "office": "431 Cannon House Office Building",
+      "phone": "202-225-4511",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000572",
+    "congressGov": "https://www.congress.gov/member/pete-gallego/G000572",
+    "govtrack": "https://www.govtrack.us/congress/members/412577"
+  }
+}

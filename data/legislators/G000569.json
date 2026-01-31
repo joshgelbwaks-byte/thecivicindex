@@ -1,0 +1,67 @@
+{
+  "bioguideId": "G000569",
+  "ids": {
+    "thomas": "02041",
+    "govtrack": 412451,
+    "opensecrets": "N00031401",
+    "votesmart": 127075,
+    "fec": [
+      "H0NY13074"
+    ],
+    "cspan": 62667,
+    "icpsr": 21154,
+    "wikipedia": "Michael Grimm (politician)"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "G.",
+    "last": "Grimm",
+    "officialFull": "Michael G. Grimm"
+  },
+  "bio": {
+    "birthday": "1970-02-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000569.jpg",
+  "websiteUrl": "http://grimm.house.gov",
+  "contactForm": "https://grimm.house.gov/contact-me/email-me",
+  "office": "512 Cannon House Office Building",
+  "phone": "202-225-3371",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 13,
+      "url": "http://grimm.house.gov/",
+      "office": "512 Cannon House Office Building",
+      "phone": "202-225-3371",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://grimm.house.gov",
+      "office": "512 Cannon House Office Building",
+      "phone": "202-225-3371",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000569",
+    "congressGov": "https://www.congress.gov/member/michael-grimm/G000569",
+    "govtrack": "https://www.govtrack.us/congress/members/412451"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "bioguideId": "R000582",
+  "ids": {
+    "thomas": "01954",
+    "govtrack": 412310,
+    "opensecrets": "N00028463",
+    "votesmart": 65306,
+    "fec": [
+      "H6TN01388"
+    ],
+    "cspan": 1031360,
+    "icpsr": 20947,
+    "wikipedia": "Phil Roe (politician)",
+    "ballotpedia": "Phil Roe"
+  },
+  "name": {
+    "first": "David",
+    "middle": "P.",
+    "last": "Roe",
+    "nickname": "Phil",
+    "officialFull": "David P. Roe"
+  },
+  "bio": {
+    "birthday": "1945-07-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000582.jpg",
+  "websiteUrl": "https://roe.house.gov",
+  "office": "102 Cannon House Office Building",
+  "phone": "202-225-6356",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.roe.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.roe.house.gov",
+      "office": "419 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://roe.house.gov",
+      "office": "407 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://roe.house.gov",
+      "office": "407 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://roe.house.gov",
+      "office": "336 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://roe.house.gov",
+      "office": "102 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 784,
+    "votesWithParty": 745,
+    "votesAgainstParty": 39,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.02551020408163,
+    "attendancePercent": 100,
+    "nominateDim1": 0.486,
+    "nominateDim2": 0.024,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000582",
+    "congressGov": "https://www.congress.gov/member/david-roe/R000582",
+    "govtrack": "https://www.govtrack.us/congress/members/412310"
+  }
+}

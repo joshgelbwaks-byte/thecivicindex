@@ -1,0 +1,61 @@
+{
+  "bioguideId": "N000192",
+  "ids": {
+    "govtrack": 456819,
+    "opensecrets": "N00040891",
+    "votesmart": 177075,
+    "fec": [
+      "H8IL03102"
+    ],
+    "wikipedia": "Marie Newman",
+    "ballotpedia": "Marie Newman"
+  },
+  "name": {
+    "first": "Marie",
+    "last": "Newman",
+    "officialFull": "Marie Newman"
+  },
+  "bio": {
+    "birthday": "1964-04-13",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000192.jpg",
+  "websiteUrl": "https://newman.house.gov",
+  "office": "1022 Longworth House Office Building",
+  "phone": "202-225-5701",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://newman.house.gov",
+      "office": "1022 Longworth House Office Building",
+      "phone": "202-225-5701",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 837,
+    "votesWithParty": 831,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.2831541218638,
+    "attendancePercent": 100,
+    "nominateDim1": -0.588,
+    "nominateDim2": -0.303,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000192",
+    "congressGov": "https://www.congress.gov/member/marie-newman/N000192",
+    "govtrack": "https://www.govtrack.us/congress/members/456819"
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "bioguideId": "B001315",
+  "ids": {
+    "govtrack": 456901,
+    "opensecrets": "N00049102",
+    "votesmart": 204328,
+    "fec": [
+      "H2IL13153"
+    ],
+    "wikipedia": "Nikki Budzinski"
+  },
+  "name": {
+    "first": "Nicole (Nikki)",
+    "middle": "Jai",
+    "last": "Budzinski",
+    "officialFull": "Nikki Budzinski"
+  },
+  "bio": {
+    "birthday": "1977-03-11",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001315.jpg",
+  "websiteUrl": "https://budzinski.house.gov",
+  "office": "1717 Longworth House Office Building",
+  "phone": "202-225-2371",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://budzinski.house.gov",
+      "office": "1009 Longworth House Office Building",
+      "phone": "202-225-2371",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://budzinski.house.gov",
+      "office": "1717 Longworth House Office Building",
+      "phone": "202-225-2371",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG16",
+      "committeeName": "House Committee on Agriculture - General Farm Commodities, Risk Management, and Credit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG22",
+      "committeeName": "House Committee on Agriculture - Commodity Markets, Digital Assets, and Rural Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG14",
+      "committeeName": "House Committee on Agriculture - Conservation, Research, and Biotechnology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR11",
+      "committeeName": "House Committee on Veterans' Affairs - Technology Modernization",
+      "role": "Ranking Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 338,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.40634005763688,
+    "attendancePercent": 100,
+    "nominateDim1": -0.32,
+    "nominateDim2": 0.436,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7280-119",
+      "title": "To amend title 38, United States Code, to prohibit the Secretary of Veterans Affairs from entering into a contract pursuant to which the contractor may sell sensitive personal information maintained by the Secretary and to ensure the protection of personal information in certain contracts of the Department.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7280,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7280"
+    },
+    {
+      "billId": "hr7241-119",
+      "title": "To amend title 38, United States Code, to prohibit the Secretary of Veterans Affairs from entering into a contract pursuant to which the contractor may sell sensitive personal information maintained by the Secretary and to ensure the protection of personal information in certain contracts of the Department.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7241,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7241"
+    },
+    {
+      "billId": "hr5841-119",
+      "title": "Boosting Benefits and COLAs for Seniors Act",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 5841,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5841"
+    },
+    {
+      "billId": "hr4159-119",
+      "title": "To require the Secretary of Defense to issue regulations requiring that optional combat boots worn by members of the Armed Forces wear be made in America, and for other purposes.",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4159,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4159"
+    },
+    {
+      "billId": "hr3863-119",
+      "title": "VA Mental Health Outreach and Engagement Act",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 3863,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3863"
+    },
+    {
+      "billId": "hr3578-119",
+      "title": "Improving Veterans’ Experience Act of 2025",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the Subcommittee on Oversight and Investigations.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 3578,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3578"
+    },
+    {
+      "billId": "hr3183-119",
+      "title": "SAFE STEPS for Veterans Act of 2025",
+      "introducedDate": "2025-05-05",
+      "latestAction": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3183,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3183"
+    },
+    {
+      "billId": "hr2536-119",
+      "title": "New Producer Economic Security Act",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.",
+      "latestActionDate": "2025-04-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2536,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2536"
+    },
+    {
+      "billId": "hr2173-119",
+      "title": "Tools Tax Deduction Act",
+      "introducedDate": "2025-03-18",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2173,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2173"
+    },
+    {
+      "billId": "hr2103-119",
+      "title": "Protect Postal Performance Act",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2103,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2103"
+    },
+    {
+      "billId": "hr2034-119",
+      "title": "Edith Nourse Rogers STEM Scholarship Opportunity Act",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 2034,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2034"
+    },
+    {
+      "billId": "hr1906-119",
+      "title": "Rural Wellness Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "latestActionDate": "2025-03-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 1906,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1906"
+    },
+    {
+      "billId": "hr1662-119",
+      "title": "LEAP Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1662,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1662"
+    },
+    {
+      "billId": "hr1371-119",
+      "title": "Presidential Legacy Act",
+      "introducedDate": "2025-02-14",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-02-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 1371,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1371"
+    },
+    {
+      "billId": "hr1051-119",
+      "title": "To amend the Federal Food, Drug, and Cosmetic Act to allow for the approval of an abbreviated new drug application submitted by a subsequent applicant in the case of a failure by a first applicant to commence commercial marketing within a certain period, and for other purposes.",
+      "introducedDate": "2025-02-06",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-02-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1051,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1051"
+    },
+    {
+      "billId": "hr9806-118",
+      "title": "Improving Veterans’ Experience Act of 2024",
+      "introducedDate": "2024-09-25",
+      "latestAction": "Referred to the Subcommittee on Oversight and Investigations.",
+      "latestActionDate": "2024-10-22",
+      "congress": 118,
+      "type": "hr",
+      "number": 9806,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9806"
+    },
+    {
+      "billId": "hr9193-118",
+      "title": "Secure and Affordable Broadband Extension Act",
+      "introducedDate": "2024-07-30",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-07-30",
+      "congress": 118,
+      "type": "hr",
+      "number": 9193,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9193"
+    },
+    {
+      "billId": "hr9179-118",
+      "title": "SAFE STEPS for Veterans Act of 2024",
+      "introducedDate": "2024-07-26",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2024-09-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 9179,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9179"
+    },
+    {
+      "billId": "hr9140-118",
+      "title": "To direct the Secretary of the Interior to issue a report regarding the effects of mine subsidence.",
+      "introducedDate": "2024-07-25",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2024-07-25",
+      "congress": 118,
+      "type": "hr",
+      "number": 9140,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9140"
+    },
+    {
+      "billId": "hr8166-118",
+      "title": "To require the Secretary of Defense to issue regulations requiring that optional combat boots worn by members of the armed forces wear be made in America, and for other purposes.",
+      "introducedDate": "2024-04-30",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2024-04-30",
+      "congress": 118,
+      "type": "hr",
+      "number": 8166,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8166"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001315",
+    "congressGov": "https://www.congress.gov/member/nicole (nikki)-budzinski/B001315",
+    "govtrack": "https://www.govtrack.us/congress/members/456901",
+    "house": "https://budzinski.house.gov"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "bioguideId": "S001159",
+  "ids": {
+    "govtrack": 456854,
+    "opensecrets": "N00046320",
+    "fec": [
+      "H0WA10034"
+    ],
+    "wikipedia": "Marilyn Strickland"
+  },
+  "name": {
+    "first": "Marilyn",
+    "last": "Strickland",
+    "officialFull": "Marilyn Strickland"
+  },
+  "bio": {
+    "birthday": "1962-09-25",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001159.jpg",
+  "websiteUrl": "https://strickland.house.gov",
+  "office": "1724 Longworth House Office Building",
+  "phone": "202-225-9740",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://strickland.house.gov",
+      "office": "1004 Longworth House Office Building",
+      "phone": "202-225-9740",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://strickland.house.gov",
+      "office": "1708 Longworth House Office Building",
+      "phone": "202-225-9740",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "WA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://strickland.house.gov",
+      "office": "1724 Longworth House Office Building",
+      "phone": "202-225-9740",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW07",
+      "committeeName": "House Committee on Transportation and Infrastructure - Coast Guard and Maritime Transportation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS03",
+      "committeeName": "House Committee on Armed Services - Readiness",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS02",
+      "committeeName": "House Committee on Armed Services - Military Personnel",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 340,
+    "votesWithParty": 333,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.94117647058823,
+    "attendancePercent": 100,
+    "nominateDim1": -0.446,
+    "nominateDim2": 0.365,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7301-119",
+      "title": "To provide for the development of transportation demand management strategies, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7301,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7301"
+    },
+    {
+      "billId": "hr6283-119",
+      "title": "FOSTER Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6283,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6283"
+    },
+    {
+      "billId": "hr5559-119",
+      "title": "Investments in Innovation Act of 2025",
+      "introducedDate": "2025-09-23",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2025-09-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 5559,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5559"
+    },
+    {
+      "billId": "hr5367-119",
+      "title": "Capital for Beginning Farmers and Ranchers Act of 2025",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 5367,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5367"
+    },
+    {
+      "billId": "hr5368-119",
+      "title": "Pipeline Safety Engagement Act of 2025",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5368,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5368"
+    },
+    {
+      "billId": "hr4821-119",
+      "title": "Gun Violence Prevention Research Act of 2025",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 4821,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4821"
+    },
+    {
+      "billId": "hr4420-119",
+      "title": "Cool Corridors Act of 2025",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 4420,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4420"
+    },
+    {
+      "billId": "hr4351-119",
+      "title": "To amend the Family and Medical Leave Act of 1993 to reduce the qualifying time for a spouse of an active duty member of the Armed Forces to take leave.",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Oversight and Government Reform, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4351,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4351"
+    },
+    {
+      "billId": "hr4265-119",
+      "title": "Reproductive Health Travel Fund Act of 2025",
+      "introducedDate": "2025-06-30",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 4265,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4265"
+    },
+    {
+      "billId": "hr3371-119",
+      "title": "Ensuring Security for Military Spouses Act",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3371,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3371"
+    },
+    {
+      "billId": "hr3202-119",
+      "title": "MIDWIVES for Service Members Act of 2025",
+      "introducedDate": "2025-05-05",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-05-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3202,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3202"
+    },
+    {
+      "billId": "hr3166-119",
+      "title": "Local Food Recycling and Regenerative Opportunities Act",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3166,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3166"
+    },
+    {
+      "billId": "hr3124-119",
+      "title": "Women and Underrepresented Minorities in STEM Booster Act of 2025",
+      "introducedDate": "2025-04-30",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3124,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3124"
+    },
+    {
+      "billId": "hr3025-119",
+      "title": "Expanding Access to Fertility Care for Servicemembers and Dependents Act",
+      "introducedDate": "2025-04-24",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-04-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 3025,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3025"
+    },
+    {
+      "billId": "hr2469-119",
+      "title": "Abortion DOULAS Act",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2469,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2469"
+    },
+    {
+      "billId": "hr1956-119",
+      "title": "BAH Restoration Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-03-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1956,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1956"
+    },
+    {
+      "billId": "hr1812-119",
+      "title": "Care Across Generations Act",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1812,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1812"
+    },
+    {
+      "billId": "hr1750-119",
+      "title": "HEARD Act of 2025",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1750,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1750"
+    },
+    {
+      "billId": "hr1543-119",
+      "title": "EQUITY Act",
+      "introducedDate": "2025-02-24",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-02-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1543,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1543"
+    },
+    {
+      "billId": "hr1437-119",
+      "title": "Buffalo Soldiers Congressional Gold Medal Act of 2025",
+      "introducedDate": "2025-02-18",
+      "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 1437,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1437"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001159",
+    "congressGov": "https://www.congress.gov/member/marilyn-strickland/S001159",
+    "govtrack": "https://www.govtrack.us/congress/members/456854",
+    "house": "https://strickland.house.gov"
+  }
+}

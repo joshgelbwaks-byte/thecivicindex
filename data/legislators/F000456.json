@@ -1,0 +1,99 @@
+{
+  "bioguideId": "F000456",
+  "ids": {
+    "thomas": "01924",
+    "govtrack": 412275,
+    "opensecrets": "N00029679",
+    "votesmart": 108811,
+    "fec": [
+      "H8LA04225"
+    ],
+    "cspan": 1031345,
+    "icpsr": 20918,
+    "wikipedia": "John Fleming (American politician)",
+    "ballotpedia": "John Fleming (Louisiana)"
+  },
+  "name": {
+    "first": "John",
+    "last": "Fleming",
+    "officialFull": "John Fleming"
+  },
+  "bio": {
+    "birthday": "1951-07-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000456.jpg",
+  "websiteUrl": "http://fleming.house.gov",
+  "contactForm": "https://fleming.house.gov/contact/contactform.htm",
+  "office": "2182 Rayburn House Office Building",
+  "phone": "202-225-2777",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://fleming.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://fleming.house.gov",
+      "office": "416 Cannon House Office Building",
+      "phone": "202-225-2777",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://fleming.house.gov",
+      "office": "416 Cannon House Office Building",
+      "phone": "202-225-2777",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://fleming.house.gov",
+      "office": "2182 Rayburn House Office Building",
+      "phone": "202-225-2777",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1116,
+    "votesWithParty": 1046,
+    "votesAgainstParty": 70,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.72759856630825,
+    "attendancePercent": 100,
+    "nominateDim1": 0.59,
+    "nominateDim2": 0.022,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000456",
+    "congressGov": "https://www.congress.gov/member/john-fleming/F000456",
+    "govtrack": "https://www.govtrack.us/congress/members/412275"
+  }
+}

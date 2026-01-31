@@ -1,0 +1,78 @@
+{
+  "bioguideId": "D000625",
+  "ids": {
+    "thomas": "02293",
+    "govtrack": 412672,
+    "opensecrets": "N00036928",
+    "votesmart": 127760,
+    "fec": [
+      "H6NY11174"
+    ],
+    "cspan": 74763,
+    "icpsr": 21560,
+    "wikipedia": "Dan Donovan (politician)",
+    "ballotpedia": "Daniel Donovan (New York)"
+  },
+  "name": {
+    "first": "Daniel",
+    "middle": "M.",
+    "last": "Donovan",
+    "suffix": "Jr.",
+    "officialFull": "Daniel M. Donovan, Jr."
+  },
+  "bio": {
+    "birthday": "1956-11-06",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000625.jpg",
+  "websiteUrl": "https://donovan.house.gov",
+  "office": "1541 Longworth House Office Building",
+  "phone": "202-225-3371",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-05-12",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://donovan.house.gov",
+      "office": "1725 Longworth House Office Building",
+      "phone": "202-225-3371",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://donovan.house.gov",
+      "office": "1541 Longworth House Office Building",
+      "phone": "202-225-3371",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 939,
+    "votesWithParty": 888,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.56869009584665,
+    "attendancePercent": 100,
+    "nominateDim1": 0.227,
+    "nominateDim2": 0.095,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000625",
+    "congressGov": "https://www.congress.gov/member/daniel-donovan/D000625",
+    "govtrack": "https://www.govtrack.us/congress/members/412672"
+  }
+}

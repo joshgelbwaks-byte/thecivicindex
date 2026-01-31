@@ -1,0 +1,126 @@
+{
+  "bioguideId": "K000360",
+  "ids": {
+    "thomas": "01647",
+    "govtrack": 400222,
+    "opensecrets": "N00012539",
+    "votesmart": 33502,
+    "fec": [
+      "H0IL10120",
+      "S0IL00261"
+    ],
+    "cspan": 85221,
+    "icpsr": 20115,
+    "wikipedia": "Mark Kirk",
+    "ballotpedia": "Mark Kirk"
+  },
+  "name": {
+    "first": "Mark",
+    "middle": "Steven",
+    "last": "Kirk",
+    "officialFull": "Mark Kirk"
+  },
+  "bio": {
+    "birthday": "1959-09-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000360.jpg",
+  "websiteUrl": "https://www.kirk.senate.gov",
+  "contactForm": "http://www.kirk.senate.gov/?p=comment_on_legislation",
+  "office": "524 Hart Senate Office Building",
+  "phone": "202-224-2854",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 10,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/kirk",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/kirk",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/kirk",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2010-11-29",
+      "state": "IL",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/kirk",
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2010-11-29",
+      "end": "2011-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "class": 3,
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.kirk.senate.gov",
+      "office": "524 Hart Senate Office Building",
+      "phone": "202-224-2854",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 402,
+    "votesWithParty": 337,
+    "votesAgainstParty": 65,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 83.83084577114428,
+    "attendancePercent": 100,
+    "nominateDim1": 0.274,
+    "nominateDim2": -0.647,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000360",
+    "congressGov": "https://www.congress.gov/member/mark-kirk/K000360",
+    "govtrack": "https://www.govtrack.us/congress/members/400222"
+  }
+}

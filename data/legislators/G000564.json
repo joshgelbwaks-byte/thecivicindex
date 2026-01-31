@@ -1,0 +1,89 @@
+{
+  "bioguideId": "G000564",
+  "ids": {
+    "thomas": "02043",
+    "govtrack": 412453,
+    "opensecrets": "N00031998",
+    "votesmart": 127042,
+    "fec": [
+      "H0NY20095"
+    ],
+    "cspan": 1033827,
+    "icpsr": 21156,
+    "wikipedia": "Chris Gibson (New York politician)"
+  },
+  "name": {
+    "first": "Christopher",
+    "middle": "P.",
+    "last": "Gibson",
+    "officialFull": "Christopher P. Gibson"
+  },
+  "bio": {
+    "birthday": "1964-05-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000564.jpg",
+  "websiteUrl": "http://gibson.house.gov",
+  "contactForm": "http://gibson.house.gov/contact/",
+  "office": "1708 Longworth House Office Building",
+  "phone": "202-225-5614",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 20,
+      "url": "http://gibson.house.gov/",
+      "office": "502 Cannon House Office Building",
+      "phone": "202-225-5614",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://gibson.house.gov",
+      "office": "1708 Longworth House Office Building",
+      "phone": "202-225-5614",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://gibson.house.gov",
+      "office": "1708 Longworth House Office Building",
+      "phone": "202-225-5614",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1117,
+    "votesWithParty": 939,
+    "votesAgainstParty": 178,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 84.06445837063563,
+    "attendancePercent": 100,
+    "nominateDim1": 0.203,
+    "nominateDim2": -0.455,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000564",
+    "congressGov": "https://www.congress.gov/member/christopher-gibson/G000564",
+    "govtrack": "https://www.govtrack.us/congress/members/412453"
+  }
+}

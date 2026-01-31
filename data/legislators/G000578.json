@@ -1,0 +1,99 @@
+{
+  "bioguideId": "G000578",
+  "ids": {
+    "govtrack": 412690,
+    "opensecrets": "N00039503",
+    "votesmart": 117101,
+    "fec": [
+      "H6FL01119"
+    ],
+    "cspan": 104528,
+    "icpsr": 21719,
+    "wikipedia": "Matt Gaetz",
+    "ballotpedia": "Matt Gaetz"
+  },
+  "name": {
+    "first": "Matt",
+    "last": "Gaetz",
+    "officialFull": "Matt Gaetz"
+  },
+  "bio": {
+    "birthday": "1982-05-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000578.jpg",
+  "websiteUrl": "https://gaetz.house.gov",
+  "office": "2021 Rayburn House Office Building",
+  "phone": "202-225-4136",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://gaetz.house.gov",
+      "office": "507 Cannon House Office Building",
+      "phone": "202-225-4136",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://gaetz.house.gov",
+      "office": "1721 Longworth House Office Building",
+      "phone": "202-225-4136",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://gaetz.house.gov",
+      "office": "1721 Longworth House Office Building",
+      "phone": "202-225-4136",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2024-11-13",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://gaetz.house.gov",
+      "office": "2021 Rayburn House Office Building",
+      "phone": "202-225-4136",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 987,
+    "votesWithParty": 912,
+    "votesAgainstParty": 75,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.40121580547113,
+    "attendancePercent": 100,
+    "nominateDim1": 0.593,
+    "nominateDim2": -0.643,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000578",
+    "congressGov": "https://www.congress.gov/member/matt-gaetz/G000578",
+    "govtrack": "https://www.govtrack.us/congress/members/412690"
+  }
+}

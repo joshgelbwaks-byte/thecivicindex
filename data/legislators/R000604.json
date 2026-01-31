@@ -1,0 +1,75 @@
+{
+  "bioguideId": "R000604",
+  "ids": {
+    "thomas": "02265",
+    "govtrack": 412650,
+    "opensecrets": "N00036175",
+    "votesmart": 106528,
+    "fec": [
+      "H4OK05132"
+    ],
+    "cspan": 77286,
+    "icpsr": 21546,
+    "wikipedia": "Steve Russell (politician)"
+  },
+  "name": {
+    "first": "Steve",
+    "last": "Russell",
+    "officialFull": "Steve Russell"
+  },
+  "bio": {
+    "birthday": "1963-05-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000604.jpg",
+  "websiteUrl": "https://russell.house.gov",
+  "office": "128 Cannon House Office Building",
+  "phone": "202-225-2132",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://russell.house.gov",
+      "office": "128 Cannon House Office Building",
+      "phone": "202-225-2132",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://russell.house.gov",
+      "office": "128 Cannon House Office Building",
+      "phone": "202-225-2132",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 924,
+    "votesWithParty": 879,
+    "votesAgainstParty": 45,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.12987012987013,
+    "attendancePercent": 100,
+    "nominateDim1": 0.473,
+    "nominateDim2": -0.183,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000604",
+    "congressGov": "https://www.congress.gov/member/steve-russell/R000604",
+    "govtrack": "https://www.govtrack.us/congress/members/412650"
+  }
+}

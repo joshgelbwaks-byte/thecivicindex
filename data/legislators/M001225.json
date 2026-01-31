@@ -1,0 +1,320 @@
+{
+  "bioguideId": "M001225",
+  "ids": {
+    "govtrack": 456883,
+    "opensecrets": "N00049438",
+    "votesmart": 105586,
+    "fec": [
+      "H2CA14162"
+    ],
+    "wikipedia": "Kevin Mullin",
+    "ballotpedia": "Kevin Mullin (California)"
+  },
+  "name": {
+    "first": "Kevin",
+    "last": "Mullin",
+    "officialFull": "Kevin Mullin"
+  },
+  "bio": {
+    "birthday": "1970-06-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001225.jpg",
+  "websiteUrl": "https://kevinmullin.house.gov",
+  "office": "1404 Longworth House Office Building",
+  "phone": "202-225-3531",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "https://kevinmullin.house.gov",
+      "office": "1404 Longworth House Office Building",
+      "phone": "202-225-3531",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "https://kevinmullin.house.gov",
+      "office": "1404 Longworth House Office Building",
+      "phone": "202-225-3531",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF02",
+      "committeeName": "House Committee on Energy and Commerce - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF17",
+      "committeeName": "House Committee on Energy and Commerce - Commerce, Manufacturing, and Trade",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 320,
+    "votesWithParty": 314,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.125,
+    "attendancePercent": 100,
+    "nominateDim1": -0.493,
+    "nominateDim2": 0.007,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6661-119",
+      "title": "Staff Salary Schedule Improvement Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6661,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6661"
+    },
+    {
+      "billId": "hr6473-119",
+      "title": "The Facilitating Increased Resilience, Environmental Weatherization And Lowered Liability (FIREWALL) Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6473,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6473"
+    },
+    {
+      "billId": "hr6276-119",
+      "title": "Dredging Coordination Improvement Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-11-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 6276,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6276"
+    },
+    {
+      "billId": "hr6218-119",
+      "title": "HEAR Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6218,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6218"
+    },
+    {
+      "billId": "hr6013-119",
+      "title": "Filipino Veterans Fairness Act of 2025",
+      "introducedDate": "2025-11-10",
+      "latestAction": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6013,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6013"
+    },
+    {
+      "billId": "hr5650-119",
+      "title": "Weatherization Resilience and Adaptation Program Act",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5650,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5650"
+    },
+    {
+      "billId": "hr5154-119",
+      "title": "REACT Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-09-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 5154,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5154"
+    },
+    {
+      "billId": "hr4376-119",
+      "title": "AV Safety Data Act",
+      "introducedDate": "2025-07-14",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 4376,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4376"
+    },
+    {
+      "billId": "hr4344-119",
+      "title": "Resilient LEO PNT Act",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4344,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4344"
+    },
+    {
+      "billId": "hr4144-119",
+      "title": "Groundwater Rise and Infrastructure Preparedness Act of 2025",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4144,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4144"
+    },
+    {
+      "billId": "hr3729-119",
+      "title": "Battery and Regenerative Braking Act",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3729,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3729"
+    },
+    {
+      "billId": "hr3728-119",
+      "title": "Language Access in Transit Act",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3728,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3728"
+    },
+    {
+      "billId": "hr3730-119",
+      "title": "FARE Act",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3730,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3730"
+    },
+    {
+      "billId": "hr3648-119",
+      "title": "Transit Captions Innovations Act",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-05-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3648,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3648"
+    },
+    {
+      "billId": "hr3647-119",
+      "title": "SAFE CROSS Act",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-05-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3647,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3647"
+    },
+    {
+      "billId": "hr3459-119",
+      "title": "Empty Lots to Housing Act",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3459,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3459"
+    },
+    {
+      "billId": "hr3360-119",
+      "title": "Driver Technology and Pedestrian Safety Act of 2025",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3360,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3360"
+    },
+    {
+      "billId": "hr2568-119",
+      "title": "Earthquake Resilience Act",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-04-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 2568,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2568"
+    },
+    {
+      "billId": "hres188-119",
+      "title": "Affirming the obligation of the President of the United States to comply with court orders.",
+      "introducedDate": "2025-03-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 188,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/188"
+    },
+    {
+      "billId": "hr1428-119",
+      "title": "Poverty Line Act of 2025",
+      "introducedDate": "2025-02-18",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 1428,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1428"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001225",
+    "congressGov": "https://www.congress.gov/member/kevin-mullin/M001225",
+    "govtrack": "https://www.govtrack.us/congress/members/456883",
+    "house": "https://kevinmullin.house.gov"
+  }
+}

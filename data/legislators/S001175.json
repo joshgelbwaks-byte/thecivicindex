@@ -1,0 +1,144 @@
+{
+  "bioguideId": "S001175",
+  "ids": {
+    "thomas": "01890",
+    "govtrack": 412259,
+    "opensecrets": "N00029649",
+    "votesmart": 8425,
+    "fec": [
+      "H8CA12171"
+    ],
+    "cspan": 1027627,
+    "icpsr": 20762,
+    "wikipedia": "Jackie Speier",
+    "ballotpedia": "Jackie Speier"
+  },
+  "name": {
+    "first": "Jackie",
+    "last": "Speier",
+    "officialFull": "Jackie Speier"
+  },
+  "bio": {
+    "birthday": "1950-05-14",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001175.jpg",
+  "websiteUrl": "https://speier.house.gov",
+  "office": "2465 Rayburn House Office Building",
+  "phone": "202-225-3531",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2008-04-08",
+      "end": "2009-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://speier.house.gov/",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://speier.house.gov/",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://speier.house.gov/",
+      "office": "211 Cannon House Office Building",
+      "phone": "202-225-3531",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 14,
+      "url": "http://speier.house.gov",
+      "office": "211 Cannon House Office Building",
+      "phone": "202-225-3531",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 14,
+      "url": "http://speier.house.gov",
+      "office": "2465 Rayburn House Office Building",
+      "phone": "202-225-3531",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://speier.house.gov",
+      "office": "2465 Rayburn House Office Building",
+      "phone": "202-225-3531",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://speier.house.gov",
+      "office": "2465 Rayburn House Office Building",
+      "phone": "202-225-3531",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 14,
+      "url": "https://speier.house.gov",
+      "office": "2465 Rayburn House Office Building",
+      "phone": "202-225-3531",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 796,
+    "votesWithParty": 786,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.74371859296483,
+    "attendancePercent": 100,
+    "nominateDim1": -0.381,
+    "nominateDim2": -0.41,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001175",
+    "congressGov": "https://www.congress.gov/member/jackie-speier/S001175",
+    "govtrack": "https://www.govtrack.us/congress/members/412259"
+  }
+}

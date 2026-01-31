@@ -1,0 +1,112 @@
+[
+  {
+    "billId": "s3754-119",
+    "title": "A bill to amend the Internal Revenue Code of 1986 to impose a tax on the purchase of single-family homes by certain large investors, and for other purposes.",
+    "introducedDate": "2026-01-30",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2026-01-30",
+    "congress": 119,
+    "type": "s",
+    "number": 3754,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3754"
+  },
+  {
+    "billId": "s3753-119",
+    "title": "A bill to provide requirements for the bulk auction or group sale of certain non-performing loans, and for other purposes.",
+    "introducedDate": "2026-01-30",
+    "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+    "latestActionDate": "2026-01-30",
+    "congress": 119,
+    "type": "s",
+    "number": 3753,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3753"
+  },
+  {
+    "billId": "s3561-119",
+    "title": "Buy Now, Pay Later Protection Act of 2025",
+    "introducedDate": "2025-12-18",
+    "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S8923)",
+    "latestActionDate": "2025-12-18",
+    "congress": 119,
+    "type": "s",
+    "number": 3561,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3561"
+  },
+  {
+    "billId": "s3403-119",
+    "title": "Building Resilience and Stronger Communities Act",
+    "introducedDate": "2025-12-09",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (Sponsor introductory remarks on measure: CR S8579)",
+    "latestActionDate": "2025-12-09",
+    "congress": 119,
+    "type": "s",
+    "number": 3403,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3403"
+  },
+  {
+    "billId": "s3365-119",
+    "title": "Right to Read Act of 2025",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S8513-8514)",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "s",
+    "number": 3365,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3365"
+  },
+  {
+    "billId": "s3055-119",
+    "title": "Corporate Governance Fairness Act",
+    "introducedDate": "2025-10-23",
+    "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S7731-7732)",
+    "latestActionDate": "2025-10-23",
+    "congress": 119,
+    "type": "s",
+    "number": 3055,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3055"
+  },
+  {
+    "billId": "s2919-119",
+    "title": "PCAOB Enforcement Transparency Act of 2025",
+    "introducedDate": "2025-09-19",
+    "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S6793)",
+    "latestActionDate": "2025-09-19",
+    "congress": 119,
+    "type": "s",
+    "number": 2919,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2919"
+  },
+  {
+    "billId": "s2920-119",
+    "title": "Stronger Enforcement of Civil Penalties Act of 2025",
+    "introducedDate": "2025-09-19",
+    "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S6793-6794)",
+    "latestActionDate": "2025-09-19",
+    "congress": 119,
+    "type": "s",
+    "number": 2920,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2920"
+  },
+  {
+    "billId": "sres400-119",
+    "title": "A resolution expressing support for designation of the week of September 14 through 20, 2025, as \"National Adult Education and Family Literacy Week\".",
+    "introducedDate": "2025-09-17",
+    "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6700; text: CR S6698)",
+    "latestActionDate": "2025-09-17",
+    "congress": 119,
+    "type": "sres",
+    "number": 400,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/400"
+  },
+  {
+    "billId": "sres394-119",
+    "title": "A resolution designating September 2025 as \"National Literacy Month\".",
+    "introducedDate": "2025-09-16",
+    "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6637; text: CR S6653)",
+    "latestActionDate": "2025-09-16",
+    "congress": 119,
+    "type": "sres",
+    "number": 394,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/394"
+  }
+]

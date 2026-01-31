@@ -1,0 +1,290 @@
+{
+  "bioguideId": "F000246",
+  "ids": {
+    "govtrack": 456845,
+    "opensecrets": "N00047264",
+    "fec": [
+      "H0TX04219"
+    ],
+    "wikipedia": "Pat Fallon"
+  },
+  "name": {
+    "first": "Patrick",
+    "middle": "Edward",
+    "last": "Fallon",
+    "nickname": "Pat",
+    "officialFull": "Pat Fallon"
+  },
+  "bio": {
+    "birthday": "1967-12-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000246.jpg",
+  "websiteUrl": "https://fallon.house.gov",
+  "office": "2416 Rayburn House Office Building",
+  "phone": "202-225-6673",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://fallon.house.gov",
+      "office": "1118 Longworth House Office Building",
+      "phone": "202-225-6673",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://fallon.house.gov",
+      "office": "2416 Rayburn House Office Building",
+      "phone": "202-225-6673",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://fallon.house.gov",
+      "office": "2416 Rayburn House Office Building",
+      "phone": "202-225-6673",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HLIG",
+      "committeeName": "House Permanent Select Committee on Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS35",
+      "committeeName": "House Committee on Armed Services - Cyber, Information Technologies, and Innovation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS02",
+      "committeeName": "House Committee on Armed Services - Military Personnel",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO16",
+      "committeeName": "House Committee on Oversight and Government Reform - Delivering on Government Efficiency",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HLIG04",
+      "committeeName": "House Permanent Select Committee on Intelligence - Defense Intelligence and Overhead Architecture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HLIG11",
+      "committeeName": "House Permanent Select Committee on Intelligence - Open Source Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 341,
+    "votesWithParty": 334,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.94721407624634,
+    "attendancePercent": 100,
+    "nominateDim1": 0.714,
+    "nominateDim2": 0.127,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7283-119",
+      "title": "To amend title 41, United States Code, to amend the time period for certain acquisition-related dollar thresholds.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7283,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7283"
+    },
+    {
+      "billId": "hr6853-119",
+      "title": "Securing Energy Supply Chains Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6853,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6853"
+    },
+    {
+      "billId": "hr5179-119",
+      "title": "District of Columbia Attorney General Appointment Reform Act of 2025",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 270.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5179,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5179"
+    },
+    {
+      "billId": "hr3961-119",
+      "title": "To prohibit the Secretary of Defense from entering into software source code contracts with entities with certain relationships with China, and for other purposes.",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3961,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3961"
+    },
+    {
+      "billId": "hr3872-119",
+      "title": "MERICA Act of 2025",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 3872,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3872"
+    },
+    {
+      "billId": "hr3807-119",
+      "title": "FAST Act",
+      "introducedDate": "2025-06-06",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-06-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 3807,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3807"
+    },
+    {
+      "billId": "hr3435-119",
+      "title": "Federal Cyber Workforce Training Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3435,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3435"
+    },
+    {
+      "billId": "hr3434-119",
+      "title": "Protecting AI and Cloud Competition in Defense Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3434,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3434"
+    },
+    {
+      "billId": "hr3279-119",
+      "title": "REG Budgeting Act of 2025",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3279,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3279"
+    },
+    {
+      "billId": "hr3278-119",
+      "title": "Protecting Critical Infrastructure Act",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3278,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3278"
+    },
+    {
+      "billId": "hr2765-119",
+      "title": "SAFE Supply Chains Act",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2765,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2765"
+    },
+    {
+      "billId": "hr2766-119",
+      "title": "Special District Fairness and Accessibility Act",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2766,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2766"
+    },
+    {
+      "billId": "hr2425-119",
+      "title": "Kairo Act of 2025",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2425,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2425"
+    },
+    {
+      "billId": "hr2426-119",
+      "title": "Veterans Mental Health and Addiction Therapy Quality of Care Act",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 2426,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2426"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000246",
+    "congressGov": "https://www.congress.gov/member/patrick-fallon/F000246",
+    "govtrack": "https://www.govtrack.us/congress/members/456845",
+    "house": "https://fallon.house.gov"
+  }
+}

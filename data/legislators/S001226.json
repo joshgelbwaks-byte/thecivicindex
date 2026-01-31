@@ -1,0 +1,333 @@
+{
+  "bioguideId": "S001226",
+  "ids": {
+    "govtrack": 456934,
+    "opensecrets": "N00049738",
+    "votesmart": 178196,
+    "fec": [
+      "H2OR06066"
+    ],
+    "wikipedia": "Andrea Salinas",
+    "ballotpedia": "Andrea Salinas"
+  },
+  "name": {
+    "first": "Andrea",
+    "middle": "Rose",
+    "last": "Salinas",
+    "officialFull": "Andrea Salinas"
+  },
+  "bio": {
+    "birthday": "1969-12-06",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001226.jpg",
+  "websiteUrl": "https://salinas.house.gov",
+  "office": "403 Cannon House Office Building",
+  "phone": "202-225-5643",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "OR",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://salinas.house.gov",
+      "office": "109 Cannon House Office Building",
+      "phone": "202-225-5643",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OR",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://salinas.house.gov",
+      "office": "403 Cannon House Office Building",
+      "phone": "202-225-5643",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG15",
+      "committeeName": "House Committee on Agriculture - Forestry and Horticulture",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG03",
+      "committeeName": "House Committee on Agriculture - Nutrition and Foreign Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY20",
+      "committeeName": "House Committee on Science, Space, and Technology - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY16",
+      "committeeName": "House Committee on Science, Space, and Technology - Space and Aeronautics",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 339,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.97687861271676,
+    "attendancePercent": 100,
+    "nominateDim1": -0.222,
+    "nominateDim2": -0.209,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7297-119",
+      "title": "To provide a civil remedy for any individual whose rights have been violated by an officer or agent of U.S. Customs and Border Protection or U.S. Immigration and Customs Enforcement.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7297,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7297"
+    },
+    {
+      "billId": "hr6817-119",
+      "title": "Home-Based Telemental Health Care Act of 2025",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6817,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6817"
+    },
+    {
+      "billId": "hr6672-119",
+      "title": "Mental Health Professionals Workforce Shortage Loan Repayment Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6672,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6672"
+    },
+    {
+      "billId": "hr6593-119",
+      "title": "Domestic Organic Investment Act of 2025",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 6593,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6593"
+    },
+    {
+      "billId": "hr6477-119",
+      "title": "Housing to Homes Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6477,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6477"
+    },
+    {
+      "billId": "hr6367-119",
+      "title": "Social Security Data Transparency Act",
+      "introducedDate": "2025-12-02",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6367,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6367"
+    },
+    {
+      "billId": "hr6311-119",
+      "title": "PCS Leave for Military Spouse Federal Workers Act",
+      "introducedDate": "2025-11-25",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-11-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 6311,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6311"
+    },
+    {
+      "billId": "hr6226-119",
+      "title": "Latino Youth Mental Health Empowerment Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6226,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6226"
+    },
+    {
+      "billId": "hr6041-119",
+      "title": "Rural Partnership and Prosperity Act",
+      "introducedDate": "2025-11-12",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-11-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6041,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6041"
+    },
+    {
+      "billId": "hr5604-119",
+      "title": "National Guard Proper Use Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5604,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5604"
+    },
+    {
+      "billId": "hr5557-119",
+      "title": "Mental Health Services for Students Act of 2025",
+      "introducedDate": "2025-09-23",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 5557,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5557"
+    },
+    {
+      "billId": "hr4723-119",
+      "title": "Mental Health for Latinos Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4723,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4723"
+    },
+    {
+      "billId": "hr4613-119",
+      "title": "Bubble Tax Modernization Act of 2025",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 4613,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4613"
+    },
+    {
+      "billId": "hres596-119",
+      "title": "Supporting the designation of July 20, 2025, as \"National Moon Landing Day\".",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 596,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/596"
+    },
+    {
+      "billId": "hr4347-119",
+      "title": "SNAP E&T Data And Technical Assistance (DATA) Act of 2025",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4347,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4347"
+    },
+    {
+      "billId": "hr3930-119",
+      "title": "Roadless Area Conservation Act of 2025",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3930,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3930"
+    },
+    {
+      "billId": "hr3784-119",
+      "title": "Farmers Feeding America Act of 2025",
+      "introducedDate": "2025-06-05",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3784,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3784"
+    },
+    {
+      "billId": "hr3655-119",
+      "title": "STAR Plus Scholarship Act",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3655,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3655"
+    },
+    {
+      "billId": "hres441-119",
+      "title": "Expressing support for the designation of May 2025 as \"Mental Health Awareness Month\".",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "hres",
+      "number": 441,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/441"
+    },
+    {
+      "billId": "hr3465-119",
+      "title": "Civilian Conservation Center Enhancement Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committees on Education and Workforce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3465,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3465"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001226",
+    "congressGov": "https://www.congress.gov/member/andrea-salinas/S001226",
+    "govtrack": "https://www.govtrack.us/congress/members/456934",
+    "house": "https://salinas.house.gov"
+  }
+}

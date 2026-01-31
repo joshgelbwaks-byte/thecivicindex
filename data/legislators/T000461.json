@@ -1,0 +1,110 @@
+{
+  "bioguideId": "T000461",
+  "ids": {
+    "thomas": "02085",
+    "govtrack": 400408,
+    "opensecrets": "N00001489",
+    "votesmart": 24096,
+    "fec": [
+      "S4PA00121",
+      "H8PA15096"
+    ],
+    "cspan": 7958,
+    "icpsr": 29935,
+    "wikipedia": "Pat Toomey",
+    "ballotpedia": "Pat Toomey"
+  },
+  "name": {
+    "first": "Patrick",
+    "middle": "J.",
+    "last": "Toomey",
+    "nickname": "Pat",
+    "officialFull": "Patrick J. Toomey"
+  },
+  "bio": {
+    "birthday": "1961-11-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000461.jpg",
+  "websiteUrl": "https://www.toomey.senate.gov",
+  "contactForm": "https://www.toomey.senate.gov/?p=contact",
+  "office": "455 Dirksen Senate Office Building",
+  "phone": "202-224-4254",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://www.house.gov/toomey",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "http://www.toomey.senate.gov",
+      "office": "248 Russell Senate Office Building",
+      "phone": "202-224-4254",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2023-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.toomey.senate.gov",
+      "office": "455 Dirksen Senate Office Building",
+      "phone": "202-224-4254",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 802,
+    "votesWithParty": 700,
+    "votesAgainstParty": 102,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 87.28179551122194,
+    "attendancePercent": 100,
+    "nominateDim1": 0.624,
+    "nominateDim2": -0.378,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000461",
+    "congressGov": "https://www.congress.gov/member/patrick-toomey/T000461",
+    "govtrack": "https://www.govtrack.us/congress/members/400408"
+  }
+}

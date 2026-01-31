@@ -1,0 +1,66 @@
+{
+  "bioguideId": "A000368",
+  "ids": {
+    "thomas": "02075",
+    "govtrack": 412493,
+    "opensecrets": "N00030980",
+    "votesmart": 42352,
+    "fec": [
+      "S0NH00235"
+    ],
+    "cspan": 95241,
+    "icpsr": 41106,
+    "wikipedia": "Kelly Ayotte",
+    "ballotpedia": "Kelly A. Ayotte"
+  },
+  "name": {
+    "first": "Kelly",
+    "last": "Ayotte",
+    "officialFull": "Kelly Ayotte"
+  },
+  "bio": {
+    "birthday": "1968-06-27",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000368.jpg",
+  "websiteUrl": "http://www.ayotte.senate.gov",
+  "contactForm": "http://www.ayotte.senate.gov/?p=contact",
+  "office": "144 Russell Senate Office Building",
+  "phone": "202-224-3324",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "NH",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "http://www.ayotte.senate.gov",
+      "office": "144 Russell Senate Office Building",
+      "phone": "202-224-3324",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 416,
+    "votesWithParty": 359,
+    "votesAgainstParty": 57,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 86.29807692307693,
+    "attendancePercent": 100,
+    "nominateDim1": 0.351,
+    "nominateDim2": -0.612,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000368",
+    "congressGov": "https://www.congress.gov/member/kelly-ayotte/A000368",
+    "govtrack": "https://www.govtrack.us/congress/members/412493"
+  }
+}

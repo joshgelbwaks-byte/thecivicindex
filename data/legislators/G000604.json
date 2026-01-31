@@ -1,0 +1,182 @@
+{
+  "bioguideId": "G000604",
+  "ids": {
+    "govtrack": 457007,
+    "opensecrets": "N00055218",
+    "fec": [
+      "H4NH02399"
+    ],
+    "wikipedia": "Maggie Goodlander"
+  },
+  "name": {
+    "first": "Maggie",
+    "middle": "Vivian",
+    "last": "Goodlander",
+    "officialFull": "Maggie Goodlander"
+  },
+  "bio": {
+    "birthday": "1986-11-04",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000604.jpg",
+  "websiteUrl": "https://goodlander.house.gov",
+  "office": "223 Cannon House Office Building",
+  "phone": "202-225-5206",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NH",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://goodlander.house.gov",
+      "office": "223 Cannon House Office Building",
+      "phone": "202-225-5206",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM21",
+      "committeeName": "House Committee on Small Business - Rural Development, Energy, and Supply Chains",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM24",
+      "committeeName": "House Committee on Small Business - Oversight, Investigations, and Regulations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM27",
+      "committeeName": "House Committee on Small Business - Economic Growth, Tax, and Capital Access",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS25",
+      "committeeName": "House Committee on Armed Services - Tactical Air and Land Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS02",
+      "committeeName": "House Committee on Armed Services - Military Personnel",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 340,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.26589595375722,
+    "attendancePercent": 100,
+    "nominateDim1": -0.211,
+    "nominateDim2": 0.137,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7099-119",
+      "title": "To increase access to higher education and center-based Head Start programs by providing public transit grants.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7099,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7099"
+    },
+    {
+      "billId": "hr6793-119",
+      "title": "Public Shipyard Workforce Protection Act of 2025",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the Committee on Armed Services, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6793,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6793"
+    },
+    {
+      "billId": "hr6745-119",
+      "title": "Transitioning Reservists to Active or Inactive National Service for Enhanced Readiness (TRANSFER) Act",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6745,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6745"
+    },
+    {
+      "billId": "hr5680-119",
+      "title": "Pay Our Public Shipyard Workers Act",
+      "introducedDate": "2025-10-03",
+      "latestAction": "Referred to the House Committee on Appropriations.",
+      "latestActionDate": "2025-10-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5680,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5680"
+    },
+    {
+      "billId": "hr4594-119",
+      "title": "Military Learning for Credit Act of 2025",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 4594,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4594"
+    },
+    {
+      "billId": "hr4549-119",
+      "title": "Office of Rural Affairs Enhancement Act",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 282.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 4549,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4549"
+    },
+    {
+      "billId": "hr3587-119",
+      "title": "Investing in Digital Skills Act",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-05-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 3587,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3587"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000604",
+    "congressGov": "https://www.congress.gov/member/maggie-goodlander/G000604",
+    "govtrack": "https://www.govtrack.us/congress/members/457007",
+    "house": "https://goodlander.house.gov"
+  }
+}

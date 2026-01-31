@@ -1,0 +1,164 @@
+{
+  "bioguideId": "G000601",
+  "ids": {
+    "govtrack": 457021,
+    "opensecrets": "N00053861",
+    "fec": [
+      "H4TX12065"
+    ],
+    "wikipedia": "Craig Goldman"
+  },
+  "name": {
+    "first": "Craig",
+    "middle": "A.",
+    "last": "Goldman",
+    "officialFull": "Craig A. Goldman"
+  },
+  "bio": {
+    "birthday": "1968-10-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000601.jpg",
+  "websiteUrl": "https://craiggoldman.house.gov",
+  "office": "1716 Longworth House Office Building",
+  "phone": "202-225-5071",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 12,
+      "url": "https://craiggoldman.house.gov",
+      "office": "1716 Longworth House Office Building",
+      "phone": "202-225-5071",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF17",
+      "committeeName": "House Committee on Energy and Commerce - Commerce, Manufacturing, and Trade",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 336,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.67441860465115,
+    "attendancePercent": 100,
+    "nominateDim1": 0.837,
+    "nominateDim2": 0.51,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7034-119",
+      "title": "To amend the Internal Revenue Code of 1986 to eliminate the dollar limitations on the exclusion of gain from sales of principal residences, and for other purposes.",
+      "introducedDate": "2026-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 7034,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7034"
+    },
+    {
+      "billId": "hres882-119",
+      "title": "Supporting the Republic of Kazakhstan's accession to the Abraham Accords, and for other purposes.",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 882,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/882"
+    },
+    {
+      "billId": "hr5264-119",
+      "title": "SPEED for Broadband Infrastructure Act of 2025",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5264,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5264"
+    },
+    {
+      "billId": "hr4758-119",
+      "title": "Homeowner Energy Freedom Act",
+      "introducedDate": "2025-07-25",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 25 - 21.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 4758,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4758"
+    },
+    {
+      "billId": "hr3875-119",
+      "title": "TERMS Act",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 3875,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3875"
+    },
+    {
+      "billId": "hr3341-119",
+      "title": "LIT Act of 2025",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3341,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3341"
+    },
+    {
+      "billId": "hjres75-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Office of Energy Efficiency and Renewable Energy, Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Commercial Refrigerators, Freezers, and Refrigerator-Freezers\".",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Became Public Law No: 119-9.",
+      "latestActionDate": "2025-05-09",
+      "congress": 119,
+      "type": "hjres",
+      "number": 75,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/75"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000601",
+    "congressGov": "https://www.congress.gov/member/craig-goldman/G000601",
+    "govtrack": "https://www.govtrack.us/congress/members/457021",
+    "house": "https://craiggoldman.house.gov"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "bioguideId": "R000615",
+  "ids": {
+    "govtrack": 412841,
+    "opensecrets": "N00000286",
+    "votesmart": 21942,
+    "fec": [
+      "S8UT00176",
+      "S4MA00143"
+    ],
+    "icpsr": 41902,
+    "wikipedia": "Mitt Romney",
+    "ballotpedia": "Mitt Romney"
+  },
+  "name": {
+    "first": "Mitt",
+    "last": "Romney",
+    "officialFull": "Mitt Romney"
+  },
+  "bio": {
+    "birthday": "1947-03-12",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000615.jpg",
+  "websiteUrl": "https://www.romney.senate.gov",
+  "contactForm": "https://www.romney.senate.gov/contact-senator-romney",
+  "office": "354 Russell Senate Office Building",
+  "phone": "202-224-5251",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "class": 1,
+      "stateRank": "junior",
+      "url": "https://www.romney.senate.gov",
+      "office": "354 Russell Senate Office Building",
+      "phone": "202-224-5251",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 589,
+    "votesWithParty": 536,
+    "votesAgainstParty": 53,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.00169779286928,
+    "attendancePercent": 100,
+    "nominateDim1": 0.286,
+    "nominateDim2": 0.294,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000615",
+    "congressGov": "https://www.congress.gov/member/mitt-romney/R000615",
+    "govtrack": "https://www.govtrack.us/congress/members/412841"
+  }
+}

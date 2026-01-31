@@ -1,0 +1,274 @@
+{
+  "bioguideId": "O000177",
+  "ids": {
+    "govtrack": 456998,
+    "opensecrets": "N00030025",
+    "fec": [
+      "H8MO09146",
+      "H4MO03221"
+    ],
+    "wikipedia": "Bob Onder"
+  },
+  "name": {
+    "first": "Robert",
+    "middle": "F.",
+    "last": "Onder",
+    "suffix": "Jr.",
+    "officialFull": "Robert F. Onder, Jr."
+  },
+  "bio": {
+    "birthday": "1962-01-06",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/O/O000177.jpg",
+  "websiteUrl": "https://onder.house.gov",
+  "office": "1113 Longworth House Office Building",
+  "phone": "202-225-2956",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://onder.house.gov",
+      "office": "1113 Longworth House Office Building",
+      "phone": "202-225-2956",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU13",
+      "committeeName": "House Committee on the Judiciary - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW13",
+      "committeeName": "House Committee on Transportation and Infrastructure - Economic Development, Public Buildings, and Emergency Management",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED13",
+      "committeeName": "House Committee on Education and Workforce - Higher Education and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU10",
+      "committeeName": "House Committee on the Judiciary - The Constitution and Limited Government",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED02",
+      "committeeName": "House Committee on Education and Workforce - Health, Employment, Labor, and Pensions",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 337,
+    "votesWithParty": 320,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.95548961424333,
+    "attendancePercent": 100,
+    "nominateDim1": 0.674,
+    "nominateDim2": -0.189,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6222-119",
+      "title": "ROTOR Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6222,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6222"
+    },
+    {
+      "billId": "hr6156-119",
+      "title": "Endorsement Transparency Act",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6156,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6156"
+    },
+    {
+      "billId": "hr5483-119",
+      "title": "Chloe Cole Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5483,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5483"
+    },
+    {
+      "billId": "hr4715-119",
+      "title": "MEGA Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-07-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 4715,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4715"
+    },
+    {
+      "billId": "hr4523-119",
+      "title": "To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4523,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4523"
+    },
+    {
+      "billId": "hr4146-119",
+      "title": "PAPA Act of 2025",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4146,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4146"
+    },
+    {
+      "billId": "hr3424-119",
+      "title": "SPACE Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "latestActionDate": "2025-09-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 3424,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3424"
+    },
+    {
+      "billId": "hr2572-119",
+      "title": "Worker Enfranchisement Act",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 2572,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2572"
+    },
+    {
+      "billId": "hr2571-119",
+      "title": "Self-Insurance Protection Act",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 356.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 2571,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2571"
+    },
+    {
+      "billId": "hr2387-119",
+      "title": "No Harm Act",
+      "introducedDate": "2025-03-26",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 2387,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2387"
+    },
+    {
+      "billId": "hr2075-119",
+      "title": "Protecting Life and Integrity in Research Act of 2025",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2075,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2075"
+    },
+    {
+      "billId": "hr1945-119",
+      "title": "America's National Churchill Museum National Historic Landmark Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 1945,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1945"
+    },
+    {
+      "billId": "hr1837-119",
+      "title": "Timely Departure Act",
+      "introducedDate": "2025-03-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 1837,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1837"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/O000177",
+    "congressGov": "https://www.congress.gov/member/robert-onder/O000177",
+    "govtrack": "https://www.govtrack.us/congress/members/456998",
+    "house": "https://onder.house.gov"
+  }
+}

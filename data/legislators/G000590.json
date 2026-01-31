@@ -1,0 +1,99 @@
+{
+  "bioguideId": "G000590",
+  "ids": {
+    "govtrack": 412819,
+    "opensecrets": "N00041873",
+    "votesmart": 139030,
+    "fec": [
+      "H8TN07076"
+    ],
+    "icpsr": 21926,
+    "wikipedia": "Mark Green (Tennessee politician)",
+    "ballotpedia": "Mark Green (Tennessee)"
+  },
+  "name": {
+    "first": "Mark",
+    "middle": "E.",
+    "last": "Green",
+    "officialFull": "Mark E. Green"
+  },
+  "bio": {
+    "birthday": "1964-11-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000590.jpg",
+  "websiteUrl": "https://markgreen.house.gov",
+  "office": "2446 Rayburn House Office Building",
+  "phone": "202-225-2811",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://markgreen.house.gov",
+      "office": "533 Cannon House Office Building",
+      "phone": "202-225-2811",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://markgreen.house.gov",
+      "office": "2446 Rayburn House Office Building",
+      "phone": "202-225-2811",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://markgreen.house.gov",
+      "office": "2446 Rayburn House Office Building",
+      "phone": "202-225-2811",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2025-07-21",
+      "state": "TN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://markgreen.house.gov",
+      "office": "2446 Rayburn House Office Building",
+      "phone": "202-225-2811",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 135,
+    "votesWithParty": 131,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.03703703703704,
+    "attendancePercent": 100,
+    "nominateDim1": 0.671,
+    "nominateDim2": 0.018,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000590",
+    "congressGov": "https://www.congress.gov/member/mark-green/G000590",
+    "govtrack": "https://www.govtrack.us/congress/members/412819"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "bioguideId": "B001280",
+  "ids": {
+    "thomas": "02135",
+    "govtrack": 412547,
+    "opensecrets": "N00033625",
+    "votesmart": 123059,
+    "fec": [
+      "H2MI11133"
+    ],
+    "cspan": 79627,
+    "icpsr": 21336,
+    "wikipedia": "Kerry Bentivolio",
+    "ballotpedia": "Kerry Bentivolio"
+  },
+  "name": {
+    "first": "Kerry",
+    "middle": "L.",
+    "last": "Bentivolio",
+    "officialFull": "Kerry L. Bentivolio"
+  },
+  "bio": {
+    "birthday": "1951-10-06",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001280.jpg",
+  "websiteUrl": "http://bentivolio.house.gov",
+  "contactForm": "https://bentivolio.house.gov/contact/email-me",
+  "office": "226 Cannon House Office Building",
+  "phone": "202-225-8171",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://bentivolio.house.gov",
+      "office": "226 Cannon House Office Building",
+      "phone": "202-225-8171",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001280",
+    "congressGov": "https://www.congress.gov/member/kerry-bentivolio/B001280",
+    "govtrack": "https://www.govtrack.us/congress/members/412547"
+  }
+}

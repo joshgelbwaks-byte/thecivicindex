@@ -1,0 +1,89 @@
+{
+  "bioguideId": "N000186",
+  "ids": {
+    "thomas": "02034",
+    "govtrack": 412442,
+    "opensecrets": "N00031006",
+    "votesmart": 8326,
+    "fec": [
+      "H0MS01043"
+    ],
+    "cspan": 95058,
+    "icpsr": 21147,
+    "wikipedia": "Alan Nunnelee",
+    "ballotpedia": "Alan Nunnelee"
+  },
+  "name": {
+    "first": "Alan",
+    "last": "Nunnelee",
+    "officialFull": "Alan Nunnelee"
+  },
+  "bio": {
+    "birthday": "1958-10-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000186.jpg",
+  "websiteUrl": "http://nunnelee.house.gov",
+  "contactForm": "https://nunnelee.house.gov/contact-form",
+  "office": "1427 Longworth House Office Building",
+  "phone": "202-225-4306",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://nunnelee.house.gov/",
+      "office": "1432 Longworth House Office Building",
+      "phone": "202-225-4306",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://nunnelee.house.gov",
+      "office": "1427 Longworth House Office Building",
+      "phone": "202-225-4306",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2015-02-06",
+      "state": "MS",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://nunnelee.house.gov",
+      "office": "1427 Longworth House Office Building",
+      "phone": "202-225-4306",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 0,
+    "votesWithParty": 0,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 0,
+    "attendancePercent": 100,
+    "nominateDim1": 0.488,
+    "nominateDim2": 0.574,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000186",
+    "congressGov": "https://www.congress.gov/member/alan-nunnelee/N000186",
+    "govtrack": "https://www.govtrack.us/congress/members/412442"
+  }
+}

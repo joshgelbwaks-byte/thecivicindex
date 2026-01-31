@@ -1,0 +1,75 @@
+{
+  "bioguideId": "J000297",
+  "ids": {
+    "thomas": "02278",
+    "govtrack": 412663,
+    "opensecrets": "N00035531",
+    "votesmart": 8297,
+    "fec": [
+      "H4WV03070"
+    ],
+    "cspan": 76592,
+    "icpsr": 21558,
+    "wikipedia": "Evan Jenkins (politician)"
+  },
+  "name": {
+    "first": "Evan",
+    "last": "Jenkins",
+    "officialFull": "Evan H. Jenkins"
+  },
+  "bio": {
+    "birthday": "1960-09-12",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000297.jpg",
+  "websiteUrl": "https://evanjenkins.house.gov",
+  "office": "1609 Longworth House Office Building",
+  "phone": "202-225-3452",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WV",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://evanjenkins.house.gov",
+      "office": "502 Cannon House Office Building",
+      "phone": "202-225-3452",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2018-09-30",
+      "state": "WV",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://evanjenkins.house.gov",
+      "office": "1609 Longworth House Office Building",
+      "phone": "202-225-3452",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 855,
+    "votesWithParty": 789,
+    "votesAgainstParty": 66,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.28070175438596,
+    "attendancePercent": 100,
+    "nominateDim1": 0.315,
+    "nominateDim2": 0.308,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000297",
+    "congressGov": "https://www.congress.gov/member/evan-jenkins/J000297",
+    "govtrack": "https://www.govtrack.us/congress/members/412663"
+  }
+}

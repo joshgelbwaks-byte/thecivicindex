@@ -1,0 +1,62 @@
+{
+  "bioguideId": "L000587",
+  "ids": {
+    "govtrack": 412711,
+    "opensecrets": "N00038400",
+    "votesmart": 171558,
+    "fec": [
+      "H6MN02149"
+    ],
+    "cspan": 155,
+    "icpsr": 21733,
+    "wikipedia": "Jason Lewis (Minnesota politician)"
+  },
+  "name": {
+    "first": "Jason",
+    "last": "Lewis",
+    "officialFull": "Jason Lewis"
+  },
+  "bio": {
+    "birthday": "1955-09-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000587.jpg",
+  "websiteUrl": "https://jasonlewis.house.gov",
+  "office": "418 Cannon House Office Building",
+  "phone": "202-225-2271",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://jasonlewis.house.gov",
+      "office": "418 Cannon House Office Building",
+      "phone": "202-225-2271",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 941,
+    "votesWithParty": 906,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.28055260361317,
+    "attendancePercent": 100,
+    "nominateDim1": 0.506,
+    "nominateDim2": -0.197,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000587",
+    "congressGov": "https://www.congress.gov/member/jason-lewis/L000587",
+    "govtrack": "https://www.govtrack.us/congress/members/412711"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "bioguideId": "D000627",
+  "ids": {
+    "govtrack": 412696,
+    "opensecrets": "N00033449",
+    "votesmart": 137637,
+    "fec": [
+      "H2FL08063"
+    ],
+    "cspan": 623713,
+    "icpsr": 21713,
+    "wikipedia": "Val Demings",
+    "ballotpedia": "Val Demings"
+  },
+  "name": {
+    "first": "Val",
+    "middle": "Butler",
+    "last": "Demings",
+    "officialFull": "Val Butler Demings"
+  },
+  "bio": {
+    "birthday": "1957-03-12",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000627.jpg",
+  "websiteUrl": "https://demings.house.gov",
+  "office": "217 Cannon House Office Building",
+  "phone": "202-225-2176",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://demings.house.gov",
+      "office": "238 Cannon House Office Building",
+      "phone": "202-225-2176",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://demings.house.gov",
+      "office": "217 Cannon House Office Building",
+      "phone": "202-225-2176",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://demings.house.gov",
+      "office": "217 Cannon House Office Building",
+      "phone": "202-225-2176",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 837,
+    "votesWithParty": 819,
+    "votesAgainstParty": 18,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.84946236559139,
+    "attendancePercent": 100,
+    "nominateDim1": -0.322,
+    "nominateDim2": -0.006,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000627",
+    "congressGov": "https://www.congress.gov/member/val-demings/D000627",
+    "govtrack": "https://www.govtrack.us/congress/members/412696"
+  }
+}

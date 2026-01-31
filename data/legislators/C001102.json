@@ -1,0 +1,74 @@
+{
+  "bioguideId": "C001102",
+  "ids": {
+    "thomas": "02200",
+    "govtrack": 412604,
+    "opensecrets": "N00035854",
+    "votesmart": 148899,
+    "fec": [
+      "H4FL19074"
+    ],
+    "cspan": 75516,
+    "wikipedia": "Curt Clawson"
+  },
+  "name": {
+    "first": "Curtis",
+    "last": "Clawson",
+    "nickname": "Curt",
+    "officialFull": "Curt Clawson"
+  },
+  "bio": {
+    "birthday": "1959-09-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001102.jpg",
+  "websiteUrl": "http://clawson.house.gov",
+  "office": "228 Cannon House Office Building",
+  "phone": "202-225-2536",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2014-06-24",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 19,
+      "office": "1123 Longworth House Office Building",
+      "phone": "202-225-2536",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://clawson.house.gov",
+      "office": "228 Cannon House Office Building",
+      "phone": "202-225-2536",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1041,
+    "votesWithParty": 970,
+    "votesAgainstParty": 71,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.17963496637847,
+    "attendancePercent": 100,
+    "nominateDim1": 0.626,
+    "nominateDim2": -0.509,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001102",
+    "congressGov": "https://www.congress.gov/member/curtis-clawson/C001102",
+    "govtrack": "https://www.govtrack.us/congress/members/412604"
+  }
+}

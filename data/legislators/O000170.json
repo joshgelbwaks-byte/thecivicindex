@@ -1,0 +1,88 @@
+{
+  "bioguideId": "O000170",
+  "ids": {
+    "thomas": "02162",
+    "govtrack": 412575,
+    "opensecrets": "N00033540",
+    "votesmart": 78533,
+    "fec": [
+      "H2TX16185"
+    ],
+    "cspan": 79697,
+    "icpsr": 21361,
+    "wikipedia": "Beto O'Rourke",
+    "ballotpedia": "Beto O'Rourke"
+  },
+  "name": {
+    "first": "Beto",
+    "last": "O’Rourke",
+    "officialFull": "Beto O’Rourke"
+  },
+  "bio": {
+    "birthday": "1972-09-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/O/O000170.jpg",
+  "websiteUrl": "https://orourke.house.gov",
+  "office": "1330 Longworth House Office Building",
+  "phone": "202-225-4831",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 16,
+      "url": "http://orourke.house.gov",
+      "office": "1721 Longworth House Office Building",
+      "phone": "202-225-4831",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 16,
+      "url": "http://orourke.house.gov",
+      "office": "1330 Longworth House Office Building",
+      "phone": "202-225-4831",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 16,
+      "url": "https://orourke.house.gov",
+      "office": "1330 Longworth House Office Building",
+      "phone": "202-225-4831",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 933,
+    "votesWithParty": 886,
+    "votesAgainstParty": 47,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.96248660235798,
+    "attendancePercent": 100,
+    "nominateDim1": -0.304,
+    "nominateDim2": -0.331,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/O000170",
+    "congressGov": "https://www.congress.gov/member/beto-o’rourke/O000170",
+    "govtrack": "https://www.govtrack.us/congress/members/412575"
+  }
+}

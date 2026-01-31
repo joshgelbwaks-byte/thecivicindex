@@ -1,0 +1,62 @@
+{
+  "bioguideId": "F000467",
+  "ids": {
+    "govtrack": 412771,
+    "opensecrets": "N00040888",
+    "votesmart": 151127,
+    "fec": [
+      "H8IA01094"
+    ],
+    "icpsr": 21918,
+    "wikipedia": "Abby Finkenauer",
+    "ballotpedia": "Abby Finkenauer"
+  },
+  "name": {
+    "first": "Abby",
+    "last": "Finkenauer",
+    "officialFull": "Abby Finkenauer"
+  },
+  "bio": {
+    "birthday": "1988-12-27",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000467.jpg",
+  "websiteUrl": "https://finkenauer.house.gov",
+  "office": "124 Cannon House Office Building",
+  "phone": "202-225-2911",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://finkenauer.house.gov",
+      "office": "124 Cannon House Office Building",
+      "phone": "202-225-2911",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 808,
+    "votesWithParty": 767,
+    "votesAgainstParty": 41,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.92574257425743,
+    "attendancePercent": 100,
+    "nominateDim1": -0.224,
+    "nominateDim2": 0.501,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000467",
+    "congressGov": "https://www.congress.gov/member/abby-finkenauer/F000467",
+    "govtrack": "https://www.govtrack.us/congress/members/412771"
+  }
+}

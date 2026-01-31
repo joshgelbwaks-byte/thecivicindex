@@ -1,0 +1,90 @@
+{
+  "bioguideId": "R000589",
+  "ids": {
+    "thomas": "02068",
+    "govtrack": 412483,
+    "opensecrets": "N00030962",
+    "votesmart": 121807,
+    "fec": [
+      "H0VA02084"
+    ],
+    "cspan": 9268996,
+    "icpsr": 21185,
+    "wikipedia": "Scott Rigell"
+  },
+  "name": {
+    "first": "Edward",
+    "middle": "Scott",
+    "last": "Rigell",
+    "nickname": "Scott",
+    "officialFull": "E. Scott Rigell"
+  },
+  "bio": {
+    "birthday": "1960-05-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000589.jpg",
+  "websiteUrl": "http://rigell.house.gov",
+  "contactForm": "https://rigell.house.gov/contact/contactform.htm",
+  "office": "418 Cannon House Office Building",
+  "phone": "202-225-4215",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://rigell.house.gov/",
+      "office": "327 Cannon House Office Building",
+      "phone": "202-225-4215",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://rigell.house.gov",
+      "office": "418 Cannon House Office Building",
+      "phone": "202-225-4215",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://rigell.house.gov",
+      "office": "418 Cannon House Office Building",
+      "phone": "202-225-4215",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1116,
+    "votesWithParty": 1035,
+    "votesAgainstParty": 81,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.74193548387096,
+    "attendancePercent": 100,
+    "nominateDim1": 0.405,
+    "nominateDim2": -0.084,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000589",
+    "congressGov": "https://www.congress.gov/member/edward-rigell/R000589",
+    "govtrack": "https://www.govtrack.us/congress/members/412483"
+  }
+}

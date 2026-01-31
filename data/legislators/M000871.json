@@ -1,0 +1,355 @@
+{
+  "bioguideId": "M000871",
+  "ids": {
+    "govtrack": 456823,
+    "opensecrets": "N00030743",
+    "fec": [
+      "H0KS01123"
+    ],
+    "wikipedia": "Tracey Mann"
+  },
+  "name": {
+    "first": "Tracey",
+    "middle": "Robert",
+    "last": "Mann",
+    "officialFull": "Tracey Mann"
+  },
+  "bio": {
+    "birthday": "1976-12-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M000871.jpg",
+  "websiteUrl": "https://mann.house.gov",
+  "office": "344 Cannon House Office Building",
+  "phone": "202-225-2715",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mann.house.gov",
+      "office": "522 Cannon House Office Building",
+      "phone": "202-225-2715",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mann.house.gov",
+      "office": "344 Cannon House Office Building",
+      "phone": "202-225-2715",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://mann.house.gov",
+      "office": "344 Cannon House Office Building",
+      "phone": "202-225-2715",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG29",
+      "committeeName": "House Committee on Agriculture - Livestock, Dairy, and Poultry",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG03",
+      "committeeName": "House Committee on Agriculture - Nutrition and Foreign Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG22",
+      "committeeName": "House Committee on Agriculture - Commodity Markets, Digital Assets, and Rural Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW14",
+      "committeeName": "House Committee on Transportation and Infrastructure - Railroads, Pipelines, and Hazardous Materials",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 341,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.27089337175792,
+    "attendancePercent": 100,
+    "nominateDim1": 0.607,
+    "nominateDim2": 0.06,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7261-119",
+      "title": "To amend title 49, United States Code, with respect to employment screening for the motor carrier industry, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7261,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7261"
+    },
+    {
+      "billId": "hr6874-119",
+      "title": "Roadway Safety Modernization Act of 2025",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6874,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6874"
+    },
+    {
+      "billId": "hr6460-119",
+      "title": "Recreational Drone Empowerment Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6460,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6460"
+    },
+    {
+      "billId": "hr5199-119",
+      "title": "Modernizing Rural Physician Assistant and Nurse Practitioner Utilization Act of 2025",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5199,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5199"
+    },
+    {
+      "billId": "hr5198-119",
+      "title": "Rural Health Clinic Location Modernization Act of 2025",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5198,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5198"
+    },
+    {
+      "billId": "hr4601-119",
+      "title": "Seasonal Agriculture CDL Modernization Act",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4601,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4601"
+    },
+    {
+      "billId": "hr4085-119",
+      "title": "Haskell Indian Nations University Improvement Act",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, and Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4085,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4085"
+    },
+    {
+      "billId": "hr2867-119",
+      "title": "Farmer First Fuel Incentives Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2867,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2867"
+    },
+    {
+      "billId": "hr2788-119",
+      "title": "End DWI Act of 2025",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2788,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2788"
+    },
+    {
+      "billId": "hr2332-119",
+      "title": "SHARE Act of 2025",
+      "introducedDate": "2025-03-25",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 2332,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332"
+    },
+    {
+      "billId": "hres206-119",
+      "title": "Recognizing the importance of stepped-up basis under section 1014 of the Internal Revenue Code of 1986 in preserving family-owned farms and small businesses.",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 206,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/206"
+    },
+    {
+      "billId": "hres133-119",
+      "title": "Expressing support for the designation of February 15 through February 22, 2025, as \"National FFA Week\", recognizing the important role of the National FFA Organization in developing the next generation of leaders who will change the world, and celebrating the 90th anniversary of New Farmers of America and the 75th anniversary of the Federal charter to Future Farmers of America.",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hres",
+      "number": 133,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/133"
+    },
+    {
+      "billId": "hr1207-119",
+      "title": "To transfer the functions, duties, responsibilities, assets, liabilities, orders, determinations, rules, regulations, permits, grants, loans, contracts, agreements, certificates, licenses, and privileges of the United States Agency for International Development relating to implementing and administering the Food for Peace Act to the Department of Agriculture.",
+      "introducedDate": "2025-02-11",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 1207,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1207"
+    },
+    {
+      "billId": "hr1131-119",
+      "title": "Family Farm and Small Business Exemption Act",
+      "introducedDate": "2025-02-07",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 1131,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1131"
+    },
+    {
+      "billId": "hr690-119",
+      "title": "To prohibit the use of Federal funds to implement Salmonella framework for raw poultry products.",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
+      "latestActionDate": "2025-02-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 690,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/690"
+    },
+    {
+      "billId": "hr624-119",
+      "title": "RIFLE Act of 2025",
+      "introducedDate": "2025-01-22",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 624,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/624"
+    },
+    {
+      "billId": "hr587-119",
+      "title": "To remove the lesser prairie-chicken from the lists of threatened species and endangered species published pursuant to the Endangered Species Act of 1973 and to amend that Act to exclude the lesser prairie-chicken from the authority of that Act.",
+      "introducedDate": "2025-01-21",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 587,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/587"
+    },
+    {
+      "billId": "hr522-119",
+      "title": "FAITH in Small Business Act",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2025-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 522,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/522"
+    },
+    {
+      "billId": "hr9787-118",
+      "title": "Farmer First Fuel Incentives Act",
+      "introducedDate": "2024-09-24",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2024-09-24",
+      "congress": 118,
+      "type": "hr",
+      "number": 9787,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9787"
+    },
+    {
+      "billId": "hr9527-118",
+      "title": "Protecting Our Land from Federal Overreach Act of 2024",
+      "introducedDate": "2024-09-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-09-10",
+      "congress": 118,
+      "type": "hr",
+      "number": 9527,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9527"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M000871",
+    "congressGov": "https://www.congress.gov/member/tracey-mann/M000871",
+    "govtrack": "https://www.govtrack.us/congress/members/456823",
+    "house": "https://mann.house.gov"
+  }
+}

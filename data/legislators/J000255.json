@@ -1,0 +1,190 @@
+{
+  "bioguideId": "J000255",
+  "ids": {
+    "thomas": "00612",
+    "govtrack": 400209,
+    "opensecrets": "N00002299",
+    "votesmart": 21785,
+    "fec": [
+      "H2NC01081"
+    ],
+    "cspan": 36693,
+    "icpsr": 29546,
+    "wikipedia": "Walter B. Jones Jr.",
+    "ballotpedia": "Walter B. Jones"
+  },
+  "name": {
+    "first": "Walter",
+    "middle": "B.",
+    "last": "Jones",
+    "suffix": "Jr.",
+    "officialFull": "Walter B. Jones"
+  },
+  "bio": {
+    "birthday": "1943-02-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000255.jpg",
+  "websiteUrl": "https://jones.house.gov",
+  "office": "2333 Rayburn House Office Building",
+  "phone": "202-225-3415",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jones.house.gov",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jones.house.gov",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jones.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jones.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jones.house.gov",
+      "office": "2333 Rayburn House Office Building",
+      "phone": "202-225-3415",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jones.house.gov",
+      "office": "2333 Rayburn House Office Building",
+      "phone": "202-225-3415",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jones.house.gov",
+      "office": "2333 Rayburn House Office Building",
+      "phone": "202-225-3415",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jones.house.gov",
+      "office": "2333 Rayburn House Office Building",
+      "phone": "202-225-3415",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-04",
+      "end": "2019-02-10",
+      "state": "NC",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jones.house.gov",
+      "office": "2333 Rayburn House Office Building",
+      "phone": "202-225-3415",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 0,
+    "votesWithParty": 0,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 0,
+    "attendancePercent": 100,
+    "nominateDim1": 0.244,
+    "nominateDim2": -0.362,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000255",
+    "congressGov": "https://www.congress.gov/member/walter-jones/J000255",
+    "govtrack": "https://www.govtrack.us/congress/members/400209"
+  }
+}

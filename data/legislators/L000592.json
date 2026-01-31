@@ -1,0 +1,74 @@
+{
+  "bioguideId": "L000592",
+  "ids": {
+    "govtrack": 412785,
+    "opensecrets": "N00042149",
+    "votesmart": 66287,
+    "fec": [
+      "H8MI09118"
+    ],
+    "icpsr": 21940,
+    "wikipedia": "Andy Levin",
+    "ballotpedia": "Andy Levin"
+  },
+  "name": {
+    "first": "Andy",
+    "last": "Levin",
+    "officialFull": "Andy Levin"
+  },
+  "bio": {
+    "birthday": "1960-08-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000592.jpg",
+  "websiteUrl": "https://andylevin.house.gov",
+  "office": "312 Cannon House Office Building",
+  "phone": "202-225-4961",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 9,
+      "url": "https://andylevin.house.gov",
+      "office": "228 Cannon House Office Building",
+      "phone": "202-225-4961",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 9,
+      "url": "https://andylevin.house.gov",
+      "office": "312 Cannon House Office Building",
+      "phone": "202-225-4961",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 839,
+    "votesWithParty": 836,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.64243146603098,
+    "attendancePercent": 100,
+    "nominateDim1": -0.474,
+    "nominateDim2": -0.563,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000592",
+    "congressGov": "https://www.congress.gov/member/andy-levin/L000592",
+    "govtrack": "https://www.govtrack.us/congress/members/412785"
+  }
+}

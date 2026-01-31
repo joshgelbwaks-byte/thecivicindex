@@ -1,0 +1,92 @@
+{
+  "bioguideId": "R000595",
+  "ids": {
+    "thomas": "02084",
+    "govtrack": 412491,
+    "opensecrets": "N00030612",
+    "votesmart": 1601,
+    "fec": [
+      "S0FL00338"
+    ],
+    "cspan": 87599,
+    "icpsr": 41102,
+    "wikipedia": "Marco Rubio",
+    "ballotpedia": "Marco Rubio"
+  },
+  "name": {
+    "first": "Marco",
+    "last": "Rubio",
+    "officialFull": "Marco Rubio"
+  },
+  "bio": {
+    "birthday": "1971-05-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000595.jpg",
+  "websiteUrl": "https://www.rubio.senate.gov",
+  "contactForm": "https://www.rubio.senate.gov/public/index.cfm/contact",
+  "office": "284 Russell Senate Office Building",
+  "phone": "202-224-3041",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "http://www.rubio.senate.gov",
+      "office": "284 Russell Senate Office Building",
+      "phone": "202-224-3041",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.rubio.senate.gov",
+      "office": "284 Russell Senate Office Building",
+      "phone": "202-224-3041",
+      "congress": 115
+    },
+    {
+      "type": "sen",
+      "start": "2023-01-03",
+      "end": "2025-01-20",
+      "state": "FL",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.rubio.senate.gov",
+      "office": "284 Russell Senate Office Building",
+      "phone": "202-224-3041",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 7,
+    "votesWithParty": 7,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.616,
+    "nominateDim2": -0.184,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000595",
+    "congressGov": "https://www.congress.gov/member/marco-rubio/R000595",
+    "govtrack": "https://www.govtrack.us/congress/members/412491"
+  }
+}

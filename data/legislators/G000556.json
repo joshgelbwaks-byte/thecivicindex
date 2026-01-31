@@ -1,0 +1,87 @@
+{
+  "bioguideId": "G000556",
+  "ids": {
+    "thomas": "01914",
+    "govtrack": 412276,
+    "opensecrets": "N00028418",
+    "votesmart": 68184,
+    "fec": [
+      "H6FL08213"
+    ],
+    "cspan": 1013409,
+    "icpsr": 20908,
+    "wikipedia": "Alan Grayson",
+    "ballotpedia": "Alan Grayson"
+  },
+  "name": {
+    "first": "Alan",
+    "last": "Grayson",
+    "officialFull": "Alan Grayson"
+  },
+  "bio": {
+    "birthday": "1958-03-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000556.jpg",
+  "websiteUrl": "http://grayson.house.gov",
+  "contactForm": "https://grayson.house.gov/contact/email-me",
+  "office": "303 Cannon House Office Building",
+  "phone": "202-225-9889",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 8,
+      "url": "http://grayson.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 9,
+      "url": "http://grayson.house.gov",
+      "office": "430 Cannon House Office Building",
+      "phone": "202-225-9889",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 9,
+      "url": "http://grayson.house.gov",
+      "office": "303 Cannon House Office Building",
+      "phone": "202-225-9889",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1099,
+    "votesWithParty": 1036,
+    "votesAgainstParty": 63,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.26751592356688,
+    "attendancePercent": 100,
+    "nominateDim1": -0.363,
+    "nominateDim2": -0.457,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000556",
+    "congressGov": "https://www.congress.gov/member/alan-grayson/G000556",
+    "govtrack": "https://www.govtrack.us/congress/members/412276"
+  }
+}

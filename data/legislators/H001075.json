@@ -1,0 +1,65 @@
+{
+  "bioguideId": "H001075",
+  "ids": {
+    "govtrack": 412678,
+    "opensecrets": "N00036915",
+    "votesmart": 120012,
+    "fec": [
+      "S6CA00584"
+    ],
+    "cspan": 1018696,
+    "icpsr": 41701,
+    "wikipedia": "Kamala Harris",
+    "ballotpedia": "Kamala Harris"
+  },
+  "name": {
+    "first": "Kamala",
+    "last": "Harris",
+    "officialFull": "Kamala D. Harris"
+  },
+  "bio": {
+    "birthday": "1964-10-20",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001075.jpg",
+  "websiteUrl": "https://www.harris.senate.gov",
+  "contactForm": "https://www.harris.senate.gov/contact",
+  "office": "112 Hart Senate Office Building",
+  "phone": "202-224-3553",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2021-01-18",
+      "state": "CA",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.harris.senate.gov",
+      "office": "112 Hart Senate Office Building",
+      "phone": "202-224-3553",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 2,
+    "votesWithParty": 2,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.709,
+    "nominateDim2": -0.105,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001075",
+    "congressGov": "https://www.congress.gov/member/kamala-harris/H001075",
+    "govtrack": "https://www.govtrack.us/congress/members/412678"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "bioguideId": "R000618",
+  "ids": {
+    "govtrack": 456952,
+    "opensecrets": "N00027695",
+    "votesmart": 57777,
+    "fec": [
+      "S6NE00129"
+    ],
+    "cspan": 61233,
+    "wikipedia": "Pete Ricketts",
+    "ballotpedia": "Pete Ricketts"
+  },
+  "name": {
+    "first": "Pete",
+    "last": "Ricketts",
+    "officialFull": "Pete Ricketts"
+  },
+  "bio": {
+    "birthday": "1964-08-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000618.jpg",
+  "websiteUrl": "https://www.ricketts.senate.gov",
+  "contactForm": "https://www.ricketts.senate.gov/contact/",
+  "office": "139 Russell Senate Office Building",
+  "phone": "202-224-4224",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2023-01-23",
+      "end": "2024-11-05",
+      "state": "NE",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "https://www.ricketts.senate.gov",
+      "office": "139 Russell Senate Office Building",
+      "phone": "202-224-4224",
+      "congress": 118
+    },
+    {
+      "type": "sen",
+      "start": "2024-11-05",
+      "end": "2027-01-03",
+      "state": "NE",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "https://www.ricketts.senate.gov",
+      "office": "139 Russell Senate Office Building",
+      "phone": "202-224-4224",
+      "congress": 118
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSBK",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK12",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Economic Policy",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK08",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Financial Institutions and Consumer Protection",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK05",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - National Security and International Trade and Finance",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV",
+      "committeeName": "Senate Committee on Environment and Public Works",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV10",
+      "committeeName": "Senate Committee on Environment and Public Works - Clean Air, Climate, and Nuclear Innovation and Safety",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV15",
+      "committeeName": "Senate Committee on Environment and Public Works - Fisheries, Wildlife, and Water",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV08",
+      "committeeName": "Senate Committee on Environment and Public Works - Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR",
+      "committeeName": "Senate Committee on Foreign Relations",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR02",
+      "committeeName": "Senate Committee on Foreign Relations - East Asia, the Pacific, and International Cybersecurity Policy",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR01",
+      "committeeName": "Senate Committee on Foreign Relations - Europe and Regional Security Cooperation",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR14",
+      "committeeName": "Senate Committee on Foreign Relations - State Department and USAID Management, International Operations, and Bilateral International Development",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBU",
+      "committeeName": "Senate Committee on the Budget",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 665,
+    "votesWithParty": 664,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.84962406015038,
+    "attendancePercent": 100,
+    "nominateDim1": 0.437,
+    "nominateDim2": 0.521,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3632-119",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to provide credits for the production of renewable chemicals and investments in renewable chemical production facilities, and for other purposes.",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "s",
+      "number": 3632,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3632"
+    },
+    {
+      "billId": "sres547-119",
+      "title": "A resolution expressing unwavering support for the United States-Japan alliance in response to political, economic and military pressure by the People's Republic of China.",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the Committee on Foreign Relations.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "sres",
+      "number": 547,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/547"
+    },
+    {
+      "billId": "s3431-119",
+      "title": "Improving Measurements for Loneliness and Isolation Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "s",
+      "number": 3431,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3431"
+    },
+    {
+      "billId": "s3374-119",
+      "title": "SAFE Chips Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "s",
+      "number": 3374,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3374"
+    },
+    {
+      "billId": "s3342-119",
+      "title": "HALOS Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "s",
+      "number": 3342,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3342"
+    },
+    {
+      "billId": "s3246-119",
+      "title": "Service Members Tax Relief Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "s",
+      "number": 3246,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3246"
+    },
+    {
+      "billId": "s3245-119",
+      "title": "MIND Our Veterans Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "s",
+      "number": 3245,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3245"
+    },
+    {
+      "billId": "s3140-119",
+      "title": "Flood Protection and Infrastructure Resilience Act of 2025",
+      "introducedDate": "2025-11-06",
+      "latestAction": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "latestActionDate": "2025-11-06",
+      "congress": 119,
+      "type": "s",
+      "number": 3140,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3140"
+    },
+    {
+      "billId": "sres476-119",
+      "title": "A resolution supporting the designation of October 2025 as \"Substance Use & Misuse Prevention Month\" to raise awareness of substance use and misuse in the United States.",
+      "introducedDate": "2025-10-30",
+      "latestAction": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S7851)",
+      "latestActionDate": "2025-10-30",
+      "congress": 119,
+      "type": "sres",
+      "number": 476,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/476"
+    },
+    {
+      "billId": "s3080-119",
+      "title": "Nitazene Sanctions Act",
+      "introducedDate": "2025-10-30",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-10-30",
+      "congress": 119,
+      "type": "s",
+      "number": 3080,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3080"
+    },
+    {
+      "billId": "sres409-119",
+      "title": "A resolution recognizing the 74th anniversary of the signing of the Mutual Defense Treaty between the United States and the Philippines and the strong bilateral security alliance between our two nations in the wake of escalating aggression and political lawfare by the People's Republic of China in the South China Sea.",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 248.",
+      "latestActionDate": "2025-10-30",
+      "congress": 119,
+      "type": "sres",
+      "number": 409,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/409"
+    },
+    {
+      "billId": "s2804-119",
+      "title": "Strengthen Wood Products Supply Chain Act of 2025",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Read twice and referred to the Committee on Environment and Public Works.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "s",
+      "number": 2804,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2804"
+    },
+    {
+      "billId": "s2722-119",
+      "title": "Taiwan Energy Security and Anti-Embargo Act of 2025",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Committee on Foreign Relations. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+      "latestActionDate": "2026-01-29",
+      "congress": 119,
+      "type": "s",
+      "number": 2722,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2722"
+    },
+    {
+      "billId": "s2691-119",
+      "title": "Rural Microentrepreneur Assistance Act of 2025",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "s",
+      "number": 2691,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2691"
+    },
+    {
+      "billId": "sres364-119",
+      "title": "A resolution recognizing the 20th anniversary of the Renewable Fuel Standard and its foundational role in strengthening American energy security, supporting rural communities, growing the United States economy, and improving environmental performance.",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the Committee on Environment and Public Works. (text: CR S5211-5212)",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "sres",
+      "number": 364,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/364"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000618",
+    "congressGov": "https://www.congress.gov/member/pete-ricketts/R000618",
+    "govtrack": "https://www.govtrack.us/congress/members/456952",
+    "senate": "https://www.ricketts.senate.gov"
+  }
+}

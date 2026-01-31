@@ -1,0 +1,214 @@
+{
+  "bioguideId": "D000533",
+  "ids": {
+    "thomas": "00322",
+    "govtrack": 400116,
+    "opensecrets": "N00003209",
+    "votesmart": 27069,
+    "fec": [
+      "H8TN02069"
+    ],
+    "cspan": 6114,
+    "icpsr": 15455,
+    "wikipedia": "Jimmy Duncan (politician)"
+  },
+  "name": {
+    "first": "John",
+    "middle": "J.",
+    "last": "Duncan",
+    "suffix": "Jr.",
+    "nickname": "Jimmy",
+    "officialFull": "John J. Duncan, Jr."
+  },
+  "bio": {
+    "birthday": "1947-07-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000533.jpg",
+  "websiteUrl": "https://duncan.house.gov",
+  "office": "2207 Rayburn House Office Building",
+  "phone": "202-225-5435",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1988-11-08",
+      "end": "1989-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/duncan",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/duncan",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/duncan/",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/duncan/",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/duncan/",
+      "office": "2207 Rayburn House Office Building",
+      "phone": "202-225-5435",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://duncan.house.gov",
+      "office": "2207 Rayburn House Office Building",
+      "phone": "202-225-5435",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://duncan.house.gov",
+      "office": "2207 Rayburn House Office Building",
+      "phone": "202-225-5435",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://duncan.house.gov",
+      "office": "2207 Rayburn House Office Building",
+      "phone": "202-225-5435",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 945,
+    "votesWithParty": 852,
+    "votesAgainstParty": 93,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.15873015873017,
+    "attendancePercent": 100,
+    "nominateDim1": 0.604,
+    "nominateDim2": -0.476,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000533",
+    "congressGov": "https://www.congress.gov/member/john-duncan/D000533",
+    "govtrack": "https://www.govtrack.us/congress/members/400116"
+  }
+}

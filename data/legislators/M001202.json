@@ -1,0 +1,88 @@
+{
+  "bioguideId": "M001202",
+  "ids": {
+    "govtrack": 412694,
+    "opensecrets": "N00040133",
+    "votesmart": 173426,
+    "fec": [
+      "H6FL07140"
+    ],
+    "cspan": 103502,
+    "icpsr": 21738,
+    "wikipedia": "Stephanie Murphy",
+    "ballotpedia": "Stephanie Murphy"
+  },
+  "name": {
+    "first": "Stephanie",
+    "middle": "N.",
+    "last": "Murphy",
+    "officialFull": "Stephanie N. Murphy"
+  },
+  "bio": {
+    "birthday": "1978-09-16",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001202.jpg",
+  "websiteUrl": "https://murphy.house.gov",
+  "office": "1710 Longworth House Office Building",
+  "phone": "202-225-4035",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://stephaniemurphy.house.gov",
+      "office": "1237 Longworth House Office Building",
+      "phone": "202-225-4035",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://murphy.house.gov",
+      "office": "1710 Longworth House Office Building",
+      "phone": "202-225-4035",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://murphy.house.gov",
+      "office": "1710 Longworth House Office Building",
+      "phone": "202-225-4035",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 779,
+    "votesWithParty": 759,
+    "votesAgainstParty": 20,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.43260590500643,
+    "attendancePercent": 100,
+    "nominateDim1": -0.161,
+    "nominateDim2": 0.123,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001202",
+    "congressGov": "https://www.congress.gov/member/stephanie-murphy/M001202",
+    "govtrack": "https://www.govtrack.us/congress/members/412694"
+  }
+}

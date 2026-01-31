@@ -1,0 +1,87 @@
+{
+  "bioguideId": "O000171",
+  "ids": {
+    "govtrack": 412682,
+    "opensecrets": "N00037515",
+    "votesmart": 28499,
+    "fec": [
+      "H6AZ01199"
+    ],
+    "cspan": 104523,
+    "icpsr": 21739,
+    "wikipedia": "Tom O'Halleran",
+    "ballotpedia": "Tom O'Halleran"
+  },
+  "name": {
+    "first": "Tom",
+    "last": "O’Halleran",
+    "officialFull": "Tom O’Halleran"
+  },
+  "bio": {
+    "birthday": "1946-01-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/O/O000171.jpg",
+  "websiteUrl": "https://ohalleran.house.gov",
+  "office": "318 Cannon House Office Building",
+  "phone": "202-225-3361",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://ohalleran.house.gov",
+      "office": "126 Cannon House Office Building",
+      "phone": "202-225-3361",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://ohalleran.house.gov",
+      "office": "324 Cannon House Office Building",
+      "phone": "202-225-3361",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://ohalleran.house.gov",
+      "office": "318 Cannon House Office Building",
+      "phone": "202-225-3361",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 828,
+    "votesWithParty": 821,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.15458937198068,
+    "attendancePercent": 100,
+    "nominateDim1": -0.198,
+    "nominateDim2": 0.18,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/O000171",
+    "congressGov": "https://www.congress.gov/member/tom-o’halleran/O000171",
+    "govtrack": "https://www.govtrack.us/congress/members/412682"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "bioguideId": "R000361",
+  "ids": {
+    "thomas": "01424",
+    "govtrack": 300084,
+    "opensecrets": "N00001685",
+    "votesmart": 53360,
+    "fec": [
+      "S4WV00027"
+    ],
+    "cspan": 1238,
+    "icpsr": 14922,
+    "wikipedia": "Jay Rockefeller",
+    "ballotpedia": "Jay Rockefeller"
+  },
+  "name": {
+    "first": "John",
+    "middle": "D.",
+    "last": "Rockefeller",
+    "suffix": "IV",
+    "nickname": "Jay",
+    "officialFull": "John D. Rockefeller, IV"
+  },
+  "bio": {
+    "birthday": "1937-06-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000361.jpg",
+  "websiteUrl": "http://www.rockefeller.senate.gov",
+  "contactForm": "http://www.rockefeller.senate.gov/public/index.cfm/email-jay",
+  "office": "531 Hart Senate Office Building",
+  "phone": "202-224-6472",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "1985-01-03",
+      "end": "1991-01-03",
+      "state": "WV",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 99
+    },
+    {
+      "type": "sen",
+      "start": "1991-01-03",
+      "end": "1997-01-03",
+      "state": "WV",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 102
+    },
+    {
+      "type": "sen",
+      "start": "1997-01-07",
+      "end": "2003-01-03",
+      "state": "WV",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 105
+    },
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "WV",
+      "party": "Democrat",
+      "class": 2,
+      "url": "http://rockefeller.senate.gov/",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "WV",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.rockefeller.senate.gov",
+      "office": "531 Hart Senate Office Building",
+      "phone": "202-224-6472",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000361",
+    "congressGov": "https://www.congress.gov/member/john-rockefeller/R000361",
+    "govtrack": "https://www.govtrack.us/congress/members/300084"
+  }
+}

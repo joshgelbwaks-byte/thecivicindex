@@ -1,0 +1,207 @@
+{
+  "bioguideId": "W000672",
+  "ids": {
+    "thomas": "01238",
+    "govtrack": 400435,
+    "opensecrets": "N00002073",
+    "votesmart": 27120,
+    "fec": [
+      "H6VA10050"
+    ],
+    "cspan": 7508,
+    "icpsr": 14869,
+    "wikipedia": "Frank Wolf (politician)",
+    "ballotpedia": "Frank Wolf"
+  },
+  "name": {
+    "first": "Frank",
+    "middle": "R.",
+    "last": "Wolf",
+    "officialFull": "Frank R. Wolf"
+  },
+  "bio": {
+    "birthday": "1939-01-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000672.jpg",
+  "websiteUrl": "http://wolf.house.gov",
+  "contactForm": "https://wolf.house.gov/contact/email-me#.U06IH-ZdUrw",
+  "office": "233 Cannon House Office Building",
+  "phone": "202-225-5136",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/wolf",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/wolf",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/wolf",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/wolf",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/wolf",
+      "office": "241 Cannon House Office Building",
+      "phone": "202-225-5136",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://wolf.house.gov",
+      "office": "233 Cannon House Office Building",
+      "phone": "202-225-5136",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000672",
+    "congressGov": "https://www.congress.gov/member/frank-wolf/W000672",
+    "govtrack": "https://www.govtrack.us/congress/members/400435"
+  }
+}

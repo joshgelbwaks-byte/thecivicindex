@@ -1,0 +1,331 @@
+{
+  "bioguideId": "A000148",
+  "ids": {
+    "govtrack": 456825,
+    "opensecrets": "N00045506",
+    "fec": [
+      "H0MA04192"
+    ],
+    "wikipedia": "Jake Auchincloss"
+  },
+  "name": {
+    "first": "Jake",
+    "middle": "Daniel",
+    "last": "Auchincloss",
+    "officialFull": "Jake Auchincloss"
+  },
+  "bio": {
+    "birthday": "1988-01-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000148.jpg",
+  "websiteUrl": "https://auchincloss.house.gov",
+  "office": "1524 Longworth House Office Building",
+  "phone": "202-225-5931",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://auchincloss.house.gov",
+      "office": "1524 Longworth House Office Building",
+      "phone": "202-225-5931",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://auchincloss.house.gov",
+      "office": "1524 Longworth House Office Building",
+      "phone": "202-225-5931",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://auchincloss.house.gov",
+      "office": "1524 Longworth House Office Building",
+      "phone": "202-225-5931",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF18",
+      "committeeName": "House Committee on Energy and Commerce - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF14",
+      "committeeName": "House Committee on Energy and Commerce - Health",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 337,
+    "votesWithParty": 324,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.14243323442136,
+    "attendancePercent": 100,
+    "nominateDim1": -0.274,
+    "nominateDim2": -0.284,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6837-119",
+      "title": "To amend the Employee Retirement Income Security Act of 1974 to ensure that pharmacy benefit managers are considered fiduciaries, and for other purposes.",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6837,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6837"
+    },
+    {
+      "billId": "hr6609-119",
+      "title": "Pharmacists Fight Back in Medicare and Medicaid Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6609,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6609"
+    },
+    {
+      "billId": "hr6610-119",
+      "title": "Pharmacists Fight Back [in Federal Employee Health Benefit Plans Act]",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6610,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6610"
+    },
+    {
+      "billId": "hr6334-119",
+      "title": "Deepfake Liability Act",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 6334,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6334"
+    },
+    {
+      "billId": "hr6335-119",
+      "title": "Education Not Endless Scrolling Act",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 6335,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6335"
+    },
+    {
+      "billId": "hr6333-119",
+      "title": "Parents Over Platforms Act",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6333,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6333"
+    },
+    {
+      "billId": "hr6171-119",
+      "title": "ACA Copay CAP Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6171,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6171"
+    },
+    {
+      "billId": "hr4438-119",
+      "title": "Power of the Mint Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 4438,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4438"
+    },
+    {
+      "billId": "hr409-119",
+      "title": "Supporting Transit Commutes Act",
+      "introducedDate": "2025-01-15",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 409,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/409"
+    },
+    {
+      "billId": "hr10447-118",
+      "title": "CCP Fentanyl Sanctions Act",
+      "introducedDate": "2024-12-17",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Financial Services, the Judiciary, and Oversight and Accountability, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 10447,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10447"
+    },
+    {
+      "billId": "hr9464-118",
+      "title": "Supporting Transit Commutes Act",
+      "introducedDate": "2024-09-06",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2024-09-06",
+      "congress": 118,
+      "type": "hr",
+      "number": 9464,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9464"
+    },
+    {
+      "billId": "hr9187-118",
+      "title": "Intimate Privacy Protection Act",
+      "introducedDate": "2024-07-30",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-07-30",
+      "congress": 118,
+      "type": "hr",
+      "number": 9187,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9187"
+    },
+    {
+      "billId": "hr9096-118",
+      "title": "Pharmacists Fight Back Act",
+      "introducedDate": "2024-07-23",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 9096,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9096"
+    },
+    {
+      "billId": "hr7534-118",
+      "title": "Verifying Kids’ Online Privacy Act",
+      "introducedDate": "2024-03-05",
+      "latestAction": "Referred to the Subcommittee on Innovation, Data, and Commerce.",
+      "latestActionDate": "2024-03-08",
+      "congress": 118,
+      "type": "hr",
+      "number": 7534,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7534"
+    },
+    {
+      "billId": "hr3395-118",
+      "title": "U.S. Supply Chain Security Review Act of 2023",
+      "introducedDate": "2023-05-17",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2023-07-27",
+      "congress": 118,
+      "type": "hr",
+      "number": 3395,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3395"
+    },
+    {
+      "billId": "hr3402-118",
+      "title": "Power of the Mint Act",
+      "introducedDate": "2023-05-17",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2023-05-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 3402,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3402"
+    },
+    {
+      "billId": "hr1533-118",
+      "title": "Promoting New and Diverse Depository Institutions Act",
+      "introducedDate": "2023-03-10",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2023-03-10",
+      "congress": 118,
+      "type": "hr",
+      "number": 1533,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1533"
+    },
+    {
+      "billId": "hr6511-117",
+      "title": "No Bank Accounts for Terrorists Act",
+      "introducedDate": "2022-01-28",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2022-01-28",
+      "congress": 117,
+      "type": "hr",
+      "number": 6511,
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6511"
+    },
+    {
+      "billId": "hr4590-117",
+      "title": "Promoting New and Diverse Depository Institutions Act",
+      "introducedDate": "2021-07-21",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2022-07-27",
+      "congress": 117,
+      "type": "hr",
+      "number": 4590,
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/4590"
+    },
+    {
+      "billId": "hr5148-117",
+      "title": "United States–Israel Artificial Intelligence Center Act",
+      "introducedDate": "2021-09-03",
+      "latestAction": "Referred to the Subcommittee on Middle East, North Africa and Global Counterterrorism.",
+      "latestActionDate": "2021-10-12",
+      "congress": 117,
+      "type": "hr",
+      "number": 5148,
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5148"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000148",
+    "congressGov": "https://www.congress.gov/member/jake-auchincloss/A000148",
+    "govtrack": "https://www.govtrack.us/congress/members/456825",
+    "house": "https://auchincloss.house.gov"
+  }
+}

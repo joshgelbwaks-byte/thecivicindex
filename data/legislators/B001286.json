@@ -1,0 +1,112 @@
+{
+  "bioguideId": "B001286",
+  "ids": {
+    "thomas": "02127",
+    "govtrack": 412537,
+    "opensecrets": "N00033390",
+    "votesmart": 134964,
+    "fec": [
+      "H2IL17071"
+    ],
+    "cspan": 63949,
+    "icpsr": 21329,
+    "wikipedia": "Cheri Bustos",
+    "ballotpedia": "Cheri Bustos"
+  },
+  "name": {
+    "first": "Cheri",
+    "last": "Bustos",
+    "officialFull": "Cheri Bustos"
+  },
+  "bio": {
+    "birthday": "1961-10-17",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001286.jpg",
+  "websiteUrl": "https://bustos.house.gov",
+  "office": "1233 Longworth House Office Building",
+  "phone": "202-225-5905",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://bustos.house.gov",
+      "office": "1009 Longworth House Office Building",
+      "phone": "202-225-5905",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://bustos.house.gov",
+      "office": "1009 Longworth House Office Building",
+      "phone": "202-225-5905",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://bustos.house.gov",
+      "office": "1009 Longworth House Office Building",
+      "phone": "202-225-5905",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://bustos.house.gov",
+      "office": "1233 Longworth House Office Building",
+      "phone": "202-225-5905",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://bustos.house.gov",
+      "office": "1233 Longworth House Office Building",
+      "phone": "202-225-5905",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 807,
+    "votesWithParty": 796,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.636926889715,
+    "attendancePercent": 100,
+    "nominateDim1": -0.239,
+    "nominateDim2": 0.054,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001286",
+    "congressGov": "https://www.congress.gov/member/cheri-bustos/B001286",
+    "govtrack": "https://www.govtrack.us/congress/members/412537"
+  }
+}

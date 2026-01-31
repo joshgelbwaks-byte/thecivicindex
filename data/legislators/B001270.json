@@ -1,0 +1,124 @@
+{
+  "bioguideId": "B001270",
+  "ids": {
+    "thomas": "01996",
+    "govtrack": 412404,
+    "opensecrets": "N00031877",
+    "votesmart": 28963,
+    "fec": [
+      "H0CA33117"
+    ],
+    "cspan": 62502,
+    "icpsr": 21110,
+    "wikipedia": "Karen Bass",
+    "ballotpedia": "Karen Bass"
+  },
+  "name": {
+    "first": "Karen",
+    "last": "Bass",
+    "officialFull": "Karen Bass"
+  },
+  "bio": {
+    "birthday": "1953-10-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001270.jpg",
+  "websiteUrl": "https://bass.house.gov",
+  "office": "2021 Rayburn House Office Building",
+  "phone": "202-225-7084",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 33,
+      "url": "http://karenbass.house.gov/",
+      "office": "408 Cannon House Office Building",
+      "phone": "202-225-7084",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 37,
+      "url": "http://bass.house.gov",
+      "office": "408 Cannon House Office Building",
+      "phone": "202-225-7084",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 37,
+      "url": "http://bass.house.gov",
+      "office": "408 Cannon House Office Building",
+      "phone": "202-225-7084",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 37,
+      "url": "https://bass.house.gov",
+      "office": "2241 Rayburn House Office Building",
+      "phone": "202-225-7084",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 37,
+      "url": "https://bass.house.gov",
+      "office": "2059 Rayburn House Office Building",
+      "phone": "202-225-7084",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 37,
+      "url": "https://bass.house.gov",
+      "office": "2021 Rayburn House Office Building",
+      "phone": "202-225-7084",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 793,
+    "votesWithParty": 790,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.62168978562421,
+    "attendancePercent": 100,
+    "nominateDim1": -0.584,
+    "nominateDim2": -0.098,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001270",
+    "congressGov": "https://www.congress.gov/member/karen-bass/B001270",
+    "govtrack": "https://www.govtrack.us/congress/members/412404"
+  }
+}

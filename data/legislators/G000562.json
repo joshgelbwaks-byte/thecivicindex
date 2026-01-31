@@ -1,0 +1,91 @@
+{
+  "bioguideId": "G000562",
+  "ids": {
+    "thomas": "01998",
+    "govtrack": 412406,
+    "opensecrets": "N00030780",
+    "votesmart": 30004,
+    "fec": [
+      "H0CO04122",
+      "S4CO00395"
+    ],
+    "cspan": 623308,
+    "icpsr": 21112,
+    "wikipedia": "Cory Gardner",
+    "ballotpedia": "Cory Gardner"
+  },
+  "name": {
+    "first": "Cory",
+    "last": "Gardner",
+    "officialFull": "Cory Gardner"
+  },
+  "bio": {
+    "birthday": "1974-08-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000562.jpg",
+  "websiteUrl": "https://www.gardner.senate.gov",
+  "contactForm": "https://www.gardner.senate.gov/contact-cory/email-cory",
+  "office": "354 Russell Senate Office Building",
+  "phone": "202-224-5941",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://gardner.house.gov/",
+      "office": "213 Cannon House Office Building",
+      "phone": "202-225-4676",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://gardner.house.gov",
+      "office": "213 Cannon House Office Building",
+      "phone": "202-225-4676",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2015-01-06",
+      "end": "2021-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "https://www.gardner.senate.gov",
+      "office": "354 Russell Senate Office Building",
+      "phone": "202-224-5941",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 651,
+    "votesWithParty": 630,
+    "votesAgainstParty": 21,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.7741935483871,
+    "attendancePercent": 100,
+    "nominateDim1": 0.444,
+    "nominateDim2": -0.029,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000562",
+    "congressGov": "https://www.congress.gov/member/cory-gardner/G000562",
+    "govtrack": "https://www.govtrack.us/congress/members/412406"
+  }
+}

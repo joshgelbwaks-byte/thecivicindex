@@ -1,0 +1,107 @@
+{
+  "bioguideId": "G000550",
+  "ids": {
+    "thomas": "01720",
+    "govtrack": 400151,
+    "opensecrets": "N00024760",
+    "votesmart": 17644,
+    "fec": [
+      "H2GA11149",
+      "S2GA00100"
+    ],
+    "cspan": 1003565,
+    "icpsr": 20319,
+    "wikipedia": "Phil Gingrey"
+  },
+  "name": {
+    "first": "Phil",
+    "last": "Gingrey",
+    "officialFull": "Phil Gingrey"
+  },
+  "bio": {
+    "birthday": "1942-07-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000550.jpg",
+  "websiteUrl": "http://gingrey.house.gov",
+  "contactForm": "http://www.house.gov/formgingrey/IMA/issue.htm",
+  "office": "442 Cannon House Office Building",
+  "phone": "202-225-2931",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://www.house.gov/gingrey",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://www.house.gov/gingrey",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://www.house.gov/gingrey",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://www.house.gov/gingrey",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://www.house.gov/gingrey",
+      "office": "442 Cannon House Office Building",
+      "phone": "202-225-2931",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://gingrey.house.gov",
+      "office": "442 Cannon House Office Building",
+      "phone": "202-225-2931",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000550",
+    "congressGov": "https://www.congress.gov/member/phil-gingrey/G000550",
+    "govtrack": "https://www.govtrack.us/congress/members/400151"
+  }
+}

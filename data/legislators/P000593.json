@@ -1,0 +1,144 @@
+{
+  "bioguideId": "P000593",
+  "ids": {
+    "thomas": "01835",
+    "govtrack": 412192,
+    "opensecrets": "N00027510",
+    "votesmart": 2653,
+    "fec": [
+      "H6CO07023"
+    ],
+    "cspan": 1021382,
+    "icpsr": 20705,
+    "wikipedia": "Ed Perlmutter",
+    "ballotpedia": "Ed Perlmutter"
+  },
+  "name": {
+    "first": "Ed",
+    "last": "Perlmutter",
+    "officialFull": "Ed Perlmutter"
+  },
+  "bio": {
+    "birthday": "1953-05-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000593.jpg",
+  "websiteUrl": "https://perlmutter.house.gov",
+  "office": "1226 Longworth House Office Building",
+  "phone": "202-225-2645",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://perlmutter.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://perlmutter.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://perlmutter.house.gov",
+      "office": "1221 Longworth House Office Building",
+      "phone": "202-225-2645",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://perlmutter.house.gov",
+      "office": "1410 Longworth House Office Building",
+      "phone": "202-225-2645",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "http://perlmutter.house.gov",
+      "office": "1410 Longworth House Office Building",
+      "phone": "202-225-2645",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://perlmutter.house.gov",
+      "office": "1410 Longworth House Office Building",
+      "phone": "202-225-2645",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://perlmutter.house.gov",
+      "office": "1226 Longworth House Office Building",
+      "phone": "202-225-2645",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://perlmutter.house.gov",
+      "office": "1226 Longworth House Office Building",
+      "phone": "202-225-2645",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 838,
+    "votesWithParty": 827,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.68735083532219,
+    "attendancePercent": 100,
+    "nominateDim1": -0.282,
+    "nominateDim2": 0.072,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000593",
+    "congressGov": "https://www.congress.gov/member/ed-perlmutter/P000593",
+    "govtrack": "https://www.govtrack.us/congress/members/412192"
+  }
+}

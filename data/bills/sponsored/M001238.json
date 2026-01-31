@@ -1,0 +1,57 @@
+[
+  {
+    "billId": "hr6461-119",
+    "title": "READ AI Models Act",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 6461,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6461"
+  },
+  {
+    "billId": "hr6151-119",
+    "title": "Global Respect Act",
+    "introducedDate": "2025-11-19",
+    "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-11-19",
+    "congress": 119,
+    "type": "hr",
+    "number": 6151,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6151"
+  },
+  {
+    "billId": "hr3404-119",
+    "title": "FAIR Leave Act",
+    "introducedDate": "2025-05-14",
+    "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-05-14",
+    "congress": 119,
+    "type": "hr",
+    "number": 3404,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3404"
+  },
+  {
+    "billId": "hr2868-119",
+    "title": "SAVE Our Poultry Act",
+    "introducedDate": "2025-04-10",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2025-04-10",
+    "congress": 119,
+    "type": "hr",
+    "number": 2868,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2868"
+  },
+  {
+    "billId": "hr306-119",
+    "title": "ESCRA Act",
+    "introducedDate": "2025-01-09",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-01-09",
+    "congress": 119,
+    "type": "hr",
+    "number": 306,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/306"
+  }
+]

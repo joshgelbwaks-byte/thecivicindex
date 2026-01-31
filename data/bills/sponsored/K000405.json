@@ -1,0 +1,35 @@
+[
+  {
+    "billId": "hr6267-119",
+    "title": "Aviation Supply Chain Safety and Security Digitization Act of 2025",
+    "introducedDate": "2025-11-21",
+    "latestAction": "Ordered to be Reported by Voice Vote.",
+    "latestActionDate": "2025-12-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 6267,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6267"
+  },
+  {
+    "billId": "hr4070-119",
+    "title": "Tren de Aragua Border Security Threat Assessment Act",
+    "introducedDate": "2025-06-23",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-11-20",
+    "congress": 119,
+    "type": "hr",
+    "number": 4070,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4070"
+  },
+  {
+    "billId": "hr3242-119",
+    "title": "Punishing Illegal Immigrant Felons Act of 2025",
+    "introducedDate": "2025-05-07",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-05-07",
+    "congress": 119,
+    "type": "hr",
+    "number": 3242,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3242"
+  }
+]

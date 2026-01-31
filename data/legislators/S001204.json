@@ -1,0 +1,72 @@
+{
+  "bioguideId": "S001204",
+  "ids": {
+    "govtrack": 412770,
+    "opensecrets": "N00042619",
+    "fec": [
+      "H8GU01020"
+    ],
+    "wikipedia": "Michael San Nicolas"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "F. Q.",
+    "last": "San Nicolas",
+    "officialFull": "Michael F. Q. San Nicolas"
+  },
+  "bio": {
+    "birthday": "1981-01-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001204.jpg",
+  "websiteUrl": "https://sannicolas.house.gov",
+  "office": "1632 Longworth House Office Building",
+  "phone": "202-225-1188",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "GU",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://sannicolas.house.gov",
+      "office": "1632 Longworth House Office Building",
+      "phone": "202-225-1188",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "GU",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://sannicolas.house.gov",
+      "office": "1632 Longworth House Office Building",
+      "phone": "202-225-1188",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 12,
+    "votesWithParty": 12,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.41,
+    "nominateDim2": -0.52,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001204",
+    "congressGov": "https://www.congress.gov/member/michael-san nicolas/S001204",
+    "govtrack": "https://www.govtrack.us/congress/members/412770"
+  }
+}

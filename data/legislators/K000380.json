@@ -1,0 +1,125 @@
+{
+  "bioguideId": "K000380",
+  "ids": {
+    "thomas": "02134",
+    "govtrack": 412546,
+    "opensecrets": "N00033395",
+    "votesmart": 136102,
+    "fec": [
+      "H2MI05119"
+    ],
+    "cspan": 623723,
+    "icpsr": 21372,
+    "wikipedia": "Dan Kildee",
+    "ballotpedia": "Dan Kildee"
+  },
+  "name": {
+    "first": "Daniel",
+    "middle": "T.",
+    "last": "Kildee",
+    "officialFull": "Daniel T. Kildee"
+  },
+  "bio": {
+    "birthday": "1958-08-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000380.jpg",
+  "websiteUrl": "https://dankildee.house.gov",
+  "office": "200 Cannon House Office Building",
+  "phone": "202-225-3611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://dankildee.house.gov",
+      "office": "327 Cannon House Office Building",
+      "phone": "202-225-3611",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://dankildee.house.gov",
+      "office": "227 Cannon House Office Building",
+      "phone": "202-225-3611",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://dankildee.house.gov",
+      "office": "227 Cannon House Office Building",
+      "phone": "202-225-3611",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://dankildee.house.gov",
+      "office": "203 Cannon House Office Building",
+      "phone": "202-225-3611",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://dankildee.house.gov",
+      "office": "200 Cannon House Office Building",
+      "phone": "202-225-3611",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 8,
+      "url": "https://dankildee.house.gov",
+      "office": "200 Cannon House Office Building",
+      "phone": "202-225-3611",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1081,
+    "votesWithParty": 1040,
+    "votesAgainstParty": 41,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.2072155411656,
+    "attendancePercent": 100,
+    "nominateDim1": -0.359,
+    "nominateDim2": -0.183,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000380",
+    "congressGov": "https://www.congress.gov/member/daniel-kildee/K000380",
+    "govtrack": "https://www.govtrack.us/congress/members/412546"
+  }
+}

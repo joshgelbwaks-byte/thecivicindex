@@ -1,0 +1,322 @@
+{
+  "bioguideId": "R000617",
+  "ids": {
+    "govtrack": 456900,
+    "opensecrets": "N00049548",
+    "votesmart": 177128,
+    "fec": [
+      "H2IL03162"
+    ],
+    "wikipedia": "Delia Ramirez",
+    "ballotpedia": "Delia Ramirez"
+  },
+  "name": {
+    "first": "Delia",
+    "middle": "Catalina",
+    "last": "Ramirez",
+    "officialFull": "Delia C. Ramirez"
+  },
+  "bio": {
+    "birthday": "1983-06-02",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000617.jpg",
+  "websiteUrl": "https://ramirez.house.gov",
+  "office": "1523 Longworth House Office Building",
+  "phone": "202-225-5701",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://ramirez.house.gov",
+      "office": "1523 Longworth House Office Building",
+      "phone": "202-225-5701",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://ramirez.house.gov",
+      "office": "1523 Longworth House Office Building",
+      "phone": "202-225-5701",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM09",
+      "committeeName": "House Committee on Homeland Security - Oversight, Investigations, and Accountability",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR08",
+      "committeeName": "House Committee on Veterans' Affairs - Oversight and Investigations",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM11",
+      "committeeName": "House Committee on Homeland Security - Border Security and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR10",
+      "committeeName": "House Committee on Veterans' Affairs - Economic Opportunity",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 333,
+    "votesWithParty": 327,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.1981981981982,
+    "attendancePercent": 100,
+    "nominateDim1": -0.496,
+    "nominateDim2": -0.868,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7231-119",
+      "title": "To amend the Lobbying Disclosure Act of 1995 to expand the scope of individuals and activities which are subject to the requirements of such Act, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7231,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7231"
+    },
+    {
+      "billId": "hr7190-119",
+      "title": "To end detention and electronic monitoring, and redirect funding to community-based wrap around services.",
+      "introducedDate": "2026-01-21",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 7190,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7190"
+    },
+    {
+      "billId": "hr7119-119",
+      "title": "To amend the Homeland Security Act of 2002 to require a policy on use of force and deescalation by law enforcement officers, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the Committee on Homeland Security, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7119,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7119"
+    },
+    {
+      "billId": "hres909-119",
+      "title": "Recognizing that immigrant justice and reproductive justice are inseparable and must be pursued together.",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hres",
+      "number": 909,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/909"
+    },
+    {
+      "billId": "hr6224-119",
+      "title": "Servicemember Student Loan Affordability Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6224,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6224"
+    },
+    {
+      "billId": "hr6014-119",
+      "title": "Right to Representation for Department of Veterans Affairs Workers Act of 2025",
+      "introducedDate": "2025-11-10",
+      "latestAction": "Referred to the Subcommittee on Oversight and Investigations.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6014,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6014"
+    },
+    {
+      "billId": "hr6015-119",
+      "title": "VA Care and Benefits Accountability Act",
+      "introducedDate": "2025-11-10",
+      "latestAction": "Referred to the Subcommittee on Oversight and Investigations.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6015,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6015"
+    },
+    {
+      "billId": "hconres57-119",
+      "title": "Honoring Wadee Alfayoumi, a 6-year-old Palestinian-American boy, murdered as a victim of a hate crime for his Palestinian-Muslim identity, in the State of Illinois.",
+      "introducedDate": "2025-10-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-10-14",
+      "congress": 119,
+      "type": "hconres",
+      "number": 57,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/57"
+    },
+    {
+      "billId": "hres754-119",
+      "title": "Recognizing the psychological impact of immigration enforcement overreach on individuals, their families, and their community.",
+      "introducedDate": "2025-09-19",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-19",
+      "congress": 119,
+      "type": "hres",
+      "number": 754,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/754"
+    },
+    {
+      "billId": "hres717-119",
+      "title": "Honoring Juan López, a Honduran Catholic leader and human rights advocate murdered in the Tocoa municipality of the Bajo Aguán region of Honduras and commemorating one year since his assassination.",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hres",
+      "number": 717,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/717"
+    },
+    {
+      "billId": "hr5336-119",
+      "title": "Equal Tax Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5336,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5336"
+    },
+    {
+      "billId": "hr5237-119",
+      "title": "Campaign Transparency Act",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-09-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 5237,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5237"
+    },
+    {
+      "billId": "hr5238-119",
+      "title": "Stop Super PAC-Candidate Coordination Act",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-09-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 5238,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5238"
+    },
+    {
+      "billId": "hr3565-119",
+      "title": "To provide for a limitation on the transfer of defense articles and defense services to Israel.",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 3565,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3565"
+    },
+    {
+      "billId": "hr3368-119",
+      "title": "Born in the USA Act of 2025",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3368,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3368"
+    },
+    {
+      "billId": "hr3049-119",
+      "title": "Tenants’ Right to Organize Act",
+      "introducedDate": "2025-04-28",
+      "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 3049,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3049"
+    },
+    {
+      "billId": "hr3013-119",
+      "title": "To amend title 38, United States Code, to increase the authorization of appropriations for comprehensive service programs for homeless veterans.",
+      "introducedDate": "2025-04-24",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-05-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3013,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3013"
+    },
+    {
+      "billId": "hr3014-119",
+      "title": "To amend title 38, United States Code, to expand the authority of the Secretary of Veterans Affairs to make grants to entities that furnish services to homeless veterans.",
+      "introducedDate": "2025-04-24",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-05-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3014,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3014"
+    },
+    {
+      "billId": "hres267-119",
+      "title": "Recognizing the 10th Anniversary of Educators Rising.",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hres",
+      "number": 267,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/267"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000617",
+    "congressGov": "https://www.congress.gov/member/delia-ramirez/R000617",
+    "govtrack": "https://www.govtrack.us/congress/members/456900",
+    "house": "https://ramirez.house.gov"
+  }
+}

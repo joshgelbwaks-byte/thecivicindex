@@ -1,0 +1,76 @@
+{
+  "bioguideId": "P000611",
+  "ids": {
+    "thomas": "02247",
+    "govtrack": 412633,
+    "opensecrets": "N00034584",
+    "votesmart": 120909,
+    "fec": [
+      "S2ME00158",
+      "H4ME02234"
+    ],
+    "cspan": 76253,
+    "icpsr": 21524,
+    "wikipedia": "Bruce Poliquin"
+  },
+  "name": {
+    "first": "Bruce",
+    "last": "Poliquin",
+    "officialFull": "Bruce Poliquin"
+  },
+  "bio": {
+    "birthday": "1953-11-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000611.jpg",
+  "websiteUrl": "https://poliquin.house.gov",
+  "office": "1208 Longworth House Office Building",
+  "phone": "202-225-6306",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "ME",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://poliquin.house.gov",
+      "office": "426 Cannon House Office Building",
+      "phone": "202-225-6306",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "ME",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://poliquin.house.gov",
+      "office": "1208 Longworth House Office Building",
+      "phone": "202-225-6306",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 951,
+    "votesWithParty": 870,
+    "votesAgainstParty": 81,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.48264984227129,
+    "attendancePercent": 100,
+    "nominateDim1": 0.36,
+    "nominateDim2": -0.182,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000611",
+    "congressGov": "https://www.congress.gov/member/bruce-poliquin/P000611",
+    "govtrack": "https://www.govtrack.us/congress/members/412633"
+  }
+}

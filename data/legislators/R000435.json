@@ -1,0 +1,203 @@
+{
+  "bioguideId": "R000435",
+  "ids": {
+    "thomas": "00985",
+    "govtrack": 400344,
+    "opensecrets": "N00002858",
+    "votesmart": 26815,
+    "fec": [
+      "H0FL18025"
+    ],
+    "cspan": 3206,
+    "icpsr": 15634,
+    "wikipedia": "Ileana Ros-Lehtinen",
+    "ballotpedia": "Ileana Ros-Lehtinen"
+  },
+  "name": {
+    "first": "Ileana",
+    "last": "Ros-Lehtinen",
+    "officialFull": "Ileana Ros-Lehtinen"
+  },
+  "bio": {
+    "birthday": "1952-07-15",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000435.jpg",
+  "websiteUrl": "https://ros-lehtinen.house.gov",
+  "office": "2206 Rayburn House Office Building",
+  "phone": "202-225-3931",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://www.house.gov/ros-lehtinen",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://www.house.gov/ros-lehtinen",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://www.house.gov/ros-lehtinen",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://www.house.gov/ros-lehtinen",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 18,
+      "url": "http://www.house.gov/ros-lehtinen",
+      "office": "2206 Rayburn House Office Building",
+      "phone": "202-225-3931",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 27,
+      "url": "http://ros-lehtinen.house.gov",
+      "office": "2206 Rayburn House Office Building",
+      "phone": "202-225-3931",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 27,
+      "url": "http://ros-lehtinen.house.gov",
+      "office": "2206 Rayburn House Office Building",
+      "phone": "202-225-3931",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 27,
+      "url": "https://ros-lehtinen.house.gov",
+      "office": "2206 Rayburn House Office Building",
+      "phone": "202-225-3931",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 821,
+    "votesWithParty": 710,
+    "votesAgainstParty": 111,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 86.47990255785626,
+    "attendancePercent": 100,
+    "nominateDim1": 0.244,
+    "nominateDim2": -0.225,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000435",
+    "congressGov": "https://www.congress.gov/member/ileana-ros-lehtinen/R000435",
+    "govtrack": "https://www.govtrack.us/congress/members/400344"
+  }
+}

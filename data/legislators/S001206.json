@@ -1,0 +1,63 @@
+{
+  "bioguideId": "S001206",
+  "ids": {
+    "govtrack": 412768,
+    "opensecrets": "N00042811",
+    "votesmart": 182301,
+    "fec": [
+      "H8FL27193"
+    ],
+    "icpsr": 21963,
+    "wikipedia": "Donna Shalala",
+    "ballotpedia": "Donna Shalala"
+  },
+  "name": {
+    "first": "Donna",
+    "middle": "E.",
+    "last": "Shalala",
+    "officialFull": "Donna E. Shalala"
+  },
+  "bio": {
+    "birthday": "1941-02-14",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001206.jpg",
+  "websiteUrl": "https://shalala.house.gov",
+  "office": "1320 Longworth House Office Building",
+  "phone": "202-225-3931",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 27,
+      "url": "https://shalala.house.gov",
+      "office": "1320 Longworth House Office Building",
+      "phone": "202-225-3931",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 808,
+    "votesWithParty": 802,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.25742574257426,
+    "attendancePercent": 100,
+    "nominateDim1": -0.352,
+    "nominateDim2": 0.021,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001206",
+    "congressGov": "https://www.congress.gov/member/donna-shalala/S001206",
+    "govtrack": "https://www.govtrack.us/congress/members/412768"
+  }
+}

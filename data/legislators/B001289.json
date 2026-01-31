@@ -1,0 +1,100 @@
+{
+  "bioguideId": "B001289",
+  "ids": {
+    "thomas": "02197",
+    "govtrack": 412601,
+    "opensecrets": "N00035380",
+    "votesmart": 27584,
+    "fec": [
+      "H4AL01123"
+    ],
+    "cspan": 73486,
+    "icpsr": 21376,
+    "wikipedia": "Bradley Byrne",
+    "ballotpedia": "Bradley Byrne"
+  },
+  "name": {
+    "first": "Bradley",
+    "last": "Byrne",
+    "officialFull": "Bradley Byrne"
+  },
+  "bio": {
+    "birthday": "1955-02-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001289.jpg",
+  "websiteUrl": "https://byrne.house.gov",
+  "office": "119 Cannon House Office Building",
+  "phone": "202-225-4931",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2014-01-08",
+      "end": "2015-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://byrne.house.gov",
+      "office": "2236 Rayburn House Office Building",
+      "phone": "202-225-4931",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://byrne.house.gov",
+      "office": "119 Cannon House Office Building",
+      "phone": "202-225-4931",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://byrne.house.gov",
+      "office": "119 Cannon House Office Building",
+      "phone": "202-225-4931",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "AL",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://byrne.house.gov",
+      "office": "119 Cannon House Office Building",
+      "phone": "202-225-4931",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 694,
+    "votesWithParty": 652,
+    "votesAgainstParty": 42,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.94812680115274,
+    "attendancePercent": 100,
+    "nominateDim1": 0.61,
+    "nominateDim2": 0.25,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001289",
+    "congressGov": "https://www.congress.gov/member/bradley-byrne/B001289",
+    "govtrack": "https://www.govtrack.us/congress/members/412601"
+  }
+}

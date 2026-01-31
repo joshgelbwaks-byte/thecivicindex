@@ -1,0 +1,90 @@
+{
+  "bioguideId": "C001083",
+  "ids": {
+    "thomas": "01999",
+    "govtrack": 412407,
+    "opensecrets": "N00030736",
+    "votesmart": 53658,
+    "fec": [
+      "H0DE01017"
+    ],
+    "cspan": 94948,
+    "icpsr": 21113,
+    "wikipedia": "John Carney (Delaware politician)",
+    "ballotpedia": "John C. Carney Jr."
+  },
+  "name": {
+    "first": "John",
+    "middle": "C.",
+    "last": "Carney",
+    "officialFull": "John C. Carney Jr."
+  },
+  "bio": {
+    "birthday": "1956-05-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001083.jpg",
+  "websiteUrl": "http://johncarney.house.gov",
+  "contactForm": "https://forms.house.gov/carney/webforms/email-me.shtml",
+  "office": "1406 Longworth House Office Building",
+  "phone": "202-225-4165",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://johncarney.house.gov/",
+      "office": "1429 Longworth House Office Building",
+      "phone": "202-225-4165",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://johncarney.house.gov",
+      "office": "1406 Longworth House Office Building",
+      "phone": "202-225-4165",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "DE",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://johncarney.house.gov",
+      "office": "1406 Longworth House Office Building",
+      "phone": "202-225-4165",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1100,
+    "votesWithParty": 1043,
+    "votesAgainstParty": 57,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.81818181818183,
+    "attendancePercent": 100,
+    "nominateDim1": -0.256,
+    "nominateDim2": -0.142,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001083",
+    "congressGov": "https://www.congress.gov/member/john-carney/C001083",
+    "govtrack": "https://www.govtrack.us/congress/members/412407"
+  }
+}

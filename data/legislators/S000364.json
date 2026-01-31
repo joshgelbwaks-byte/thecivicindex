@@ -1,0 +1,180 @@
+{
+  "bioguideId": "S000364",
+  "ids": {
+    "thomas": "01527",
+    "govtrack": 400373,
+    "opensecrets": "N00004961",
+    "votesmart": 246,
+    "fec": [
+      "H2IL20042"
+    ],
+    "cspan": 30623,
+    "icpsr": 29718,
+    "wikipedia": "John Shimkus",
+    "ballotpedia": "John Shimkus"
+  },
+  "name": {
+    "first": "John",
+    "middle": "M.",
+    "last": "Shimkus",
+    "officialFull": "John Shimkus"
+  },
+  "bio": {
+    "birthday": "1958-02-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S000364.jpg",
+  "websiteUrl": "https://shimkus.house.gov",
+  "office": "2217 Rayburn House Office Building",
+  "phone": "202-225-5271",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 20,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 20,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 20,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://www.house.gov/shimkus",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://www.house.gov/shimkus",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://www.house.gov/shimkus",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://www.house.gov/shimkus",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 19,
+      "url": "http://www.house.gov/shimkus",
+      "office": "2452 Rayburn House Office Building",
+      "phone": "202-225-5271",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://shimkus.house.gov",
+      "office": "2452 Rayburn House Office Building",
+      "phone": "202-225-5271",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://shimkus.house.gov",
+      "office": "2217 Rayburn House Office Building",
+      "phone": "202-225-5271",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://shimkus.house.gov",
+      "office": "2217 Rayburn House Office Building",
+      "phone": "202-225-5271",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IL",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://shimkus.house.gov",
+      "office": "2217 Rayburn House Office Building",
+      "phone": "202-225-5271",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 766,
+    "votesWithParty": 721,
+    "votesAgainstParty": 45,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.12532637075718,
+    "attendancePercent": 100,
+    "nominateDim1": 0.375,
+    "nominateDim2": 0.154,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S000364",
+    "congressGov": "https://www.congress.gov/member/john-shimkus/S000364",
+    "govtrack": "https://www.govtrack.us/congress/members/400373"
+  }
+}

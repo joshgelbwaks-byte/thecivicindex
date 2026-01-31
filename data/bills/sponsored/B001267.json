@@ -1,0 +1,57 @@
+[
+  {
+    "billId": "s3751-119",
+    "title": "A bill to require the Comptroller General of the United States to conduct a study and submit a report on price-related compensation and payment structures in the prescription drug supply chain.",
+    "introducedDate": "2026-01-29",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2026-01-29",
+    "congress": 119,
+    "type": "s",
+    "number": 3751,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3751"
+  },
+  {
+    "billId": "s3750-119",
+    "title": "A bill to amend title XVIII of the Social Security Act to establish provider directory requirements, and to provide accountability for provider directory accuracy, under Medicare Advantage.",
+    "introducedDate": "2026-01-29",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2026-01-29",
+    "congress": 119,
+    "type": "s",
+    "number": 3750,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3750"
+  },
+  {
+    "billId": "s3685-119",
+    "title": "A bill to prohibit appropriations of funds for the payment of reimbursements for capital expenditures in the oil and gas sector, and for other purposes.",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3685,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3685"
+  },
+  {
+    "billId": "sres585-119",
+    "title": "A resolution honoring the life, achievements, and legacy of Ben Nighthorse Campbell.",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S263; text: CR S261)",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "sres",
+    "number": 585,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/585"
+  },
+  {
+    "billId": "s3595-119",
+    "title": "A bill to prohibit the use of funds for the deployment of United States military or intelligence personnel in Venezuela for certain purposes.",
+    "introducedDate": "2026-01-07",
+    "latestAction": "Read twice and referred to the Committee on Foreign Relations.",
+    "latestActionDate": "2026-01-07",
+    "congress": 119,
+    "type": "s",
+    "number": 3595,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3595"
+  }
+]

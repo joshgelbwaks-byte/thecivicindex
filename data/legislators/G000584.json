@@ -1,0 +1,75 @@
+{
+  "bioguideId": "G000584",
+  "ids": {
+    "govtrack": 412736,
+    "opensecrets": "N00040733",
+    "votesmart": 168594,
+    "fec": [
+      "H8MT01182"
+    ],
+    "cspan": 104895,
+    "icpsr": 21751,
+    "wikipedia": "Greg Gianforte",
+    "ballotpedia": "Greg Gianforte"
+  },
+  "name": {
+    "first": "Greg",
+    "last": "Gianforte",
+    "officialFull": "Greg Gianforte"
+  },
+  "bio": {
+    "birthday": "1961-04-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000584.jpg",
+  "websiteUrl": "https://gianforte.house.gov",
+  "office": "1222 Longworth House Office Building",
+  "phone": "202-225-3211",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-06-21",
+      "end": "2019-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://gianforte.house.gov",
+      "office": "1419 Longworth House Office Building",
+      "phone": "202-225-3211",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://gianforte.house.gov",
+      "office": "1222 Longworth House Office Building",
+      "phone": "202-225-3211",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 720,
+    "votesWithParty": 680,
+    "votesAgainstParty": 40,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.44444444444444,
+    "attendancePercent": 100,
+    "nominateDim1": 0.431,
+    "nominateDim2": 0.085,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000584",
+    "congressGov": "https://www.congress.gov/member/greg-gianforte/G000584",
+    "govtrack": "https://www.govtrack.us/congress/members/412736"
+  }
+}

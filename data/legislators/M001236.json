@@ -1,0 +1,313 @@
+{
+  "bioguideId": "M001236",
+  "ids": {
+    "govtrack": 457005,
+    "opensecrets": "N00053948",
+    "fec": [
+      "H4NC14015"
+    ],
+    "wikipedia": "Tim Moore (North Carolina politician)"
+  },
+  "name": {
+    "first": "Tim",
+    "middle": "Keith",
+    "last": "Moore",
+    "officialFull": "Tim Moore"
+  },
+  "bio": {
+    "birthday": "1970-10-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001236.jpg",
+  "websiteUrl": "https://timmoore.house.gov",
+  "office": "1424 Longworth House Office Building",
+  "phone": "202-225-5634",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 14,
+      "url": "https://timmoore.house.gov",
+      "office": "1424 Longworth House Office Building",
+      "phone": "202-225-5634",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBU",
+      "committeeName": "House Committee on the Budget",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA09",
+      "committeeName": "House Committee on Financial Services - Oversight and Investigations",
+      "role": "Vice Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA21",
+      "committeeName": "House Committee on Financial Services - Digital Assets, Financial Technology, and Artificial Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA20",
+      "committeeName": "House Committee on Financial Services - Financial Institutions",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 340,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.55072463768117,
+    "attendancePercent": 100,
+    "nominateDim1": 0.559,
+    "nominateDim2": 0.025,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7225-119",
+      "title": "To strengthen protections for child sex trafficking victims testifying against human traffickers.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7225,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7225"
+    },
+    {
+      "billId": "hr7114-119",
+      "title": "To amend title 18, United States Code, to authorize awards for the arrest or conviction of individuals that deliberately target law enforcement officials with acts of violence or intimidation, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7114,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7114"
+    },
+    {
+      "billId": "hres984-119",
+      "title": "Supporting the recognition of January 9, 2026, as \"National Law Enforcement Appreciation Day\".",
+      "introducedDate": "2026-01-09",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-09",
+      "congress": 119,
+      "type": "hres",
+      "number": 984,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/984"
+    },
+    {
+      "billId": "hr6805-119",
+      "title": "Next Generation Nuclear Deployment Act",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6805,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6805"
+    },
+    {
+      "billId": "hr6693-119",
+      "title": "SALAMANDER Act",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6693,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6693"
+    },
+    {
+      "billId": "hr6659-119",
+      "title": "Critical Minerals Trade Security Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6659,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6659"
+    },
+    {
+      "billId": "hr6582-119",
+      "title": "Flight Risk Reduction Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 6582,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6582"
+    },
+    {
+      "billId": "hr5738-119",
+      "title": "No Budget, No Pay Act",
+      "introducedDate": "2025-10-10",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-10-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5738,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5738"
+    },
+    {
+      "billId": "hr5648-119",
+      "title": "Disaster Relief Continuity Act of 2025",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Appropriations.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5648,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5648"
+    },
+    {
+      "billId": "hr5649-119",
+      "title": "Judicial Accountability for Public Safety Act of 2025",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5649,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5649"
+    },
+    {
+      "billId": "hr4765-119",
+      "title": "Securing our Border Act",
+      "introducedDate": "2025-07-25",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committees on Homeland Security, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4765,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4765"
+    },
+    {
+      "billId": "hr4478-119",
+      "title": "TRUST Act of 2025",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 209.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 4478,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4478"
+    },
+    {
+      "billId": "hr4287-119",
+      "title": "Enhanced Penalties for Criminal Flag Burners Act",
+      "introducedDate": "2025-07-02",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 4287,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4287"
+    },
+    {
+      "billId": "hres565-119",
+      "title": "Expressing support for the designation of the week of June 30 through July 4, 2025, as \"National Tire Safety Week\" in the United States, and supporting the goals and ideals of \"National Tire Safety Week\" to educate American motorists about the importance of proper tire care and maintenance.",
+      "introducedDate": "2025-06-30",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-07-01",
+      "congress": 119,
+      "type": "hres",
+      "number": 565,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/565"
+    },
+    {
+      "billId": "hr4238-119",
+      "title": "DLARA",
+      "introducedDate": "2025-06-27",
+      "latestAction": "Referred to the Committee on Small Business, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 4238,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4238"
+    },
+    {
+      "billId": "hr4012-119",
+      "title": "National Airport Supersonic Readiness Act of 2025",
+      "introducedDate": "2025-06-13",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-06-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 4012,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4012"
+    },
+    {
+      "billId": "hr3780-119",
+      "title": "Border Operations Service Medal Act",
+      "introducedDate": "2025-06-05",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3780,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3780"
+    },
+    {
+      "billId": "hr2950-119",
+      "title": "Disaster Relief Transparency Act",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2950,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2950"
+    },
+    {
+      "billId": "hr2875-119",
+      "title": "Mobile Mammography Promotion Act of 2025",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2875,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2875"
+    },
+    {
+      "billId": "hr2646-119",
+      "title": "Radar Gap Elimination Act",
+      "introducedDate": "2025-04-03",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-04-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 2646,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2646"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001236",
+    "congressGov": "https://www.congress.gov/member/tim-moore/M001236",
+    "govtrack": "https://www.govtrack.us/congress/members/457005",
+    "house": "https://timmoore.house.gov"
+  }
+}

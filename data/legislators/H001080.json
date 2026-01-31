@@ -1,0 +1,75 @@
+{
+  "bioguideId": "H001080",
+  "ids": {
+    "govtrack": 412800,
+    "opensecrets": "N00040933",
+    "votesmart": 149368,
+    "fec": [
+      "H8NM01331"
+    ],
+    "icpsr": 21928,
+    "wikipedia": "Deb Haaland",
+    "ballotpedia": "Debra Haaland"
+  },
+  "name": {
+    "first": "Debra",
+    "middle": "A.",
+    "last": "Haaland",
+    "officialFull": "Debra A. Haaland"
+  },
+  "bio": {
+    "birthday": "1960-12-02",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001080.jpg",
+  "websiteUrl": "https://haaland.house.gov",
+  "office": "1421 Longworth House Office Building",
+  "phone": "202-225-6316",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://haaland.house.gov",
+      "office": "1237 Longworth House Office Building",
+      "phone": "202-225-6316",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2021-03-16",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://haaland.house.gov",
+      "office": "1421 Longworth House Office Building",
+      "phone": "202-225-6316",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 71,
+    "votesWithParty": 70,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.59154929577466,
+    "attendancePercent": 100,
+    "nominateDim1": -0.332,
+    "nominateDim2": -0.233,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001080",
+    "congressGov": "https://www.congress.gov/member/debra-haaland/H001080",
+    "govtrack": "https://www.govtrack.us/congress/members/412800"
+  }
+}

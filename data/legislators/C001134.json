@@ -1,0 +1,62 @@
+{
+  "bioguideId": "C001134",
+  "ids": {
+    "govtrack": 456887,
+    "opensecrets": "N00049068",
+    "votesmart": 181770,
+    "fec": [
+      "H2CO08020"
+    ],
+    "wikipedia": "Yadira Caraveo",
+    "ballotpedia": "Yadira Caraveo"
+  },
+  "name": {
+    "first": "Yadira",
+    "middle": "D.",
+    "last": "Caraveo",
+    "officialFull": "Yadira Caraveo"
+  },
+  "bio": {
+    "birthday": "1980-12-23",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001134.jpg",
+  "websiteUrl": "https://caraveo.house.gov",
+  "office": "1024 Longworth House Office Building",
+  "phone": "202-225-5625",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 8,
+      "url": "https://caraveo.house.gov",
+      "office": "1024 Longworth House Office Building",
+      "phone": "202-225-5625",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1092,
+    "votesWithParty": 1047,
+    "votesAgainstParty": 45,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.87912087912088,
+    "attendancePercent": 100,
+    "nominateDim1": -0.256,
+    "nominateDim2": 0.626,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001134",
+    "congressGov": "https://www.congress.gov/member/yadira-caraveo/C001134",
+    "govtrack": "https://www.govtrack.us/congress/members/456887"
+  }
+}

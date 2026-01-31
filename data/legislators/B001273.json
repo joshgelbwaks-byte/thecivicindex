@@ -1,0 +1,99 @@
+{
+  "bioguideId": "B001273",
+  "ids": {
+    "thomas": "02063",
+    "govtrack": 412478,
+    "opensecrets": "N00031539",
+    "votesmart": 25292,
+    "fec": [
+      "H0TN06257"
+    ],
+    "cspan": 9268964,
+    "icpsr": 21180,
+    "wikipedia": "Diane Black"
+  },
+  "name": {
+    "first": "Diane",
+    "last": "Black",
+    "officialFull": "Diane Black"
+  },
+  "bio": {
+    "birthday": "1951-01-16",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001273.jpg",
+  "websiteUrl": "https://black.house.gov",
+  "office": "1131 Longworth House Office Building",
+  "phone": "202-225-4231",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://black.house.gov/",
+      "office": "1531 Longworth House Office Building",
+      "phone": "202-225-4231",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://black.house.gov",
+      "office": "1531 Longworth House Office Building",
+      "phone": "202-225-4231",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://black.house.gov",
+      "office": "1131 Longworth House Office Building",
+      "phone": "202-225-4231",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://black.house.gov",
+      "office": "1131 Longworth House Office Building",
+      "phone": "202-225-4231",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 720,
+    "votesWithParty": 707,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.19444444444444,
+    "attendancePercent": 100,
+    "nominateDim1": 0.58,
+    "nominateDim2": 0.219,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001273",
+    "congressGov": "https://www.congress.gov/member/diane-black/B001273",
+    "govtrack": "https://www.govtrack.us/congress/members/412478"
+  }
+}

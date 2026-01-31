@@ -1,0 +1,62 @@
+{
+  "bioguideId": "T000484",
+  "ids": {
+    "govtrack": 412801,
+    "opensecrets": "N00042467",
+    "votesmart": 177978,
+    "fec": [
+      "H8NM02248"
+    ],
+    "icpsr": 21976,
+    "wikipedia": "Xochitl Torres Small",
+    "ballotpedia": "Xochitl Torres Small"
+  },
+  "name": {
+    "first": "Xochitl",
+    "last": "Torres Small",
+    "officialFull": "Xochitl Torres Small"
+  },
+  "bio": {
+    "birthday": "1984-11-15",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000484.jpg",
+  "websiteUrl": "https://torressmall.house.gov",
+  "office": "430 Cannon House Office Building",
+  "phone": "202-225-2365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://torressmall.house.gov",
+      "office": "430 Cannon House Office Building",
+      "phone": "202-225-2365",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 807,
+    "votesWithParty": 765,
+    "votesAgainstParty": 42,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.79553903345726,
+    "attendancePercent": 100,
+    "nominateDim1": -0.163,
+    "nominateDim2": 0.314,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000484",
+    "congressGov": "https://www.congress.gov/member/xochitl-torres small/T000484",
+    "govtrack": "https://www.govtrack.us/congress/members/412801"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "bioguideId": "S000168",
+  "ids": {
+    "govtrack": 456810,
+    "opensecrets": "N00042810",
+    "votesmart": 182300,
+    "fec": [
+      "H8FL27185"
+    ],
+    "wikipedia": "María Elvira Salazar"
+  },
+  "name": {
+    "first": "Maria",
+    "middle": "Elvira",
+    "last": "Salazar",
+    "officialFull": "Maria Elvira Salazar"
+  },
+  "bio": {
+    "birthday": "1961-11-01",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S000168.jpg",
+  "websiteUrl": "https://salazar.house.gov",
+  "office": "2162 Rayburn House Office Building",
+  "phone": "202-225-3931",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 27,
+      "url": "https://salazar.house.gov",
+      "office": "1616 Longworth House Office Building",
+      "phone": "202-225-3931",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 27,
+      "url": "https://salazar.house.gov",
+      "office": "2162 Rayburn House Office Building",
+      "phone": "202-225-3931",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 27,
+      "url": "https://salazar.house.gov",
+      "office": "2162 Rayburn House Office Building",
+      "phone": "202-225-3931",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA16",
+      "committeeName": "House Committee on Foreign Affairs - Africa",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA07",
+      "committeeName": "House Committee on Foreign Affairs - Western Hemisphere",
+      "role": "Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA10",
+      "committeeName": "House Committee on Financial Services - National Security, Illicit Finance, and International Financial Institutions",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA16",
+      "committeeName": "House Committee on Financial Services - Capital Markets",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 302,
+    "votesWithParty": 292,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.68874172185431,
+    "attendancePercent": 100,
+    "nominateDim1": 0.274,
+    "nominateDim2": 0.154,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6892-119",
+      "title": "To authorize the Secretary of the Treasury to subscribe to additional shares of the capital stock of the Inter-American Investment Corporation.",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6892,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6892"
+    },
+    {
+      "billId": "hr6763-119",
+      "title": "Shelter Act",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6763,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6763"
+    },
+    {
+      "billId": "hr6540-119",
+      "title": "Anti-Communism Week Act",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6540,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6540"
+    },
+    {
+      "billId": "hconres58-119",
+      "title": "Denouncing the horrors of socialism.",
+      "introducedDate": "2025-10-24",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hconres",
+      "number": 58,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/58"
+    },
+    {
+      "billId": "hr5556-119",
+      "title": "Flight Refund Fairness Act",
+      "introducedDate": "2025-09-23",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-09-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 5556,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5556"
+    },
+    {
+      "billId": "hr5246-119",
+      "title": "To provide for the political affairs authorities of the Department of State, and for other purposes.",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 49 - 0.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5246,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5246"
+    },
+    {
+      "billId": "hr4393-119",
+      "title": "DIGNIDAD (Dignity) Act of 2025",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Homeland Security, Ways and Means, Transportation and Infrastructure, Education and Workforce, Oversight and Government Reform, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 4393,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393"
+    },
+    {
+      "billId": "hr4202-119",
+      "title": "Protect Honduran Democracy Act",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4202,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4202"
+    },
+    {
+      "billId": "hr2794-119",
+      "title": "NO FAKES Act of 2025",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2794,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2794"
+    },
+    {
+      "billId": "hr2343-119",
+      "title": "John W. Walsh Alpha-1 Home Infusion Act of 2025",
+      "introducedDate": "2025-03-25",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 2343,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2343"
+    },
+    {
+      "billId": "hr2080-119",
+      "title": "Crucial Communism Teaching Act",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2080,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2080"
+    },
+    {
+      "billId": "hr1268-119",
+      "title": "Extending Limits of U.S. Customs Waters Act",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-02-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 1268,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1268"
+    },
+    {
+      "billId": "hr633-119",
+      "title": "TAKE IT DOWN Act",
+      "introducedDate": "2025-01-22",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 59.",
+      "latestActionDate": "2025-04-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 633,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/633"
+    },
+    {
+      "billId": "hr450-119",
+      "title": "FORCE Act",
+      "introducedDate": "2025-01-15",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 450,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/450"
+    },
+    {
+      "billId": "hr9551-118",
+      "title": "NO FAKES Act of 2024",
+      "introducedDate": "2024-09-12",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-09-12",
+      "congress": 118,
+      "type": "hr",
+      "number": 9551,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9551"
+    },
+    {
+      "billId": "hr9552-118",
+      "title": "Flight Refund Fairness Act",
+      "introducedDate": "2024-09-12",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2024-09-13",
+      "congress": 118,
+      "type": "hr",
+      "number": 9552,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9552"
+    },
+    {
+      "billId": "hr9546-118",
+      "title": "VALOR Act of 2024",
+      "introducedDate": "2024-09-11",
+      "latestAction": "Referred to the Subcommittee on Trade.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 9546,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9546"
+    },
+    {
+      "billId": "hr9545-118",
+      "title": "Visa Processing Improvement and Paperwork Reduction Act",
+      "introducedDate": "2024-09-11",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-09-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 9545,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9545"
+    },
+    {
+      "billId": "hr9172-118",
+      "title": "DISPOSE Act",
+      "introducedDate": "2024-07-25",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2024-09-24",
+      "congress": 118,
+      "type": "hr",
+      "number": 9172,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9172"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S000168",
+    "congressGov": "https://www.congress.gov/member/maria-salazar/S000168",
+    "govtrack": "https://www.govtrack.us/congress/members/456810",
+    "house": "https://salazar.house.gov"
+  }
+}

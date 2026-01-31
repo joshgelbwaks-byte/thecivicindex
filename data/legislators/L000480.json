@@ -1,0 +1,216 @@
+{
+  "bioguideId": "L000480",
+  "ids": {
+    "thomas": "00709",
+    "govtrack": 400246,
+    "opensecrets": "N00001024",
+    "votesmart": 26982,
+    "fec": [
+      "H8NY20056"
+    ],
+    "cspan": 6110,
+    "icpsr": 15612,
+    "wikipedia": "Nita Lowey",
+    "ballotpedia": "Nita Lowey"
+  },
+  "name": {
+    "first": "Nita",
+    "middle": "M.",
+    "last": "Lowey",
+    "officialFull": "Nita M. Lowey"
+  },
+  "bio": {
+    "birthday": "1937-07-05",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000480.jpg",
+  "websiteUrl": "https://lowey.house.gov",
+  "office": "2365 Rayburn House Office Building",
+  "phone": "202-225-6506",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 20,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 20,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://www.house.gov/lowey",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://www.house.gov/lowey",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://www.house.gov/lowey",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://www.house.gov/lowey",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://www.house.gov/lowey",
+      "office": "2365 Rayburn House Office Building",
+      "phone": "202-225-6506",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://lowey.house.gov",
+      "office": "2365 Rayburn House Office Building",
+      "phone": "202-225-6506",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 17,
+      "url": "http://lowey.house.gov",
+      "office": "2365 Rayburn House Office Building",
+      "phone": "202-225-6506",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://lowey.house.gov",
+      "office": "2365 Rayburn House Office Building",
+      "phone": "202-225-6506",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://lowey.house.gov",
+      "office": "2365 Rayburn House Office Building",
+      "phone": "202-225-6506",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 792,
+    "votesWithParty": 786,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.24242424242425,
+    "attendancePercent": 100,
+    "nominateDim1": -0.389,
+    "nominateDim2": -0.152,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000480",
+    "congressGov": "https://www.congress.gov/member/nita-lowey/L000480",
+    "govtrack": "https://www.govtrack.us/congress/members/400246"
+  }
+}

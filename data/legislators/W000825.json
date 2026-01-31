@@ -1,0 +1,86 @@
+{
+  "bioguideId": "W000825",
+  "ids": {
+    "govtrack": 412834,
+    "opensecrets": "N00041002",
+    "votesmart": 147013,
+    "fec": [
+      "H8VA10106"
+    ],
+    "icpsr": 21983,
+    "wikipedia": "Jennifer Wexton",
+    "ballotpedia": "Jennifer Wexton"
+  },
+  "name": {
+    "first": "Jennifer",
+    "last": "Wexton",
+    "officialFull": "Jennifer Wexton"
+  },
+  "bio": {
+    "birthday": "1968-05-27",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000825.jpg",
+  "websiteUrl": "https://wexton.house.gov",
+  "office": "1210 Longworth House Office Building",
+  "phone": "202-225-5136",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://wexton.house.gov",
+      "office": "1217 Longworth House Office Building",
+      "phone": "202-225-5136",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://wexton.house.gov",
+      "office": "1217 Longworth House Office Building",
+      "phone": "202-225-5136",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://wexton.house.gov",
+      "office": "1210 Longworth House Office Building",
+      "phone": "202-225-5136",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 919,
+    "votesWithParty": 905,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.4766050054407,
+    "attendancePercent": 100,
+    "nominateDim1": -0.384,
+    "nominateDim2": 0.302,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000825",
+    "congressGov": "https://www.congress.gov/member/jennifer-wexton/W000825",
+    "govtrack": "https://www.govtrack.us/congress/members/412834"
+  }
+}

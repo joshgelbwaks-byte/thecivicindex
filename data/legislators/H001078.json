@@ -1,0 +1,62 @@
+{
+  "bioguideId": "H001078",
+  "ids": {
+    "govtrack": 412737,
+    "opensecrets": "N00035477",
+    "votesmart": 69553,
+    "fec": [
+      "H8GA06286"
+    ],
+    "cspan": 1026745,
+    "wikipedia": "Karen Handel",
+    "ballotpedia": "Karen Handel"
+  },
+  "name": {
+    "first": "Karen",
+    "last": "Handel",
+    "officialFull": "Karen C. Handel"
+  },
+  "bio": {
+    "birthday": "1962-04-18",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001078.jpg",
+  "websiteUrl": "https://handel.house.gov",
+  "office": "1211 Longworth House Office Building",
+  "phone": "202-225-4501",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-06-26",
+      "end": "2019-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://handel.house.gov",
+      "office": "1211 Longworth House Office Building",
+      "phone": "202-225-4501",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 690,
+    "votesWithParty": 671,
+    "votesAgainstParty": 19,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.2463768115942,
+    "attendancePercent": 100,
+    "nominateDim1": 0.493,
+    "nominateDim2": 0.305,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001078",
+    "congressGov": "https://www.congress.gov/member/karen-handel/H001078",
+    "govtrack": "https://www.govtrack.us/congress/members/412737"
+  }
+}

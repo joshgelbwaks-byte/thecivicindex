@@ -1,0 +1,100 @@
+{
+  "bioguideId": "M001187",
+  "ids": {
+    "thomas": "02142",
+    "govtrack": 412552,
+    "opensecrets": "N00033631",
+    "votesmart": 136459,
+    "fec": [
+      "H2NC11080"
+    ],
+    "cspan": 79621,
+    "icpsr": 21348,
+    "wikipedia": "Mark Meadows",
+    "ballotpedia": "Mark Meadows, North Carolina"
+  },
+  "name": {
+    "first": "Mark",
+    "last": "Meadows",
+    "officialFull": "Mark Meadows"
+  },
+  "bio": {
+    "birthday": "1959-07-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001187.jpg",
+  "websiteUrl": "https://meadows.house.gov",
+  "office": "2160 Rayburn House Office Building",
+  "phone": "202-225-6401",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 11,
+      "url": "http://meadows.house.gov",
+      "office": "1516 Longworth House Office Building",
+      "phone": "202-225-6401",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://meadows.house.gov",
+      "office": "1024 Longworth House Office Building",
+      "phone": "202-225-6401",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://meadows.house.gov",
+      "office": "1024 Longworth House Office Building",
+      "phone": "202-225-6401",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2020-03-30",
+      "state": "NC",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://meadows.house.gov",
+      "office": "2160 Rayburn House Office Building",
+      "phone": "202-225-6401",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 645,
+    "votesWithParty": 585,
+    "votesAgainstParty": 60,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.69767441860465,
+    "attendancePercent": 100,
+    "nominateDim1": 0.605,
+    "nominateDim2": -0.201,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001187",
+    "congressGov": "https://www.congress.gov/member/mark-meadows/M001187",
+    "govtrack": "https://www.govtrack.us/congress/members/412552"
+  }
+}

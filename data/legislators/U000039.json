@@ -1,0 +1,129 @@
+{
+  "bioguideId": "U000039",
+  "ids": {
+    "thomas": "01567",
+    "govtrack": 400413,
+    "opensecrets": "N00006561",
+    "votesmart": 22658,
+    "fec": [
+      "H8NM03097",
+      "S8NM00184"
+    ],
+    "cspan": 10075,
+    "icpsr": 29924,
+    "wikipedia": "Tom Udall",
+    "ballotpedia": "Tom Udall"
+  },
+  "name": {
+    "first": "Tom",
+    "middle": "S.",
+    "last": "Udall",
+    "officialFull": "Tom Udall"
+  },
+  "bio": {
+    "birthday": "1948-05-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/U/U000039.jpg",
+  "websiteUrl": "https://www.tomudall.senate.gov",
+  "contactForm": "https://www.tomudall.senate.gov/?p=contact",
+  "office": "531 Hart Senate Office Building",
+  "phone": "202-224-6621",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.house.gov/tomudall",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.house.gov/tomudall",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://tomudall.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.tomudall.senate.gov",
+      "office": "110 Hart Senate Office Building",
+      "phone": "202-224-6621",
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2015-01-06",
+      "end": "2021-01-03",
+      "state": "NM",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "https://www.tomudall.senate.gov",
+      "office": "531 Hart Senate Office Building",
+      "phone": "202-224-6621",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 656,
+    "votesWithParty": 620,
+    "votesAgainstParty": 36,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.51219512195121,
+    "attendancePercent": 100,
+    "nominateDim1": -0.453,
+    "nominateDim2": 0.161,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/U000039",
+    "congressGov": "https://www.congress.gov/member/tom-udall/U000039",
+    "govtrack": "https://www.govtrack.us/congress/members/400413"
+  }
+}

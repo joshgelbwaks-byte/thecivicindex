@@ -1,0 +1,76 @@
+{
+  "bioguideId": "Y000066",
+  "ids": {
+    "thomas": "02242",
+    "govtrack": 412628,
+    "opensecrets": "N00035509",
+    "votesmart": 155218,
+    "fec": [
+      "S4IA00103",
+      "H4IA03115"
+    ],
+    "cspan": 76211,
+    "icpsr": 21521,
+    "wikipedia": "David Young (Iowa politician)"
+  },
+  "name": {
+    "first": "David",
+    "last": "Young",
+    "officialFull": "David Young"
+  },
+  "bio": {
+    "birthday": "1968-05-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Y/Y000066.jpg",
+  "websiteUrl": "https://davidyoung.house.gov",
+  "office": "240 Cannon House Office Building",
+  "phone": "202-225-5476",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://davidyoung.house.gov",
+      "office": "515 Cannon House Office Building",
+      "phone": "202-225-5476",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://davidyoung.house.gov",
+      "office": "240 Cannon House Office Building",
+      "phone": "202-225-5476",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 958,
+    "votesWithParty": 923,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.3465553235908,
+    "attendancePercent": 100,
+    "nominateDim1": 0.442,
+    "nominateDim2": -0.038,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Y000066",
+    "congressGov": "https://www.congress.gov/member/david-young/Y000066",
+    "govtrack": "https://www.govtrack.us/congress/members/412628"
+  }
+}

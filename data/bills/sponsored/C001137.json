@@ -1,0 +1,57 @@
+[
+  {
+    "billId": "hr7282-119",
+    "title": "To incentivize States not to enact costly, burdensome, and unreasonable energy code housing policies, and for other purposes.",
+    "introducedDate": "2026-01-30",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2026-01-30",
+    "congress": 119,
+    "type": "hr",
+    "number": 7282,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7282"
+  },
+  {
+    "billId": "hr4075-119",
+    "title": "Fire Weather Development Act of 2025",
+    "introducedDate": "2025-06-23",
+    "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+    "latestActionDate": "2025-06-23",
+    "congress": 119,
+    "type": "hr",
+    "number": 4075,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4075"
+  },
+  {
+    "billId": "hres295-119",
+    "title": "Expressing Support for the President's Actions to Safeguard National Security and Eliminate Threats from Foreign Terrorist Organizations.",
+    "introducedDate": "2025-04-07",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-04-07",
+    "congress": 119,
+    "type": "hres",
+    "number": 295,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/295"
+  },
+  {
+    "billId": "hr1984-119",
+    "title": "BLOC Act",
+    "introducedDate": "2025-03-10",
+    "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+    "latestActionDate": "2025-03-10",
+    "congress": 119,
+    "type": "hr",
+    "number": 1984,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1984"
+  },
+  {
+    "billId": "hr1913-119",
+    "title": "BLOC Act",
+    "introducedDate": "2025-03-06",
+    "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+    "latestActionDate": "2025-03-06",
+    "congress": 119,
+    "type": "hr",
+    "number": 1913,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1913"
+  }
+]

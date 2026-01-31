@@ -1,0 +1,62 @@
+{
+  "bioguideId": "W000828",
+  "ids": {
+    "govtrack": 456926,
+    "opensecrets": "N00050433",
+    "votesmart": 206001,
+    "fec": [
+      "H2NY22212"
+    ],
+    "wikipedia": "Brandon Williams (politician)",
+    "ballotpedia": "Brandon Williams (New York)"
+  },
+  "name": {
+    "first": "Brandon",
+    "middle": "McDonald",
+    "last": "Williams",
+    "officialFull": "Brandon Williams"
+  },
+  "bio": {
+    "birthday": "1967-05-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000828.jpg",
+  "websiteUrl": "https://brandonwilliams.house.gov",
+  "office": "1022 Longworth House Office Building",
+  "phone": "202-225-3701",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 22,
+      "url": "https://brandonwilliams.house.gov",
+      "office": "1022 Longworth House Office Building",
+      "phone": "202-225-3701",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1043,
+    "votesWithParty": 965,
+    "votesAgainstParty": 78,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.5215723873442,
+    "attendancePercent": 100,
+    "nominateDim1": 0.314,
+    "nominateDim2": 0.11,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000828",
+    "congressGov": "https://www.congress.gov/member/brandon-williams/W000828",
+    "govtrack": "https://www.govtrack.us/congress/members/456926"
+  }
+}

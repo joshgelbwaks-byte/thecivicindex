@@ -1,0 +1,302 @@
+{
+  "bioguideId": "N000026",
+  "ids": {
+    "govtrack": 456848,
+    "opensecrets": "N00046067",
+    "votesmart": 188334,
+    "fec": [
+      "H0TX22302"
+    ],
+    "wikipedia": "Troy Nehls",
+    "ballotpedia": "Troy Nehls"
+  },
+  "name": {
+    "first": "Troy",
+    "middle": "E.",
+    "last": "Nehls",
+    "officialFull": "Troy E. Nehls"
+  },
+  "bio": {
+    "birthday": "1968-04-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000026.jpg",
+  "websiteUrl": "https://nehls.house.gov",
+  "office": "1104 Longworth House Office Building",
+  "phone": "202-225-5951",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 22,
+      "url": "https://nehls.house.gov",
+      "office": "1104 Longworth House Office Building",
+      "phone": "202-225-5951",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 22,
+      "url": "https://nehls.house.gov",
+      "office": "1104 Longworth House Office Building",
+      "phone": "202-225-5951",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 22,
+      "url": "https://nehls.house.gov",
+      "office": "1104 Longworth House Office Building",
+      "phone": "202-225-5951",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW14",
+      "committeeName": "House Committee on Transportation and Infrastructure - Railroads, Pipelines, and Hazardous Materials",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU08",
+      "committeeName": "House Committee on the Judiciary - Crime and Federal Government Surveillance",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSQJ",
+      "committeeName": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 328,
+    "votesWithParty": 323,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.47560975609755,
+    "attendancePercent": 100,
+    "nominateDim1": 0.611,
+    "nominateDim2": -0.234,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6987-119",
+      "title": "Public Charge Clarification Act of 2026",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 6987,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6987"
+    },
+    {
+      "billId": "hr6665-119",
+      "title": "Consolidated Interim Storage Facility Restriction Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6665,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6665"
+    },
+    {
+      "billId": "hr5697-119",
+      "title": "Passenger Rail Liability Adjustment Act of 2025",
+      "introducedDate": "2025-10-06",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 5697,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5697"
+    },
+    {
+      "billId": "hr5523-119",
+      "title": "Let Experienced Pilots Fly Act of 2025",
+      "introducedDate": "2025-09-19",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-09-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 5523,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5523"
+    },
+    {
+      "billId": "hjres111-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service relating to \"Barred Owl Management Strategy\".",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hjres",
+      "number": 111,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/111"
+    },
+    {
+      "billId": "hr4711-119",
+      "title": "REMOVE Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 14 - 9.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 4711,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4711"
+    },
+    {
+      "billId": "hr3598-119",
+      "title": "Deescalation Drone Pilot Program Act of 2025",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-05-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 3598,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3598"
+    },
+    {
+      "billId": "hr3410-119",
+      "title": "Supersonic Aviation Modernization Act",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 3410,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3410"
+    },
+    {
+      "billId": "hr3362-119",
+      "title": "Justice for Angel Families Act",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3362,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3362"
+    },
+    {
+      "billId": "hr2735-119",
+      "title": "Strengthening Child Exploitation Enforcement Act",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 2735,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2735"
+    },
+    {
+      "billId": "hr2607-119",
+      "title": "AFRIKANER Act",
+      "introducedDate": "2025-04-02",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 2607,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2607"
+    },
+    {
+      "billId": "hr2514-119",
+      "title": "Trucker Bathroom Access Act",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2514,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2514"
+    },
+    {
+      "billId": "hr2515-119",
+      "title": "American Tank Car Modernization Act of 2025",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2515,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2515"
+    },
+    {
+      "billId": "hr2218-119",
+      "title": "Stop CARB Act of 2025",
+      "introducedDate": "2025-03-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2218,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2218"
+    },
+    {
+      "billId": "hr2071-119",
+      "title": "Save Our Shrimpers Act",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2071,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2071"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000026",
+    "congressGov": "https://www.congress.gov/member/troy-nehls/N000026",
+    "govtrack": "https://www.govtrack.us/congress/members/456848",
+    "house": "https://nehls.house.gov"
+  }
+}

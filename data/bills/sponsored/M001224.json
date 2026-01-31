@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hr7087-119",
+    "title": "Grave Injustice Parity Act",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "hr",
+    "number": 7087,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7087"
+  },
+  {
+    "billId": "hr6506-119",
+    "title": "Taxpayer Due Process Enhancement Act",
+    "introducedDate": "2025-12-09",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 373.",
+    "latestActionDate": "2026-01-07",
+    "congress": 119,
+    "type": "hr",
+    "number": 6506,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6506"
+  },
+  {
+    "billId": "hr5507-119",
+    "title": "Hidden Foster Care Transparency Act",
+    "introducedDate": "2025-09-19",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-09-19",
+    "congress": 119,
+    "type": "hr",
+    "number": 5507,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5507"
+  },
+  {
+    "billId": "hr5349-119",
+    "title": "Tax Court Improvement Act",
+    "introducedDate": "2025-09-15",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2025-12-02",
+    "congress": 119,
+    "type": "hr",
+    "number": 5349,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5349"
+  },
+  {
+    "billId": "hr5153-119",
+    "title": "TRUST Act",
+    "introducedDate": "2025-09-04",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-09-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 5153,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5153"
+  },
+  {
+    "billId": "hjres110-119",
+    "title": "Proposing a balanced budget amendment to the Constitution of the United States.",
+    "introducedDate": "2025-07-23",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-07-23",
+    "congress": 119,
+    "type": "hjres",
+    "number": 110,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/110"
+  },
+  {
+    "billId": "hr4239-119",
+    "title": "Rural Weather Monitoring Systems Act",
+    "introducedDate": "2025-06-27",
+    "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+    "latestActionDate": "2025-06-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 4239,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4239"
+  },
+  {
+    "billId": "hr3781-119",
+    "title": "Visa Overstays Penalties Act",
+    "introducedDate": "2025-06-05",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-06-05",
+    "congress": 119,
+    "type": "hr",
+    "number": 3781,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3781"
+  },
+  {
+    "billId": "hr3458-119",
+    "title": "Strong Communities Act of 2025",
+    "introducedDate": "2025-05-15",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-05-15",
+    "congress": 119,
+    "type": "hr",
+    "number": 3458,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3458"
+  },
+  {
+    "billId": "hr3160-119",
+    "title": "PREVAIL Act",
+    "introducedDate": "2025-05-01",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-05-01",
+    "congress": 119,
+    "type": "hr",
+    "number": 3160,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3160"
+  },
+  {
+    "billId": "hr3118-119",
+    "title": "No Tax on Overtime Act",
+    "introducedDate": "2025-04-30",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-04-30",
+    "congress": 119,
+    "type": "hr",
+    "number": 3118,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3118"
+  },
+  {
+    "billId": "hr2456-119",
+    "title": "Orderly Liquidation of the Department of Education Act",
+    "introducedDate": "2025-03-27",
+    "latestAction": "Referred to the House Committee on Education and Workforce.",
+    "latestActionDate": "2025-03-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 2456,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2456"
+  },
+  {
+    "billId": "hr2380-119",
+    "title": "Building Youth Workforce Skills Act",
+    "introducedDate": "2025-03-26",
+    "latestAction": "Referred to the House Committee on Education and Workforce.",
+    "latestActionDate": "2025-03-26",
+    "congress": 119,
+    "type": "hr",
+    "number": 2380,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2380"
+  },
+  {
+    "billId": "hr1724-119",
+    "title": "No Dollars to Uyghur Forced Labor Act",
+    "introducedDate": "2025-02-27",
+    "latestAction": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
+    "latestActionDate": "2025-05-06",
+    "congress": 119,
+    "type": "hr",
+    "number": 1724,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1724"
+  },
+  {
+    "billId": "hr1574-119",
+    "title": "RESTORE Patent Rights Act of 2025",
+    "introducedDate": "2025-02-25",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-02-25",
+    "congress": 119,
+    "type": "hr",
+    "number": 1574,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1574"
+  },
+  {
+    "billId": "hr445-119",
+    "title": "Border Security Investment Act",
+    "introducedDate": "2025-01-15",
+    "latestAction": "Referred to the Subcommittee on Border Security and Enforcement.",
+    "latestActionDate": "2025-01-15",
+    "congress": 119,
+    "type": "hr",
+    "number": 445,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/445"
+  },
+  {
+    "billId": "hres1572-118",
+    "title": "Honoring the selfless acts of adoption, fostering, and unconditional love by Bishop W.C. Martin, First Lady Donna Martin, and the Bennett Chapel Missionary Baptist Church of Possum Trot, Texas, toward the children in their community, and recognizing families across America who strive to foster, adopt, and better the lives of vulnerable children in the foster care system.",
+    "introducedDate": "2024-11-14",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2024-11-14",
+    "congress": 118,
+    "type": "hres",
+    "number": 1572,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1572"
+  },
+  {
+    "billId": "hr9440-118",
+    "title": "SEAS Act of 2024",
+    "introducedDate": "2024-08-30",
+    "latestAction": "Referred to the Subcommittee on Coast Guard and Maritime Transportation.",
+    "latestActionDate": "2024-08-31",
+    "congress": 118,
+    "type": "hr",
+    "number": 9440,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9440"
+  },
+  {
+    "billId": "hr9221-118",
+    "title": "RESTORE Patent Rights Act of 2024",
+    "introducedDate": "2024-07-30",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2024-07-30",
+    "congress": 118,
+    "type": "hr",
+    "number": 9221,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9221"
+  },
+  {
+    "billId": "hres1285-118",
+    "title": "Condemning the pro-abortion policies of the Biden administration.",
+    "introducedDate": "2024-06-07",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2024-06-07",
+    "congress": 118,
+    "type": "hres",
+    "number": 1285,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1285"
+  }
+]

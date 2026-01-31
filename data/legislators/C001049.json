@@ -1,0 +1,163 @@
+{
+  "bioguideId": "C001049",
+  "ids": {
+    "thomas": "01654",
+    "govtrack": 400074,
+    "opensecrets": "N00012460",
+    "votesmart": 8967,
+    "fec": [
+      "H0MO01066"
+    ],
+    "cspan": 88332,
+    "icpsr": 20147,
+    "wikipedia": "Lacy Clay",
+    "ballotpedia": "William Lacy Clay"
+  },
+  "name": {
+    "first": "Wm.",
+    "middle": "Lacy",
+    "last": "Clay",
+    "suffix": "Jr.",
+    "officialFull": "Wm. Lacy Clay"
+  },
+  "bio": {
+    "birthday": "1956-07-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001049.jpg",
+  "websiteUrl": "https://lacyclay.house.gov",
+  "office": "2428 Rayburn House Office Building",
+  "phone": "202-225-2406",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/clay",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/clay",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/clay",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/clay",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/clay",
+      "office": "2418 Rayburn House Office Building",
+      "phone": "202-225-2406",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://lacyclay.house.gov",
+      "office": "2418 Rayburn House Office Building",
+      "phone": "202-225-2406",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://lacyclay.house.gov",
+      "office": "2428 Rayburn House Office Building",
+      "phone": "202-225-2406",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://lacyclay.house.gov",
+      "office": "2428 Rayburn House Office Building",
+      "phone": "202-225-2406",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://lacyclay.house.gov",
+      "office": "2428 Rayburn House Office Building",
+      "phone": "202-225-2406",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 776,
+    "votesWithParty": 768,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.96907216494846,
+    "attendancePercent": 100,
+    "nominateDim1": -0.481,
+    "nominateDim2": -0.078,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001049",
+    "congressGov": "https://www.congress.gov/member/wm.-clay/C001049",
+    "govtrack": "https://www.govtrack.us/congress/members/400074"
+  }
+}

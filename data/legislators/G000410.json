@@ -1,0 +1,185 @@
+{
+  "bioguideId": "G000410",
+  "ids": {
+    "thomas": "00462",
+    "govtrack": 400160,
+    "opensecrets": "N00005870",
+    "votesmart": 27100,
+    "fec": [
+      "H2TX29030"
+    ],
+    "cspan": 26156,
+    "icpsr": 39304,
+    "wikipedia": "Gene Green"
+  },
+  "name": {
+    "first": "Gene",
+    "middle": "Eugene",
+    "last": "Green",
+    "officialFull": "Gene Green"
+  },
+  "bio": {
+    "birthday": "1947-10-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000410.jpg",
+  "websiteUrl": "https://green.house.gov",
+  "office": "2470 Rayburn House Office Building",
+  "phone": "202-225-1688",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://www.house.gov/green",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://www.house.gov/green",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://www.house.gov/green",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://www.house.gov/green",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://www.house.gov/green",
+      "office": "2470 Rayburn House Office Building",
+      "phone": "202-225-1688",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "http://green.house.gov",
+      "office": "2470 Rayburn House Office Building",
+      "phone": "202-225-1688",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "https://green.house.gov",
+      "office": "2470 Rayburn House Office Building",
+      "phone": "202-225-1688",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 29,
+      "url": "https://green.house.gov",
+      "office": "2470 Rayburn House Office Building",
+      "phone": "202-225-1688",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 918,
+    "votesWithParty": 852,
+    "votesAgainstParty": 66,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.81045751633987,
+    "attendancePercent": 100,
+    "nominateDim1": -0.324,
+    "nominateDim2": 0.453,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000410",
+    "congressGov": "https://www.congress.gov/member/gene-green/G000410",
+    "govtrack": "https://www.govtrack.us/congress/members/400160"
+  }
+}

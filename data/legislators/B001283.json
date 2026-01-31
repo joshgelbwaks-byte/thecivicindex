@@ -1,0 +1,88 @@
+{
+  "bioguideId": "B001283",
+  "ids": {
+    "thomas": "02155",
+    "govtrack": 412567,
+    "opensecrets": "N00033532",
+    "votesmart": 135894,
+    "fec": [
+      "H2OK01143"
+    ],
+    "cspan": 79705,
+    "icpsr": 21354,
+    "wikipedia": "Jim Bridenstine",
+    "ballotpedia": "Jim Bridenstine"
+  },
+  "name": {
+    "first": "Jim",
+    "last": "Bridenstine",
+    "officialFull": "Jim Bridenstine"
+  },
+  "bio": {
+    "birthday": "1975-06-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001283.jpg",
+  "websiteUrl": "https://bridenstine.house.gov",
+  "office": "216 Cannon House Office Building",
+  "phone": "202-225-2211",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://bridenstine.house.gov",
+      "office": "216 Cannon House Office Building",
+      "phone": "202-225-2211",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://bridenstine.house.gov",
+      "office": "216 Cannon House Office Building",
+      "phone": "202-225-2211",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2018-04-23",
+      "state": "OK",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://bridenstine.house.gov",
+      "office": "216 Cannon House Office Building",
+      "phone": "202-225-2211",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 433,
+    "votesWithParty": 427,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.61431870669746,
+    "attendancePercent": 100,
+    "nominateDim1": 0.689,
+    "nominateDim2": -0.157,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001283",
+    "congressGov": "https://www.congress.gov/member/jim-bridenstine/B001283",
+    "govtrack": "https://www.govtrack.us/congress/members/412567"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "billId": "hr7101-119",
+    "title": "To require that an individual elected to fill a vacancy in the House of Representatives pursuant to a special election shall be provided an opportunity to have the oath of office administered and seated as a member of that body not later than five legislative days after the day that the results of the special election are certified, and for other purposes.",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Referred to the House Committee on House Administration.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "hr",
+    "number": 7101,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7101"
+  },
+  {
+    "billId": "hr6440-119",
+    "title": "Right to Read Act of 2025",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Referred to the House Committee on Education and Workforce.",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 6440,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440"
+  },
+  {
+    "billId": "hr6391-119",
+    "title": "Save Oak Flat from Foreign Mining Act",
+    "introducedDate": "2025-12-03",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2025-12-03",
+    "congress": 119,
+    "type": "hr",
+    "number": 6391,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6391"
+  },
+  {
+    "billId": "hres911-119",
+    "title": "Recognizing National Native American Heritage Month and celebrating the heritages and cultures of Native Americans and the contributions of Native Americans to the United States.",
+    "introducedDate": "2025-11-25",
+    "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+    "latestActionDate": "2025-11-25",
+    "congress": 119,
+    "type": "hres",
+    "number": 911,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/911"
+  }
+]

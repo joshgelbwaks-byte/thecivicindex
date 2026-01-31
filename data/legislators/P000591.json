@@ -1,0 +1,129 @@
+{
+  "bioguideId": "P000591",
+  "ids": {
+    "thomas": "01778",
+    "govtrack": 400626,
+    "opensecrets": "N00026160",
+    "votesmart": 11853,
+    "fec": [
+      "H4GA06087"
+    ],
+    "cspan": 1013044,
+    "icpsr": 20505,
+    "wikipedia": "Tom Price (American politician)",
+    "ballotpedia": "Tom Price (Georgia)"
+  },
+  "name": {
+    "first": "Tom",
+    "last": "Price",
+    "officialFull": "Tom Price"
+  },
+  "bio": {
+    "birthday": "1954-10-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000591.jpg",
+  "websiteUrl": "https://tomprice.house.gov",
+  "office": "1211 Longworth House Office Building",
+  "phone": "202-225-4501",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://www.house.gov/tomprice",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://www.house.gov/tomprice",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://www.house.gov/tomprice",
+      "office": "403 Cannon House Office Building",
+      "phone": "202-225-4501",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://tomprice.house.gov",
+      "office": "100 Cannon House Office Building",
+      "phone": "202-225-4501",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://tomprice.house.gov",
+      "office": "100 Cannon House Office Building",
+      "phone": "202-225-4501",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2017-02-10",
+      "state": "GA",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://tomprice.house.gov",
+      "office": "1211 Longworth House Office Building",
+      "phone": "202-225-4501",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 2,
+    "votesWithParty": 2,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.644,
+    "nominateDim2": -0.073,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000591",
+    "congressGov": "https://www.congress.gov/member/tom-price/P000591",
+    "govtrack": "https://www.govtrack.us/congress/members/400626"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "bioguideId": "C001107",
+  "ids": {
+    "thomas": "02235",
+    "govtrack": 412621,
+    "opensecrets": "N00035403",
+    "votesmart": 137676,
+    "fec": [
+      "H4FL26038"
+    ],
+    "cspan": 70472,
+    "icpsr": 21512,
+    "wikipedia": "Carlos Curbelo"
+  },
+  "name": {
+    "first": "Carlos",
+    "last": "Curbelo",
+    "officialFull": "Carlos Curbelo"
+  },
+  "bio": {
+    "birthday": "1980-03-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001107.jpg",
+  "websiteUrl": "https://curbelo.house.gov",
+  "office": "1404 Longworth House Office Building",
+  "phone": "202-225-2778",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 26,
+      "url": "http://curbelo.house.gov",
+      "office": "1429 Longworth House Office Building",
+      "phone": "202-225-2778",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 26,
+      "url": "https://curbelo.house.gov",
+      "office": "1404 Longworth House Office Building",
+      "phone": "202-225-2778",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 887,
+    "votesWithParty": 791,
+    "votesAgainstParty": 96,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.17700112739571,
+    "attendancePercent": 100,
+    "nominateDim1": 0.211,
+    "nominateDim2": -0.185,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001107",
+    "congressGov": "https://www.congress.gov/member/carlos-curbelo/C001107",
+    "govtrack": "https://www.govtrack.us/congress/members/412621"
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "bioguideId": "K000401",
+  "ids": {
+    "govtrack": 456881,
+    "opensecrets": "N00050259",
+    "votesmart": 169303,
+    "fec": [
+      "H2CA03157"
+    ],
+    "wikipedia": "Kevin Kiley (politician)",
+    "ballotpedia": "Kevin Kiley"
+  },
+  "name": {
+    "first": "Kevin",
+    "middle": "Patrick",
+    "last": "Kiley",
+    "officialFull": "Kevin Kiley"
+  },
+  "bio": {
+    "birthday": "1985-01-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000401.jpg",
+  "websiteUrl": "https://kiley.house.gov",
+  "office": "2445 Rayburn House Office Building",
+  "phone": "202-225-2523",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://kiley.house.gov",
+      "office": "1032 Longworth House Office Building",
+      "phone": "202-225-2523",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://kiley.house.gov",
+      "office": "2445 Rayburn House Office Building",
+      "phone": "202-225-2523",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU08",
+      "committeeName": "House Committee on the Judiciary - Crime and Federal Government Surveillance",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW13",
+      "committeeName": "House Committee on Transportation and Infrastructure - Economic Development, Public Buildings, and Emergency Management",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED13",
+      "committeeName": "House Committee on Education and Workforce - Higher Education and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED14",
+      "committeeName": "House Committee on Education and Workforce - Early Childhood, Elementary, and Secondary Education",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU03",
+      "committeeName": "House Committee on the Judiciary - Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 339,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.54651162790698,
+    "attendancePercent": 100,
+    "nominateDim1": 0.256,
+    "nominateDim2": 0.434,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7255-119",
+      "title": "To amend Public Law 96-586 to modernize the authority of the Forest Service to acquire and administer land under that Act, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7255,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7255"
+    },
+    {
+      "billId": "hr7139-119",
+      "title": "Housing Choice Voucher Fairness Act of 2025",
+      "introducedDate": "2026-01-16",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 7139,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7139"
+    },
+    {
+      "billId": "hr6402-119",
+      "title": "Ensuring Safe and Ethical AI Development Through SAFE AI Research Grants",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6402,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6402"
+    },
+    {
+      "billId": "hr5820-119",
+      "title": "Mono Lake Kootzaduka’a Tribe Recognition Act",
+      "introducedDate": "2025-10-24",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-10-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 5820,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5820"
+    },
+    {
+      "billId": "hr5194-119",
+      "title": "Beautifying Federal Civic Architecture Act of 2025",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-09-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 5194,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5194"
+    },
+    {
+      "billId": "hr4889-119",
+      "title": "To prohibit States from carrying out more than one Congressional redistricting after a decennial census and apportionment.",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4889,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4889"
+    },
+    {
+      "billId": "hr4232-119",
+      "title": "No Tax Dollars for Riots",
+      "introducedDate": "2025-06-27",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 4232,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4232"
+    },
+    {
+      "billId": "hr3495-119",
+      "title": "Direct Seller and Real Estate Agent Harmonization Act",
+      "introducedDate": "2025-05-19",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 3495,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3495"
+    },
+    {
+      "billId": "hr3152-119",
+      "title": "Patent Eligibility Restoration Act of 2025",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3152,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3152"
+    },
+    {
+      "billId": "hr3007-119",
+      "title": "Medicare Protection Act of 2025",
+      "introducedDate": "2025-04-24",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 3007,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3007"
+    },
+    {
+      "billId": "hr2634-119",
+      "title": "Free Speech On Campus Act",
+      "introducedDate": "2025-04-03",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 2634,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2634"
+    },
+    {
+      "billId": "hr1874-119",
+      "title": "To amend the Coastal Zone Management Act of 1972 to establish a conclusive presumption that a State concurs to certain activities, and for other purposes.",
+      "introducedDate": "2025-03-05",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H1032-1033)",
+      "latestActionDate": "2025-03-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1874,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1874"
+    },
+    {
+      "billId": "hr1320-119",
+      "title": "To ensure that the provision of portable benefits to an individual is not considered in determining whether such individual is an employee of a person.",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 19 - 16.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 1320,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1320"
+    },
+    {
+      "billId": "hr1319-119",
+      "title": "To amend the Fair Labor Standards Act of 1938 and the National Labor Relations Act to clarify the standard for determining whether an individual is an employee, and for other purposes.",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 19 - 16.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 1319,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1319"
+    },
+    {
+      "billId": "hr948-119",
+      "title": "SAFE HOME Act",
+      "introducedDate": "2025-02-04",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-02-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 948,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/948"
+    },
+    {
+      "billId": "hr864-119",
+      "title": "Freedom to Cooperate Act",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 864,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/864"
+    },
+    {
+      "billId": "hr863-119",
+      "title": "National Human Trafficking Database Act",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 863,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/863"
+    },
+    {
+      "billId": "hr584-119",
+      "title": "No Medicaid for Illegal Immigrants Act of 2025",
+      "introducedDate": "2025-01-21",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 584,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/584"
+    },
+    {
+      "billId": "hr213-119",
+      "title": "To prohibit the use of Federal financial assistance for a certain high-speed rail development project in the State of California, and for other purposes.",
+      "introducedDate": "2025-01-06",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2025-01-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 213,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/213"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000401",
+    "congressGov": "https://www.congress.gov/member/kevin-kiley/K000401",
+    "govtrack": "https://www.govtrack.us/congress/members/456881",
+    "house": "https://kiley.house.gov"
+  }
+}

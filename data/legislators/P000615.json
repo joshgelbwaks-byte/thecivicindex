@@ -1,0 +1,86 @@
+{
+  "bioguideId": "P000615",
+  "ids": {
+    "govtrack": 412778,
+    "opensecrets": "N00041956",
+    "votesmart": 177876,
+    "fec": [
+      "H8IN06129"
+    ],
+    "icpsr": 21952,
+    "wikipedia": "Greg Pence",
+    "ballotpedia": "Greg Pence"
+  },
+  "name": {
+    "first": "Greg",
+    "last": "Pence",
+    "officialFull": "Greg Pence"
+  },
+  "bio": {
+    "birthday": "1956-11-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000615.jpg",
+  "websiteUrl": "https://pence.house.gov",
+  "office": "404 Cannon House Office Building",
+  "phone": "202-225-3021",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://pence.house.gov",
+      "office": "222 Cannon House Office Building",
+      "phone": "202-225-3021",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://pence.house.gov",
+      "office": "211 Cannon House Office Building",
+      "phone": "202-225-3021",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://pence.house.gov",
+      "office": "404 Cannon House Office Building",
+      "phone": "202-225-3021",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1017,
+    "votesWithParty": 945,
+    "votesAgainstParty": 72,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.92035398230088,
+    "attendancePercent": 100,
+    "nominateDim1": 0.5,
+    "nominateDim2": 0.237,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000615",
+    "congressGov": "https://www.congress.gov/member/greg-pence/P000615",
+    "govtrack": "https://www.govtrack.us/congress/members/412778"
+  }
+}

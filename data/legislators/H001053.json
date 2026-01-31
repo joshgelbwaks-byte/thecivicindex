@@ -1,0 +1,124 @@
+{
+  "bioguideId": "H001053",
+  "ids": {
+    "thomas": "02032",
+    "govtrack": 412444,
+    "opensecrets": "N00031005",
+    "votesmart": 8783,
+    "fec": [
+      "H0MO04086"
+    ],
+    "cspan": 95050,
+    "icpsr": 21149,
+    "wikipedia": "Vicky Hartzler",
+    "ballotpedia": "Vicky Hartzler"
+  },
+  "name": {
+    "first": "Vicky",
+    "last": "Hartzler",
+    "officialFull": "Vicky Hartzler"
+  },
+  "bio": {
+    "birthday": "1960-10-13",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001053.jpg",
+  "websiteUrl": "https://hartzler.house.gov",
+  "office": "2235 Rayburn House Office Building",
+  "phone": "202-225-2876",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://hartzler.house.gov/",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-2876",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://hartzler.house.gov",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-2876",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://hartzler.house.gov",
+      "office": "2235 Rayburn House Office Building",
+      "phone": "202-225-2876",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://hartzler.house.gov",
+      "office": "2235 Rayburn House Office Building",
+      "phone": "202-225-2876",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://hartzler.house.gov",
+      "office": "2235 Rayburn House Office Building",
+      "phone": "202-225-2876",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://hartzler.house.gov",
+      "office": "2235 Rayburn House Office Building",
+      "phone": "202-225-2876",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 759,
+    "votesWithParty": 708,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.2806324110672,
+    "attendancePercent": 100,
+    "nominateDim1": 0.478,
+    "nominateDim2": 0.229,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001053",
+    "congressGov": "https://www.congress.gov/member/vicky-hartzler/H001053",
+    "govtrack": "https://www.govtrack.us/congress/members/412444"
+  }
+}

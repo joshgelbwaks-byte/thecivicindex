@@ -1,0 +1,100 @@
+{
+  "bioguideId": "C001094",
+  "ids": {
+    "thomas": "02103",
+    "govtrack": 412513,
+    "opensecrets": "N00034224",
+    "votesmart": 58121,
+    "fec": [
+      "H2CA08164"
+    ],
+    "cspan": 68278,
+    "icpsr": 21305,
+    "wikipedia": "Paul Cook (politician)",
+    "ballotpedia": "Paul Cook"
+  },
+  "name": {
+    "first": "Paul",
+    "last": "Cook",
+    "officialFull": "Paul Cook"
+  },
+  "bio": {
+    "birthday": "1943-03-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001094.jpg",
+  "websiteUrl": "https://cook.house.gov",
+  "office": "1027 Longworth House Office Building",
+  "phone": "202-225-5861",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://cook.house.gov",
+      "office": "1222 Longworth House Office Building",
+      "phone": "202-225-5861",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://cook.house.gov",
+      "office": "1222 Longworth House Office Building",
+      "phone": "202-225-5861",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://cook.house.gov",
+      "office": "1222 Longworth House Office Building",
+      "phone": "202-225-5861",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2020-12-07",
+      "state": "CA",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://cook.house.gov",
+      "office": "1027 Longworth House Office Building",
+      "phone": "202-225-5861",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 766,
+    "votesWithParty": 723,
+    "votesAgainstParty": 43,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.38642297650131,
+    "attendancePercent": 100,
+    "nominateDim1": 0.372,
+    "nominateDim2": 0.208,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001094",
+    "congressGov": "https://www.congress.gov/member/paul-cook/C001094",
+    "govtrack": "https://www.govtrack.us/congress/members/412513"
+  }
+}

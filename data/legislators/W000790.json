@@ -1,0 +1,246 @@
+{
+  "bioguideId": "W000790",
+  "ids": {
+    "govtrack": 456858,
+    "opensecrets": "N00046489",
+    "votesmart": 189794,
+    "fec": [
+      "S0GA00559"
+    ],
+    "wikipedia": "Raphael Warnock",
+    "ballotpedia": "Raphael Warnock"
+  },
+  "name": {
+    "first": "Raphael",
+    "middle": "Gamaliel",
+    "last": "Warnock",
+    "officialFull": "Raphael G. Warnock"
+  },
+  "bio": {
+    "birthday": "1969-07-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000790.jpg",
+  "websiteUrl": "https://www.warnock.senate.gov",
+  "contactForm": "https://www.warnock.senate.gov/contact/",
+  "office": "717 Hart Senate Office Building",
+  "phone": "202-224-3643",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2021-01-20",
+      "end": "2023-01-03",
+      "state": "GA",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.warnock.senate.gov",
+      "office": "388 Russell Senate Office Building",
+      "phone": "202-224-3643",
+      "congress": 117
+    },
+    {
+      "type": "sen",
+      "start": "2023-01-03",
+      "end": "2029-01-03",
+      "state": "GA",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.warnock.senate.gov",
+      "office": "717 Hart Senate Office Building",
+      "phone": "202-224-3643",
+      "congress": 118
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSAF",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAF14",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry - Conservation, Forestry, Natural Resources, and Biotechnology",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAF16",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry - Food and Nutrition, Specialty Crops, Organics, and Research",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAF15",
+      "committeeName": "Senate Committee on Agriculture, Nutrition, and Forestry - Rural Development, Energy, and Credit",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK12",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Economic Policy",
+      "role": "Ranking Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK08",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Financial Institutions and Consumer Protection",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK04",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Securities, Insurance, and Investment",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFI",
+      "committeeName": "Senate Committee on Finance",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFI10",
+      "committeeName": "Senate Committee on Finance - Health Care",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFI13",
+      "committeeName": "Senate Committee on Finance - International Trade, Customs, and Global Competitiveness",
+      "role": "Ranking Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFI11",
+      "committeeName": "Senate Committee on Finance - Taxation and IRS Oversight",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SPAG",
+      "committeeName": "Senate Special Committee on Aging",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 649,
+    "votesWithParty": 619,
+    "votesAgainstParty": 30,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.37750385208012,
+    "attendancePercent": 100,
+    "nominateDim1": -0.43,
+    "nominateDim2": 0.421,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "sres584-119",
+      "title": "A resolution honoring the life and legacy of Reverend Richard Smallwood, a world-class composer, pianist, and arranger.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S263; text: CR S260)",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "sres",
+      "number": 584,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/584"
+    },
+    {
+      "billId": "sres534-119",
+      "title": "Original Resolution Honoring Alpha Phi Alpha",
+      "introducedDate": "2025-12-08",
+      "latestAction": "Referred to the Committee on the Judiciary. (text: CR S8532)",
+      "latestActionDate": "2025-12-08",
+      "congress": 119,
+      "type": "sres",
+      "number": 534,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/534"
+    },
+    {
+      "billId": "sres512-119",
+      "title": "A resolution designating November 30, 2025, as \"Drive Safer Sunday\".",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S8454)",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "sres",
+      "number": 512,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/512"
+    },
+    {
+      "billId": "s3185-119",
+      "title": "ANCHOR for Military Families Act",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Read twice and referred to the Committee on Armed Services.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "s",
+      "number": 3185,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3185"
+    },
+    {
+      "billId": "s2772-119",
+      "title": "Commissary Healthy Options and servicemember Welfare (CHOW) Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Read twice and referred to the Committee on Armed Services.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "s",
+      "number": 2772,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2772"
+    },
+    {
+      "billId": "s2628-119",
+      "title": "Catastrophic Specialty Hospital Act of 2025",
+      "introducedDate": "2025-07-31",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-07-31",
+      "congress": 119,
+      "type": "s",
+      "number": 2628,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2628"
+    },
+    {
+      "billId": "s2322-119",
+      "title": "Appraisal Modernization Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "s",
+      "number": 2322,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2322"
+    },
+    {
+      "billId": "s2454-119",
+      "title": "Fair Debt Collection Practices for Servicemembers Act",
+      "introducedDate": "2025-07-24",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-07-24",
+      "congress": 119,
+      "type": "s",
+      "number": 2454,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2454"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000790",
+    "congressGov": "https://www.congress.gov/member/raphael-warnock/W000790",
+    "govtrack": "https://www.govtrack.us/congress/members/456858",
+    "senate": "https://www.warnock.senate.gov"
+  }
+}

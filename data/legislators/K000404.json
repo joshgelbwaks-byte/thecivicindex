@@ -1,0 +1,265 @@
+{
+  "bioguideId": "K000404",
+  "ids": {
+    "govtrack": 456999,
+    "fec": [
+      "H4MP01022"
+    ],
+    "wikipedia": "Kimberlyn King-Hinds"
+  },
+  "name": {
+    "first": "Kimberlyn",
+    "middle": "Kay",
+    "last": "King-Hinds",
+    "officialFull": "Kimberlyn King-Hinds"
+  },
+  "bio": {
+    "birthday": "1975-04-10",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000404.jpg",
+  "websiteUrl": "https://king-hinds.house.gov",
+  "office": "425 Cannon House Office Building",
+  "phone": "202-225-2646",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MP",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://king-hinds.house.gov",
+      "office": "425 Cannon House Office Building",
+      "phone": "202-225-2646",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM23",
+      "committeeName": "House Committee on Small Business - Contracting and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM27",
+      "committeeName": "House Committee on Small Business - Economic Growth, Tax, and Capital Access",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW13",
+      "committeeName": "House Committee on Transportation and Infrastructure - Economic Development, Public Buildings, and Emergency Management",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR10",
+      "committeeName": "House Committee on Veterans' Affairs - Economic Opportunity",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR03",
+      "committeeName": "House Committee on Veterans' Affairs - Health",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 37,
+    "votesWithParty": 30,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 81.08108108108108,
+    "attendancePercent": 100,
+    "nominateDim1": 0.161,
+    "nominateDim2": -0.193,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6690-119",
+      "title": "Northern Mariana Islands Medicaid Advancement Act",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6690,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6690"
+    },
+    {
+      "billId": "hr6652-119",
+      "title": "U.S. Vets of the FAS Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 6652,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6652"
+    },
+    {
+      "billId": "hr6448-119",
+      "title": "TASA Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6448,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6448"
+    },
+    {
+      "billId": "hr5960-119",
+      "title": "Territorial De Minimis Exemption Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5960,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5960"
+    },
+    {
+      "billId": "hr5640-119",
+      "title": "Northern Mariana Islands and American Samoa Criminal Justice Support Act",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5640,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5640"
+    },
+    {
+      "billId": "hr4408-119",
+      "title": "UNITY Act",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 4408,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4408"
+    },
+    {
+      "billId": "hr4039-119",
+      "title": "CNMI Ferry Act",
+      "introducedDate": "2025-06-17",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-06-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 4039,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4039"
+    },
+    {
+      "billId": "hr3720-119",
+      "title": "HOME Act of 2025",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-06-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 3720,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3720"
+    },
+    {
+      "billId": "hr3496-119",
+      "title": "Northern Mariana Islands Small Business Access Act",
+      "introducedDate": "2025-05-19",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "latestActionDate": "2026-01-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 3496,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3496"
+    },
+    {
+      "billId": "hr3400-119",
+      "title": "TRAVEL Act of 2025",
+      "introducedDate": "2025-05-14",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 3400,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3400"
+    },
+    {
+      "billId": "hr3154-119",
+      "title": "Medicaid Improvement for Insular Areas Act of 2025",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3154,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3154"
+    },
+    {
+      "billId": "hr2132-119",
+      "title": "Marianas Air Service Improvement Act",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2132,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2132"
+    },
+    {
+      "billId": "hr1797-119",
+      "title": "Employment Services and Jobs Parity Act",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1797,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1797"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000404",
+    "congressGov": "https://www.congress.gov/member/kimberlyn-king-hinds/K000404",
+    "govtrack": "https://www.govtrack.us/congress/members/456999",
+    "house": "https://king-hinds.house.gov"
+  }
+}

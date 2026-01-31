@@ -1,0 +1,138 @@
+{
+  "bioguideId": "M001144",
+  "ids": {
+    "thomas": "01685",
+    "govtrack": 400279,
+    "opensecrets": "N00013846",
+    "votesmart": 17276,
+    "fec": [
+      "H2FL01100"
+    ],
+    "cspan": 91615,
+    "icpsr": 20110,
+    "wikipedia": "Jeff Miller (Florida politician)",
+    "ballotpedia": "Jeff Miller (Florida)"
+  },
+  "name": {
+    "first": "Jeff",
+    "last": "Miller",
+    "officialFull": "Jeff Miller"
+  },
+  "bio": {
+    "birthday": "1959-06-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001144.jpg",
+  "websiteUrl": "http://jeffmiller.house.gov",
+  "contactForm": "https://jeffmiller.house.gov/contact/contactform.htm",
+  "office": "336 Cannon House Office Building",
+  "phone": "202-225-4136",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-10-23",
+      "end": "2003-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/jeffmiller",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/jeffmiller",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/jeffmiller",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/jeffmiller",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/jeffmiller",
+      "office": "2416 Rayburn House Office Building",
+      "phone": "202-225-4136",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://jeffmiller.house.gov",
+      "office": "336 Cannon House Office Building",
+      "phone": "202-225-4136",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://jeffmiller.house.gov",
+      "office": "336 Cannon House Office Building",
+      "phone": "202-225-4136",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1089,
+    "votesWithParty": 1044,
+    "votesAgainstParty": 45,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.86776859504133,
+    "attendancePercent": 100,
+    "nominateDim1": 0.633,
+    "nominateDim2": 0.155,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001144",
+    "congressGov": "https://www.congress.gov/member/jeff-miller/M001144",
+    "govtrack": "https://www.govtrack.us/congress/members/400279"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "bioguideId": "B001250",
+  "ids": {
+    "thomas": "01753",
+    "govtrack": 400029,
+    "opensecrets": "N00025292",
+    "votesmart": 50544,
+    "fec": [
+      "H2UT01094"
+    ],
+    "cspan": 1003621,
+    "icpsr": 20357,
+    "wikipedia": "Rob Bishop",
+    "ballotpedia": "Rob Bishop"
+  },
+  "name": {
+    "first": "Rob",
+    "last": "Bishop",
+    "officialFull": "Rob Bishop"
+  },
+  "bio": {
+    "birthday": "1951-07-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001250.jpg",
+  "websiteUrl": "https://robbishop.house.gov",
+  "office": "123 Cannon House Office Building",
+  "phone": "202-225-0453",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/robbishop",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/robbishop",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/robbishop",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/robbishop",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://www.house.gov/robbishop",
+      "office": "123 Cannon House Office Building",
+      "phone": "202-225-0453",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://robbishop.house.gov",
+      "office": "123 Cannon House Office Building",
+      "phone": "202-225-0453",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://robbishop.house.gov",
+      "office": "123 Cannon House Office Building",
+      "phone": "202-225-0453",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://robbishop.house.gov",
+      "office": "123 Cannon House Office Building",
+      "phone": "202-225-0453",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://robbishop.house.gov",
+      "office": "123 Cannon House Office Building",
+      "phone": "202-225-0453",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 754,
+    "votesWithParty": 691,
+    "votesAgainstParty": 63,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.64456233421751,
+    "attendancePercent": 100,
+    "nominateDim1": 0.537,
+    "nominateDim2": 0.105,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001250",
+    "congressGov": "https://www.congress.gov/member/rob-bishop/B001250",
+    "govtrack": "https://www.govtrack.us/congress/members/400029"
+  }
+}

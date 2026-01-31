@@ -1,0 +1,67 @@
+{
+  "bioguideId": "R000594",
+  "ids": {
+    "thomas": "02039",
+    "govtrack": 412449,
+    "opensecrets": "N00031988",
+    "votesmart": 121117,
+    "fec": [
+      "H0NJ03153"
+    ],
+    "cspan": 61904,
+    "icpsr": 21153,
+    "wikipedia": "Jon Runyan",
+    "ballotpedia": "Jon Runyan"
+  },
+  "name": {
+    "first": "Jon",
+    "last": "Runyan",
+    "officialFull": "Jon Runyan"
+  },
+  "bio": {
+    "birthday": "1973-11-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000594.jpg",
+  "websiteUrl": "http://runyan.house.gov",
+  "contactForm": "https://runyan.house.gov/contact-me/email-me",
+  "office": "1239 Longworth House Office Building",
+  "phone": "202-225-4765",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://runyan.house.gov/",
+      "office": "1239 Longworth House Office Building",
+      "phone": "202-225-4765",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://runyan.house.gov",
+      "office": "1239 Longworth House Office Building",
+      "phone": "202-225-4765",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000594",
+    "congressGov": "https://www.congress.gov/member/jon-runyan/R000594",
+    "govtrack": "https://www.govtrack.us/congress/members/412449"
+  }
+}

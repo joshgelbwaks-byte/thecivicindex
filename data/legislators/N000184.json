@@ -1,0 +1,101 @@
+{
+  "bioguideId": "N000184",
+  "ids": {
+    "thomas": "02060",
+    "govtrack": 412475,
+    "opensecrets": "N00032022",
+    "votesmart": 58189,
+    "fec": [
+      "H0SD00054"
+    ],
+    "cspan": 62717,
+    "icpsr": 21177,
+    "wikipedia": "Kristi Noem",
+    "ballotpedia": "Kristi Noem"
+  },
+  "name": {
+    "first": "Kristi",
+    "middle": "L.",
+    "last": "Noem",
+    "officialFull": "Kristi L. Noem"
+  },
+  "bio": {
+    "birthday": "1971-11-30",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000184.jpg",
+  "websiteUrl": "https://noem.house.gov",
+  "office": "2457 Rayburn House Office Building",
+  "phone": "202-225-2801",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "SD",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://noem.house.gov/",
+      "office": "226 Cannon House Office Building",
+      "phone": "202-225-2801",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "SD",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://noem.house.gov",
+      "office": "1323 Longworth House Office Building",
+      "phone": "202-225-2801",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "SD",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://noem.house.gov",
+      "office": "2422 Rayburn House Office Building",
+      "phone": "202-225-2801",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "SD",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://noem.house.gov",
+      "office": "2457 Rayburn House Office Building",
+      "phone": "202-225-2801",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 849,
+    "votesWithParty": 814,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.87750294464075,
+    "attendancePercent": 100,
+    "nominateDim1": 0.398,
+    "nominateDim2": 0.326,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000184",
+    "congressGov": "https://www.congress.gov/member/kristi-noem/N000184",
+    "govtrack": "https://www.govtrack.us/congress/members/412475"
+  }
+}

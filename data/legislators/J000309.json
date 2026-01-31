@@ -1,0 +1,223 @@
+{
+  "bioguideId": "J000309",
+  "ids": {
+    "govtrack": 456899,
+    "opensecrets": "N00050105",
+    "votesmart": 204284,
+    "fec": [
+      "H2IL01349"
+    ],
+    "wikipedia": "Jonathan Jackson (Illinois politician)",
+    "ballotpedia": "Jonathan Jackson (Illinois)"
+  },
+  "name": {
+    "first": "Jonathan",
+    "middle": "Luther",
+    "last": "Jackson",
+    "officialFull": "Jonathan L. Jackson"
+  },
+  "bio": {
+    "birthday": "1966-01-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000309.jpg",
+  "websiteUrl": "https://jonathanjackson.house.gov",
+  "office": "1632 Longworth House Office Building",
+  "phone": "202-225-4372",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://jonathanjackson.house.gov",
+      "office": "1641 Longworth House Office Building",
+      "phone": "202-225-4372",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://jonathanjackson.house.gov",
+      "office": "1632 Longworth House Office Building",
+      "phone": "202-225-4372",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG03",
+      "committeeName": "House Committee on Agriculture - Nutrition and Foreign Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG22",
+      "committeeName": "House Committee on Agriculture - Commodity Markets, Digital Assets, and Rural Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA16",
+      "committeeName": "House Committee on Foreign Affairs - Africa",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA07",
+      "committeeName": "House Committee on Foreign Affairs - Western Hemisphere",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 331,
+    "votesWithParty": 320,
+    "votesAgainstParty": 11,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.67673716012085,
+    "attendancePercent": 100,
+    "nominateDim1": -0.346,
+    "nominateDim2": -0.449,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr1998-119",
+      "title": "Sanction Sea Pirates Act of 2025",
+      "introducedDate": "2025-03-10",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1998,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1998"
+    },
+    {
+      "billId": "hr4083-119",
+      "title": "Marshall ‘Major’ Taylor Congressional Gold Medal Act",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4083,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4083"
+    },
+    {
+      "billId": "hr3685-119",
+      "title": "JUST Act of 2025",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-06-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 3685,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3685"
+    },
+    {
+      "billId": "hres315-119",
+      "title": "Recognizing the 159th anniversary of the Civil Rights Act of 1866.",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hres",
+      "number": 315,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/315"
+    },
+    {
+      "billId": "hr9973-118",
+      "title": "COINTELPRO Full Disclosure Act",
+      "introducedDate": "2024-10-11",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2024-10-12",
+      "congress": 118,
+      "type": "hr",
+      "number": 9973,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9973"
+    },
+    {
+      "billId": "hr8934-118",
+      "title": "Sanction Sea Pirates Act of 2024",
+      "introducedDate": "2024-07-05",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2024-07-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 8934,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8934"
+    },
+    {
+      "billId": "hr8354-118",
+      "title": "Blair Holt Firearm Owner Licensing and Record of Sale Act of 2024",
+      "introducedDate": "2024-05-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-05-10",
+      "congress": 118,
+      "type": "hr",
+      "number": 8354,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8354"
+    },
+    {
+      "billId": "hres1121-118",
+      "title": "Recognizing the 158th anniversary of the Civil Rights Act of 1866.",
+      "introducedDate": "2024-04-09",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-04-09",
+      "congress": 118,
+      "type": "hres",
+      "number": 1121,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1121"
+    },
+    {
+      "billId": "hr6672-118",
+      "title": "Marshall ‘Major’ Taylor Congressional Gold Medal Act",
+      "introducedDate": "2023-12-07",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2023-12-07",
+      "congress": 118,
+      "type": "hr",
+      "number": 6672,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6672"
+    },
+    {
+      "billId": "hr6527-118",
+      "title": "JUST Act of 2023",
+      "introducedDate": "2023-11-30",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2023-11-30",
+      "congress": 118,
+      "type": "hr",
+      "number": 6527,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6527"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000309",
+    "congressGov": "https://www.congress.gov/member/jonathan-jackson/J000309",
+    "govtrack": "https://www.govtrack.us/congress/members/456899",
+    "house": "https://jonathanjackson.house.gov"
+  }
+}

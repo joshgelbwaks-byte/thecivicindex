@@ -1,0 +1,124 @@
+{
+  "bioguideId": "H001056",
+  "ids": {
+    "thomas": "02071",
+    "govtrack": 412486,
+    "opensecrets": "N00031559",
+    "votesmart": 101907,
+    "fec": [
+      "H0WA03187"
+    ],
+    "cspan": 95198,
+    "icpsr": 21187,
+    "wikipedia": "Jaime Herrera Beutler",
+    "ballotpedia": "Jaime Herrera Beutler"
+  },
+  "name": {
+    "first": "Jaime",
+    "last": "Herrera Beutler",
+    "officialFull": "Jaime Herrera Beutler"
+  },
+  "bio": {
+    "birthday": "1978-11-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001056.jpg",
+  "websiteUrl": "https://jhb.house.gov",
+  "office": "2352 Rayburn House Office Building",
+  "phone": "202-225-3536",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://herrerabeutler.house.gov/",
+      "office": "1130 Longworth House Office Building",
+      "phone": "202-225-3536",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://herrerabeutler.house.gov",
+      "office": "1130 Longworth House Office Building",
+      "phone": "202-225-3536",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://herrerabeutler.house.gov",
+      "office": "1130 Longworth House Office Building",
+      "phone": "202-225-3536",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://herrerabeutler.house.gov",
+      "office": "1107 Longworth House Office Building",
+      "phone": "202-225-3536",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://herrerabeutler.house.gov",
+      "office": "2352 Rayburn House Office Building",
+      "phone": "202-225-3536",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jhb.house.gov",
+      "office": "2352 Rayburn House Office Building",
+      "phone": "202-225-3536",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 812,
+    "votesWithParty": 759,
+    "votesAgainstParty": 53,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.4729064039409,
+    "attendancePercent": 100,
+    "nominateDim1": 0.336,
+    "nominateDim2": -0.129,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001056",
+    "congressGov": "https://www.congress.gov/member/jaime-herrera beutler/H001056",
+    "govtrack": "https://www.govtrack.us/congress/members/412486"
+  }
+}

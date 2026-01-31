@@ -1,0 +1,303 @@
+{
+  "bioguideId": "P000620",
+  "ids": {
+    "govtrack": 456886,
+    "opensecrets": "N00040878",
+    "votesmart": 138744,
+    "fec": [
+      "H8CO07045"
+    ],
+    "wikipedia": "Brittany Pettersen"
+  },
+  "name": {
+    "first": "Brittany",
+    "middle": "Louise",
+    "last": "Pettersen",
+    "officialFull": "Brittany Pettersen"
+  },
+  "bio": {
+    "birthday": "1981-12-06",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000620.jpg",
+  "websiteUrl": "https://pettersen.house.gov",
+  "office": "348 Cannon House Office Building",
+  "phone": "202-225-2645",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://pettersen.house.gov",
+      "office": "1230 Longworth House Office Building",
+      "phone": "202-225-2645",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CO",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://pettersen.house.gov",
+      "office": "348 Cannon House Office Building",
+      "phone": "202-225-2645",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA21",
+      "committeeName": "House Committee on Financial Services - Digital Assets, Financial Technology, and Artificial Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 280,
+    "votesWithParty": 270,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.42857142857143,
+    "attendancePercent": 100,
+    "nominateDim1": -0.369,
+    "nominateDim2": 0.311,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6888-119",
+      "title": "Trump Tariff Transparency Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6888,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6888"
+    },
+    {
+      "billId": "hr6705-119",
+      "title": "Stopping Bonuses for Unsafe and Unsound Banking Act",
+      "introducedDate": "2025-12-15",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 6705,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6705"
+    },
+    {
+      "billId": "hr5974-119",
+      "title": "Bureau of Prisons Pay Protection Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Appropriations.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5974,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5974"
+    },
+    {
+      "billId": "hres728-119",
+      "title": "Condemning the tragic act of violence on September 10, 2025, in Evergreen, Colorado, recognizing the victims, survivors, and responders and expressing condolences and support to their families and their communities.",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hres",
+      "number": 728,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/728"
+    },
+    {
+      "billId": "hr5120-119",
+      "title": "HANDS Act",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5120,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5120"
+    },
+    {
+      "billId": "hr4718-119",
+      "title": "Helping Young Americans Save for Retirement Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4718,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4718"
+    },
+    {
+      "billId": "hr4414-119",
+      "title": "Satellite-Based Agricultural Data Act",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-07-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 4414,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4414"
+    },
+    {
+      "billId": "hr3694-119",
+      "title": "VALID Act of 2025",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-06-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 3694,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3694"
+    },
+    {
+      "billId": "hr3462-119",
+      "title": "They’re Fast, We’re Furious Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3462,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3462"
+    },
+    {
+      "billId": "hres359-119",
+      "title": "Supporting the mission and goals of National Fentanyl Awareness Day in 2025, including increasing individual and public awareness of the impact of fake or counterfeit fentanyl pills on families and young people.",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hres",
+      "number": 359,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/359"
+    },
+    {
+      "billId": "hr2695-119",
+      "title": "Communities of Recovery Reauthorization Act of 2025",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2695,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2695"
+    },
+    {
+      "billId": "hr2461-119",
+      "title": "Manufactured Housing Tenant’s Bill of Rights Act of 2025",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2461,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2461"
+    },
+    {
+      "billId": "hr1734-119",
+      "title": "Preventing Deep Fake Scams Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1734,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1734"
+    },
+    {
+      "billId": "hr1093-119",
+      "title": "Natural Disaster Property Protection Act of 2025",
+      "introducedDate": "2025-02-06",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-02-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1093,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1093"
+    },
+    {
+      "billId": "hr527-119",
+      "title": "Strengthening Wildfire Resiliency Through Satellites Act of 2025",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 527,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/527"
+    },
+    {
+      "billId": "hr528-119",
+      "title": "Post-Disaster Reforestation and Restoration Act of 2025",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 232.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 528,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/528"
+    },
+    {
+      "billId": "hr448-119",
+      "title": "Silver Cliff Community Act",
+      "introducedDate": "2025-01-15",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 448,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/448"
+    },
+    {
+      "billId": "hres23-119",
+      "title": "Proxy Voting for New Parents Resolution",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-01-09",
+      "congress": 119,
+      "type": "hres",
+      "number": 23,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/23"
+    },
+    {
+      "billId": "hr10325-118",
+      "title": "Post-Disaster Reforestation and Restoration Act of 2024",
+      "introducedDate": "2024-12-06",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-12-06",
+      "congress": 118,
+      "type": "hr",
+      "number": 10325,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10325"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000620",
+    "congressGov": "https://www.congress.gov/member/brittany-pettersen/P000620",
+    "govtrack": "https://www.govtrack.us/congress/members/456886",
+    "house": "https://pettersen.house.gov"
+  }
+}

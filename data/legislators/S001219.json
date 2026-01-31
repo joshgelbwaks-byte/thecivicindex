@@ -1,0 +1,59 @@
+{
+  "bioguideId": "S001219",
+  "ids": {
+    "govtrack": 456872,
+    "opensecrets": "N00048747",
+    "votesmart": 208849,
+    "fec": [
+      "H2NY23137"
+    ],
+    "wikipedia": "Joe Sempolinski",
+    "ballotpedia": "Joe Sempolinski"
+  },
+  "name": {
+    "first": "Joseph",
+    "last": "Sempolinski",
+    "officialFull": "Joseph Sempolinski"
+  },
+  "bio": {
+    "birthday": "1983-02-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001219.jpg",
+  "office": "1203 Longworth House Office Building",
+  "phone": "202-225-3161",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2022-09-13",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 23,
+      "office": "1203 Longworth House Office Building",
+      "phone": "202-225-3161",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 115,
+    "votesWithParty": 99,
+    "votesAgainstParty": 16,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 86.08695652173914,
+    "attendancePercent": 100,
+    "nominateDim1": 0.545,
+    "nominateDim2": 0.047,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001219",
+    "congressGov": "https://www.congress.gov/member/joseph-sempolinski/S001219",
+    "govtrack": "https://www.govtrack.us/congress/members/456872"
+  }
+}

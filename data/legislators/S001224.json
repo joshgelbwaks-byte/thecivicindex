@@ -1,0 +1,312 @@
+{
+  "bioguideId": "S001224",
+  "ids": {
+    "govtrack": 456941,
+    "opensecrets": "N00049337",
+    "votesmart": 97491,
+    "fec": [
+      "H2TX03290"
+    ],
+    "wikipedia": "Keith Self",
+    "ballotpedia": "Keith Self"
+  },
+  "name": {
+    "first": "Keith",
+    "middle": "Alan",
+    "last": "Self",
+    "officialFull": "Keith Self"
+  },
+  "bio": {
+    "birthday": "1953-03-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001224.jpg",
+  "websiteUrl": "https://keithself.house.gov",
+  "office": "1030 Longworth House Office Building",
+  "phone": "202-225-4201",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://keithself.house.gov",
+      "office": "1113 Longworth House Office Building",
+      "phone": "202-225-4201",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://keithself.house.gov",
+      "office": "1030 Longworth House Office Building",
+      "phone": "202-225-4201",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR08",
+      "committeeName": "House Committee on Veterans' Affairs - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR09",
+      "committeeName": "House Committee on Veterans' Affairs - Disability Assistance and Memorial Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA19",
+      "committeeName": "House Committee on Foreign Affairs - South and Central Asia",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY16",
+      "committeeName": "House Committee on Science, Space, and Technology - Space and Aeronautics",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA14",
+      "committeeName": "House Committee on Foreign Affairs - Europe",
+      "role": "Chair",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 339,
+    "votesWithParty": 320,
+    "votesAgainstParty": 19,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.3952802359882,
+    "attendancePercent": 100,
+    "nominateDim1": 0.818,
+    "nominateDim2": -0.276,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6916-119",
+      "title": "Federal Program Integrity and Fraud Prevention Act of 2025",
+      "introducedDate": "2025-12-19",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6916,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6916"
+    },
+    {
+      "billId": "hr6764-119",
+      "title": "Veterans Affairs Advisory Committee Oversight Act of 2025",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6764,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6764"
+    },
+    {
+      "billId": "hr6698-119",
+      "title": "Board of Veterans Appeals Annual Report Transparency Act of 2025",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the Subcommittee on Disability Assistance and Memorial Affairs.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 6698,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6698"
+    },
+    {
+      "billId": "hr6411-119",
+      "title": "Preshevo Valley Discrimination Assessment Act",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6411,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6411"
+    },
+    {
+      "billId": "hr6230-119",
+      "title": "Tehran Incitement to Violence Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Financial Services, Oversight and Government Reform, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6230,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6230"
+    },
+    {
+      "billId": "hr5978-119",
+      "title": "Foreign Remittance Accountability and Transparency Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5978,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5978"
+    },
+    {
+      "billId": "hr5979-119",
+      "title": "Immigration Document Delivery Accountability Act of 2025",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5979,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5979"
+    },
+    {
+      "billId": "hr5853-119",
+      "title": "To amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under such Act.",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 5853,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5853"
+    },
+    {
+      "billId": "hr5758-119",
+      "title": "Enhancing Faith-Based Support for Veterans Act of 2025",
+      "introducedDate": "2025-10-14",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2025-10-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 5758,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5758"
+    },
+    {
+      "billId": "hr5606-119",
+      "title": "Return to PEACE Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5606,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5606"
+    },
+    {
+      "billId": "hr5247-119",
+      "title": "To provide for the International Security Affairs authorities of the Department of State.",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 28 - 19.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5247,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5247"
+    },
+    {
+      "billId": "hres670-119",
+      "title": "Expressing support for the designation of September 22 as \"National Military and Veterans Suicide Awareness Day\".",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-02",
+      "congress": 119,
+      "type": "hres",
+      "number": 670,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/670"
+    },
+    {
+      "billId": "hr4939-119",
+      "title": "SNAP Study Act of 2025",
+      "introducedDate": "2025-08-08",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-08-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 4939,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4939"
+    },
+    {
+      "billId": "hr4728-119",
+      "title": "To codify Executive Order 14280 relating to reinstating commonsense school discipline policies.",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on the Judiciary, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4728,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4728"
+    },
+    {
+      "billId": "hr4730-119",
+      "title": "Restoring Truth and Sanity to American History Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4730,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4730"
+    },
+    {
+      "billId": "hr4727-119",
+      "title": "To codify Executive Order 14235 relating to restoring public service loan forgiveness.",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4727,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4727"
+    },
+    {
+      "billId": "hr4729-119",
+      "title": "To codify Executive Order 14292 relating to improving the safety and security of biological research.",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4729,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4729"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001224",
+    "congressGov": "https://www.congress.gov/member/keith-self/S001224",
+    "govtrack": "https://www.govtrack.us/congress/members/456941",
+    "house": "https://keithself.house.gov"
+  }
+}

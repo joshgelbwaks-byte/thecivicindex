@@ -1,0 +1,88 @@
+{
+  "bioguideId": "R000601",
+  "ids": {
+    "thomas": "02268",
+    "govtrack": 412653,
+    "opensecrets": "N00035972",
+    "votesmart": 147381,
+    "fec": [
+      "H4TX04153"
+    ],
+    "cspan": 76455,
+    "icpsr": 21549,
+    "wikipedia": "John Ratcliffe (American politician)",
+    "ballotpedia": "John Ratcliffe"
+  },
+  "name": {
+    "first": "John",
+    "last": "Ratcliffe",
+    "officialFull": "John Ratcliffe"
+  },
+  "bio": {
+    "birthday": "1965-10-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000601.jpg",
+  "websiteUrl": "https://ratcliffe.house.gov",
+  "office": "223 Cannon House Office Building",
+  "phone": "202-225-6673",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://ratcliffe.house.gov",
+      "office": "325 Cannon House Office Building",
+      "phone": "202-225-6673",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://ratcliffe.house.gov",
+      "office": "325 Cannon House Office Building",
+      "phone": "202-225-6673",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2020-05-22",
+      "state": "TX",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://ratcliffe.house.gov",
+      "office": "223 Cannon House Office Building",
+      "phone": "202-225-6673",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 612,
+    "votesWithParty": 578,
+    "votesAgainstParty": 34,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.44444444444444,
+    "attendancePercent": 100,
+    "nominateDim1": 0.693,
+    "nominateDim2": 0.113,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000601",
+    "congressGov": "https://www.congress.gov/member/john-ratcliffe/R000601",
+    "govtrack": "https://www.govtrack.us/congress/members/412653"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "bioguideId": "G000061",
+  "ids": {
+    "govtrack": 456792,
+    "opensecrets": "N00044298",
+    "votesmart": 188664,
+    "fec": [
+      "H0CA25105"
+    ],
+    "wikipedia": "Mike Garcia (politician)",
+    "ballotpedia": "Mike Garcia"
+  },
+  "name": {
+    "first": "Mike",
+    "last": "Garcia",
+    "officialFull": "Mike Garcia"
+  },
+  "bio": {
+    "birthday": "1976-04-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000061.jpg",
+  "websiteUrl": "https://mikegarcia.house.gov",
+  "office": "144 Cannon House Office Building",
+  "phone": "202-225-1956",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2020-05-19",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 25,
+      "office": "1130 Longworth House Office Building",
+      "phone": "202-225-1956",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 25,
+      "url": "https://mikegarcia.house.gov",
+      "office": "1535 Longworth House Office Building",
+      "phone": "202-225-1956",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 27,
+      "url": "https://mikegarcia.house.gov",
+      "office": "144 Cannon House Office Building",
+      "phone": "202-225-1956",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1080,
+    "votesWithParty": 1008,
+    "votesAgainstParty": 72,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.33333333333333,
+    "attendancePercent": 100,
+    "nominateDim1": 0.356,
+    "nominateDim2": 0.097,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000061",
+    "congressGov": "https://www.congress.gov/member/mike-garcia/G000061",
+    "govtrack": "https://www.govtrack.us/congress/members/456792"
+  }
+}

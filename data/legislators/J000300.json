@@ -1,0 +1,65 @@
+{
+  "bioguideId": "J000300",
+  "ids": {
+    "govtrack": 412741,
+    "opensecrets": "N00024817",
+    "votesmart": 176464,
+    "fec": [
+      "S0AL00156"
+    ],
+    "cspan": 1024592,
+    "icpsr": 41705,
+    "wikipedia": "Doug Jones (politician)",
+    "ballotpedia": "Doug Jones (Alabama)"
+  },
+  "name": {
+    "first": "Doug",
+    "last": "Jones",
+    "officialFull": "Doug Jones"
+  },
+  "bio": {
+    "birthday": "1954-05-04",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000300.jpg",
+  "websiteUrl": "https://www.jones.senate.gov",
+  "contactForm": "https://www.jones.senate.gov/content/contact-senator",
+  "office": "330 Hart Senate Office Building",
+  "phone": "202-224-4124",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2018-01-03",
+      "end": "2021-01-03",
+      "state": "AL",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "https://www.jones.senate.gov",
+      "office": "330 Hart Senate Office Building",
+      "phone": "202-224-4124",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 632,
+    "votesWithParty": 599,
+    "votesAgainstParty": 33,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.77848101265823,
+    "attendancePercent": 100,
+    "nominateDim1": -0.088,
+    "nominateDim2": 0.187,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000300",
+    "congressGov": "https://www.congress.gov/member/doug-jones/J000300",
+    "govtrack": "https://www.govtrack.us/congress/members/412741"
+  }
+}

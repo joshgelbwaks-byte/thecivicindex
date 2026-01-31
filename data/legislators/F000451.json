@@ -1,0 +1,98 @@
+{
+  "bioguideId": "F000451",
+  "ids": {
+    "thomas": "01797",
+    "govtrack": 400646,
+    "opensecrets": "N00027229",
+    "votesmart": 46971,
+    "fec": [
+      "H4PA08074"
+    ],
+    "cspan": 33378,
+    "icpsr": 20524,
+    "wikipedia": "Mike Fitzpatrick"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "G.",
+    "last": "Fitzpatrick",
+    "officialFull": "Michael G. Fitzpatrick"
+  },
+  "bio": {
+    "birthday": "1963-06-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000451.jpg",
+  "websiteUrl": "http://fitzpatrick.house.gov",
+  "contactForm": "https://fitzpatrick.house.gov/contact-me/email-me",
+  "office": "2400 Rayburn House Office Building",
+  "phone": "202-225-4276",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 8,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://fitzpatrick.house.gov/",
+      "office": "1224 Longworth House Office Building",
+      "phone": "202-225-4276",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://fitzpatrick.house.gov",
+      "office": "2400 Rayburn House Office Building",
+      "phone": "202-225-4276",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://fitzpatrick.house.gov",
+      "office": "2400 Rayburn House Office Building",
+      "phone": "202-225-4276",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1083,
+    "votesWithParty": 949,
+    "votesAgainstParty": 134,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 87.6269621421976,
+    "attendancePercent": 100,
+    "nominateDim1": 0.202,
+    "nominateDim2": -0.186,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000451",
+    "congressGov": "https://www.congress.gov/member/michael-fitzpatrick/F000451",
+    "govtrack": "https://www.govtrack.us/congress/members/400646"
+  }
+}

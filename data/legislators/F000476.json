@@ -1,0 +1,320 @@
+{
+  "bioguideId": "F000476",
+  "ids": {
+    "govtrack": 456890,
+    "opensecrets": "N00049075",
+    "votesmart": 209096,
+    "fec": [
+      "H2FL10259"
+    ],
+    "wikipedia": "Maxwell Frost"
+  },
+  "name": {
+    "first": "Maxwell",
+    "middle": "Alejandro",
+    "last": "Frost",
+    "officialFull": "Maxwell Frost"
+  },
+  "bio": {
+    "birthday": "1997-01-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000476.jpg",
+  "websiteUrl": "https://frost.house.gov",
+  "office": "1224 Longworth House Office Building",
+  "phone": "202-225-2176",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://frost.house.gov",
+      "office": "1224 Longworth House Office Building",
+      "phone": "202-225-2176",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://frost.house.gov",
+      "office": "1224 Longworth House Office Building",
+      "phone": "202-225-2176",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO05",
+      "committeeName": "House Committee on Oversight and Government Reform - Economic Growth, Energy Policy, and Regulatory Affairs",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO24",
+      "committeeName": "House Committee on Oversight and Government Reform - Government Operations",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 343,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.42028985507247,
+    "attendancePercent": 100,
+    "nominateDim1": -0.44,
+    "nominateDim2": -0.711,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7134-119",
+      "title": "To amend title 18, United States Code, to improve firearm destruction practices, and for other purposes.",
+      "introducedDate": "2026-01-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 7134,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7134"
+    },
+    {
+      "billId": "hr7133-119",
+      "title": "To prohibit States from prohibiting or otherwise deterring the usage of any merchant category code established by the International Organization for Standardization, including codes that identify firearm merchants and ammunition merchants.",
+      "introducedDate": "2026-01-16",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 7133,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7133"
+    },
+    {
+      "billId": "hr7135-119",
+      "title": "To improve the licensing requirements for the retail sale of firearms, and for other purposes.",
+      "introducedDate": "2026-01-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 7135,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7135"
+    },
+    {
+      "billId": "hr6743-119",
+      "title": "Medicare Investment and Gun Violence Prevention Act",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6743,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6743"
+    },
+    {
+      "billId": "hr5230-119",
+      "title": "Faster Buses Better Futures Act",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5230,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5230"
+    },
+    {
+      "billId": "hr5139-119",
+      "title": "EPIPEN Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5139,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5139"
+    },
+    {
+      "billId": "hr5039-119",
+      "title": "Wheelchair Right to Repair Act",
+      "introducedDate": "2025-08-26",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5039,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5039"
+    },
+    {
+      "billId": "hr4994-119",
+      "title": "Safe Air on Airplanes Act",
+      "introducedDate": "2025-08-19",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-08-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 4994,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4994"
+    },
+    {
+      "billId": "hr4592-119",
+      "title": "No Radioactive Roads Act of 2025",
+      "introducedDate": "2025-07-22",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 4592,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4592"
+    },
+    {
+      "billId": "hr4563-119",
+      "title": "Fixing Gaps in Hurricane Preparedness Act",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-07-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 4563,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4563"
+    },
+    {
+      "billId": "hr4447-119",
+      "title": "Transit Bus Affordability Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4447,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4447"
+    },
+    {
+      "billId": "hr4369-119",
+      "title": "End Tenant Credit Screening Act",
+      "introducedDate": "2025-07-14",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-07-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 4369,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4369"
+    },
+    {
+      "billId": "hr4100-119",
+      "title": "End Junk Fees for Renters Act",
+      "introducedDate": "2025-06-24",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 4100,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4100"
+    },
+    {
+      "billId": "hr4078-119",
+      "title": "Stop Unlawful Detention and End Mistreatment Act of 2025",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4078,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4078"
+    },
+    {
+      "billId": "hr1788-119",
+      "title": "Fair Grocery Pricing Act",
+      "introducedDate": "2025-03-03",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 1788,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1788"
+    },
+    {
+      "billId": "hr1307-119",
+      "title": "Office of Gun Violence Prevention Act of 2025",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1307,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1307"
+    },
+    {
+      "billId": "hr10304-118",
+      "title": "No Radioactive Roads Act of 2024",
+      "introducedDate": "2024-12-05",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-12-05",
+      "congress": 118,
+      "type": "hr",
+      "number": 10304,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10304"
+    },
+    {
+      "billId": "hr10121-118",
+      "title": "Youth Climate Leadership Act of 2024",
+      "introducedDate": "2024-11-14",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Natural Resources, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-11-14",
+      "congress": 118,
+      "type": "hr",
+      "number": 10121,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10121"
+    },
+    {
+      "billId": "hr9694-118",
+      "title": "Fair Future Act",
+      "introducedDate": "2024-09-19",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-09-19",
+      "congress": 118,
+      "type": "hr",
+      "number": 9694,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9694"
+    },
+    {
+      "billId": "hres1473-118",
+      "title": "To condemn racism and bigotry towards Haitian people, to celebrate the vast contributions of people of Haitian descent to the United States, to condemn the spread of misinformation, and to call on Americans to affirm our shared humanity.",
+      "introducedDate": "2024-09-19",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-09-19",
+      "congress": 118,
+      "type": "hres",
+      "number": 1473,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1473"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000476",
+    "congressGov": "https://www.congress.gov/member/maxwell-frost/F000476",
+    "govtrack": "https://www.govtrack.us/congress/members/456890",
+    "house": "https://frost.house.gov"
+  }
+}

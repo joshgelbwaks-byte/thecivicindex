@@ -1,0 +1,62 @@
+{
+  "bioguideId": "K000390",
+  "ids": {
+    "govtrack": 412716,
+    "opensecrets": "N00033530",
+    "votesmart": 66851,
+    "fec": [
+      "H2NV00050"
+    ],
+    "cspan": 79707,
+    "icpsr": 21729,
+    "wikipedia": "Ruben Kihuen"
+  },
+  "name": {
+    "first": "Ruben",
+    "last": "Kihuen",
+    "officialFull": "Ruben J. Kihuen"
+  },
+  "bio": {
+    "birthday": "1980-04-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000390.jpg",
+  "websiteUrl": "https://kihuen.house.gov",
+  "office": "313 Cannon House Office Building",
+  "phone": "202-225-9894",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NV",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://kihuen.house.gov",
+      "office": "313 Cannon House Office Building",
+      "phone": "202-225-9894",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 937,
+    "votesWithParty": 897,
+    "votesAgainstParty": 40,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.73105656350054,
+    "attendancePercent": 100,
+    "nominateDim1": -0.397,
+    "nominateDim2": 0.226,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000390",
+    "congressGov": "https://www.congress.gov/member/ruben-kihuen/K000390",
+    "govtrack": "https://www.govtrack.us/congress/members/412716"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "bioguideId": "B001294",
+  "ids": {
+    "thomas": "02241",
+    "govtrack": 412627,
+    "opensecrets": "N00033744",
+    "votesmart": 135714,
+    "fec": [
+      "H2IA01055"
+    ],
+    "cspan": 623771,
+    "icpsr": 21520,
+    "wikipedia": "Rod Blum",
+    "ballotpedia": "Rod Blum"
+  },
+  "name": {
+    "first": "Rod",
+    "last": "Blum",
+    "officialFull": "Rod Blum"
+  },
+  "bio": {
+    "birthday": "1955-04-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001294.jpg",
+  "websiteUrl": "https://blum.house.gov",
+  "office": "1108 Longworth House Office Building",
+  "phone": "202-225-2911",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://blum.house.gov",
+      "office": "213 Cannon House Office Building",
+      "phone": "202-225-2911",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IA",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://blum.house.gov",
+      "office": "1108 Longworth House Office Building",
+      "phone": "202-225-2911",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 916,
+    "votesWithParty": 811,
+    "votesAgainstParty": 105,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 88.53711790393012,
+    "attendancePercent": 100,
+    "nominateDim1": 0.527,
+    "nominateDim2": -0.488,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001294",
+    "congressGov": "https://www.congress.gov/member/rod-blum/B001294",
+    "govtrack": "https://www.govtrack.us/congress/members/412627"
+  }
+}

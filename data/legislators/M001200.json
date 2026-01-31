@@ -1,0 +1,88 @@
+{
+  "bioguideId": "M001200",
+  "ids": {
+    "govtrack": 412728,
+    "opensecrets": "N00039327",
+    "votesmart": 8230,
+    "fec": [
+      "H6VA04061"
+    ],
+    "cspan": 103621,
+    "icpsr": 21736,
+    "wikipedia": "Donald McEachin",
+    "ballotpedia": "Donald McEachin"
+  },
+  "name": {
+    "first": "A.",
+    "middle": "Donald",
+    "last": "McEachin",
+    "officialFull": "A. Donald McEachin"
+  },
+  "bio": {
+    "birthday": "1961-10-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001200.jpg",
+  "websiteUrl": "https://mceachin.house.gov",
+  "office": "314 Cannon House Office Building",
+  "phone": "202-225-6365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://mceachin.house.gov",
+      "office": "314 Cannon House Office Building",
+      "phone": "202-225-6365",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://mceachin.house.gov",
+      "office": "314 Cannon House Office Building",
+      "phone": "202-225-6365",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-11-28",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://mceachin.house.gov",
+      "office": "314 Cannon House Office Building",
+      "phone": "202-225-6365",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 781,
+    "votesWithParty": 769,
+    "votesAgainstParty": 12,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.46350832266324,
+    "attendancePercent": 100,
+    "nominateDim1": -0.381,
+    "nominateDim2": -0.017,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001200",
+    "congressGov": "https://www.congress.gov/member/a.-mceachin/M001200",
+    "govtrack": "https://www.govtrack.us/congress/members/412728"
+  }
+}

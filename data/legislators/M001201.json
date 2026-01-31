@@ -1,0 +1,74 @@
+{
+  "bioguideId": "M001201",
+  "ids": {
+    "govtrack": 412710,
+    "opensecrets": "N00036274",
+    "votesmart": 152464,
+    "fec": [
+      "H4MI04118"
+    ],
+    "cspan": 103809,
+    "icpsr": 21737,
+    "wikipedia": "Paul Mitchell (politician)"
+  },
+  "name": {
+    "first": "Paul",
+    "last": "Mitchell",
+    "officialFull": "Paul Mitchell"
+  },
+  "bio": {
+    "birthday": "1961-05-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001201.jpg",
+  "websiteUrl": "https://mitchell.house.gov",
+  "office": "211 Cannon House Office Building",
+  "phone": "202-225-2106",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://mitchell.house.gov",
+      "office": "211 Cannon House Office Building",
+      "phone": "202-225-2106",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MI",
+      "party": "Independent",
+      "district": 10,
+      "url": "https://mitchell.house.gov",
+      "office": "211 Cannon House Office Building",
+      "phone": "202-225-2106",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 746,
+    "votesWithParty": 703,
+    "votesAgainstParty": 43,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.23592493297586,
+    "attendancePercent": 100,
+    "nominateDim1": 0.422,
+    "nominateDim2": 0.311,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001201",
+    "congressGov": "https://www.congress.gov/member/paul-mitchell/M001201",
+    "govtrack": "https://www.govtrack.us/congress/members/412710"
+  }
+}

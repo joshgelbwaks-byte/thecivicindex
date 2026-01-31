@@ -1,0 +1,74 @@
+{
+  "bioguideId": "G000570",
+  "ids": {
+    "thomas": "02038",
+    "govtrack": 412447,
+    "opensecrets": "N00030801",
+    "votesmart": 42946,
+    "fec": [
+      "H0NH01217"
+    ],
+    "icpsr": 21152,
+    "wikipedia": "Frank Guinta"
+  },
+  "name": {
+    "first": "Frank",
+    "last": "Guinta",
+    "officialFull": "Frank C. Guinta"
+  },
+  "bio": {
+    "birthday": "1970-09-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000570.jpg",
+  "websiteUrl": "https://guinta.house.gov",
+  "office": "326 Cannon House Office Building",
+  "phone": "202-225-5456",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NH",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://guinta.house.gov/",
+      "office": "1223 Longworth House Office Building",
+      "phone": "202-225-5456",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NH",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://guinta.house.gov",
+      "office": "326 Cannon House Office Building",
+      "phone": "202-225-5456",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1110,
+    "votesWithParty": 1049,
+    "votesAgainstParty": 61,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.50450450450451,
+    "attendancePercent": 100,
+    "nominateDim1": 0.427,
+    "nominateDim2": -0.073,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000570",
+    "congressGov": "https://www.congress.gov/member/frank-guinta/G000570",
+    "govtrack": "https://www.govtrack.us/congress/members/412447"
+  }
+}

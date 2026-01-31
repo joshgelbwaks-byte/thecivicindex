@@ -1,0 +1,123 @@
+[
+  {
+    "billId": "s3670-119",
+    "title": "A bill to prohibit the use of funds to provide benefits to refugees, asylees, and illegal immigrants.",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3670,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3670"
+  },
+  {
+    "billId": "s3638-119",
+    "title": "A bill to permit voluntary economic activity.",
+    "introducedDate": "2026-01-14",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2026-01-14",
+    "congress": 119,
+    "type": "s",
+    "number": 3638,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3638"
+  },
+  {
+    "billId": "sjres101-119",
+    "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sales to Taiwan of certain defense articles and services.",
+    "introducedDate": "2026-01-05",
+    "latestAction": "Read twice and referred to the Committee on Foreign Relations.",
+    "latestActionDate": "2026-01-05",
+    "congress": 119,
+    "type": "sjres",
+    "number": 101,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/101"
+  },
+  {
+    "billId": "s3440-119",
+    "title": "Temporary Family Visitation Act",
+    "introducedDate": "2025-12-11",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-12-11",
+    "congress": 119,
+    "type": "s",
+    "number": 3440,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3440"
+  },
+  {
+    "billId": "s3414-119",
+    "title": "Justice for Breonna Taylor Act",
+    "introducedDate": "2025-12-10",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-12-10",
+    "congress": 119,
+    "type": "s",
+    "number": 3414,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3414"
+  },
+  {
+    "billId": "s3362-119",
+    "title": "Health Marketplace and Savings Accounts for All Act",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "s",
+    "number": 3362,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3362"
+  },
+  {
+    "billId": "s3248-119",
+    "title": "Health Savings Accounts For All Act of 2025",
+    "introducedDate": "2025-11-20",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2025-11-20",
+    "congress": 119,
+    "type": "s",
+    "number": 3248,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3248"
+  },
+  {
+    "billId": "sconres22-119",
+    "title": "A concurrent resolution setting forth the congressional budget for the United States Government for fiscal year 2026 and setting forth the appropriate budgetary levels for fiscal years 2027 through 2035.",
+    "introducedDate": "2025-09-15",
+    "latestAction": "Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 36 - 62. Record Vote Number: 521. (CR S6635-6637)",
+    "latestActionDate": "2025-09-16",
+    "congress": 119,
+    "type": "sconres",
+    "number": 22,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/22"
+  },
+  {
+    "billId": "s2769-119",
+    "title": "Safeguarding Personal Information Act of 2025",
+    "introducedDate": "2025-09-11",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-09-11",
+    "congress": 119,
+    "type": "s",
+    "number": 2769,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2769"
+  },
+  {
+    "billId": "s2732-119",
+    "title": "Bonuses for Cost-Cutters Act of 2025",
+    "introducedDate": "2025-09-08",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-09-08",
+    "congress": 119,
+    "type": "s",
+    "number": 2732,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2732"
+  },
+  {
+    "billId": "s2733-119",
+    "title": "Duplication Scoring Act of 2025",
+    "introducedDate": "2025-09-08",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-09-08",
+    "congress": 119,
+    "type": "s",
+    "number": 2733,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2733"
+  }
+]

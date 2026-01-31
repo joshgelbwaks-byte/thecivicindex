@@ -1,0 +1,344 @@
+{
+  "bioguideId": "P000048",
+  "ids": {
+    "govtrack": 456846,
+    "opensecrets": "N00045421",
+    "fec": [
+      "H0TX11230"
+    ],
+    "wikipedia": "August Pfluger"
+  },
+  "name": {
+    "first": "August",
+    "middle": "Lee",
+    "last": "Pfluger",
+    "suffix": "II",
+    "officialFull": "August Pfluger"
+  },
+  "bio": {
+    "birthday": "1978-12-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000048.jpg",
+  "websiteUrl": "https://pfluger.house.gov",
+  "office": "2202 Rayburn House Office Building",
+  "phone": "202-225-3605",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://pfluger.house.gov",
+      "office": "1531 Longworth House Office Building",
+      "phone": "202-225-3605",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://pfluger.house.gov",
+      "office": "1124 Longworth House Office Building",
+      "phone": "202-225-3605",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://pfluger.house.gov",
+      "office": "2202 Rayburn House Office Building",
+      "phone": "202-225-3605",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF18",
+      "committeeName": "House Committee on Energy and Commerce - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM05",
+      "committeeName": "House Committee on Homeland Security - Counterterrorism and Intelligence",
+      "role": "Chairman",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 340,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.55072463768117,
+    "attendancePercent": 100,
+    "nominateDim1": 0.634,
+    "nominateDim2": 0.37,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7084-119",
+      "title": "Defending American Property Abroad Act of 2026",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 36 - 22.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 7084,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7084"
+    },
+    {
+      "billId": "hr7022-119",
+      "title": "To provide for the transmission of emergency alerts by satellite, and for other purposes.",
+      "introducedDate": "2026-01-12",
+      "latestAction": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7022,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7022"
+    },
+    {
+      "billId": "hr6988-119",
+      "title": "Trade Transparency Unit Strategy Act",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 6988,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6988"
+    },
+    {
+      "billId": "hr6538-119",
+      "title": "More Affordable Care Act",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6538,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6538"
+    },
+    {
+      "billId": "hr6408-119",
+      "title": "ANCHOR Act of 2025",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6408,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6408"
+    },
+    {
+      "billId": "hr6409-119",
+      "title": "FENCES Act",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 25 - 22.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6409,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6409"
+    },
+    {
+      "billId": "hr6309-119",
+      "title": "Cyber Deterrence and Response Act of 2025",
+      "introducedDate": "2025-11-25",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Financial Services, Oversight and Government Reform, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 6309,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6309"
+    },
+    {
+      "billId": "hr6106-119",
+      "title": "CLEAR Path Act",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6106,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6106"
+    },
+    {
+      "billId": "hr6107-119",
+      "title": "PAID OFF Act of 2025",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6107,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6107"
+    },
+    {
+      "billId": "hr6105-119",
+      "title": "REVOKE Act",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6105,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6105"
+    },
+    {
+      "billId": "hr5888-119",
+      "title": "UNtaxed Act",
+      "introducedDate": "2025-10-31",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 5888,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5888"
+    },
+    {
+      "billId": "hr5602-119",
+      "title": "LAUNCH Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5602,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5602"
+    },
+    {
+      "billId": "hr5526-119",
+      "title": "Biosimilar Red Tape Elimination Act",
+      "introducedDate": "2025-09-19",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 5526,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5526"
+    },
+    {
+      "billId": "hr5485-119",
+      "title": "Second Chance at Life Act of 2025",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5485,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5485"
+    },
+    {
+      "billId": "hr5156-119",
+      "title": "COUNT Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on the Judiciary, Homeland Security, Foreign Affairs, Ways and Means, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5156,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5156"
+    },
+    {
+      "billId": "hr5071-119",
+      "title": "To designate the facility of the United States Postal Service located at 4551 East 52nd Street in Odessa, Texas, as the \"Mary Granados Memorial Post Office Building\".",
+      "introducedDate": "2025-08-29",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-08-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 5071,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5071"
+    },
+    {
+      "billId": "hres614-119",
+      "title": "A resolution honoring the life and legacy of Dr. Edwin J. Feulner, and commending Dr. Feulner for his life-long commitment to the conservative movement and his distinct contributions to his country.",
+      "introducedDate": "2025-07-25",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-07-25",
+      "congress": 119,
+      "type": "hres",
+      "number": 614,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/614"
+    },
+    {
+      "billId": "hr4577-119",
+      "title": "Defending American Property Abroad Act of 2025",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 4577,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4577"
+    },
+    {
+      "billId": "hres520-119",
+      "title": "Recognizing the life, achievements, and public service of former First Lady Barbara Pierce Bush on the occasion of her 100th birthday.",
+      "introducedDate": "2025-06-17",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 520,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/520"
+    },
+    {
+      "billId": "hr3926-119",
+      "title": "Terrorist Inadmissibility Codification Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3926,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3926"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000048",
+    "congressGov": "https://www.congress.gov/member/august-pfluger/P000048",
+    "govtrack": "https://www.govtrack.us/congress/members/456846",
+    "house": "https://pfluger.house.gov"
+  }
+}

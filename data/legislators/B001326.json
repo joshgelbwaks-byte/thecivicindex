@@ -1,0 +1,268 @@
+{
+  "bioguideId": "B001326",
+  "ids": {
+    "govtrack": 457016,
+    "opensecrets": "N00052777",
+    "fec": [
+      "H4OR05304"
+    ],
+    "wikipedia": "Janelle Bynum"
+  },
+  "name": {
+    "first": "Janelle",
+    "middle": "S.",
+    "last": "Bynum",
+    "officialFull": "Janelle S. Bynum"
+  },
+  "bio": {
+    "birthday": "1975-01-31",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001326.jpg",
+  "websiteUrl": "https://bynum.house.gov",
+  "office": "1508 Longworth House Office Building",
+  "phone": "202-225-5711",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OR",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://bynum.house.gov",
+      "office": "1508 Longworth House Office Building",
+      "phone": "202-225-5711",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA16",
+      "committeeName": "House Committee on Financial Services - Capital Markets",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 337,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.25072886297376,
+    "attendancePercent": 100,
+    "nominateDim1": -0.282,
+    "nominateDim2": 0.132,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7243-119",
+      "title": "To require the Secretary of Housing and Urban Development to establish a grant program to provide amounts to developers to offset the State and local taxes associated with the building of housing developments, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7243,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7243"
+    },
+    {
+      "billId": "hr7244-119",
+      "title": "To require the Secretary of Housing and Urban Development to establish a first-time home buyers match program, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7244,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7244"
+    },
+    {
+      "billId": "hr7245-119",
+      "title": "To amend the Internal Revenue Code of 1986 to establish the mass timber plant investment credit, the mass timber workforce development credit, and the mass timber construction credit.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7245,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7245"
+    },
+    {
+      "billId": "hr7242-119",
+      "title": "To amend the Workforce Innovation and Opportunity Act to train individuals in construction trades and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 7242,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7242"
+    },
+    {
+      "billId": "hr7204-119",
+      "title": "To direct the Secretary of Transportation to establish a grant program to increase the use of stop-arm safety camera technology on schoolbuses, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7204,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7204"
+    },
+    {
+      "billId": "hr7205-119",
+      "title": "To amend the Internal Revenue Code of 1986 to permit fees for admissions applications to higher education institutions to be paid from a 529 plan, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7205,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7205"
+    },
+    {
+      "billId": "hr7201-119",
+      "title": "To establish a program to fill critical rural workforce shortages through an education assistance and loan repayment in exchange for service in designated rural areas, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7201,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7201"
+    },
+    {
+      "billId": "hr7202-119",
+      "title": "To direct the Secretary of Education to carry out a grant program to support signing and retention bonuses for teachers in rural schools, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7202,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7202"
+    },
+    {
+      "billId": "hr7203-119",
+      "title": "To establish a grant program for States to support individuals participating in semiconductor-related workforce programs, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7203,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7203"
+    },
+    {
+      "billId": "hr6618-119",
+      "title": "Wildfire Aerial Response Safety Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6618,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6618"
+    },
+    {
+      "billId": "hr6430-119",
+      "title": "Junk Fee Prevention Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6430,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6430"
+    },
+    {
+      "billId": "hr5907-119",
+      "title": "To authorize the Secretary of Housing and Urban Development to award grants to eligible entities to select pre-reviewed designs of covered structures of mixed-income housing for use in the jurisdiction of the eligible entity, and for other purposes.",
+      "introducedDate": "2025-11-04",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-11-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5907,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5907"
+    },
+    {
+      "billId": "hr5619-119",
+      "title": "Federal Firefighter Paycheck Protection Act",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the Committee on Appropriations, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5619,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5619"
+    },
+    {
+      "billId": "hr4486-119",
+      "title": "Microplastics Safety Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4486,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4486"
+    },
+    {
+      "billId": "hres443-119",
+      "title": "Expressing support for the designation of May 2025 as \"National Electrical Safety Month\".",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-23",
+      "congress": 119,
+      "type": "hres",
+      "number": 443,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/443"
+    },
+    {
+      "billId": "hr2537-119",
+      "title": "Deschutes River Conservancy Reauthorization Act of 2025",
+      "introducedDate": "2025-04-01",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-04-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 2537,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2537"
+    },
+    {
+      "billId": "hr2287-119",
+      "title": "Protecting Families from Inflation Act",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 2287,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2287"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001326",
+    "congressGov": "https://www.congress.gov/member/janelle-bynum/B001326",
+    "govtrack": "https://www.govtrack.us/congress/members/457016",
+    "house": "https://bynum.house.gov"
+  }
+}

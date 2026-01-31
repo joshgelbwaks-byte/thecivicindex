@@ -1,0 +1,100 @@
+{
+  "bioguideId": "G000571",
+  "ids": {
+    "thomas": "02122",
+    "govtrack": 412532,
+    "opensecrets": "N00033281",
+    "votesmart": 129306,
+    "fec": [
+      "H2HI02508"
+    ],
+    "cspan": 1025291,
+    "icpsr": 21324,
+    "wikipedia": "Tulsi Gabbard",
+    "ballotpedia": "Tulsi Gabbard"
+  },
+  "name": {
+    "first": "Tulsi",
+    "last": "Gabbard",
+    "officialFull": "Tulsi Gabbard"
+  },
+  "bio": {
+    "birthday": "1981-04-12",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000571.jpg",
+  "websiteUrl": "https://gabbard.house.gov",
+  "office": "1433 Longworth House Office Building",
+  "phone": "202-225-4906",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://gabbard.house.gov",
+      "office": "502 Cannon House Office Building",
+      "phone": "202-225-4906",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://gabbard.house.gov",
+      "office": "1609 Longworth House Office Building",
+      "phone": "202-225-4906",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://gabbard.house.gov",
+      "office": "1433 Longworth House Office Building",
+      "phone": "202-225-4906",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://gabbard.house.gov",
+      "office": "1433 Longworth House Office Building",
+      "phone": "202-225-4906",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 525,
+    "votesWithParty": 511,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.33333333333334,
+    "attendancePercent": 100,
+    "nominateDim1": -0.274,
+    "nominateDim2": -0.282,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000571",
+    "congressGov": "https://www.congress.gov/member/tulsi-gabbard/G000571",
+    "govtrack": "https://www.govtrack.us/congress/members/412532"
+  }
+}

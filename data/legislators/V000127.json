@@ -1,0 +1,105 @@
+{
+  "bioguideId": "V000127",
+  "ids": {
+    "thomas": "01609",
+    "govtrack": 400418,
+    "opensecrets": "N00009659",
+    "votesmart": 4615,
+    "fec": [
+      "S4LA00057",
+      "H0LA01079"
+    ],
+    "cspan": 60672,
+    "icpsr": 29918,
+    "wikipedia": "David Vitter",
+    "ballotpedia": "David Vitter"
+  },
+  "name": {
+    "first": "David",
+    "last": "Vitter",
+    "officialFull": "David Vitter"
+  },
+  "bio": {
+    "birthday": "1961-05-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/V/V000127.jpg",
+  "websiteUrl": "https://www.vitter.senate.gov",
+  "contactForm": "http://www.vitter.senate.gov/contact/email-senator-vitter",
+  "office": "516 Hart Senate Office Building",
+  "phone": "202-224-4623",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1999-06-08",
+      "end": "2001-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 1,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 1,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://vitter.house.gov",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2005-01-04",
+      "end": "2011-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "class": 3,
+      "url": "http://vitter.senate.gov/",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.vitter.senate.gov",
+      "office": "516 Hart Senate Office Building",
+      "phone": "202-224-4623",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 370,
+    "votesWithParty": 338,
+    "votesAgainstParty": 32,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.35135135135135,
+    "attendancePercent": 100,
+    "nominateDim1": 0.495,
+    "nominateDim2": 0.323,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/V000127",
+    "congressGov": "https://www.congress.gov/member/david-vitter/V000127",
+    "govtrack": "https://www.govtrack.us/congress/members/400418"
+  }
+}

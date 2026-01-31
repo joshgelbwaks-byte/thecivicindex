@@ -1,0 +1,340 @@
+{
+  "bioguideId": "G000593",
+  "ids": {
+    "govtrack": 456809,
+    "opensecrets": "N00046394",
+    "votesmart": 81366,
+    "fec": [
+      "H0FL26036"
+    ],
+    "wikipedia": "Carlos A. Giménez",
+    "ballotpedia": "Carlos Gimenez"
+  },
+  "name": {
+    "first": "Carlos",
+    "middle": "A.",
+    "last": "Gimenez",
+    "officialFull": "Carlos A. Gimenez"
+  },
+  "bio": {
+    "birthday": "1954-01-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000593.jpg",
+  "websiteUrl": "https://gimenez.house.gov",
+  "office": "448 Cannon House Office Building",
+  "phone": "202-225-2778",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 26,
+      "url": "https://gimenez.house.gov",
+      "office": "419 Cannon House Office Building",
+      "phone": "202-225-2778",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 28,
+      "url": "https://gimenez.house.gov",
+      "office": "448 Cannon House Office Building",
+      "phone": "202-225-2778",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 28,
+      "url": "https://gimenez.house.gov",
+      "office": "448 Cannon House Office Building",
+      "phone": "202-225-2778",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSZS",
+      "committeeName": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM07",
+      "committeeName": "House Committee on Homeland Security - Transportation and Maritime Security",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS25",
+      "committeeName": "House Committee on Armed Services - Tactical Air and Land Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS03",
+      "committeeName": "House Committee on Armed Services - Readiness",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM08",
+      "committeeName": "House Committee on Homeland Security - Cybersecurity and Infrastructure Protection",
+      "role": "Chair",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 313,
+    "votesWithParty": 312,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.68051118210862,
+    "attendancePercent": 100,
+    "nominateDim1": 0.332,
+    "nominateDim2": 0.149,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres998-119",
+      "title": "Commending President Trump, his administration, and the brave men and women of the Armed Forces, Intelligence Community, and Justice Department for the remarkable success of \"Operation Absolute Resolve\".",
+      "introducedDate": "2026-01-14",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Armed Services, Intelligence (Permanent Select), and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-14",
+      "congress": 119,
+      "type": "hres",
+      "number": 998,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/998"
+    },
+    {
+      "billId": "hres643-119",
+      "title": "Removing a certain Member from a certain standing committee of the House of Representatives.",
+      "introducedDate": "2025-08-08",
+      "latestAction": "Referred to the House Committee on Ethics.",
+      "latestActionDate": "2025-08-08",
+      "congress": 119,
+      "type": "hres",
+      "number": 643,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/643"
+    },
+    {
+      "billId": "hr3319-119",
+      "title": "Women’s and Family Protection Act of 2025",
+      "introducedDate": "2025-05-09",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-05-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 3319,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3319"
+    },
+    {
+      "billId": "hr1608-119",
+      "title": "Department of Homeland Security Vehicular Terrorism Prevention and Mitigation Act of 2025",
+      "introducedDate": "2025-02-26",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 1608,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1608"
+    },
+    {
+      "billId": "hr1165-119",
+      "title": "Port Crane Security and Inspection Act of 2025",
+      "introducedDate": "2025-02-10",
+      "latestAction": "Referred to the Subcommittee on Transportation and Maritime Security.",
+      "latestActionDate": "2025-02-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1165,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1165"
+    },
+    {
+      "billId": "hr1167-119",
+      "title": "Keep China Out of Solar Energy Act of 2025",
+      "introducedDate": "2025-02-10",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-02-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1167,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1167"
+    },
+    {
+      "billId": "hr1166-119",
+      "title": "Decoupling from Foreign Adversarial Battery Dependence Act",
+      "introducedDate": "2025-02-10",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 1166,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1166"
+    },
+    {
+      "billId": "hr504-119",
+      "title": "Miccosukee Reserved Area Amendments Act",
+      "introducedDate": "2025-01-16",
+      "latestAction": "The Chair directed the Clerk to notify the Senate of the action of the House.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 504,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/504"
+    },
+    {
+      "billId": "hr9730-118",
+      "title": "Detection at Range Technology for Screening of Passengers Act",
+      "introducedDate": "2024-09-20",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2024-09-20",
+      "congress": 118,
+      "type": "hr",
+      "number": 9730,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9730"
+    },
+    {
+      "billId": "hres1403-118",
+      "title": "Recognizing Edmundo González of Venezuela as the winner of the Venezuelan Election which took place on July 28th, 2024 and condemning the Maduro regime.",
+      "introducedDate": "2024-08-02",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2024-08-02",
+      "congress": 118,
+      "type": "hres",
+      "number": 1403,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1403"
+    },
+    {
+      "billId": "hr9102-118",
+      "title": "Prohibiting Student Loan Forgiveness for Antisemites Act",
+      "introducedDate": "2024-07-23",
+      "latestAction": "Referred to the House Committee on Education and the Workforce.",
+      "latestActionDate": "2024-07-23",
+      "congress": 118,
+      "type": "hr",
+      "number": 9102,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9102"
+    },
+    {
+      "billId": "hr9066-118",
+      "title": "Cuba Threat Assessment Act",
+      "introducedDate": "2024-07-18",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2024-07-18",
+      "congress": 118,
+      "type": "hr",
+      "number": 9066,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9066"
+    },
+    {
+      "billId": "hres1313-118",
+      "title": "Condemning the illegitimate regime of Nicolás Maduro in the Bolivarian Republic of Venezuela.",
+      "introducedDate": "2024-06-21",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2024-06-21",
+      "congress": 118,
+      "type": "hres",
+      "number": 1313,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1313"
+    },
+    {
+      "billId": "hr8655-118",
+      "title": "Federal Air Marshal Enhancing Airport Security Act of 2024",
+      "introducedDate": "2024-06-07",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 534.",
+      "latestActionDate": "2024-08-30",
+      "congress": 118,
+      "type": "hr",
+      "number": 8655,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8655"
+    },
+    {
+      "billId": "hr8631-118",
+      "title": "Decoupling from Foreign Adversarial Battery Dependence Act",
+      "introducedDate": "2024-06-05",
+      "latestAction": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 713.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 8631,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8631"
+    },
+    {
+      "billId": "hr8608-118",
+      "title": "SAFE Act",
+      "introducedDate": "2024-06-04",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2024-06-04",
+      "congress": 118,
+      "type": "hr",
+      "number": 8608,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8608"
+    },
+    {
+      "billId": "hr7973-118",
+      "title": "To direct the Secretary of Commerce to establish a grant program to support the restoration of coral reefs in South Florida.",
+      "introducedDate": "2024-04-12",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2024-04-12",
+      "congress": 118,
+      "type": "hr",
+      "number": 7973,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7973"
+    },
+    {
+      "billId": "hr7802-118",
+      "title": "To designate the facility of the United States Postal Service located at 400 Whitehead Street in Key West, Florida, as the \"Jimmy Buffett Post Office Building\".",
+      "introducedDate": "2024-03-22",
+      "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+      "latestActionDate": "2024-03-22",
+      "congress": 118,
+      "type": "hr",
+      "number": 7802,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7802"
+    },
+    {
+      "billId": "hr6299-118",
+      "title": "COOL Online Act",
+      "introducedDate": "2023-11-08",
+      "latestAction": "Referred to the Subcommittee on Trade.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 6299,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6299"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000593",
+    "congressGov": "https://www.congress.gov/member/carlos-gimenez/G000593",
+    "govtrack": "https://www.govtrack.us/congress/members/456809",
+    "house": "https://gimenez.house.gov"
+  }
+}

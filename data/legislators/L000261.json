@@ -1,0 +1,102 @@
+{
+  "bioguideId": "L000261",
+  "ids": {
+    "thomas": "01384",
+    "govtrack": 300066,
+    "opensecrets": "N00001691",
+    "votesmart": 53307,
+    "fec": [
+      "S8MI00158"
+    ],
+    "cspan": 2592,
+    "icpsr": 14709,
+    "wikipedia": "Carl Levin",
+    "ballotpedia": "Carl Levin"
+  },
+  "name": {
+    "first": "Carl",
+    "last": "Levin",
+    "officialFull": "Carl Levin"
+  },
+  "bio": {
+    "birthday": "1934-06-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000261.jpg",
+  "websiteUrl": "http://www.levin.senate.gov",
+  "contactForm": "https://www.levin.senate.gov/contact/email/",
+  "office": "269 Russell Senate Office Building",
+  "phone": "202-224-6221",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "1979-01-15",
+      "end": "1985-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 96
+    },
+    {
+      "type": "sen",
+      "start": "1985-01-03",
+      "end": "1991-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 99
+    },
+    {
+      "type": "sen",
+      "start": "1991-01-03",
+      "end": "1997-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 102
+    },
+    {
+      "type": "sen",
+      "start": "1997-01-07",
+      "end": "2003-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 105
+    },
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "class": 2,
+      "url": "http://levin.senate.gov/",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.levin.senate.gov",
+      "office": "269 Russell Senate Office Building",
+      "phone": "202-224-6221",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000261",
+    "congressGov": "https://www.congress.gov/member/carl-levin/L000261",
+    "govtrack": "https://www.govtrack.us/congress/members/300066"
+  }
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "billId": "s3666-119",
+    "title": "A bill to reauthorize the West Valley demonstration project.",
+    "introducedDate": "2026-01-15",
+    "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources.",
+    "latestActionDate": "2026-01-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3666,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3666"
+  },
+  {
+    "billId": "sconres25-119",
+    "title": "A concurrent resolution recognizing the 15th anniversary of the January 8, 2011, Tucson, Arizona, shooting and honoring the survivors and victims, including former Congresswoman Gabby Giffords, a gun violence survivor and one of the most influential voices of courage in the United States in the fight to end gun violence.",
+    "introducedDate": "2026-01-08",
+    "latestAction": "Referred to the Committee on the Judiciary. (text: CR S118-119)",
+    "latestActionDate": "2026-01-08",
+    "congress": 119,
+    "type": "sconres",
+    "number": 25,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/25"
+  },
+  {
+    "billId": "s3475-119",
+    "title": "A bill to authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.",
+    "introducedDate": "2025-12-15",
+    "latestAction": "Read twice and referred to the Committee on Indian Affairs.",
+    "latestActionDate": "2025-12-15",
+    "congress": 119,
+    "type": "s",
+    "number": 3475,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3475"
+  },
+  {
+    "billId": "s3457-119",
+    "title": "Clean Water Standards for PFAS Act of 2025",
+    "introducedDate": "2025-12-11",
+    "latestAction": "Read twice and referred to the Committee on Environment and Public Works.",
+    "latestActionDate": "2025-12-11",
+    "congress": 119,
+    "type": "s",
+    "number": 3457,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3457"
+  },
+  {
+    "billId": "s3460-119",
+    "title": "PFAS Accountability Act of 2025",
+    "introducedDate": "2025-12-11",
+    "latestAction": "Read twice and referred to the Committee on Environment and Public Works.",
+    "latestActionDate": "2025-12-11",
+    "congress": 119,
+    "type": "s",
+    "number": 3460,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3460"
+  },
+  {
+    "billId": "s3396-119",
+    "title": "Domestic Workers Bill of Rights Act",
+    "introducedDate": "2025-12-09",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2025-12-09",
+    "congress": 119,
+    "type": "s",
+    "number": 3396,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3396"
+  },
+  {
+    "billId": "s3355-119",
+    "title": "National Strategy for Combating Scams Act of 2025",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "s",
+    "number": 3355,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3355"
+  },
+  {
+    "billId": "s3337-119",
+    "title": "Strategic Plan for Aging Act",
+    "introducedDate": "2025-12-03",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2025-12-03",
+    "congress": 119,
+    "type": "s",
+    "number": 3337,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3337"
+  },
+  {
+    "billId": "s3279-119",
+    "title": "John Lewis Every Child Deserves a Family Act",
+    "introducedDate": "2025-11-20",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-11-20",
+    "congress": 119,
+    "type": "s",
+    "number": 3279,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3279"
+  },
+  {
+    "billId": "s2990-119",
+    "title": "Campus Accountability and Safety Act",
+    "introducedDate": "2025-10-08",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2025-10-08",
+    "congress": 119,
+    "type": "s",
+    "number": 2990,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2990"
+  },
+  {
+    "billId": "s2877-119",
+    "title": "No Stock Act",
+    "introducedDate": "2025-09-18",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-09-18",
+    "congress": 119,
+    "type": "s",
+    "number": 2877,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2877"
+  },
+  {
+    "billId": "s2825-119",
+    "title": "Health Access Innovation Act of 2025",
+    "introducedDate": "2025-09-16",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2025-09-16",
+    "congress": 119,
+    "type": "s",
+    "number": 2825,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2825"
+  },
+  {
+    "billId": "s2823-119",
+    "title": "FAMILY Act",
+    "introducedDate": "2025-09-16",
+    "latestAction": "Read twice and referred to the Committee on Finance.",
+    "latestActionDate": "2025-09-16",
+    "congress": 119,
+    "type": "s",
+    "number": 2823,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2823"
+  },
+  {
+    "billId": "s2792-119",
+    "title": "Closing the Meal Gap Act of 2025",
+    "introducedDate": "2025-09-11",
+    "latestAction": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+    "latestActionDate": "2025-09-11",
+    "congress": 119,
+    "type": "s",
+    "number": 2792,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2792"
+  },
+  {
+    "billId": "s2734-119",
+    "title": "9/11 Memorial and Museum Act",
+    "introducedDate": "2025-09-08",
+    "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+    "latestActionDate": "2025-09-08",
+    "congress": 119,
+    "type": "s",
+    "number": 2734,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2734"
+  },
+  {
+    "billId": "s2703-119",
+    "title": "Protecting Older Americans Act of 2025",
+    "introducedDate": "2025-09-03",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-09-03",
+    "congress": 119,
+    "type": "s",
+    "number": 2703,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2703"
+  }
+]

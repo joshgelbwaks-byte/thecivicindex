@@ -1,0 +1,224 @@
+{
+  "bioguideId": "O000175",
+  "ids": {
+    "govtrack": 456939,
+    "opensecrets": "N00050943",
+    "votesmart": 48673,
+    "fec": [
+      "H2TN05446"
+    ],
+    "wikipedia": "Andy Ogles",
+    "ballotpedia": "Andy Ogles"
+  },
+  "name": {
+    "first": "Andrew",
+    "last": "Ogles",
+    "suffix": "IV",
+    "officialFull": "Andrew Ogles"
+  },
+  "bio": {
+    "birthday": "1971-06-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/O/O000175.jpg",
+  "websiteUrl": "https://ogles.house.gov",
+  "office": "151 Cannon House Office Building",
+  "phone": "202-225-4311",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://ogles.house.gov",
+      "office": "151 Cannon House Office Building",
+      "phone": "202-225-4311",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://ogles.house.gov",
+      "office": "151 Cannon House Office Building",
+      "phone": "202-225-4311",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM09",
+      "committeeName": "House Committee on Homeland Security - Oversight, Investigations, and Accountability",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM11",
+      "committeeName": "House Committee on Homeland Security - Border Security and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM08",
+      "committeeName": "House Committee on Homeland Security - Cybersecurity and Infrastructure Protection",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA09",
+      "committeeName": "House Committee on Financial Services - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA10",
+      "committeeName": "House Committee on Financial Services - National Security, Illicit Finance, and International Financial Institutions",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA16",
+      "committeeName": "House Committee on Financial Services - Capital Markets",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 334,
+    "votesWithParty": 325,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.30538922155688,
+    "attendancePercent": 100,
+    "nominateDim1": 0.776,
+    "nominateDim2": -0.364,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6808-119",
+      "title": "To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the \"Pharmacist's Mate First Class John Harlan Willis Post Office Building\".",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6808,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6808"
+    },
+    {
+      "billId": "hr6695-119",
+      "title": "Charlie Kirk Act",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6695,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6695"
+    },
+    {
+      "billId": "hr6278-119",
+      "title": "To award a Congressional Gold Medal to Charles ''Charlie'' Kirk, in recognition of his unwavering dedication to the American Spirit, even to the point of death at the hand of a terrorist.",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6278,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6278"
+    },
+    {
+      "billId": "hr5207-119",
+      "title": "Capital Emergency Control Act of 2025",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5207,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5207"
+    },
+    {
+      "billId": "hr5118-119",
+      "title": "Protecting Law Enforcement from Doxxing Act",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5118,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5118"
+    },
+    {
+      "billId": "hr5078-119",
+      "title": "PILLAR Act",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5078,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5078"
+    },
+    {
+      "billId": "hr3782-119",
+      "title": "To prohibit the Federal Government from using facial recognition technology as a means of identity verification, and for other purposes.",
+      "introducedDate": "2025-06-05",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3782,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3782"
+    },
+    {
+      "billId": "hr3693-119",
+      "title": "To prohibit the Federal Government from establishing or maintaining a database that contains data collected through, or facilitates, the biometric identity verification of a citizen of the United States, and for other purposes.",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 3693,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3693"
+    },
+    {
+      "billId": "hr3461-119",
+      "title": "Confronting CCP Human Rights Abusers Act",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3461,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3461"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/O000175",
+    "congressGov": "https://www.congress.gov/member/andrew-ogles/O000175",
+    "govtrack": "https://www.govtrack.us/congress/members/456939",
+    "house": "https://ogles.house.gov"
+  }
+}

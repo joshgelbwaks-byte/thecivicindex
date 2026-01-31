@@ -1,0 +1,111 @@
+{
+  "bioguideId": "F000461",
+  "ids": {
+    "thomas": "02065",
+    "govtrack": 412480,
+    "opensecrets": "N00031545",
+    "votesmart": 116906,
+    "fec": [
+      "H0TX17104"
+    ],
+    "cspan": 623540,
+    "icpsr": 21182,
+    "wikipedia": "Bill Flores"
+  },
+  "name": {
+    "first": "Bill",
+    "last": "Flores",
+    "officialFull": "Bill Flores"
+  },
+  "bio": {
+    "birthday": "1954-02-25",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000461.jpg",
+  "websiteUrl": "https://flores.house.gov",
+  "office": "2228 Rayburn House Office Building",
+  "phone": "202-225-6105",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 17,
+      "url": "http://flores.house.gov/",
+      "office": "1505 Longworth House Office Building",
+      "phone": "202-225-6105",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 17,
+      "url": "http://flores.house.gov",
+      "office": "1030 Longworth House Office Building",
+      "phone": "202-225-6105",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 17,
+      "url": "http://flores.house.gov",
+      "office": "1030 Longworth House Office Building",
+      "phone": "202-225-6105",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 17,
+      "url": "https://flores.house.gov",
+      "office": "2440 Rayburn House Office Building",
+      "phone": "202-225-6105",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 17,
+      "url": "https://flores.house.gov",
+      "office": "2228 Rayburn House Office Building",
+      "phone": "202-225-6105",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 783,
+    "votesWithParty": 743,
+    "votesAgainstParty": 40,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.89144316730524,
+    "attendancePercent": 100,
+    "nominateDim1": 0.572,
+    "nominateDim2": 0.293,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000461",
+    "congressGov": "https://www.congress.gov/member/bill-flores/F000461",
+    "govtrack": "https://www.govtrack.us/congress/members/412480"
+  }
+}

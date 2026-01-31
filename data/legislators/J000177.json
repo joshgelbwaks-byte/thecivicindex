@@ -1,0 +1,122 @@
+{
+  "bioguideId": "J000177",
+  "ids": {
+    "thomas": "00604",
+    "govtrack": 300058,
+    "opensecrets": "N00010084",
+    "votesmart": 27067,
+    "fec": [
+      "S6SD00051",
+      "H6SD00044"
+    ],
+    "cspan": 2545,
+    "icpsr": 15425,
+    "wikipedia": "Tim Johnson (South Dakota politician)",
+    "ballotpedia": "Tim Johnson, South Dakota"
+  },
+  "name": {
+    "first": "Tim",
+    "middle": "P.",
+    "last": "Johnson",
+    "officialFull": "Tim Johnson"
+  },
+  "bio": {
+    "birthday": "1946-12-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000177.jpg",
+  "websiteUrl": "http://www.johnson.senate.gov",
+  "contactForm": "http://www.johnson.senate.gov/public/index.cfm?p=ContactForm",
+  "office": "136 Hart Senate Office Building",
+  "phone": "202-224-5842",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "district": 0,
+      "congress": 104
+    },
+    {
+      "type": "sen",
+      "start": "1997-01-07",
+      "end": "2003-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "class": 2,
+      "congress": 105
+    },
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "class": 2,
+      "url": "http://johnson.senate.gov/",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "SD",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.johnson.senate.gov",
+      "office": "136 Hart Senate Office Building",
+      "phone": "202-224-5842",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000177",
+    "congressGov": "https://www.congress.gov/member/tim-johnson/J000177",
+    "govtrack": "https://www.govtrack.us/congress/members/300058"
+  }
+}

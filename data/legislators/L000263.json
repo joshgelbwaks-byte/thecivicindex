@@ -1,0 +1,231 @@
+{
+  "bioguideId": "L000263",
+  "ids": {
+    "thomas": "00683",
+    "govtrack": 400238,
+    "opensecrets": "N00003950",
+    "votesmart": 26918,
+    "fec": [
+      "H2MI17023"
+    ],
+    "cspan": 251,
+    "icpsr": 15033,
+    "wikipedia": "Sander Levin",
+    "ballotpedia": "Sander Levin"
+  },
+  "name": {
+    "first": "Sander",
+    "middle": "M.",
+    "last": "Levin",
+    "officialFull": "Sander M. Levin"
+  },
+  "bio": {
+    "birthday": "1931-09-06",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000263.jpg",
+  "websiteUrl": "https://levin.house.gov",
+  "office": "1236 Longworth House Office Building",
+  "phone": "202-225-4961",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 17,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 17,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 17,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 17,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 17,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://www.house.gov/levin",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://www.house.gov/levin",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://www.house.gov/levin",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://www.house.gov/levin",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://www.house.gov/levin",
+      "office": "1236 Longworth House Office Building",
+      "phone": "202-225-4961",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 9,
+      "url": "http://levin.house.gov",
+      "office": "1236 Longworth House Office Building",
+      "phone": "202-225-4961",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 9,
+      "url": "http://levin.house.gov",
+      "office": "1236 Longworth House Office Building",
+      "phone": "202-225-4961",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 9,
+      "url": "https://levin.house.gov",
+      "office": "1236 Longworth House Office Building",
+      "phone": "202-225-4961",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 955,
+    "votesWithParty": 924,
+    "votesAgainstParty": 31,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.75392670157068,
+    "attendancePercent": 100,
+    "nominateDim1": -0.379,
+    "nominateDim2": -0.091,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000263",
+    "congressGov": "https://www.congress.gov/member/sander-levin/L000263",
+    "govtrack": "https://www.govtrack.us/congress/members/400238"
+  }
+}

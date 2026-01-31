@@ -1,0 +1,143 @@
+{
+  "bioguideId": "S001231",
+  "ids": {
+    "govtrack": 456974,
+    "opensecrets": "N00052195",
+    "fec": [
+      "H4CA12154"
+    ],
+    "wikipedia": "Lateefah Simon"
+  },
+  "name": {
+    "first": "Lateefah",
+    "middle": "Aaliyah",
+    "last": "Simon",
+    "officialFull": "Lateefah Simon"
+  },
+  "bio": {
+    "birthday": "1977-01-29",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001231.jpg",
+  "websiteUrl": "https://simon.house.gov",
+  "office": "1023 Longworth House Office Building",
+  "phone": "202-225-2661",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 12,
+      "url": "https://simon.house.gov",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-2661",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM22",
+      "committeeName": "House Committee on Small Business - Innovation, Entrepreneurship, and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM24",
+      "committeeName": "House Committee on Small Business - Oversight, Investigations, and Regulations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO33",
+      "committeeName": "House Committee on Oversight and Government Reform - Federal Law Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO27",
+      "committeeName": "House Committee on Oversight and Government Reform - Health Care and Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 338,
+    "votesWithParty": 329,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.33727810650888,
+    "attendancePercent": 100,
+    "nominateDim1": -0.604,
+    "nominateDim2": -0.325,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7298-119",
+      "title": "To amend the Federal Public Transportation Act of 2012 to alter project eligibility for the transit-oriented development planning grant program, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7298,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7298"
+    },
+    {
+      "billId": "hr6069-119",
+      "title": "RIDER Safety Act",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6069,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6069"
+    },
+    {
+      "billId": "hr5096-119",
+      "title": "Disability and Age in Jury Service Nondiscrimination Act",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 5096,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5096"
+    },
+    {
+      "billId": "hr3736-119",
+      "title": "The Small Business Representation in Contracting Rulemaking Act",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Small Business, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 3736,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3736"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001231",
+    "congressGov": "https://www.congress.gov/member/lateefah-simon/S001231",
+    "govtrack": "https://www.govtrack.us/congress/members/456974",
+    "house": "https://simon.house.gov"
+  }
+}

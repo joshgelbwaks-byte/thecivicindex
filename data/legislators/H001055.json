@@ -1,0 +1,90 @@
+{
+  "bioguideId": "H001055",
+  "ids": {
+    "thomas": "02040",
+    "govtrack": 412446,
+    "opensecrets": "N00031244",
+    "votesmart": 44082,
+    "fec": [
+      "H0NV03058"
+    ],
+    "cspan": 62662,
+    "icpsr": 21151,
+    "wikipedia": "Joe Heck",
+    "ballotpedia": "Joe Heck"
+  },
+  "name": {
+    "first": "Joseph",
+    "middle": "J.",
+    "last": "Heck",
+    "officialFull": "Joseph J. Heck"
+  },
+  "bio": {
+    "birthday": "1961-10-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001055.jpg",
+  "websiteUrl": "https://heck.house.gov",
+  "contactForm": "https://heck.house.gov/contact-me",
+  "office": "132 Cannon House Office Building",
+  "phone": "202-225-3252",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NV",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://heck.house.gov/",
+      "office": "132 Cannon House Office Building",
+      "phone": "202-225-3252",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NV",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://heck.house.gov",
+      "office": "132 Cannon House Office Building",
+      "phone": "202-225-3252",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NV",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://heck.house.gov",
+      "office": "132 Cannon House Office Building",
+      "phone": "202-225-3252",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1074,
+    "votesWithParty": 991,
+    "votesAgainstParty": 83,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.27188081936686,
+    "attendancePercent": 100,
+    "nominateDim1": 0.324,
+    "nominateDim2": 0.014,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001055",
+    "congressGov": "https://www.congress.gov/member/joseph-heck/H001055",
+    "govtrack": "https://www.govtrack.us/congress/members/412446"
+  }
+}

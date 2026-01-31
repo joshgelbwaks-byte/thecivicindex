@@ -1,0 +1,88 @@
+{
+  "bioguideId": "H001073",
+  "ids": {
+    "thomas": "02269",
+    "govtrack": 412654,
+    "opensecrets": "N00031417",
+    "votesmart": 116911,
+    "fec": [
+      "H0TX23086"
+    ],
+    "cspan": 95176,
+    "icpsr": 21550,
+    "wikipedia": "Will Hurd",
+    "ballotpedia": "Will Hurd"
+  },
+  "name": {
+    "first": "Will",
+    "last": "Hurd",
+    "officialFull": "Will Hurd"
+  },
+  "bio": {
+    "birthday": "1977-08-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001073.jpg",
+  "websiteUrl": "https://hurd.house.gov",
+  "office": "317 Cannon House Office Building",
+  "phone": "202-225-4511",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://hurd.house.gov",
+      "office": "317 Cannon House Office Building",
+      "phone": "202-225-4511",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://hurd.house.gov",
+      "office": "317 Cannon House Office Building",
+      "phone": "202-225-4511",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 23,
+      "url": "https://hurd.house.gov",
+      "office": "317 Cannon House Office Building",
+      "phone": "202-225-4511",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 797,
+    "votesWithParty": 720,
+    "votesAgainstParty": 77,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.3387703889586,
+    "attendancePercent": 100,
+    "nominateDim1": 0.287,
+    "nominateDim2": 0.228,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001073",
+    "congressGov": "https://www.congress.gov/member/will-hurd/H001073",
+    "govtrack": "https://www.govtrack.us/congress/members/412654"
+  }
+}

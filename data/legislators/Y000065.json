@@ -1,0 +1,101 @@
+{
+  "bioguideId": "Y000065",
+  "ids": {
+    "thomas": "02115",
+    "govtrack": 412525,
+    "opensecrets": "N00033220",
+    "votesmart": 137622,
+    "fec": [
+      "H2FL06109"
+    ],
+    "cspan": 63943,
+    "icpsr": 21317,
+    "wikipedia": "Ted Yoho",
+    "ballotpedia": "Ted Yoho"
+  },
+  "name": {
+    "first": "Ted",
+    "middle": "S.",
+    "last": "Yoho",
+    "officialFull": "Ted S. Yoho"
+  },
+  "bio": {
+    "birthday": "1955-04-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Y/Y000065.jpg",
+  "websiteUrl": "https://yoho.house.gov",
+  "office": "1730 Longworth House Office Building",
+  "phone": "202-225-5744",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://yoho.house.gov",
+      "office": "511 Cannon House Office Building",
+      "phone": "202-225-5744",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://yoho.house.gov",
+      "office": "511 Cannon House Office Building",
+      "phone": "202-225-5744",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://yoho.house.gov",
+      "office": "511 Cannon House Office Building",
+      "phone": "202-225-5744",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://yoho.house.gov",
+      "office": "1730 Longworth House Office Building",
+      "phone": "202-225-5744",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 722,
+    "votesWithParty": 665,
+    "votesAgainstParty": 57,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.10526315789474,
+    "attendancePercent": 100,
+    "nominateDim1": 0.704,
+    "nominateDim2": -0.365,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Y000065",
+    "congressGov": "https://www.congress.gov/member/ted-yoho/Y000065",
+    "govtrack": "https://www.govtrack.us/congress/members/412525"
+  }
+}

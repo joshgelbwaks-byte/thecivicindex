@@ -1,0 +1,87 @@
+{
+  "bioguideId": "S001209",
+  "ids": {
+    "govtrack": 412833,
+    "opensecrets": "N00041418",
+    "votesmart": 179682,
+    "fec": [
+      "H8VA07094"
+    ],
+    "icpsr": 21966,
+    "wikipedia": "Abigail Spanberger",
+    "ballotpedia": "Abigail Spanberger"
+  },
+  "name": {
+    "first": "Abigail",
+    "middle": "Davis",
+    "last": "Spanberger",
+    "officialFull": "Abigail Davis Spanberger"
+  },
+  "bio": {
+    "birthday": "1979-08-07",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001209.jpg",
+  "websiteUrl": "https://spanberger.house.gov",
+  "office": "562 Cannon House Office Building",
+  "phone": "202-225-2815",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://spanberger.house.gov",
+      "office": "1239 Longworth House Office Building",
+      "phone": "202-225-2815",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://spanberger.house.gov",
+      "office": "1431 Longworth House Office Building",
+      "phone": "202-225-2815",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://spanberger.house.gov",
+      "office": "562 Cannon House Office Building",
+      "phone": "202-225-2815",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1109,
+    "votesWithParty": 1074,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.84400360685302,
+    "attendancePercent": 100,
+    "nominateDim1": -0.196,
+    "nominateDim2": 0.3,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001209",
+    "congressGov": "https://www.congress.gov/member/abigail-spanberger/S001209",
+    "govtrack": "https://www.govtrack.us/congress/members/412833"
+  }
+}

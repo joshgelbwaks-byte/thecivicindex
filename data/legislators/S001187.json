@@ -1,0 +1,124 @@
+{
+  "bioguideId": "S001187",
+  "ids": {
+    "thomas": "02047",
+    "govtrack": 412461,
+    "opensecrets": "N00029574",
+    "votesmart": 45333,
+    "fec": [
+      "H8OH15076"
+    ],
+    "cspan": 62320,
+    "icpsr": 21163,
+    "wikipedia": "Steve Stivers",
+    "ballotpedia": "Steve Stivers"
+  },
+  "name": {
+    "first": "Steve",
+    "last": "Stivers",
+    "officialFull": "Steve Stivers"
+  },
+  "bio": {
+    "birthday": "1965-03-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001187.jpg",
+  "websiteUrl": "https://stivers.house.gov",
+  "office": "2234 Rayburn House Office Building",
+  "phone": "202-225-2015",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://stivers.house.gov/",
+      "office": "1007 Longworth House Office Building",
+      "phone": "202-225-2015",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://stivers.house.gov",
+      "office": "1022 Longworth House Office Building",
+      "phone": "202-225-2015",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://stivers.house.gov",
+      "office": "1022 Longworth House Office Building",
+      "phone": "202-225-2015",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://stivers.house.gov",
+      "office": "1022 Longworth House Office Building",
+      "phone": "202-225-2015",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://stivers.house.gov",
+      "office": "2234 Rayburn House Office Building",
+      "phone": "202-225-2015",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2021-05-16",
+      "state": "OH",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://stivers.house.gov",
+      "office": "2234 Rayburn House Office Building",
+      "phone": "202-225-2015",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 117,
+    "votesWithParty": 110,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.01709401709401,
+    "attendancePercent": 100,
+    "nominateDim1": 0.3,
+    "nominateDim2": 0.269,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001187",
+    "congressGov": "https://www.congress.gov/member/steve-stivers/S001187",
+    "govtrack": "https://www.govtrack.us/congress/members/412461"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "bioguideId": "D000355",
+  "ids": {
+    "thomas": "00299",
+    "govtrack": 400110,
+    "opensecrets": "N00001783",
+    "votesmart": 26917,
+    "fec": [
+      "H6MI16034"
+    ],
+    "cspan": 470,
+    "icpsr": 2605,
+    "wikipedia": "John Dingell",
+    "ballotpedia": "John D. Dingell"
+  },
+  "name": {
+    "first": "John",
+    "middle": "D.",
+    "last": "Dingell",
+    "officialFull": "John D. Dingell"
+  },
+  "bio": {
+    "birthday": "1926-07-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000355.jpg",
+  "websiteUrl": "http://dingell.house.gov",
+  "contactForm": "https://dingell.house.gov/contact-me/email-me",
+  "office": "2328 Rayburn House Office Building",
+  "phone": "202-225-4071",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1955-01-05",
+      "end": "1957-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "congress": 84
+    },
+    {
+      "type": "rep",
+      "start": "1957-01-03",
+      "end": "1959-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "congress": 85
+    },
+    {
+      "type": "rep",
+      "start": "1959-01-07",
+      "end": "1961-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "congress": 86
+    },
+    {
+      "type": "rep",
+      "start": "1961-01-03",
+      "end": "1963-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "congress": 87
+    },
+    {
+      "type": "rep",
+      "start": "1963-01-09",
+      "end": "1965-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "congress": 88
+    },
+    {
+      "type": "rep",
+      "start": "1965-01-04",
+      "end": "1967-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 89
+    },
+    {
+      "type": "rep",
+      "start": "1967-01-10",
+      "end": "1969-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 90
+    },
+    {
+      "type": "rep",
+      "start": "1969-01-03",
+      "end": "1971-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 91
+    },
+    {
+      "type": "rep",
+      "start": "1971-01-21",
+      "end": "1973-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 92
+    },
+    {
+      "type": "rep",
+      "start": "1973-01-03",
+      "end": "1975-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 93
+    },
+    {
+      "type": "rep",
+      "start": "1975-01-14",
+      "end": "1977-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 94
+    },
+    {
+      "type": "rep",
+      "start": "1977-01-04",
+      "end": "1979-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 95
+    },
+    {
+      "type": "rep",
+      "start": "1979-01-15",
+      "end": "1981-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 96
+    },
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 16,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/dingell",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/dingell",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/dingell",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/dingell",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 15,
+      "url": "http://www.house.gov/dingell",
+      "office": "2328 Rayburn House Office Building",
+      "phone": "202-225-4071",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 12,
+      "url": "http://dingell.house.gov",
+      "office": "2328 Rayburn House Office Building",
+      "phone": "202-225-4071",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000355",
+    "congressGov": "https://www.congress.gov/member/john-dingell/D000355",
+    "govtrack": "https://www.govtrack.us/congress/members/400110"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "bioguideId": "H001099",
+  "ids": {
+    "govtrack": 456986,
+    "opensecrets": "N00033076",
+    "fec": [
+      "H4FL08168"
+    ],
+    "wikipedia": "Mike Haridopolos"
+  },
+  "name": {
+    "first": "Mike",
+    "middle": "John",
+    "last": "Haridopolos",
+    "officialFull": "Mike Haridopolos"
+  },
+  "bio": {
+    "birthday": "1970-03-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001099.jpg",
+  "websiteUrl": "https://haridopolos.house.gov",
+  "office": "1039 Longworth House Office Building",
+  "phone": "202-225-3671",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://haridopolos.house.gov",
+      "office": "1039 Longworth House Office Building",
+      "phone": "202-225-3671",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA09",
+      "committeeName": "House Committee on Financial Services - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA21",
+      "committeeName": "House Committee on Financial Services - Digital Assets, Financial Technology, and Artificial Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY16",
+      "committeeName": "House Committee on Science, Space, and Technology - Space and Aeronautics",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA16",
+      "committeeName": "House Committee on Financial Services - Capital Markets",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 342,
+    "votesWithParty": 333,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.36842105263158,
+    "attendancePercent": 100,
+    "nominateDim1": 0.42,
+    "nominateDim2": 0.074,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr4091-119",
+      "title": "LEDGER Act",
+      "introducedDate": "2025-06-24",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 4091,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4091"
+    },
+    {
+      "billId": "hr3343-119",
+      "title": "Greenlighting Growth Act",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 3343,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3343"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001099",
+    "congressGov": "https://www.congress.gov/member/mike-haridopolos/H001099",
+    "govtrack": "https://www.govtrack.us/congress/members/456986",
+    "house": "https://haridopolos.house.gov"
+  }
+}

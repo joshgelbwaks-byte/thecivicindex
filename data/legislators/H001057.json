@@ -1,0 +1,89 @@
+{
+  "bioguideId": "H001057",
+  "ids": {
+    "thomas": "02020",
+    "govtrack": 412429,
+    "opensecrets": "N00027649",
+    "votesmart": 12571,
+    "fec": [
+      "H6KS01146"
+    ],
+    "cspan": 86444,
+    "icpsr": 21134,
+    "wikipedia": "Tim Huelskamp",
+    "ballotpedia": "Tim Huelskamp"
+  },
+  "name": {
+    "first": "Tim",
+    "last": "Huelskamp",
+    "officialFull": "Tim Huelskamp"
+  },
+  "bio": {
+    "birthday": "1968-11-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001057.jpg",
+  "websiteUrl": "http://huelskamp.house.gov",
+  "contactForm": "https://huelskamp.house.gov/contact/email-me",
+  "office": "1110 Longworth House Office Building",
+  "phone": "202-225-2715",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://huelskamp.house.gov/",
+      "office": "126 Cannon House Office Building",
+      "phone": "202-225-2715",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://huelskamp.house.gov",
+      "office": "129 Cannon House Office Building",
+      "phone": "202-225-2715",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://huelskamp.house.gov",
+      "office": "1110 Longworth House Office Building",
+      "phone": "202-225-2715",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1103,
+    "votesWithParty": 1034,
+    "votesAgainstParty": 69,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.74433363553943,
+    "attendancePercent": 100,
+    "nominateDim1": 0.744,
+    "nominateDim2": -0.466,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001057",
+    "congressGov": "https://www.congress.gov/member/tim-huelskamp/H001057",
+    "govtrack": "https://www.govtrack.us/congress/members/412429"
+  }
+}

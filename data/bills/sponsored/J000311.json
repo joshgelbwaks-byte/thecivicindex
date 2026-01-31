@@ -1,0 +1,57 @@
+[
+  {
+    "billId": "hr6330-119",
+    "title": "Federal Relocation Payment Improvement Act",
+    "introducedDate": "2025-12-01",
+    "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 37 - 6.",
+    "latestActionDate": "2025-12-02",
+    "congress": 119,
+    "type": "hr",
+    "number": 6330,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6330"
+  },
+  {
+    "billId": "hres668-119",
+    "title": "Directing the Committee on Oversight and Government Reform to continue its ongoing investigation into the possible mismanagement of the Federal government's investigation of Mr. Jeffrey Epstein and Ms. Ghislaine Maxwell, and for other purposes.",
+    "introducedDate": "2025-09-02",
+    "latestAction": "Pursuant to the provisions of H. Res. 672, H. Res. 668 is considered passed House. (consideration: CR H3780; text: CR H3780)",
+    "latestActionDate": "2025-09-03",
+    "congress": 119,
+    "type": "hres",
+    "number": 668,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/668"
+  },
+  {
+    "billId": "hr4624-119",
+    "title": "Muhammad Ali American Boxing Revival Act",
+    "introducedDate": "2025-07-23",
+    "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 30 - 4.",
+    "latestActionDate": "2026-01-21",
+    "congress": 119,
+    "type": "hr",
+    "number": 4624,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
+  },
+  {
+    "billId": "hres580-119",
+    "title": "Providing for consideration of the bill (H.R. 4016) making appropriations for the Department of Defense for the fiscal year ending September 30, 2026, and for other purposes; providing for consideration of the bill (H.R. 3633) to provide for a system of regulation of the offer and sale of digital commodities by the Securities and Exchange Commission and the Commodity Futures Trading Commission, and for other purposes; providing for consideration of the bill (H.R. 1919) to amend the Federal Reserve Act to prohibit the Federal reserve banks from offering certain products or services directly to an individual, to prohibit the use of central bank digital currency for monetary policy, and for other purposes; providing for consideration of the bill (S. 1582) to provide for the regulation of payment stablecoins, and for other purposes; and waiving a requirement of clause 6(a) of rule XIII with respect to consideration of certain resolutions reported from the Committee on Rules.",
+    "introducedDate": "2025-07-15",
+    "latestAction": "On agreeing to the resolution Agreed to by recorded vote: 217 - 212 (Roll no. 198).",
+    "latestActionDate": "2025-07-16",
+    "congress": 119,
+    "type": "hres",
+    "number": 580,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/580"
+  },
+  {
+    "billId": "hr3148-119",
+    "title": "SALUTE Act",
+    "introducedDate": "2025-05-01",
+    "latestAction": "Referred to the House Committee on Armed Services.",
+    "latestActionDate": "2025-05-01",
+    "congress": 119,
+    "type": "hr",
+    "number": 3148,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3148"
+  }
+]

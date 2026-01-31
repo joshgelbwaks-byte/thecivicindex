@@ -1,0 +1,101 @@
+{
+  "bioguideId": "Z000017",
+  "ids": {
+    "thomas": "02261",
+    "govtrack": 412646,
+    "opensecrets": "N00029404",
+    "votesmart": 110252,
+    "fec": [
+      "H8NY01148"
+    ],
+    "cspan": 61616,
+    "icpsr": 21539,
+    "wikipedia": "Lee Zeldin",
+    "ballotpedia": "Lee Zeldin"
+  },
+  "name": {
+    "first": "Lee",
+    "middle": "M.",
+    "last": "Zeldin",
+    "officialFull": "Lee M. Zeldin"
+  },
+  "bio": {
+    "birthday": "1980-01-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Z/Z000017.jpg",
+  "websiteUrl": "https://zeldin.house.gov",
+  "office": "2441 Rayburn House Office Building",
+  "phone": "202-225-3826",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://zeldin.house.gov",
+      "office": "1517 Longworth House Office Building",
+      "phone": "202-225-3826",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://zeldin.house.gov",
+      "office": "1517 Longworth House Office Building",
+      "phone": "202-225-3826",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://zeldin.house.gov",
+      "office": "2441 Rayburn House Office Building",
+      "phone": "202-225-3826",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://zeldin.house.gov",
+      "office": "2441 Rayburn House Office Building",
+      "phone": "202-225-3826",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 734,
+    "votesWithParty": 694,
+    "votesAgainstParty": 40,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.55040871934605,
+    "attendancePercent": 100,
+    "nominateDim1": 0.397,
+    "nominateDim2": -0.129,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Z000017",
+    "congressGov": "https://www.congress.gov/member/lee-zeldin/Z000017",
+    "govtrack": "https://www.govtrack.us/congress/members/412646"
+  }
+}

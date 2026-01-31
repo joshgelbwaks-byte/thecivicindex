@@ -1,0 +1,90 @@
+{
+  "bioguideId": "R000587",
+  "ids": {
+    "thomas": "02073",
+    "govtrack": 412489,
+    "opensecrets": "N00030968",
+    "votesmart": 126240,
+    "fec": [
+      "H0WI08075"
+    ],
+    "cspan": 62776,
+    "icpsr": 21190,
+    "wikipedia": "Reid Ribble",
+    "ballotpedia": "Reid Ribble"
+  },
+  "name": {
+    "first": "Reid",
+    "middle": "J.",
+    "last": "Ribble",
+    "officialFull": "Reid J. Ribble"
+  },
+  "bio": {
+    "birthday": "1956-04-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000587.jpg",
+  "websiteUrl": "http://ribble.house.gov",
+  "contactForm": "https://ribble.house.gov/contact-me/email-me",
+  "office": "1513 Longworth House Office Building",
+  "phone": "202-225-5665",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://ribble.house.gov/",
+      "office": "1513 Longworth House Office Building",
+      "phone": "202-225-5665",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://ribble.house.gov",
+      "office": "1513 Longworth House Office Building",
+      "phone": "202-225-5665",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://ribble.house.gov",
+      "office": "1513 Longworth House Office Building",
+      "phone": "202-225-5665",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1099,
+    "votesWithParty": 1015,
+    "votesAgainstParty": 84,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.35668789808918,
+    "attendancePercent": 100,
+    "nominateDim1": 0.603,
+    "nominateDim2": -0.333,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000587",
+    "congressGov": "https://www.congress.gov/member/reid-ribble/R000587",
+    "govtrack": "https://www.govtrack.us/congress/members/412489"
+  }
+}

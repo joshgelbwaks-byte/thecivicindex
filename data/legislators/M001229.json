@@ -1,0 +1,228 @@
+{
+  "bioguideId": "M001229",
+  "ids": {
+    "govtrack": 456962,
+    "opensecrets": "N00055172",
+    "votesmart": 186801,
+    "fec": [
+      "H4NJ10176"
+    ],
+    "wikipedia": "LaMonica McIver",
+    "ballotpedia": "LaMonica McIver"
+  },
+  "name": {
+    "first": "LaMonica",
+    "last": "McIver",
+    "officialFull": "LaMonica McIver"
+  },
+  "bio": {
+    "birthday": "1986-06-20",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001229.jpg",
+  "websiteUrl": "https://mciver.house.gov",
+  "office": "426 Cannon House Office Building",
+  "phone": "202-225-3436",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2024-09-18",
+      "end": "2025-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://mciver.house.gov",
+      "office": "106 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://mciver.house.gov",
+      "office": "426 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM22",
+      "committeeName": "House Committee on Small Business - Innovation, Entrepreneurship, and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM24",
+      "committeeName": "House Committee on Small Business - Oversight, Investigations, and Regulations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM27",
+      "committeeName": "House Committee on Small Business - Economic Growth, Tax, and Capital Access",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM07",
+      "committeeName": "House Committee on Homeland Security - Transportation and Maritime Security",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM08",
+      "committeeName": "House Committee on Homeland Security - Cybersecurity and Infrastructure Protection",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 344,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.42196531791907,
+    "attendancePercent": 100,
+    "nominateDim1": -0.557,
+    "nominateDim2": -0.188,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6803-119",
+      "title": "To designate Newark Penn Station in Newark, New Jersey as the \"Donald M. Payne, Jr. Transit Center at Newark Penn Station\".",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6803,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6803"
+    },
+    {
+      "billId": "hr6758-119",
+      "title": "UPLIFT Act",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6758,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6758"
+    },
+    {
+      "billId": "hr5778-119",
+      "title": "Improving SBA Engagement on Employee Ownership Act",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 358.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5778,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5778"
+    },
+    {
+      "billId": "hr5717-119",
+      "title": "To designate the facility of the United States Postal Service located at 514 Frelinghuysen Avenue in Newark, New Jersey, as the \"Mildred Joyce Coleman Crump Post Office Building\".",
+      "introducedDate": "2025-10-08",
+      "latestAction": "Committee Consideration and Mark-up Session Held",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 5717,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5717"
+    },
+    {
+      "billId": "hres578-119",
+      "title": "Honoring the memory of the victims of the 1967 Newark riots and acknowledging the enduring impact on the Newark community.",
+      "introducedDate": "2025-07-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-14",
+      "congress": 119,
+      "type": "hres",
+      "number": 578,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/578"
+    },
+    {
+      "billId": "hr2948-119",
+      "title": "Safer Neighborhoods Gun Buyback Act of 2025",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2948,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2948"
+    },
+    {
+      "billId": "hr1835-119",
+      "title": "MERIT Act",
+      "introducedDate": "2025-03-04",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 1835,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1835"
+    },
+    {
+      "billId": "hr793-119",
+      "title": "SNAP Benefits Fairness Act of 2025",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
+      "latestActionDate": "2025-02-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 793,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/793"
+    },
+    {
+      "billId": "hr307-119",
+      "title": "ARC Act of 2025",
+      "introducedDate": "2025-01-09",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H122)",
+      "latestActionDate": "2025-01-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 307,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/307"
+    },
+    {
+      "billId": "hr10322-118",
+      "title": "DHS Better Ballistic Body Armor Act",
+      "introducedDate": "2024-12-06",
+      "latestAction": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "latestActionDate": "2024-12-06",
+      "congress": 118,
+      "type": "hr",
+      "number": 10322,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10322"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001229",
+    "congressGov": "https://www.congress.gov/member/lamonica-mciver/M001229",
+    "govtrack": "https://www.govtrack.us/congress/members/456962",
+    "house": "https://mciver.house.gov"
+  }
+}

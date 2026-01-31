@@ -1,0 +1,253 @@
+{
+  "bioguideId": "M001241",
+  "ids": {
+    "govtrack": 456981,
+    "opensecrets": "N00040866",
+    "fec": [
+      "H4CA47085"
+    ],
+    "wikipedia": "Dave Min"
+  },
+  "name": {
+    "first": "Dave",
+    "middle": "Kunnghee",
+    "last": "Min",
+    "officialFull": "Dave Min"
+  },
+  "bio": {
+    "birthday": "1976-03-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001241.jpg",
+  "websiteUrl": "https://min.house.gov",
+  "office": "1034 Longworth House Office Building",
+  "phone": "202-225-5611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 47,
+      "url": "https://min.house.gov",
+      "office": "1034 Longworth House Office Building",
+      "phone": "202-225-5611",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "JSEC",
+      "committeeName": "Joint Economic Committee",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII06",
+      "committeeName": "House Committee on Natural Resources - Energy and Mineral Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII13",
+      "committeeName": "House Committee on Natural Resources - Water, Wildlife and Fisheries",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO05",
+      "committeeName": "House Committee on Oversight and Government Reform - Economic Growth, Energy Policy, and Regulatory Affairs",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 326,
+    "votesAgainstParty": 20,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.21965317919076,
+    "attendancePercent": 100,
+    "nominateDim1": -0.22,
+    "nominateDim2": 0.011,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6883-119",
+      "title": "Reproductive Coercion Prevention and Protection Act of 2025",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6883,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6883"
+    },
+    {
+      "billId": "hr6658-119",
+      "title": "BASIC Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6658,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6658"
+    },
+    {
+      "billId": "hr6469-119",
+      "title": "FREEDOM Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6469,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6469"
+    },
+    {
+      "billId": "hr6154-119",
+      "title": "Regional Leadership in Wildland Fire Research Act of 2025",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committees on Agriculture, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6154,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6154"
+    },
+    {
+      "billId": "hr5028-119",
+      "title": "SAFE Act of 2025",
+      "introducedDate": "2025-08-22",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-08-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 5028,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5028"
+    },
+    {
+      "billId": "hr4859-119",
+      "title": "DEAL Act of 2025",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4859,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4859"
+    },
+    {
+      "billId": "hr4256-119",
+      "title": "Digital Coast Reauthorization Act of 2025",
+      "introducedDate": "2025-06-30",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 310.",
+      "latestActionDate": "2025-10-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 4256,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4256"
+    },
+    {
+      "billId": "hr4237-119",
+      "title": "Stopping Executive Clearance Unfair Revocation Efforts Act",
+      "introducedDate": "2025-06-27",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 4237,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4237"
+    },
+    {
+      "billId": "hr4086-119",
+      "title": "Autism Family Caregivers Act of 2025",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4086,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4086"
+    },
+    {
+      "billId": "hr3779-119",
+      "title": "STOCK Act 2.0",
+      "introducedDate": "2025-06-05",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on House Administration, the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3779,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3779"
+    },
+    {
+      "billId": "hr3553-119",
+      "title": "BRUSH Fires Act",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 3553,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3553"
+    },
+    {
+      "billId": "hr2455-119",
+      "title": "Special Government Employees Transparency Act of 2025",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2455,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2455"
+    },
+    {
+      "billId": "hr1535-119",
+      "title": "BAD DOGE Act",
+      "introducedDate": "2025-02-24",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-02-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1535,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1535"
+    },
+    {
+      "billId": "hr1332-119",
+      "title": "Aquatic Biodiversity Preservation Act of 2025",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1332,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1332"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001241",
+    "congressGov": "https://www.congress.gov/member/dave-min/M001241",
+    "govtrack": "https://www.govtrack.us/congress/members/456981",
+    "house": "https://min.house.gov"
+  }
+}

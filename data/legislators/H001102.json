@@ -1,0 +1,267 @@
+{
+  "bioguideId": "H001102",
+  "ids": {
+    "govtrack": 457002,
+    "opensecrets": "N00035491",
+    "fec": [
+      "H6NC09200",
+      "H4NC08066"
+    ],
+    "wikipedia": "Mark Harris (North Carolina politician)"
+  },
+  "name": {
+    "first": "Mark",
+    "middle": "Everette",
+    "last": "Harris",
+    "officialFull": "Mark Harris"
+  },
+  "bio": {
+    "birthday": "1966-04-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001102.jpg",
+  "websiteUrl": "https://markharris.house.gov",
+  "office": "126 Cannon House Office Building",
+  "phone": "202-225-1976",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://markharris.house.gov",
+      "office": "126 Cannon House Office Building",
+      "phone": "202-225-1976",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG16",
+      "committeeName": "House Committee on Agriculture - General Farm Commodities, Risk Management, and Credit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG29",
+      "committeeName": "House Committee on Agriculture - Livestock, Dairy, and Poultry",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG03",
+      "committeeName": "House Committee on Agriculture - Nutrition and Foreign Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED13",
+      "committeeName": "House Committee on Education and Workforce - Higher Education and Workforce Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED14",
+      "committeeName": "House Committee on Education and Workforce - Early Childhood, Elementary, and Secondary Education",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU10",
+      "committeeName": "House Committee on the Judiciary - The Constitution and Limited Government",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU05",
+      "committeeName": "House Committee on the Judiciary - The Administrative State, Regulatory Reform, and Antitrust",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 338,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.40634005763688,
+    "attendancePercent": 100,
+    "nominateDim1": 0.818,
+    "nominateDim2": -0.147,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6715-119",
+      "title": "Child Predators Accountability Act",
+      "introducedDate": "2025-12-15",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 6715,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6715"
+    },
+    {
+      "billId": "hr6392-119",
+      "title": "Home School Graduation Recognition Act",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 33 - 0.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6392,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6392"
+    },
+    {
+      "billId": "hr6191-119",
+      "title": "No Taxpayer Funded Abortion Travel for Illegal Aliens Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6191,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6191"
+    },
+    {
+      "billId": "hr6141-119",
+      "title": "Fair Access to Justice for Union Members Act",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6141,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6141"
+    },
+    {
+      "billId": "hr6142-119",
+      "title": "Ask the Union Members Act",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6142,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6142"
+    },
+    {
+      "billId": "hr5625-119",
+      "title": "Cashless Bail Reporting Act",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5625,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5625"
+    },
+    {
+      "billId": "hr5624-119",
+      "title": "No Funding for Lawless Jurisdictions Act",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5624,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5624"
+    },
+    {
+      "billId": "hr4499-119",
+      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 4499,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4499"
+    },
+    {
+      "billId": "hr4450-119",
+      "title": "National Education Association Charter Repeal Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 4450,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4450"
+    },
+    {
+      "billId": "hr2501-119",
+      "title": "Free Speech Fairness Act",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2501,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2501"
+    },
+    {
+      "billId": "hr1312-119",
+      "title": "No Asylum for Criminals Act of 2025",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1312,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1312"
+    },
+    {
+      "billId": "hr938-119",
+      "title": "No Contracts with Foreign Adversaries Act",
+      "introducedDate": "2025-02-04",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 938,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/938"
+    },
+    {
+      "billId": "hr729-119",
+      "title": "Teleabortion Prevention Act of 2025",
+      "introducedDate": "2025-01-24",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 729,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/729"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001102",
+    "congressGov": "https://www.congress.gov/member/mark-harris/H001102",
+    "govtrack": "https://www.govtrack.us/congress/members/457002",
+    "house": "https://markharris.house.gov"
+  }
+}

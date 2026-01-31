@@ -1,0 +1,315 @@
+{
+  "bioguideId": "J000310",
+  "ids": {
+    "govtrack": 457024,
+    "opensecrets": "N00052806",
+    "fec": [
+      "H4TX32089"
+    ],
+    "wikipedia": "Julie Johnson (politician)"
+  },
+  "name": {
+    "first": "Julie",
+    "middle": "Elizabeth",
+    "last": "Johnson",
+    "officialFull": "Julie Johnson"
+  },
+  "bio": {
+    "birthday": "1966-05-02",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000310.jpg",
+  "websiteUrl": "https://juliejohnson.house.gov",
+  "office": "221 Cannon House Office Building",
+  "phone": "202-225-2231",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 32,
+      "url": "https://juliejohnson.house.gov",
+      "office": "221 Cannon House Office Building",
+      "phone": "202-225-2231",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "JSLC",
+      "committeeName": "Joint Committee of Congress on the Library",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHA",
+      "committeeName": "House Committee on House Administration",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM12",
+      "committeeName": "House Committee on Homeland Security - Emergency Management and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHA08",
+      "committeeName": "House Committee on House Administration - Elections",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM11",
+      "committeeName": "House Committee on Homeland Security - Border Security and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA19",
+      "committeeName": "House Committee on Foreign Affairs - South and Central Asia",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA14",
+      "committeeName": "House Committee on Foreign Affairs - Europe",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 346,
+    "votesWithParty": 332,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.95375722543352,
+    "attendancePercent": 100,
+    "nominateDim1": -0.403,
+    "nominateDim2": 0.462,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7290-119",
+      "title": "To amend title 18, United States Code, to revise the applicable standards regarding death resulting from a deprivation of rights under color of law.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7290,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7290"
+    },
+    {
+      "billId": "hr7289-119",
+      "title": "To amend the Public Health Service Act to establish an advisory committee on training in community health centers, and for other purposes.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7289,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7289"
+    },
+    {
+      "billId": "hr7182-119",
+      "title": "To amend the Help America Vote Act of 2002 to establish minimum notification requirements for voters affected by polling place changes.",
+      "introducedDate": "2026-01-21",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 7182,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7182"
+    },
+    {
+      "billId": "hr6717-119",
+      "title": "Military Financial Literacy Accountability Act",
+      "introducedDate": "2025-12-15",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-12-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 6717,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6717"
+    },
+    {
+      "billId": "hr6445-119",
+      "title": "Fast Track Healthcare Apprenticeships Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6445,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6445"
+    },
+    {
+      "billId": "hr6302-119",
+      "title": "To amend the State Department Basic Authorities Act of 1956 to establish a whistleblower incentive program with respect to defense exports control enforcement.",
+      "introducedDate": "2025-11-25",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 6302,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6302"
+    },
+    {
+      "billId": "hr5771-119",
+      "title": "Reliable Social Security Service for Seniors Act",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5771,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5771"
+    },
+    {
+      "billId": "hr5467-119",
+      "title": "PAAT Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5467,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5467"
+    },
+    {
+      "billId": "hr5272-119",
+      "title": "Protect Elections from Deceptive AI Act",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5272,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5272"
+    },
+    {
+      "billId": "hr5114-119",
+      "title": "No Foreign Fundraising at United States Embassies Act",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 5114,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5114"
+    },
+    {
+      "billId": "hr5062-119",
+      "title": "Pipeline Security Act",
+      "introducedDate": "2025-08-29",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 327.",
+      "latestActionDate": "2025-11-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 5062,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5062"
+    },
+    {
+      "billId": "hr4888-119",
+      "title": "Reproductive Rights are Human Rights Act of 2025",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4888,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4888"
+    },
+    {
+      "billId": "hr4803-119",
+      "title": "Easy Returns Act",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 4803,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4803"
+    },
+    {
+      "billId": "hr4680-119",
+      "title": "Access to Homeownership Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4680,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4680"
+    },
+    {
+      "billId": "hr2852-119",
+      "title": "Expanded Student Saver’s Tax Credit Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2852,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2852"
+    },
+    {
+      "billId": "hconres26-119",
+      "title": "Calling for the end of impunity of unpunished Serbian sexual war crimes during the 1999 Kosovo war in the case of United States citizen and sexual war crime survivor Vasfije Krasniqi Goodman and other survivors of sexual and gender-based violence.",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hconres",
+      "number": 26,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/26"
+    },
+    {
+      "billId": "hres265-119",
+      "title": "Condemning the Trump administration for the use of an unauthorized method of communicating highly sensitive or potentially classified information regarding a United States military operation via the messaging platform \"Signal\".",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Foreign Affairs, Armed Services, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hres",
+      "number": 265,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/265"
+    },
+    {
+      "billId": "hr1930-119",
+      "title": "Border Workforce Improvement Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "latestActionDate": "2025-03-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 1930,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1930"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000310",
+    "congressGov": "https://www.congress.gov/member/julie-johnson/J000310",
+    "govtrack": "https://www.govtrack.us/congress/members/457024",
+    "house": "https://juliejohnson.house.gov"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "bioguideId": "C000542",
+  "ids": {
+    "thomas": "00209",
+    "govtrack": 402675,
+    "opensecrets": "N00003845",
+    "votesmart": 53291,
+    "fec": [
+      "S0IN00053"
+    ],
+    "cspan": 6080,
+    "icpsr": 14806,
+    "wikipedia": "Dan Coats",
+    "ballotpedia": "Dan Coats"
+  },
+  "name": {
+    "first": "Daniel",
+    "middle": "Ray",
+    "last": "Coats",
+    "officialFull": "Daniel Coats"
+  },
+  "bio": {
+    "birthday": "1943-05-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000542.jpg",
+  "websiteUrl": "http://www.coats.senate.gov",
+  "contactForm": "http://www.coats.senate.gov/contact/",
+  "office": "493 Russell Senate Office Building",
+  "phone": "202-224-5623",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "congress": 100
+    },
+    {
+      "type": "sen",
+      "start": "1989-01-03",
+      "end": "1993-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "class": 3,
+      "congress": 101
+    },
+    {
+      "type": "sen",
+      "start": "1993-01-05",
+      "end": "1999-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "class": 3,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "http://www.coats.senate.gov",
+      "office": "493 Russell Senate Office Building",
+      "phone": "202-224-5623",
+      "congress": 112
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 411,
+    "votesWithParty": 367,
+    "votesAgainstParty": 44,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.29440389294405,
+    "attendancePercent": 100,
+    "nominateDim1": 0.375,
+    "nominateDim2": -0.227,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000542",
+    "congressGov": "https://www.congress.gov/member/daniel-coats/C000542",
+    "govtrack": "https://www.govtrack.us/congress/members/402675"
+  }
+}

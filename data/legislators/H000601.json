@@ -1,0 +1,279 @@
+{
+  "bioguideId": "H000601",
+  "ids": {
+    "govtrack": 456798,
+    "opensecrets": "N00045369",
+    "votesmart": 128466,
+    "fec": [
+      "S0TN00169"
+    ],
+    "wikipedia": "Bill Hagerty",
+    "ballotpedia": "Bill Hagerty"
+  },
+  "name": {
+    "first": "Bill",
+    "middle": "Francis",
+    "last": "Hagerty",
+    "officialFull": "Bill Hagerty"
+  },
+  "bio": {
+    "birthday": "1959-08-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H000601.jpg",
+  "websiteUrl": "https://www.hagerty.senate.gov",
+  "contactForm": "https://www.hagerty.senate.gov/email-me/",
+  "office": "251 Russell Senate Office Building",
+  "phone": "202-224-4944",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2021-01-03",
+      "end": "2027-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "junior",
+      "url": "https://www.hagerty.senate.gov",
+      "office": "251 Russell Senate Office Building",
+      "phone": "202-224-4944",
+      "congress": 117
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSAP",
+      "committeeName": "Senate Committee on Appropriations",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAP16",
+      "committeeName": "Senate Committee on Appropriations - Commerce, Justice, Science, and Related Agencies",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAP22",
+      "committeeName": "Senate Committee on Appropriations - Energy and Water Development",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAP23",
+      "committeeName": "Senate Committee on Appropriations - Financial Services and General Government",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAP14",
+      "committeeName": "Senate Committee on Appropriations - Department of Homeland Security",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAP19",
+      "committeeName": "Senate Committee on Appropriations - Military Construction, Veterans Affairs, and Related Agencies",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAP20",
+      "committeeName": "Senate Committee on Appropriations - State, Foreign Operations, and Related Programs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK08",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Financial Institutions and Consumer Protection",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSBK05",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - National Security and International Trade and Finance",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR",
+      "committeeName": "Senate Committee on Foreign Relations",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR15",
+      "committeeName": "Senate Committee on Foreign Relations - Multilateral International Development, Multilateral Institutions, and International Economic, Energy, and Environmental Policy",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR14",
+      "committeeName": "Senate Committee on Foreign Relations - State Department and USAID Management, International Operations, and Bilateral International Development",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSFR06",
+      "committeeName": "Senate Committee on Foreign Relations - Western Hemisphere, Transnational Crime, Civilian Security, Democracy, Human Rights, and Global Women's Issues",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSRA",
+      "committeeName": "Senate Committee on Rules and Administration",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "JSPR",
+      "committeeName": "Joint Committee on Printing",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "SSBK13",
+      "committeeName": "Senate Committee on Banking, Housing, and Urban Affairs - Digital Assets",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 647,
+    "votesWithParty": 647,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.679,
+    "nominateDim2": -0.086,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3290-119",
+      "title": "Financial Services and General Government Appropriations Act, 2026",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Read twice and referred to the Committee on Appropriations.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "s",
+      "number": 3290,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3290"
+    },
+    {
+      "billId": "s3129-119",
+      "title": "Preventing Foreign Interference in American Elections Act",
+      "introducedDate": "2025-11-06",
+      "latestAction": "Read twice and referred to the Committee on Rules and Administration.",
+      "latestActionDate": "2025-11-06",
+      "congress": 119,
+      "type": "s",
+      "number": 3129,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3129"
+    },
+    {
+      "billId": "s2999-119",
+      "title": "Main Street Depositor Protection Act",
+      "introducedDate": "2025-10-09",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-10-09",
+      "congress": 119,
+      "type": "s",
+      "number": 2999,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2999"
+    },
+    {
+      "billId": "s2840-119",
+      "title": "Financial Exploitation Prevention Act of 2025",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "s",
+      "number": 2840,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2840"
+    },
+    {
+      "billId": "s2553-119",
+      "title": "Protect Our Communities from DUIs Act",
+      "introducedDate": "2025-07-30",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-07-30",
+      "congress": 119,
+      "type": "s",
+      "number": 2553,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2553"
+    },
+    {
+      "billId": "s2484-119",
+      "title": "NeighborWorks Accountability Act",
+      "introducedDate": "2025-07-28",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-07-28",
+      "congress": 119,
+      "type": "s",
+      "number": 2484,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2484"
+    },
+    {
+      "billId": "s2368-119",
+      "title": "Defending American Property Abroad Act of 2025",
+      "introducedDate": "2025-07-21",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-07-21",
+      "congress": 119,
+      "type": "s",
+      "number": 2368,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2368"
+    },
+    {
+      "billId": "s2205-119",
+      "title": "Equal Representation Act",
+      "introducedDate": "2025-06-29",
+      "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-06-29",
+      "congress": 119,
+      "type": "s",
+      "number": 2205,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2205"
+    },
+    {
+      "billId": "s2060-119",
+      "title": "No Community Development Block Grants for Sanctuary Cities Act",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "s",
+      "number": 2060,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2060"
+    },
+    {
+      "billId": "s1715-119",
+      "title": "Protecting Privacy in Purchases Act",
+      "introducedDate": "2025-05-12",
+      "latestAction": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-05-12",
+      "congress": 119,
+      "type": "s",
+      "number": 1715,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1715"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H000601",
+    "congressGov": "https://www.congress.gov/member/bill-hagerty/H000601",
+    "govtrack": "https://www.govtrack.us/congress/members/456798",
+    "senate": "https://www.hagerty.senate.gov"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "bioguideId": "O000169",
+  "ids": {
+    "thomas": "01974",
+    "govtrack": 412383,
+    "opensecrets": "N00031011",
+    "votesmart": 116354,
+    "fec": [
+      "H0NY23081"
+    ],
+    "cspan": 9265845,
+    "icpsr": 20957,
+    "wikipedia": "Bill Owens (New York politician)"
+  },
+  "name": {
+    "first": "William",
+    "middle": "L.",
+    "last": "Owens",
+    "officialFull": "William L. Owens"
+  },
+  "bio": {
+    "birthday": "1949-01-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/O/O000169.jpg",
+  "websiteUrl": "http://owens.house.gov",
+  "contactForm": "http://owens.house.gov/contact/",
+  "office": "405 Cannon House Office Building",
+  "phone": "202-225-4611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-11-03",
+      "end": "2011-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 23,
+      "url": "http://owens.house.gov/",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 23,
+      "url": "http://owens.house.gov/",
+      "office": "431 Cannon House Office Building",
+      "phone": "202-225-4611",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 21,
+      "url": "http://owens.house.gov",
+      "office": "405 Cannon House Office Building",
+      "phone": "202-225-4611",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/O000169",
+    "congressGov": "https://www.congress.gov/member/william-owens/O000169",
+    "govtrack": "https://www.govtrack.us/congress/members/412383"
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "bioguideId": "B001313",
+  "ids": {
+    "govtrack": 456863,
+    "opensecrets": "N00047875",
+    "fec": [
+      "H2OH11169"
+    ],
+    "wikipedia": "Shontel Brown"
+  },
+  "name": {
+    "first": "Shontel",
+    "middle": "M.",
+    "last": "Brown",
+    "officialFull": "Shontel M. Brown"
+  },
+  "bio": {
+    "birthday": "1975-06-24",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001313.jpg",
+  "websiteUrl": "https://shontelbrown.house.gov",
+  "office": "2455 Rayburn House Office Building",
+  "phone": "202-225-7032",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-11-04",
+      "end": "2023-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://shontelbrown.house.gov",
+      "office": "2344 Rayburn House Office Building",
+      "phone": "202-225-7032",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://shontelbrown.house.gov",
+      "office": "449 Cannon House Office Building",
+      "phone": "202-225-7032",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://shontelbrown.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-7032",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG16",
+      "committeeName": "House Committee on Agriculture - General Farm Commodities, Risk Management, and Credit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG03",
+      "committeeName": "House Committee on Agriculture - Nutrition and Foreign Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSZS",
+      "committeeName": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO12",
+      "committeeName": "House Committee on Oversight and Government Reform - Cybersecurity, Information Technology, and Government Innovation",
+      "role": "Ranking Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 347,
+    "votesWithParty": 344,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.13544668587896,
+    "attendancePercent": 100,
+    "nominateDim1": -0.466,
+    "nominateDim2": -0.096,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres1004-119",
+      "title": "Honoring Reverend Dr. Martin Luther King, Jr., by celebrating diversity, promoting tolerance, and condemning hate.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hres",
+      "number": 1004,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1004"
+    },
+    {
+      "billId": "hr6429-119",
+      "title": "Expanding Cybersecurity Workforce Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6429,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6429"
+    },
+    {
+      "billId": "hr5457-119",
+      "title": "Strengthening Agency Management and Oversight of Software Assets Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5457,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5457"
+    },
+    {
+      "billId": "hr5255-119",
+      "title": "Thriving Community Gardens Act",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5255,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5255"
+    },
+    {
+      "billId": "hr4635-119",
+      "title": "To designate the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the \"Technical Sergeant Alma Gladys Minter Post Office Building\".",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 4635,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4635"
+    },
+    {
+      "billId": "hr4392-119",
+      "title": "Uterine Fibroid Intervention and Gynecological Health Treatment Act of 2025",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 4392,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4392"
+    },
+    {
+      "billId": "hr4158-119",
+      "title": "Ensuring Fee-Free Benefit Transactions Act of 2025",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4158,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4158"
+    },
+    {
+      "billId": "hr4094-119",
+      "title": "Electronic Consent Accountability Act of 2025",
+      "introducedDate": "2025-06-24",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 4094,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4094"
+    },
+    {
+      "billId": "hres509-119",
+      "title": "Expressing support for the designation of June 2025 as \"Black Music Month\".",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hres",
+      "number": 509,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/509"
+    },
+    {
+      "billId": "hres493-119",
+      "title": "Expressing the sense of the House of Representatives that the United States must take urgent, coordinated action to address the national housing crisis through preservation and production of affordable housing.",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 493,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/493"
+    },
+    {
+      "billId": "hr3749-119",
+      "title": "HER Act",
+      "introducedDate": "2025-06-05",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3749,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3749"
+    },
+    {
+      "billId": "hr3506-119",
+      "title": "Healthy Food Financing Initiative Reauthorization Act of 2025",
+      "introducedDate": "2025-05-20",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-05-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 3506,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3506"
+    },
+    {
+      "billId": "hr2489-119",
+      "title": "Hunger-Free Future Act of 2025",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the Subcommittee on Nutrition and Foreign Agriculture.",
+      "latestActionDate": "2025-04-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2489,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2489"
+    },
+    {
+      "billId": "hr989-119",
+      "title": "To codify Executive Order 11246 titled \"Equal Employment Opportunity\".",
+      "introducedDate": "2025-02-05",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 989,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/989"
+    },
+    {
+      "billId": "hres48-119",
+      "title": "Honoring Reverend Dr. Martin Luther King, Jr., by celebrating diversity, promoting tolerance, and condemning hate.",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-16",
+      "congress": 119,
+      "type": "hres",
+      "number": 48,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/48"
+    },
+    {
+      "billId": "hr10337-118",
+      "title": "Expanding the Health Care Workforce Act",
+      "introducedDate": "2024-12-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-12-10",
+      "congress": 118,
+      "type": "hr",
+      "number": 10337,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10337"
+    },
+    {
+      "billId": "hr8858-118",
+      "title": "Securing Elections From AI Deception Act",
+      "introducedDate": "2024-06-27",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-06-27",
+      "congress": 118,
+      "type": "hr",
+      "number": 8858,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8858"
+    },
+    {
+      "billId": "hres1279-118",
+      "title": "Expressing support for the designation of June 2024 as \"Black Music Month\".",
+      "introducedDate": "2024-06-05",
+      "latestAction": "Referred to the House Committee on Education and the Workforce.",
+      "latestActionDate": "2024-06-05",
+      "congress": 118,
+      "type": "hres",
+      "number": 1279,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1279"
+    },
+    {
+      "billId": "hr8469-118",
+      "title": "Diverse Cybersecurity Workforce Act of 2024",
+      "introducedDate": "2024-05-21",
+      "latestAction": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
+      "latestActionDate": "2024-05-21",
+      "congress": 118,
+      "type": "hr",
+      "number": 8469,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8469"
+    },
+    {
+      "billId": "hr8247-118",
+      "title": "Uterine Fibroid Intervention and Gynecological Health Treatment Act of 2024",
+      "introducedDate": "2024-05-06",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2024-05-10",
+      "congress": 118,
+      "type": "hr",
+      "number": 8247,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8247"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001313",
+    "congressGov": "https://www.congress.gov/member/shontel-brown/B001313",
+    "govtrack": "https://www.govtrack.us/congress/members/456863",
+    "house": "https://shontelbrown.house.gov"
+  }
+}

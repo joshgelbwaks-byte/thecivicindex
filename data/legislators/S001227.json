@@ -1,0 +1,328 @@
+{
+  "bioguideId": "S001227",
+  "ids": {
+    "govtrack": 456875,
+    "opensecrets": "N00048414",
+    "votesmart": 104474,
+    "fec": [
+      "S2MO00544"
+    ],
+    "wikipedia": "Eric Schmitt",
+    "ballotpedia": "Eric Schmitt"
+  },
+  "name": {
+    "first": "Eric",
+    "middle": "Stephen",
+    "last": "Schmitt",
+    "officialFull": "Eric Schmitt"
+  },
+  "bio": {
+    "birthday": "1975-06-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001227.jpg",
+  "websiteUrl": "https://www.schmitt.senate.gov",
+  "contactForm": "https://www.schmitt.senate.gov/contact/",
+  "office": "404 Russell Senate Office Building",
+  "phone": "202-224-5721",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2023-01-03",
+      "end": "2029-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.schmitt.senate.gov",
+      "office": "404 Russell Senate Office Building",
+      "phone": "202-224-5721",
+      "congress": 118
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSAS",
+      "committeeName": "Senate Committee on Armed Services",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS14",
+      "committeeName": "Senate Committee on Armed Services - Airland",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS21",
+      "committeeName": "Senate Committee on Armed Services - Cybersecurity",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS20",
+      "committeeName": "Senate Committee on Armed Services - Emerging Threats and Capabilities",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS15",
+      "committeeName": "Senate Committee on Armed Services - Readiness and Management Support",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM33",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Aviation, Space, and Innovation",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM34",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Telecommunications and Media",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM37",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Science, Manufacturing, and Competitiveness",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSCM38",
+      "committeeName": "Senate Committee on Commerce, Science, and Transportation - Surface Transportation, Freight, Pipelines, and Safety",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU",
+      "committeeName": "Senate Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU01",
+      "committeeName": "Senate Committee on the Judiciary - Antitrust, Competition Policy, and Consumer Rights",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU25",
+      "committeeName": "Senate Committee on the Judiciary - Federal Courts, Oversight, Agency Action, and Federal Rights",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU26",
+      "committeeName": "Senate Committee on the Judiciary - Intellectual Property",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU21",
+      "committeeName": "Senate Committee on the Judiciary - the Constitution",
+      "role": "Chairman",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "JSEC",
+      "committeeName": "Joint Economic Committee",
+      "role": "Vice Chairman",
+      "chamber": "joint"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 658,
+    "votesWithParty": 656,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.69604863221885,
+    "attendancePercent": 100,
+    "nominateDim1": 0.903,
+    "nominateDim2": 0.074,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "sres594-119",
+      "title": "A resolution supporting the contributions of Catholic schools in the United States and celebrating the 52nd annual National Catholic Schools Week.",
+      "introducedDate": "2026-01-29",
+      "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S397; text: CR S382)",
+      "latestActionDate": "2026-01-29",
+      "congress": 119,
+      "type": "sres",
+      "number": 594,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/594"
+    },
+    {
+      "billId": "sres591-119",
+      "title": "A resolution recognizing the 30th anniversary of the first flight of the F/A-18 E1 Super Hornet from Lambert Field in St. Louis, Missouri, and the 30 years of service of the F/A-18E/F Super Hornet to the United States Navy and to allies of the United States.",
+      "introducedDate": "2026-01-28",
+      "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S355; text: CR S348)",
+      "latestActionDate": "2026-01-28",
+      "congress": 119,
+      "type": "sres",
+      "number": 591,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/591"
+    },
+    {
+      "billId": "s3674-119",
+      "title": "SCAM Act",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 301.",
+      "latestActionDate": "2026-01-26",
+      "congress": 119,
+      "type": "s",
+      "number": 3674,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3674"
+    },
+    {
+      "billId": "s3601-119",
+      "title": "A bill to authorize a grant program to support institutions of higher education in hiring veterans as campus security, to prohibit Federal funding for Equity Assistance Centers, and for other purposes.",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "s",
+      "number": 3601,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3601"
+    },
+    {
+      "billId": "s3574-119",
+      "title": "Ending Chinese Lawfare Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "s",
+      "number": 3574,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3574"
+    },
+    {
+      "billId": "s3093-119",
+      "title": "DETECT Nitazenes Act of 2025",
+      "introducedDate": "2025-11-03",
+      "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-11-03",
+      "congress": 119,
+      "type": "s",
+      "number": 3093,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3093"
+    },
+    {
+      "billId": "sres437-119",
+      "title": "A resolution honoring the pilots, maintainers, analysts, sailors, support aircraft, and families, among various other essential groups involved in the success of Operation Midnight Hammer.",
+      "introducedDate": "2025-10-06",
+      "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6959)",
+      "latestActionDate": "2025-10-06",
+      "congress": 119,
+      "type": "sres",
+      "number": 437,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/437"
+    },
+    {
+      "billId": "s2767-119",
+      "title": "Gateway Partnership Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "s",
+      "number": 2767,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2767"
+    },
+    {
+      "billId": "s2748-119",
+      "title": "Make the District of Columbia Safe and Beautiful Act",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 155.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "s",
+      "number": 2748,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2748"
+    },
+    {
+      "billId": "sres363-119",
+      "title": "A resolution solemnly marking the one-year anniversary of the attempted assassination of President Donald J. Trump, condemning the multiple attempts against the President's life, condemning those who incite violence against political officials, and honoring the victims of the shooting.",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5181; text: CR S5211)",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "sres",
+      "number": 363,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/363"
+    },
+    {
+      "billId": "s108-119",
+      "title": "Protecting Higher Education from the Chinese Communist Party Act of 2025",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-01-16",
+      "congress": 119,
+      "type": "s",
+      "number": 108,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/108"
+    },
+    {
+      "billId": "s2278-119",
+      "title": "Graham Hoffman Act",
+      "introducedDate": "2025-07-15",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-07-15",
+      "congress": 119,
+      "type": "s",
+      "number": 2278,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2278"
+    },
+    {
+      "billId": "s2269-119",
+      "title": "PRICE Act",
+      "introducedDate": "2025-07-14",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-07-14",
+      "congress": 119,
+      "type": "s",
+      "number": 2269,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2269"
+    },
+    {
+      "billId": "s1989-119",
+      "title": "Helping Communities with Better Support Act",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-06-09",
+      "congress": 119,
+      "type": "s",
+      "number": 1989,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1989"
+    },
+    {
+      "billId": "s2206-119",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to increase the limitation on distributions from 529 accounts for qualified higher education expenses.",
+      "introducedDate": "2025-06-30",
+      "latestAction": "Read twice and referred to the Committee on Finance.",
+      "latestActionDate": "2025-06-30",
+      "congress": 119,
+      "type": "s",
+      "number": 2206,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2206"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001227",
+    "congressGov": "https://www.congress.gov/member/eric-schmitt/S001227",
+    "govtrack": "https://www.govtrack.us/congress/members/456875",
+    "senate": "https://www.schmitt.senate.gov"
+  }
+}

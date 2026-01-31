@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hr6550-119",
+    "title": "American FIRST Act of 2025",
+    "introducedDate": "2025-12-10",
+    "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 23.",
+    "latestActionDate": "2025-12-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 6550,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6550"
+  },
+  {
+    "billId": "hr6551-119",
+    "title": "New BANK Act of 2025",
+    "introducedDate": "2025-12-10",
+    "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 53 - 0.",
+    "latestActionDate": "2025-12-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 6551,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6551"
+  },
+  {
+    "billId": "hr5775-119",
+    "title": "FCRA Liability Harmonization Act",
+    "introducedDate": "2025-10-17",
+    "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-10-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 5775,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5775"
+  },
+  {
+    "billId": "hr5644-119",
+    "title": "Catastrophic Specialty Hospital Act of 2025",
+    "introducedDate": "2025-09-30",
+    "latestAction": "Referred to the House Committee on Ways and Means.",
+    "latestActionDate": "2025-09-30",
+    "congress": 119,
+    "type": "hr",
+    "number": 5644,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5644"
+  },
+  {
+    "billId": "hr5520-119",
+    "title": "Portal for Appraisal Licensing Act of 2025",
+    "introducedDate": "2025-09-19",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-09-19",
+    "congress": 119,
+    "type": "hr",
+    "number": 5520,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5520"
+  },
+  {
+    "billId": "hr5362-119",
+    "title": "To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic\".",
+    "introducedDate": "2025-09-15",
+    "latestAction": "Referred to the Subcommittee on Health.",
+    "latestActionDate": "2025-09-25",
+    "congress": 119,
+    "type": "hr",
+    "number": 5362,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
+  },
+  {
+    "billId": "hres605-119",
+    "title": "Establishing the Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021.",
+    "introducedDate": "2025-07-23",
+    "latestAction": "Pursuant to the provisions of H. Res. 672, H. Res. 605 is considered passed House. (consideration: CR H3780; text: CR H3780)",
+    "latestActionDate": "2025-09-03",
+    "congress": 119,
+    "type": "hres",
+    "number": 605,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/605"
+  },
+  {
+    "billId": "hr3402-119",
+    "title": "To amend the Securities Exchange Act of 1934 to require certain disclosures by institutional investment managers in connection with proxy advisory firms, and for other purposes.",
+    "introducedDate": "2025-05-14",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-05-14",
+    "congress": 119,
+    "type": "hr",
+    "number": 3402,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3402"
+  },
+  {
+    "billId": "hr3380-119",
+    "title": "TAILOR Act of 2025",
+    "introducedDate": "2025-05-14",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 104.",
+    "latestActionDate": "2025-06-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 3380,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3380"
+  },
+  {
+    "billId": "hr3354-119",
+    "title": "Primary Regulators of Insurance Vote Act of 2025",
+    "introducedDate": "2025-05-13",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-05-13",
+    "congress": 119,
+    "type": "hr",
+    "number": 3354,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3354"
+  },
+  {
+    "billId": "hr3355-119",
+    "title": "Ensuring U.S. Authority over U.S. Banking Regulations Act",
+    "introducedDate": "2025-05-13",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-05-13",
+    "congress": 119,
+    "type": "hr",
+    "number": 3355,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3355"
+  },
+  {
+    "billId": "hr2331-119",
+    "title": "Transparency in CFPB Cost-Benefit Analysis Act",
+    "introducedDate": "2025-03-25",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-03-25",
+    "congress": 119,
+    "type": "hr",
+    "number": 2331,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2331"
+  },
+  {
+    "billId": "hr1799-119",
+    "title": "Financial Reporting Threshold Modernization Act",
+    "introducedDate": "2025-03-03",
+    "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 30 - 24.",
+    "latestActionDate": "2026-01-22",
+    "congress": 119,
+    "type": "hr",
+    "number": 1799,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1799"
+  },
+  {
+    "billId": "hr1483-119",
+    "title": "Protecting Investors’ Personally Identifiable Information Act",
+    "introducedDate": "2025-02-21",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-02-21",
+    "congress": 119,
+    "type": "hr",
+    "number": 1483,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1483"
+  },
+  {
+    "billId": "hr1078-119",
+    "title": "Respect State Housing Laws Act",
+    "introducedDate": "2025-02-06",
+    "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 22.",
+    "latestActionDate": "2025-12-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 1078,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1078"
+  },
+  {
+    "billId": "hr687-119",
+    "title": "MERIT Act of 2025",
+    "introducedDate": "2025-01-23",
+    "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+    "latestActionDate": "2025-01-23",
+    "congress": 119,
+    "type": "hr",
+    "number": 687,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/687"
+  },
+  {
+    "billId": "hr10397-118",
+    "title": "MERIT Act of 2024",
+    "introducedDate": "2024-12-12",
+    "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+    "latestActionDate": "2024-12-12",
+    "congress": 118,
+    "type": "hr",
+    "number": 10397,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/10397"
+  },
+  {
+    "billId": "hr9272-118",
+    "title": "Catastrophic Specialty Hospital Act of 2024",
+    "introducedDate": "2024-08-02",
+    "latestAction": "Referred to the Subcommittee on Health.",
+    "latestActionDate": "2024-12-17",
+    "congress": 118,
+    "type": "hr",
+    "number": 9272,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9272"
+  },
+  {
+    "billId": "hr8686-118",
+    "title": "Financial Reporting Threshold Modernization Act",
+    "introducedDate": "2024-06-11",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2024-06-11",
+    "congress": 118,
+    "type": "hr",
+    "number": 8686,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8686"
+  },
+  {
+    "billId": "hr6027-118",
+    "title": "Exchange Regulatory Improvement Act of 2023",
+    "introducedDate": "2023-10-24",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2023-10-25",
+    "congress": 118,
+    "type": "hr",
+    "number": 6027,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/6027"
+  }
+]

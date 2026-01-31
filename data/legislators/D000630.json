@@ -1,0 +1,74 @@
+{
+  "bioguideId": "D000630",
+  "ids": {
+    "govtrack": 412805,
+    "opensecrets": "N00040741",
+    "votesmart": 180313,
+    "fec": [
+      "H8NY19181"
+    ],
+    "icpsr": 21916,
+    "wikipedia": "Antonio Delgado",
+    "ballotpedia": "Antonio Delgado (New York)"
+  },
+  "name": {
+    "first": "Antonio",
+    "last": "Delgado",
+    "officialFull": "Antonio Delgado"
+  },
+  "bio": {
+    "birthday": "1977-01-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000630.jpg",
+  "websiteUrl": "https://delgado.house.gov",
+  "office": "1007 Longworth House Office Building",
+  "phone": "202-225-5614",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 19,
+      "url": "https://delgado.house.gov",
+      "office": "1007 Longworth House Office Building",
+      "phone": "202-225-5614",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-05-25",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 19,
+      "url": "https://delgado.house.gov",
+      "office": "1007 Longworth House Office Building",
+      "phone": "202-225-5614",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 549,
+    "votesWithParty": 544,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.08925318761385,
+    "attendancePercent": 100,
+    "nominateDim1": -0.233,
+    "nominateDim2": 0.277,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000630",
+    "congressGov": "https://www.congress.gov/member/antonio-delgado/D000630",
+    "govtrack": "https://www.govtrack.us/congress/members/412805"
+  }
+}

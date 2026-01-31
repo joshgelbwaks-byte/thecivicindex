@@ -1,0 +1,100 @@
+{
+  "bioguideId": "F000460",
+  "ids": {
+    "thomas": "02067",
+    "govtrack": 412482,
+    "opensecrets": "N00031672",
+    "votesmart": 116919,
+    "fec": [
+      "H0TX27061"
+    ],
+    "cspan": 95180,
+    "icpsr": 21184,
+    "wikipedia": "Blake Farenthold",
+    "ballotpedia": "Blake Farenthold"
+  },
+  "name": {
+    "first": "Blake",
+    "last": "Farenthold",
+    "officialFull": "Blake Farenthold"
+  },
+  "bio": {
+    "birthday": "1961-12-12",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000460.jpg",
+  "websiteUrl": "https://farenthold.house.gov",
+  "office": "2331 Rayburn House Office Building",
+  "phone": "202-225-7742",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 27,
+      "url": "http://farenthold.house.gov/",
+      "office": "2110 Rayburn House Office Building",
+      "phone": "202-225-7742",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 27,
+      "url": "http://farenthold.house.gov",
+      "office": "117 Cannon House Office Building",
+      "phone": "202-225-7742",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 27,
+      "url": "http://farenthold.house.gov",
+      "office": "1027 Longworth House Office Building",
+      "phone": "202-225-7742",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2018-04-06",
+      "state": "TX",
+      "party": "Republican",
+      "district": 27,
+      "url": "https://farenthold.house.gov",
+      "office": "2331 Rayburn House Office Building",
+      "phone": "202-225-7742",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 683,
+    "votesWithParty": 659,
+    "votesAgainstParty": 24,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.48609077598829,
+    "attendancePercent": 100,
+    "nominateDim1": 0.548,
+    "nominateDim2": 0.016,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000460",
+    "congressGov": "https://www.congress.gov/member/blake-farenthold/F000460",
+    "govtrack": "https://www.govtrack.us/congress/members/412482"
+  }
+}

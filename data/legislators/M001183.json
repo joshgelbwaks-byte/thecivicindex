@@ -1,0 +1,92 @@
+{
+  "bioguideId": "M001183",
+  "ids": {
+    "thomas": "01983",
+    "govtrack": 412391,
+    "opensecrets": "N00032838",
+    "votesmart": 7547,
+    "fec": [
+      "S0WV00090"
+    ],
+    "cspan": 62864,
+    "icpsr": 40915,
+    "wikipedia": "Joe Manchin",
+    "ballotpedia": "Joe Manchin III"
+  },
+  "name": {
+    "first": "Joe",
+    "last": "Manchin",
+    "suffix": "III",
+    "officialFull": "Joe Manchin, III"
+  },
+  "bio": {
+    "birthday": "1947-08-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001183.jpg",
+  "websiteUrl": "https://www.manchin.senate.gov",
+  "contactForm": "https://www.manchin.senate.gov/public/index.cfm/contact-form",
+  "office": "306 Hart Senate Office Building",
+  "phone": "202-224-3954",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2010-11-15",
+      "end": "2013-01-03",
+      "state": "WV",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://manchin.senate.gov/",
+      "office": "303 Hart Senate Office Building",
+      "phone": "202-224-3954",
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "WV",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.manchin.senate.gov",
+      "office": "306 Hart Senate Office Building",
+      "phone": "202-224-3954",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "WV",
+      "party": "Independent",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.manchin.senate.gov",
+      "office": "306 Hart Senate Office Building",
+      "phone": "202-224-3954",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 468,
+    "votesWithParty": 451,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.36752136752136,
+    "attendancePercent": 100,
+    "nominateDim1": -0.057,
+    "nominateDim2": 0.4,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001183",
+    "congressGov": "https://www.congress.gov/member/joe-manchin/M001183",
+    "govtrack": "https://www.govtrack.us/congress/members/412391"
+  }
+}

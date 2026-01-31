@@ -1,0 +1,61 @@
+{
+  "bioguideId": "N000194",
+  "ids": {
+    "govtrack": 456915,
+    "opensecrets": "N00049133",
+    "votesmart": 178326,
+    "fec": [
+      "H2NC14019"
+    ],
+    "wikipedia": "Wiley Nickel"
+  },
+  "name": {
+    "first": "Wiley",
+    "last": "Nickel",
+    "suffix": "III",
+    "officialFull": "Wiley Nickel"
+  },
+  "bio": {
+    "birthday": "1975-11-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/N/N000194.jpg",
+  "websiteUrl": "https://nickel.house.gov",
+  "office": "1133 Longworth House Office Building",
+  "phone": "202-225-4531",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://nickel.house.gov",
+      "office": "1133 Longworth House Office Building",
+      "phone": "202-225-4531",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1082,
+    "votesWithParty": 1048,
+    "votesAgainstParty": 34,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.85767097966729,
+    "attendancePercent": 100,
+    "nominateDim1": -0.243,
+    "nominateDim2": 0.246,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/N000194",
+    "congressGov": "https://www.congress.gov/member/wiley-nickel/N000194",
+    "govtrack": "https://www.govtrack.us/congress/members/456915"
+  }
+}

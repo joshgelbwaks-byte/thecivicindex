@@ -1,0 +1,57 @@
+[
+  {
+    "billId": "hr6483-119",
+    "title": "NeighborWorks Accountability Act",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 6483,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6483"
+  },
+  {
+    "billId": "hr6332-119",
+    "title": "To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\".",
+    "introducedDate": "2025-12-01",
+    "latestAction": "Ordered to be Reported by the Yeas and Nays: 38 - 2.",
+    "latestActionDate": "2025-12-02",
+    "congress": 119,
+    "type": "hr",
+    "number": 6332,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6332"
+  },
+  {
+    "billId": "hres854-119",
+    "title": "Commemorating the seventh anniversary of the murder of Jamal Khashoggi and calling for accountability.",
+    "introducedDate": "2025-10-31",
+    "latestAction": "Referred to the House Committee on Foreign Affairs.",
+    "latestActionDate": "2025-10-31",
+    "congress": 119,
+    "type": "hres",
+    "number": 854,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/854"
+  },
+  {
+    "billId": "hr5724-119",
+    "title": "FAST Justice Act",
+    "introducedDate": "2025-10-08",
+    "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-10-08",
+    "congress": 119,
+    "type": "hr",
+    "number": 5724,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5724"
+  },
+  {
+    "billId": "hr5249-119",
+    "title": "Limit on Sweeping Executive Reorganization Act",
+    "introducedDate": "2025-09-10",
+    "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+    "latestActionDate": "2025-09-10",
+    "congress": 119,
+    "type": "hr",
+    "number": 5249,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5249"
+  }
+]

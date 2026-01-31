@@ -1,0 +1,100 @@
+{
+  "bioguideId": "Y000063",
+  "ids": {
+    "thomas": "02021",
+    "govtrack": 412430,
+    "opensecrets": "N00031502",
+    "votesmart": 34433,
+    "fec": [
+      "H0KS03137"
+    ],
+    "cspan": 61843,
+    "icpsr": 21135,
+    "wikipedia": "Kevin Yoder",
+    "ballotpedia": "Kevin Yoder"
+  },
+  "name": {
+    "first": "Kevin",
+    "last": "Yoder",
+    "officialFull": "Kevin Yoder"
+  },
+  "bio": {
+    "birthday": "1976-01-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Y/Y000063.jpg",
+  "websiteUrl": "https://yoder.house.gov",
+  "office": "2433 Rayburn House Office Building",
+  "phone": "202-225-2865",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://yoder.house.gov/",
+      "office": "214 Cannon House Office Building",
+      "phone": "202-225-2865",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://yoder.house.gov",
+      "office": "215 Cannon House Office Building",
+      "phone": "202-225-2865",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://yoder.house.gov",
+      "office": "215 Cannon House Office Building",
+      "phone": "202-225-2865",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "KS",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://yoder.house.gov",
+      "office": "2433 Rayburn House Office Building",
+      "phone": "202-225-2865",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 943,
+    "votesWithParty": 876,
+    "votesAgainstParty": 67,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.89501590668081,
+    "attendancePercent": 100,
+    "nominateDim1": 0.558,
+    "nominateDim2": 0.03,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Y000063",
+    "congressGov": "https://www.congress.gov/member/kevin-yoder/Y000063",
+    "govtrack": "https://www.govtrack.us/congress/members/412430"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "bioguideId": "H001088",
+  "ids": {
+    "govtrack": 412788,
+    "opensecrets": "N00031390",
+    "votesmart": 146027,
+    "fec": [
+      "H0MN01045"
+    ],
+    "icpsr": 21929,
+    "wikipedia": "Jim Hagedorn",
+    "ballotpedia": "Jim Hagedorn"
+  },
+  "name": {
+    "first": "Jim",
+    "last": "Hagedorn",
+    "officialFull": "Jim Hagedorn"
+  },
+  "bio": {
+    "birthday": "1962-08-04",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001088.jpg",
+  "websiteUrl": "https://hagedorn.house.gov",
+  "office": "1433 Longworth House Office Building",
+  "phone": "202-225-2472",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://hagedorn.house.gov",
+      "office": "325 Cannon House Office Building",
+      "phone": "202-225-2472",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-02-17",
+      "state": "MN",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://hagedorn.house.gov",
+      "office": "1433 Longworth House Office Building",
+      "phone": "202-225-2472",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 397,
+    "votesWithParty": 389,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.98488664987406,
+    "attendancePercent": 100,
+    "nominateDim1": 0.477,
+    "nominateDim2": 0.345,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001088",
+    "congressGov": "https://www.congress.gov/member/jim-hagedorn/H001088",
+    "govtrack": "https://www.govtrack.us/congress/members/412788"
+  }
+}

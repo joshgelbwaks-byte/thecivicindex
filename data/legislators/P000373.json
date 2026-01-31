@@ -1,0 +1,157 @@
+{
+  "bioguideId": "P000373",
+  "ids": {
+    "thomas": "01514",
+    "govtrack": 400320,
+    "opensecrets": "N00001633",
+    "votesmart": 265,
+    "fec": [
+      "H6PA16197"
+    ],
+    "cspan": 11706,
+    "icpsr": 29752,
+    "wikipedia": "Joe Pitts (Pennsylvania politician)",
+    "ballotpedia": "Joseph R. Pitts"
+  },
+  "name": {
+    "first": "Joseph",
+    "middle": "R.",
+    "last": "Pitts",
+    "officialFull": "Joseph R. Pitts"
+  },
+  "bio": {
+    "birthday": "1939-10-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000373.jpg",
+  "websiteUrl": "http://pitts.house.gov",
+  "contactForm": "https://pitts.house.gov/contact-me/legislative-contact-form",
+  "office": "420 Cannon House Office Building",
+  "phone": "202-225-2411",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://www.house.gov/pitts",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://www.house.gov/pitts",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://www.house.gov/pitts",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://www.house.gov/pitts",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://www.house.gov/pitts",
+      "office": "420 Cannon House Office Building",
+      "phone": "202-225-2411",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://pitts.house.gov",
+      "office": "420 Cannon House Office Building",
+      "phone": "202-225-2411",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 16,
+      "url": "http://pitts.house.gov",
+      "office": "420 Cannon House Office Building",
+      "phone": "202-225-2411",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1098,
+    "votesWithParty": 1049,
+    "votesAgainstParty": 49,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.53734061930783,
+    "attendancePercent": 100,
+    "nominateDim1": 0.538,
+    "nominateDim2": 0.012,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000373",
+    "congressGov": "https://www.congress.gov/member/joseph-pitts/P000373",
+    "govtrack": "https://www.govtrack.us/congress/members/400320"
+  }
+}

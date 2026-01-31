@@ -1,0 +1,199 @@
+{
+  "bioguideId": "K000210",
+  "ids": {
+    "thomas": "00635",
+    "govtrack": 400219,
+    "opensecrets": "N00001193",
+    "votesmart": 26968,
+    "fec": [
+      "H2NY03089"
+    ],
+    "cspan": 26487,
+    "icpsr": 29375,
+    "wikipedia": "Peter King (American politician)",
+    "ballotpedia": "Peter T. King"
+  },
+  "name": {
+    "first": "Peter",
+    "middle": "T.",
+    "last": "King",
+    "nickname": "Pete",
+    "officialFull": "Peter T. King"
+  },
+  "bio": {
+    "birthday": "1944-04-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000210.jpg",
+  "websiteUrl": "https://peteking.house.gov",
+  "office": "302 Cannon House Office Building",
+  "phone": "202-225-7896",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://www.house.gov/king",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://www.house.gov/king",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://peteking.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://peteking.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://peteking.house.gov",
+      "office": "339 Cannon House Office Building",
+      "phone": "202-225-7896",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://peteking.house.gov",
+      "office": "339 Cannon House Office Building",
+      "phone": "202-225-7896",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://peteking.house.gov",
+      "office": "339 Cannon House Office Building",
+      "phone": "202-225-7896",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://peteking.house.gov",
+      "office": "339 Cannon House Office Building",
+      "phone": "202-225-7896",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://peteking.house.gov",
+      "office": "302 Cannon House Office Building",
+      "phone": "202-225-7896",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 797,
+    "votesWithParty": 740,
+    "votesAgainstParty": 57,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.84818067754078,
+    "attendancePercent": 100,
+    "nominateDim1": 0.259,
+    "nominateDim2": -0.03,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000210",
+    "congressGov": "https://www.congress.gov/member/peter-king/K000210",
+    "govtrack": "https://www.govtrack.us/congress/members/400219"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "bioguideId": "R000622",
+  "ids": {
+    "govtrack": 457012,
+    "opensecrets": "N00049916",
+    "fec": [
+      "H8NY22177"
+    ],
+    "wikipedia": "Josh Riley"
+  },
+  "name": {
+    "first": "Josh",
+    "middle": "Paul",
+    "last": "Riley",
+    "officialFull": "Josh Riley"
+  },
+  "bio": {
+    "birthday": "1981-01-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000622.jpg",
+  "websiteUrl": "https://riley.house.gov",
+  "office": "128 Cannon House Office Building",
+  "phone": "202-225-5441",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 19,
+      "url": "https://riley.house.gov",
+      "office": "128 Cannon House Office Building",
+      "phone": "202-225-5441",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG15",
+      "committeeName": "House Committee on Agriculture - Forestry and Horticulture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG29",
+      "committeeName": "House Committee on Agriculture - Livestock, Dairy, and Poultry",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY20",
+      "committeeName": "House Committee on Science, Space, and Technology - Energy",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 339,
+    "votesWithParty": 334,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.52507374631269,
+    "attendancePercent": 100,
+    "nominateDim1": -0.193,
+    "nominateDim2": 0.104,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7149-119",
+      "title": "To amend title 38, United States Code, to eliminate the maximum authorizations of appropriations for certain benefits for homeless veterans administered by the Secretary of Veterans Affairs and to make permanent the authority of the Secretary to carry out certain programs for homeless veterans.",
+      "introducedDate": "2026-01-20",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2026-01-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 7149,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7149"
+    },
+    {
+      "billId": "hr6969-119",
+      "title": "To amend the Food Security Act of 1985 to establish a program that provides payments to producers for carrying out conservation practices in selected eligible watersheds, and for other purposes.",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 6969,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6969"
+    },
+    {
+      "billId": "hr6590-119",
+      "title": "No Bonuses for Utility Executives Act",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H5805)",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6590,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6590"
+    },
+    {
+      "billId": "hr6366-119",
+      "title": "Boosting the Rural STEM Pipeline Act",
+      "introducedDate": "2025-12-02",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6366,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6366"
+    },
+    {
+      "billId": "hr5487-119",
+      "title": "Keep the Lights Local Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5487,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5487"
+    },
+    {
+      "billId": "hr5055-119",
+      "title": "Increasing Nutrition Access for Seniors Act of 2025",
+      "introducedDate": "2025-08-26",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-08-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5055,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5055"
+    },
+    {
+      "billId": "hr4720-119",
+      "title": "Cracking Down on Price Gouging Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4720,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4720"
+    },
+    {
+      "billId": "hr3695-119",
+      "title": "Social Security Access Act",
+      "introducedDate": "2025-06-03",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-06-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 3695,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3695"
+    },
+    {
+      "billId": "hr3078-119",
+      "title": "To amend the Department of Energy Research and Innovation Act to direct the Secretary of Energy to coordinate with certain Federal officials to conduct research, development, testing, and evaluation of novel technologies to detect fentanyl vapor or particles in support of rapid screening of the mails, at prisons, at United States borders, and in other related use cases, and for other purposes.",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3078,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3078"
+    },
+    {
+      "billId": "hr2222-119",
+      "title": "Lowering Egg Prices Act of 2025",
+      "introducedDate": "2025-03-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2222,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2222"
+    },
+    {
+      "billId": "hr1952-119",
+      "title": "Future FARMER Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "latestActionDate": "2025-04-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 1952,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1952"
+    },
+    {
+      "billId": "hr1951-119",
+      "title": "Strengthening Rural Cooperatives and Communities Act",
+      "introducedDate": "2025-03-06",
+      "latestAction": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "latestActionDate": "2025-03-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 1951,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1951"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000622",
+    "congressGov": "https://www.congress.gov/member/josh-riley/R000622",
+    "govtrack": "https://www.govtrack.us/congress/members/457012",
+    "house": "https://riley.house.gov"
+  }
+}

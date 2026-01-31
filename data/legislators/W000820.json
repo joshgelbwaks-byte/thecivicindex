@@ -1,0 +1,76 @@
+{
+  "bioguideId": "W000820",
+  "ids": {
+    "thomas": "02232",
+    "govtrack": 412618,
+    "opensecrets": "N00035391",
+    "votesmart": 29346,
+    "fec": [
+      "H4CA45097"
+    ],
+    "cspan": 76141,
+    "icpsr": 21509,
+    "wikipedia": "Mimi Walters",
+    "ballotpedia": "Mimi Walters"
+  },
+  "name": {
+    "first": "Mimi",
+    "last": "Walters",
+    "officialFull": "Mimi Walters"
+  },
+  "bio": {
+    "birthday": "1962-05-14",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000820.jpg",
+  "websiteUrl": "https://walters.house.gov",
+  "office": "215 Cannon House Office Building",
+  "phone": "202-225-5611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 45,
+      "url": "https://walters.house.gov",
+      "office": "236 Cannon House Office Building",
+      "phone": "202-225-5611",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 45,
+      "url": "https://walters.house.gov",
+      "office": "215 Cannon House Office Building",
+      "phone": "202-225-5611",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 913,
+    "votesWithParty": 893,
+    "votesAgainstParty": 20,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.80941949616648,
+    "attendancePercent": 100,
+    "nominateDim1": 0.433,
+    "nominateDim2": 0.177,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000820",
+    "congressGov": "https://www.congress.gov/member/mimi-walters/W000820",
+    "govtrack": "https://www.govtrack.us/congress/members/412618"
+  }
+}

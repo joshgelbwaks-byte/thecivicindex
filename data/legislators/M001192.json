@@ -1,0 +1,54 @@
+{
+  "bioguideId": "M001192",
+  "ids": {
+    "thomas": "02195",
+    "govtrack": 412599,
+    "opensecrets": "N00035593",
+    "votesmart": 145379,
+    "fec": [
+      "H4LA05130"
+    ],
+    "cspan": 73009,
+    "wikipedia": "Vance McAllister",
+    "ballotpedia": "Vance McAllister"
+  },
+  "name": {
+    "first": "Vance",
+    "last": "McAllister",
+    "officialFull": "Vance M. McAllister"
+  },
+  "bio": {
+    "birthday": "1974-01-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001192.jpg",
+  "websiteUrl": "http://mcallister.house.gov",
+  "contactForm": "https://mcallister.house.gov/email-me",
+  "office": "316 Cannon House Office Building",
+  "phone": "202-225-8490",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-11-16",
+      "end": "2015-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mcallister.house.gov",
+      "office": "316 Cannon House Office Building",
+      "phone": "202-225-8490",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001192",
+    "congressGov": "https://www.congress.gov/member/vance-mcallister/M001192",
+    "govtrack": "https://www.govtrack.us/congress/members/412599"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "bioguideId": "K000377",
+  "ids": {
+    "govtrack": 456794,
+    "opensecrets": "N00044223",
+    "votesmart": 190594,
+    "fec": [
+      "S0AZ00350"
+    ],
+    "wikipedia": "Mark Kelly",
+    "ballotpedia": "Mark Kelly"
+  },
+  "name": {
+    "first": "Mark",
+    "last": "Kelly",
+    "officialFull": "Mark Kelly"
+  },
+  "bio": {
+    "birthday": "1964-02-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000377.jpg",
+  "websiteUrl": "https://www.kelly.senate.gov",
+  "contactForm": "https://www.kelly.senate.gov/contact/contact-form/",
+  "office": "516 Hart Senate Office Building",
+  "phone": "202-224-2235",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2020-12-02",
+      "end": "2023-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.kelly.senate.gov",
+      "office": "516 Hart Senate Office Building",
+      "phone": "202-224-2235",
+      "congress": 116
+    },
+    {
+      "type": "sen",
+      "start": "2023-01-03",
+      "end": "2029-01-03",
+      "state": "AZ",
+      "party": "Democrat",
+      "class": 3,
+      "stateRank": "senior",
+      "url": "https://www.kelly.senate.gov",
+      "office": "516 Hart Senate Office Building",
+      "phone": "202-224-2235",
+      "congress": 118
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSAS",
+      "committeeName": "Senate Committee on Armed Services",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS14",
+      "committeeName": "Senate Committee on Armed Services - Airland",
+      "role": "Ranking Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS20",
+      "committeeName": "Senate Committee on Armed Services - Emerging Threats and Capabilities",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSAS16",
+      "committeeName": "Senate Committee on Armed Services - Strategic Forces",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV",
+      "committeeName": "Senate Committee on Environment and Public Works",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV10",
+      "committeeName": "Senate Committee on Environment and Public Works - Clean Air, Climate, and Nuclear Innovation and Safety",
+      "role": "Ranking Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV15",
+      "committeeName": "Senate Committee on Environment and Public Works - Fisheries, Wildlife, and Water",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSEV08",
+      "committeeName": "Senate Committee on Environment and Public Works - Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "JSEC",
+      "committeeName": "Joint Economic Committee",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "SLIN",
+      "committeeName": "Senate Select Committee on Intelligence",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SPAG",
+      "committeeName": "Senate Special Committee on Aging",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 627,
+    "votesWithParty": 588,
+    "votesAgainstParty": 39,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.77990430622009,
+    "attendancePercent": 100,
+    "nominateDim1": -0.264,
+    "nominateDim2": 0.289,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3718-119",
+      "title": "A bill to amend the Agriculture and Consumer Protection Act of 1973 to establish a pilot program to award grants to facilitate home delivery of commodities under the commodity supplemental food program, and for other purposes.",
+      "introducedDate": "2026-01-28",
+      "latestAction": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "latestActionDate": "2026-01-28",
+      "congress": 119,
+      "type": "s",
+      "number": 3718,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3718"
+    },
+    {
+      "billId": "s3715-119",
+      "title": "A bill to establish the Chiricahua National Park in the State of Arizona as a unit of the National Park System, and for other purposes.",
+      "introducedDate": "2026-01-28",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2026-01-28",
+      "congress": 119,
+      "type": "s",
+      "number": 3715,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3715"
+    },
+    {
+      "billId": "s3683-119",
+      "title": "A bill to establish clear standards, training requirements, and reporting relating to immigration enforcement personnel.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "s",
+      "number": 3683,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3683"
+    },
+    {
+      "billId": "s3617-119",
+      "title": "A bill to approve the settlement of water rights claims of the Yavapai-Apache Nation in the State of Arizona, to authorize construction of a water project relating to those water rights claims, and for other purposes.",
+      "introducedDate": "2026-01-13",
+      "latestAction": "Read twice and referred to the Committee on Indian Affairs.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "s",
+      "number": 3617,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3617"
+    },
+    {
+      "billId": "s3381-119",
+      "title": "A bill to require coordination of depot-level maintenance in multinational exercises conducted by the Air Force.",
+      "introducedDate": "2025-12-08",
+      "latestAction": "Read twice and referred to the Committee on Foreign Relations.",
+      "latestActionDate": "2025-12-08",
+      "congress": 119,
+      "type": "s",
+      "number": 3381,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3381"
+    },
+    {
+      "billId": "s3347-119",
+      "title": "Flight Delay and Cancellation Compensation Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "s",
+      "number": 3347,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3347"
+    },
+    {
+      "billId": "s3301-119",
+      "title": "Chip EQUIP Act",
+      "introducedDate": "2025-12-02",
+      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "s",
+      "number": 3301,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3301"
+    },
+    {
+      "billId": "sres519-119",
+      "title": "A resolution recognizing the achievements and contributions of the AH-64 Apache attack helicopter to the national defense of the United States and its allies and honoring the dedication, service, and sacrifice of the United States Army aviators, maintainers, and support personnel who operate and sustain the Apache.",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "sres",
+      "number": 519,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/519"
+    },
+    {
+      "billId": "s2741-119",
+      "title": "Legacy Mine Cleanup Act of 2025",
+      "introducedDate": "2025-09-09",
+      "latestAction": "Held at the desk.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "s",
+      "number": 2741,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2741"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000377",
+    "congressGov": "https://www.congress.gov/member/mark-kelly/K000377",
+    "govtrack": "https://www.govtrack.us/congress/members/456794",
+    "senate": "https://www.kelly.senate.gov"
+  }
+}

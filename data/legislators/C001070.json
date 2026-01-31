@@ -1,0 +1,94 @@
+{
+  "bioguideId": "C001070",
+  "ids": {
+    "thomas": "01828",
+    "govtrack": 412246,
+    "opensecrets": "N00027503",
+    "votesmart": 2541,
+    "fec": [
+      "S6PA00217"
+    ],
+    "cspan": 47036,
+    "icpsr": 40703,
+    "wikipedia": "Bob Casey Jr.",
+    "ballotpedia": "Bob Casey, Jr."
+  },
+  "name": {
+    "first": "Robert",
+    "middle": "P.",
+    "last": "Casey",
+    "suffix": "Jr.",
+    "nickname": "Bob",
+    "officialFull": "Robert P. Casey, Jr."
+  },
+  "bio": {
+    "birthday": "1960-04-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001070.jpg",
+  "websiteUrl": "https://www.casey.senate.gov",
+  "contactForm": "https://www.casey.senate.gov/contact",
+  "office": "393 Russell Senate Office Building",
+  "phone": "202-224-6324",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://casey.senate.gov/",
+      "office": "393 Russell Senate Office Building",
+      "phone": "202-224-6324",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.casey.senate.gov",
+      "office": "393 Russell Senate Office Building",
+      "phone": "202-224-6324",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.casey.senate.gov",
+      "office": "393 Russell Senate Office Building",
+      "phone": "202-224-6324",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 641,
+    "votesWithParty": 637,
+    "votesAgainstParty": 4,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.37597503900156,
+    "attendancePercent": 100,
+    "nominateDim1": -0.313,
+    "nominateDim2": 0.166,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001070",
+    "congressGov": "https://www.congress.gov/member/robert-casey/C001070",
+    "govtrack": "https://www.govtrack.us/congress/members/412246"
+  }
+}

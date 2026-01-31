@@ -1,0 +1,237 @@
+{
+  "bioguideId": "S001229",
+  "ids": {
+    "govtrack": 456988,
+    "opensecrets": "N00054651",
+    "fec": [
+      "H4IN06185"
+    ],
+    "wikipedia": "Jefferson Shreve"
+  },
+  "name": {
+    "first": "Jefferson",
+    "middle": "Scott",
+    "last": "Shreve",
+    "officialFull": "Jefferson Shreve"
+  },
+  "bio": {
+    "birthday": "1965-09-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001229.jpg",
+  "websiteUrl": "https://shreve.house.gov",
+  "office": "224 Cannon House Office Building",
+  "phone": "202-225-3021",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://shreve.house.gov",
+      "office": "224 Cannon House Office Building",
+      "phone": "202-225-3021",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW14",
+      "committeeName": "House Committee on Transportation and Infrastructure - Railroads, Pipelines, and Hazardous Materials",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA07",
+      "committeeName": "House Committee on Foreign Affairs - Western Hemisphere",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA19",
+      "committeeName": "House Committee on Foreign Affairs - South and Central Asia",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 342,
+    "votesWithParty": 339,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.12280701754386,
+    "attendancePercent": 100,
+    "nominateDim1": 0.49,
+    "nominateDim2": -0.03,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7236-119",
+      "title": "To provide for the Secretary of Health and Human Services to maintain a national list of licensed private child placement agencies, and for other purposes.",
+      "introducedDate": "2026-01-23",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 7236,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7236"
+    },
+    {
+      "billId": "hr7121-119",
+      "title": "To prohibit the download or use of a Chinese application on any Federal Government device.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7121,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7121"
+    },
+    {
+      "billId": "hr7003-119",
+      "title": "BIS STRENGTH Act",
+      "introducedDate": "2026-01-09",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 7003,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7003"
+    },
+    {
+      "billId": "hres931-119",
+      "title": "Expressing support for the designation of December 4, 2025, as \"National Scam Prevention Day\".",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 931,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/931"
+    },
+    {
+      "billId": "hr5980-119",
+      "title": "Mexico Cross-Border Crime Accountability Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5980,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5980"
+    },
+    {
+      "billId": "hr5490-119",
+      "title": "Dismantle Foreign Scam Syndicates Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5490,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5490"
+    },
+    {
+      "billId": "hr4531-119",
+      "title": "BANNED in Latin America Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-07-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4531,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4531"
+    },
+    {
+      "billId": "hr3934-119",
+      "title": "Water Quality Standards Attainability Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-06-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3934,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3934"
+    },
+    {
+      "billId": "hr3523-119",
+      "title": "To require the Secretary of the Treasury to designate certain covered organizations as Foreign Financial Threat Organizations, and for other purposes.",
+      "introducedDate": "2025-05-20",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Financial Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 3523,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3523"
+    },
+    {
+      "billId": "hr3426-119",
+      "title": "Courthouse Affordability and Space Efficiency Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 3426,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3426"
+    },
+    {
+      "billId": "hr1501-119",
+      "title": "Protecting Domestic Mining Act of 2025",
+      "introducedDate": "2025-02-21",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-02-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 1501,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1501"
+    },
+    {
+      "billId": "hr816-119",
+      "title": "Build the Wall Act of 2025",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "latestActionDate": "2025-01-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 816,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/816"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001229",
+    "congressGov": "https://www.congress.gov/member/jefferson-shreve/S001229",
+    "govtrack": "https://www.govtrack.us/congress/members/456988",
+    "house": "https://shreve.house.gov"
+  }
+}

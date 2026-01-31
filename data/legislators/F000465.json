@@ -1,0 +1,101 @@
+{
+  "bioguideId": "F000465",
+  "ids": {
+    "govtrack": 412700,
+    "opensecrets": "N00039090",
+    "votesmart": 168132,
+    "fec": [
+      "H6GA03113"
+    ],
+    "cspan": 104731,
+    "icpsr": 21717,
+    "wikipedia": "Drew Ferguson (politician)",
+    "ballotpedia": "Drew Ferguson"
+  },
+  "name": {
+    "first": "A.",
+    "middle": "Drew",
+    "last": "Ferguson",
+    "suffix": "IV",
+    "officialFull": "A. Drew Ferguson IV"
+  },
+  "bio": {
+    "birthday": "1966-11-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000465.jpg",
+  "websiteUrl": "https://ferguson.house.gov",
+  "office": "2239 Rayburn House Office Building",
+  "phone": "202-225-5901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://ferguson.house.gov",
+      "office": "1032 Longworth House Office Building",
+      "phone": "202-225-5901",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://ferguson.house.gov",
+      "office": "1032 Longworth House Office Building",
+      "phone": "202-225-5901",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://ferguson.house.gov",
+      "office": "1032 Longworth House Office Building",
+      "phone": "202-225-5901",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://ferguson.house.gov",
+      "office": "2239 Rayburn House Office Building",
+      "phone": "202-225-5901",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1067,
+    "votesWithParty": 1001,
+    "votesAgainstParty": 66,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.81443298969072,
+    "attendancePercent": 100,
+    "nominateDim1": 0.585,
+    "nominateDim2": 0.251,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000465",
+    "congressGov": "https://www.congress.gov/member/a.-ferguson/F000465",
+    "govtrack": "https://www.govtrack.us/congress/members/412700"
+  }
+}

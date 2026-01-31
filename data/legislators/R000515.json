@@ -1,0 +1,210 @@
+{
+  "bioguideId": "R000515",
+  "ids": {
+    "thomas": "01003",
+    "govtrack": 400350,
+    "opensecrets": "N00004887",
+    "votesmart": 26831,
+    "fec": [
+      "H2IL01042"
+    ],
+    "cspan": 26127,
+    "icpsr": 29346,
+    "wikipedia": "Bobby Rush",
+    "ballotpedia": "Bobby Rush"
+  },
+  "name": {
+    "first": "Bobby",
+    "middle": "L.",
+    "last": "Rush",
+    "officialFull": "Bobby L. Rush"
+  },
+  "bio": {
+    "birthday": "1946-11-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000515.jpg",
+  "websiteUrl": "https://rush.house.gov",
+  "office": "2188 Rayburn House Office Building",
+  "phone": "202-225-4372",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/rush",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/rush",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/rush",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/rush",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/rush",
+      "office": "2268 Rayburn House Office Building",
+      "phone": "202-225-4372",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://rush.house.gov",
+      "office": "2268 Rayburn House Office Building",
+      "phone": "202-225-4372",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://rush.house.gov",
+      "office": "2188 Rayburn House Office Building",
+      "phone": "202-225-4372",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://rush.house.gov",
+      "office": "2188 Rayburn House Office Building",
+      "phone": "202-225-4372",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://rush.house.gov",
+      "office": "2188 Rayburn House Office Building",
+      "phone": "202-225-4372",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://rush.house.gov",
+      "office": "2188 Rayburn House Office Building",
+      "phone": "202-225-4372",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 836,
+    "votesWithParty": 831,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.4019138755981,
+    "attendancePercent": 100,
+    "nominateDim1": -0.479,
+    "nominateDim2": -0.203,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000515",
+    "congressGov": "https://www.congress.gov/member/bobby-rush/R000515",
+    "govtrack": "https://www.govtrack.us/congress/members/400350"
+  }
+}

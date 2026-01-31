@@ -1,0 +1,75 @@
+{
+  "bioguideId": "L000591",
+  "ids": {
+    "govtrack": 412830,
+    "opensecrets": "N00042293",
+    "votesmart": 179677,
+    "fec": [
+      "H8VA02111"
+    ],
+    "icpsr": 21941,
+    "wikipedia": "Elaine Luria",
+    "ballotpedia": "Elaine Luria"
+  },
+  "name": {
+    "first": "Elaine",
+    "middle": "G.",
+    "last": "Luria",
+    "officialFull": "Elaine G. Luria"
+  },
+  "bio": {
+    "birthday": "1975-08-15",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000591.jpg",
+  "websiteUrl": "https://luria.house.gov",
+  "office": "412 Cannon House Office Building",
+  "phone": "202-225-4215",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://luria.house.gov",
+      "office": "534 Cannon House Office Building",
+      "phone": "202-225-4215",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "VA",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://luria.house.gov",
+      "office": "412 Cannon House Office Building",
+      "phone": "202-225-4215",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 839,
+    "votesWithParty": 824,
+    "votesAgainstParty": 15,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.21215733015495,
+    "attendancePercent": 100,
+    "nominateDim1": -0.206,
+    "nominateDim2": 0.426,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000591",
+    "congressGov": "https://www.congress.gov/member/elaine-luria/L000591",
+    "govtrack": "https://www.govtrack.us/congress/members/412830"
+  }
+}

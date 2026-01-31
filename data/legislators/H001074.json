@@ -1,0 +1,87 @@
+{
+  "bioguideId": "H001074",
+  "ids": {
+    "govtrack": 412703,
+    "opensecrets": "N00038429",
+    "votesmart": 167423,
+    "fec": [
+      "H6IN09176"
+    ],
+    "cspan": 104247,
+    "icpsr": 21725,
+    "wikipedia": "Trey Hollingsworth",
+    "ballotpedia": "Trey Hollingsworth"
+  },
+  "name": {
+    "first": "Trey",
+    "last": "Hollingsworth",
+    "officialFull": "Trey Hollingsworth"
+  },
+  "bio": {
+    "birthday": "1983-09-12",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001074.jpg",
+  "websiteUrl": "https://hollingsworth.house.gov",
+  "office": "1641 Longworth House Office Building",
+  "phone": "202-225-5315",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://hollingsworth.house.gov",
+      "office": "1641 Longworth House Office Building",
+      "phone": "202-225-5315",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://hollingsworth.house.gov",
+      "office": "1641 Longworth House Office Building",
+      "phone": "202-225-5315",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://hollingsworth.house.gov",
+      "office": "1641 Longworth House Office Building",
+      "phone": "202-225-5315",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 756,
+    "votesWithParty": 691,
+    "votesAgainstParty": 65,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.4021164021164,
+    "attendancePercent": 100,
+    "nominateDim1": 0.417,
+    "nominateDim2": -0.243,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001074",
+    "congressGov": "https://www.congress.gov/member/trey-hollingsworth/H001074",
+    "govtrack": "https://www.govtrack.us/congress/members/412703"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "bioguideId": "H001060",
+  "ids": {
+    "thomas": "02069",
+    "govtrack": 412484,
+    "opensecrets": "N00031265",
+    "votesmart": 50895,
+    "fec": [
+      "H0VA05095"
+    ],
+    "cspan": 623558,
+    "icpsr": 21186,
+    "wikipedia": "Robert Hurt (politician)",
+    "ballotpedia": "Robert Hurt"
+  },
+  "name": {
+    "first": "Robert",
+    "last": "Hurt",
+    "officialFull": "Robert Hurt"
+  },
+  "bio": {
+    "birthday": "1969-06-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001060.jpg",
+  "websiteUrl": "https://hurt.house.gov",
+  "contactForm": "https://hurt.house.gov/index.cfm/email-me",
+  "office": "125 Cannon House Office Building",
+  "phone": "202-225-4711",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://hurt.house.gov/",
+      "office": "1516 Longworth House Office Building",
+      "phone": "202-225-4711",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://hurt.house.gov",
+      "office": "125 Cannon House Office Building",
+      "phone": "202-225-4711",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://hurt.house.gov",
+      "office": "125 Cannon House Office Building",
+      "phone": "202-225-4711",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1085,
+    "votesWithParty": 1046,
+    "votesAgainstParty": 39,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.40552995391704,
+    "attendancePercent": 100,
+    "nominateDim1": 0.568,
+    "nominateDim2": 0,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001060",
+    "congressGov": "https://www.congress.gov/member/robert-hurt/H001060",
+    "govtrack": "https://www.govtrack.us/congress/members/412484"
+  }
+}

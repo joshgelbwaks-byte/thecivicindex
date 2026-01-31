@@ -1,0 +1,134 @@
+[
+  {
+    "billId": "hr6508-119",
+    "title": "NATO Act",
+    "introducedDate": "2025-12-09",
+    "latestAction": "Referred to the House Committee on Foreign Affairs.",
+    "latestActionDate": "2025-12-09",
+    "congress": 119,
+    "type": "hr",
+    "number": 6508,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6508"
+  },
+  {
+    "billId": "hr5811-119",
+    "title": "Restoring America’s Leadership in Innovation Act of 2025",
+    "introducedDate": "2025-10-24",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-10-24",
+    "congress": 119,
+    "type": "hr",
+    "number": 5811,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5811"
+  },
+  {
+    "billId": "hr5704-119",
+    "title": "Repeal the Smith-Mundt Modernization Act of 2013",
+    "introducedDate": "2025-10-08",
+    "latestAction": "Referred to the House Committee on Foreign Affairs.",
+    "latestActionDate": "2025-10-08",
+    "congress": 119,
+    "type": "hr",
+    "number": 5704,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5704"
+  },
+  {
+    "billId": "hr5302-119",
+    "title": "No Funds for Foreign Abortions Act",
+    "introducedDate": "2025-09-11",
+    "latestAction": "Referred to the House Committee on Foreign Affairs.",
+    "latestActionDate": "2025-09-11",
+    "congress": 119,
+    "type": "hr",
+    "number": 5302,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5302"
+  },
+  {
+    "billId": "hr5066-119",
+    "title": "Safe Students Act",
+    "introducedDate": "2025-08-29",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-08-29",
+    "congress": 119,
+    "type": "hr",
+    "number": 5066,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5066"
+  },
+  {
+    "billId": "hr4700-119",
+    "title": "PRIME Act",
+    "introducedDate": "2025-07-23",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2025-07-23",
+    "congress": 119,
+    "type": "hr",
+    "number": 4700,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4700"
+  },
+  {
+    "billId": "hres581-119",
+    "title": "Providing for consideration of the bill (H.R. 185) to advance responsible policies.",
+    "introducedDate": "2025-07-15",
+    "latestAction": "Pursuant to the provisions of H. Res. 879, H. Res. 581 is laid on the table.",
+    "latestActionDate": "2025-11-19",
+    "congress": 119,
+    "type": "hres",
+    "number": 581,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/581"
+  },
+  {
+    "billId": "hr4388-119",
+    "title": "PREP Repeal Act",
+    "introducedDate": "2025-07-15",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-07-15",
+    "congress": 119,
+    "type": "hr",
+    "number": 4388,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4388"
+  },
+  {
+    "billId": "hconres38-119",
+    "title": "Directing the President pursuant to section 5(c) of the War Powers Resolution to remove United States Armed Forces from unauthorized hostilities in the Islamic Republic of Iran.",
+    "introducedDate": "2025-06-17",
+    "latestAction": "Referred to the House Committee on Foreign Affairs.",
+    "latestActionDate": "2025-06-17",
+    "congress": 119,
+    "type": "hconres",
+    "number": 38,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/38"
+  },
+  {
+    "billId": "hr3795-119",
+    "title": "Gold Reserve Transparency Act of 2025",
+    "introducedDate": "2025-06-06",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-06-06",
+    "congress": 119,
+    "type": "hr",
+    "number": 3795,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3795"
+  },
+  {
+    "billId": "hr2356-119",
+    "title": "Dual Loyalty Disclosure Act",
+    "introducedDate": "2025-03-26",
+    "latestAction": "Referred to the House Committee on House Administration.",
+    "latestActionDate": "2025-03-26",
+    "congress": 119,
+    "type": "hr",
+    "number": 2356,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2356"
+  },
+  {
+    "billId": "hr2267-119",
+    "title": "NICS Data Reporting Act of 2025",
+    "introducedDate": "2025-03-21",
+    "latestAction": "Placed on the Union Calendar, Calendar No. 288.",
+    "latestActionDate": "2025-10-03",
+    "congress": 119,
+    "type": "hr",
+    "number": 2267,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2267"
+  }
+]

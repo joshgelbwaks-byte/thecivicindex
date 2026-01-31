@@ -1,0 +1,61 @@
+{
+  "bioguideId": "K000396",
+  "ids": {
+    "govtrack": 456815,
+    "opensecrets": "N00044007",
+    "votesmart": 167669,
+    "fec": [
+      "H0HI02155"
+    ],
+    "wikipedia": "Kai Kahele",
+    "ballotpedia": "Kaiali'i Kahele"
+  },
+  "name": {
+    "first": "Kaialiʻi",
+    "last": "Kahele",
+    "officialFull": "Kaiali’i Kahele"
+  },
+  "bio": {
+    "birthday": "1974-03-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000396.jpg",
+  "websiteUrl": "https://kahele.house.gov",
+  "office": "1205 Longworth House Office Building",
+  "phone": "202-225-4906",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "HI",
+      "party": "Democrat",
+      "district": 2,
+      "url": "https://kahele.house.gov",
+      "office": "1205 Longworth House Office Building",
+      "phone": "202-225-4906",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 835,
+    "votesWithParty": 826,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.92215568862277,
+    "attendancePercent": 100,
+    "nominateDim1": -0.353,
+    "nominateDim2": 0.052,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000396",
+    "congressGov": "https://www.congress.gov/member/kaialiʻi-kahele/K000396",
+    "govtrack": "https://www.govtrack.us/congress/members/456815"
+  }
+}

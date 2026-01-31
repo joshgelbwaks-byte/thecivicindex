@@ -1,0 +1,75 @@
+{
+  "bioguideId": "T000475",
+  "ids": {
+    "thomas": "02250",
+    "govtrack": 412636,
+    "opensecrets": "N00035607",
+    "votesmart": 152477,
+    "fec": [
+      "H4MI11097"
+    ],
+    "cspan": 76679,
+    "icpsr": 21528,
+    "wikipedia": "Dave Trott (politician)"
+  },
+  "name": {
+    "first": "Dave",
+    "last": "Trott",
+    "officialFull": "David A. Trott"
+  },
+  "bio": {
+    "birthday": "1960-10-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000475.jpg",
+  "websiteUrl": "https://trott.house.gov",
+  "office": "1722 Longworth House Office Building",
+  "phone": "202-225-8171",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://trott.house.gov",
+      "office": "1722 Longworth House Office Building",
+      "phone": "202-225-8171",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://trott.house.gov",
+      "office": "1722 Longworth House Office Building",
+      "phone": "202-225-8171",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 896,
+    "votesWithParty": 876,
+    "votesAgainstParty": 20,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.76785714285714,
+    "attendancePercent": 100,
+    "nominateDim1": 0.369,
+    "nominateDim2": 0.257,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000475",
+    "congressGov": "https://www.congress.gov/member/dave-trott/T000475",
+    "govtrack": "https://www.govtrack.us/congress/members/412636"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "bioguideId": "S001154",
+  "ids": {
+    "thomas": "01681",
+    "govtrack": 409888,
+    "opensecrets": "N00013770",
+    "votesmart": 55693,
+    "fec": [
+      "H2PA09035"
+    ],
+    "cspan": 89108,
+    "icpsr": 20134,
+    "wikipedia": "Bill Shuster"
+  },
+  "name": {
+    "first": "Bill",
+    "last": "Shuster",
+    "officialFull": "Bill Shuster"
+  },
+  "bio": {
+    "birthday": "1961-01-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S001154.jpg",
+  "websiteUrl": "https://shuster.house.gov",
+  "office": "2079 Rayburn House Office Building",
+  "phone": "202-225-2431",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-05-17",
+      "end": "2003-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://www.house.gov/shuster",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://www.house.gov/shuster",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://www.house.gov/shuster",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://www.house.gov/shuster",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://www.house.gov/shuster",
+      "office": "204 Cannon House Office Building",
+      "phone": "202-225-2431",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://shuster.house.gov",
+      "office": "2209 Rayburn House Office Building",
+      "phone": "202-225-2431",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "http://shuster.house.gov",
+      "office": "2268 Rayburn House Office Building",
+      "phone": "202-225-2431",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://shuster.house.gov",
+      "office": "2079 Rayburn House Office Building",
+      "phone": "202-225-2431",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 853,
+    "votesWithParty": 824,
+    "votesAgainstParty": 29,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.6002344665885,
+    "attendancePercent": 100,
+    "nominateDim1": 0.374,
+    "nominateDim2": 0.323,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S001154",
+    "congressGov": "https://www.congress.gov/member/bill-shuster/S001154",
+    "govtrack": "https://www.govtrack.us/congress/members/409888"
+  }
+}

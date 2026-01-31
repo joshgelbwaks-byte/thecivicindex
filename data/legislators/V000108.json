@@ -1,0 +1,234 @@
+{
+  "bioguideId": "V000108",
+  "ids": {
+    "thomas": "01188",
+    "govtrack": 400417,
+    "opensecrets": "N00003813",
+    "votesmart": 26851,
+    "fec": [
+      "H4IN01012"
+    ],
+    "cspan": 6785,
+    "icpsr": 15124,
+    "wikipedia": "Pete Visclosky",
+    "ballotpedia": "Peter J. Visclosky"
+  },
+  "name": {
+    "first": "Peter",
+    "middle": "J.",
+    "last": "Visclosky",
+    "officialFull": "Peter J. Visclosky"
+  },
+  "bio": {
+    "birthday": "1949-08-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/V/V000108.jpg",
+  "websiteUrl": "https://visclosky.house.gov",
+  "office": "2328 Rayburn House Office Building",
+  "phone": "202-225-2461",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/visclosky",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/visclosky",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/visclosky",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/visclosky",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/visclosky",
+      "office": "2256 Rayburn House Office Building",
+      "phone": "202-225-2461",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://visclosky.house.gov",
+      "office": "2256 Rayburn House Office Building",
+      "phone": "202-225-2461",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://visclosky.house.gov",
+      "office": "2328 Rayburn House Office Building",
+      "phone": "202-225-2461",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://visclosky.house.gov",
+      "office": "2328 Rayburn House Office Building",
+      "phone": "202-225-2461",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IN",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://visclosky.house.gov",
+      "office": "2328 Rayburn House Office Building",
+      "phone": "202-225-2461",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 805,
+    "votesWithParty": 800,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.37888198757764,
+    "attendancePercent": 100,
+    "nominateDim1": -0.402,
+    "nominateDim2": 0.244,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/V000108",
+    "congressGov": "https://www.congress.gov/member/peter-visclosky/V000108",
+    "govtrack": "https://www.govtrack.us/congress/members/400417"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "bioguideId": "P000612",
+  "ids": {
+    "thomas": "02286",
+    "govtrack": 412666,
+    "opensecrets": "N00035516",
+    "votesmart": 151330,
+    "fec": [
+      "S4GA11285"
+    ],
+    "cspan": 75920,
+    "icpsr": 41501,
+    "wikipedia": "David Perdue",
+    "ballotpedia": "David Perdue"
+  },
+  "name": {
+    "first": "David",
+    "last": "Perdue",
+    "officialFull": "David Perdue"
+  },
+  "bio": {
+    "birthday": "1949-12-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000612.jpg",
+  "websiteUrl": "https://www.perdue.senate.gov",
+  "contactForm": "https://www.perdue.senate.gov/connect/email",
+  "office": "455 Russell Senate Office Building",
+  "phone": "202-224-3521",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2015-01-06",
+      "end": "2021-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "https://www.perdue.senate.gov",
+      "office": "455 Russell Senate Office Building",
+      "phone": "202-224-3521",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 587,
+    "votesWithParty": 568,
+    "votesAgainstParty": 19,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.76320272572401,
+    "attendancePercent": 100,
+    "nominateDim1": 0.562,
+    "nominateDim2": -0.075,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000612",
+    "congressGov": "https://www.congress.gov/member/david-perdue/P000612",
+    "govtrack": "https://www.govtrack.us/congress/members/412666"
+  }
+}

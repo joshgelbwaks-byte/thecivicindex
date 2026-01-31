@@ -1,0 +1,147 @@
+{
+  "bioguideId": "P000449",
+  "ids": {
+    "thomas": "00924",
+    "govtrack": 400325,
+    "opensecrets": "N00003682",
+    "votesmart": 27008,
+    "fec": [
+      "S0OH00133",
+      "H4OH02032"
+    ],
+    "cspan": 31819,
+    "icpsr": 29386,
+    "wikipedia": "Rob Portman",
+    "ballotpedia": "Rob Portman"
+  },
+  "name": {
+    "first": "Robert",
+    "middle": "J.",
+    "last": "Portman",
+    "nickname": "Rob",
+    "officialFull": "Rob Portman"
+  },
+  "bio": {
+    "birthday": "1955-12-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000449.jpg",
+  "websiteUrl": "https://www.portman.senate.gov",
+  "contactForm": "https://www.portman.senate.gov/public/index.cfm/contact?p=contact-form",
+  "office": "448 Russell Senate Office Building",
+  "phone": "202-224-3353",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-05-04",
+      "end": "1995-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 2,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 2,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 2,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 2,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 2,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/portman",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2005-04-29",
+      "state": "OH",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/portman",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2011-01-05",
+      "end": "2017-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "http://www.portman.senate.gov",
+      "office": "448 Russell Senate Office Building",
+      "phone": "202-224-3353",
+      "congress": 112
+    },
+    {
+      "type": "sen",
+      "start": "2017-01-03",
+      "end": "2023-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.portman.senate.gov",
+      "office": "448 Russell Senate Office Building",
+      "phone": "202-224-3353",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 867,
+    "votesWithParty": 785,
+    "votesAgainstParty": 82,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.54209919261822,
+    "attendancePercent": 100,
+    "nominateDim1": 0.371,
+    "nominateDim2": -0.208,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000449",
+    "congressGov": "https://www.congress.gov/member/robert-portman/P000449",
+    "govtrack": "https://www.govtrack.us/congress/members/400325"
+  }
+}

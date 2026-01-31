@@ -1,0 +1,103 @@
+{
+  "bioguideId": "C000286",
+  "ids": {
+    "thomas": "00188",
+    "govtrack": 300021,
+    "opensecrets": "N00002685",
+    "votesmart": 22029,
+    "fec": [
+      "S2GA00118",
+      "H2GA08038"
+    ],
+    "cspan": 36571,
+    "icpsr": 29512,
+    "wikipedia": "Saxby Chambliss",
+    "ballotpedia": "Saxby Chambliss"
+  },
+  "name": {
+    "first": "Saxby",
+    "last": "Chambliss",
+    "officialFull": "Saxby Chambliss"
+  },
+  "bio": {
+    "birthday": "1943-11-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000286.jpg",
+  "websiteUrl": "http://www.chambliss.senate.gov",
+  "contactForm": "http://www.chambliss.senate.gov/public/index.cfm?p=Email",
+  "office": "416 Russell Senate Office Building",
+  "phone": "202-224-3521",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 8,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 8,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 8,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 8,
+      "congress": 107
+    },
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "class": 2,
+      "url": "http://chambliss.senate.gov",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.chambliss.senate.gov",
+      "office": "416 Russell Senate Office Building",
+      "phone": "202-224-3521",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000286",
+    "congressGov": "https://www.congress.gov/member/saxby-chambliss/C000286",
+    "govtrack": "https://www.govtrack.us/congress/members/300021"
+  }
+}

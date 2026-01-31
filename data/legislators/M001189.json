@@ -1,0 +1,89 @@
+{
+  "bioguideId": "M001189",
+  "ids": {
+    "thomas": "02130",
+    "govtrack": 412540,
+    "opensecrets": "N00012546",
+    "votesmart": 33997,
+    "fec": [
+      "H0IN02125",
+      "H0IN05094"
+    ],
+    "cspan": 11245,
+    "icpsr": 21332,
+    "wikipedia": "Luke Messer",
+    "ballotpedia": "Luke Messer"
+  },
+  "name": {
+    "first": "Luke",
+    "last": "Messer",
+    "officialFull": "Luke Messer"
+  },
+  "bio": {
+    "birthday": "1969-02-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001189.jpg",
+  "websiteUrl": "https://messer.house.gov",
+  "office": "1230 Longworth House Office Building",
+  "phone": "202-225-3021",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://messer.house.gov",
+      "office": "508 Cannon House Office Building",
+      "phone": "202-225-3021",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://messer.house.gov",
+      "office": "508 Cannon House Office Building",
+      "phone": "202-225-3021",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://messer.house.gov",
+      "office": "1230 Longworth House Office Building",
+      "phone": "202-225-3021",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 893,
+    "votesWithParty": 869,
+    "votesAgainstParty": 24,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.3124300111982,
+    "attendancePercent": 100,
+    "nominateDim1": 0.563,
+    "nominateDim2": -0.086,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001189",
+    "congressGov": "https://www.congress.gov/member/luke-messer/M001189",
+    "govtrack": "https://www.govtrack.us/congress/members/412540"
+  }
+}

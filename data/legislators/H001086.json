@@ -1,0 +1,299 @@
+{
+  "bioguideId": "H001086",
+  "ids": {
+    "govtrack": 456844,
+    "opensecrets": "N00046688",
+    "votesmart": 190524,
+    "fec": [
+      "H0TN01118"
+    ],
+    "wikipedia": "Diana Harshbarger",
+    "ballotpedia": "Diana Harshbarger"
+  },
+  "name": {
+    "first": "Diana",
+    "last": "Harshbarger",
+    "officialFull": "Diana Harshbarger"
+  },
+  "bio": {
+    "birthday": "1960-01-01",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001086.jpg",
+  "websiteUrl": "https://harshbarger.house.gov",
+  "office": "167 Cannon House Office Building",
+  "phone": "202-225-6356",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://harshbarger.house.gov",
+      "office": "167 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://harshbarger.house.gov",
+      "office": "167 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://harshbarger.house.gov",
+      "office": "167 Cannon House Office Building",
+      "phone": "202-225-6356",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF02",
+      "committeeName": "House Committee on Energy and Commerce - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF14",
+      "committeeName": "House Committee on Energy and Commerce - Health",
+      "role": "Vice Chair",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 335,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.667638483965,
+    "attendancePercent": 100,
+    "nominateDim1": 0.678,
+    "nominateDim2": -0.1,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7104-119",
+      "title": "To amend title II of the Social Security Act to allow disabled individuals with incurable terminal illnesses listed on the Compassionate Allowance list to receive disability insurance benefits without a waiting period, to prohibit concurrent receipt of disability insurance benefits and unemployment insurance, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 7104,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7104"
+    },
+    {
+      "billId": "hr6687-119",
+      "title": "DRIVER Act",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6687,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6687"
+    },
+    {
+      "billId": "hr6688-119",
+      "title": "ADAS Functionality and Integrity Act",
+      "introducedDate": "2025-12-12",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 6688,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6688"
+    },
+    {
+      "billId": "hr6393-119",
+      "title": "DSH in Tennessee Act",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6393,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6393"
+    },
+    {
+      "billId": "hres891-119",
+      "title": "Supporting the goals and ideals of \"National Rural Health Day\".",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hres",
+      "number": 891,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/891"
+    },
+    {
+      "billId": "hr5737-119",
+      "title": "ROOT Act",
+      "introducedDate": "2025-10-10",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5737,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5737"
+    },
+    {
+      "billId": "hr5316-119",
+      "title": "Drug Shortage Compounding Patient Access Act of 2025",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5316,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5316"
+    },
+    {
+      "billId": "hr5266-119",
+      "title": "5G UPGRADE Act of 2025",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 5266,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5266"
+    },
+    {
+      "billId": "hr4132-119",
+      "title": "Prescription Information Modernization Act of 2025",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4132,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4132"
+    },
+    {
+      "billId": "hr3589-119",
+      "title": "RESTORE Act",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 3589,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3589"
+    },
+    {
+      "billId": "hr3287-119",
+      "title": "Pregnancy.Gov Act",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3287,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3287"
+    },
+    {
+      "billId": "hr3186-119",
+      "title": "Universal Savings Account Act of 2025",
+      "introducedDate": "2025-05-05",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-05-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3186,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3186"
+    },
+    {
+      "billId": "hr2844-119",
+      "title": "Michael Enzi Voluntary Protection Program Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2844,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2844"
+    },
+    {
+      "billId": "hr2713-119",
+      "title": "MAIN Event Ticketing Act",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 2713,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2713"
+    },
+    {
+      "billId": "hr2484-119",
+      "title": "Seniors’ Access to Critical Medications Act of 2025",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 38 - 7.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 2484,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2484"
+    },
+    {
+      "billId": "hr2314-119",
+      "title": "FAIR Act",
+      "introducedDate": "2025-03-25",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 2314,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2314"
+    },
+    {
+      "billId": "hr2300-119",
+      "title": "To ensure national uniformity with respect to certain requirements relating to preterm infant formula, and for other purposes.",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 2300,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2300"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001086",
+    "congressGov": "https://www.congress.gov/member/diana-harshbarger/H001086",
+    "govtrack": "https://www.govtrack.us/congress/members/456844",
+    "house": "https://harshbarger.house.gov"
+  }
+}

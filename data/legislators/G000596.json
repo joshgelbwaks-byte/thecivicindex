@@ -1,0 +1,86 @@
+{
+  "bioguideId": "G000596",
+  "ids": {
+    "govtrack": 456814,
+    "opensecrets": "N00044701",
+    "votesmart": 189785,
+    "fec": [
+      "H0GA06192"
+    ],
+    "wikipedia": "Marjorie Taylor Greene",
+    "ballotpedia": "Marjorie Taylor Greene"
+  },
+  "name": {
+    "first": "Marjorie",
+    "middle": "Taylor",
+    "last": "Greene",
+    "officialFull": "Marjorie Taylor Greene"
+  },
+  "bio": {
+    "birthday": "1974-05-27",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000596.jpg",
+  "websiteUrl": "https://greene.house.gov",
+  "office": "2201 Rayburn House Office Building",
+  "phone": "202-225-5211",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 14,
+      "url": "https://greene.house.gov",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-5211",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 14,
+      "url": "https://greene.house.gov",
+      "office": "403 Cannon House Office Building",
+      "phone": "202-225-5211",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2026-01-05",
+      "state": "GA",
+      "party": "Republican",
+      "district": 14,
+      "url": "https://greene.house.gov",
+      "office": "2201 Rayburn House Office Building",
+      "phone": "202-225-5211",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 275,
+    "votesWithParty": 257,
+    "votesAgainstParty": 18,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.45454545454545,
+    "attendancePercent": 100,
+    "nominateDim1": 0.8,
+    "nominateDim2": -0.6,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000596",
+    "congressGov": "https://www.congress.gov/member/marjorie-greene/G000596",
+    "govtrack": "https://www.govtrack.us/congress/members/456814"
+  }
+}

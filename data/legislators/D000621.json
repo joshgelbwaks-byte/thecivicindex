@@ -1,0 +1,88 @@
+{
+  "bioguideId": "D000621",
+  "ids": {
+    "thomas": "02116",
+    "govtrack": 412526,
+    "opensecrets": "N00034746",
+    "votesmart": 137630,
+    "fec": [
+      "H2FL00292"
+    ],
+    "cspan": 79744,
+    "icpsr": 21318,
+    "wikipedia": "Ron DeSantis",
+    "ballotpedia": "Ron DeSantis"
+  },
+  "name": {
+    "first": "Ron",
+    "last": "DeSantis",
+    "officialFull": "Ron DeSantis"
+  },
+  "bio": {
+    "birthday": "1978-09-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000621.jpg",
+  "websiteUrl": "https://desantis.house.gov",
+  "office": "1524 Longworth House Office Building",
+  "phone": "202-225-2706",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://desantis.house.gov",
+      "office": "427 Cannon House Office Building",
+      "phone": "202-225-2706",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://desantis.house.gov",
+      "office": "308 Cannon House Office Building",
+      "phone": "202-225-2706",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2018-09-10",
+      "state": "FL",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://desantis.house.gov",
+      "office": "1524 Longworth House Office Building",
+      "phone": "202-225-2706",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 819,
+    "votesWithParty": 767,
+    "votesAgainstParty": 52,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.65079365079364,
+    "attendancePercent": 100,
+    "nominateDim1": 0.663,
+    "nominateDim2": -0.105,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000621",
+    "congressGov": "https://www.congress.gov/member/ron-desantis/D000621",
+    "govtrack": "https://www.govtrack.us/congress/members/412526"
+  }
+}

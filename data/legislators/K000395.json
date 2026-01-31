@@ -1,0 +1,73 @@
+{
+  "bioguideId": "K000395",
+  "ids": {
+    "govtrack": 412843,
+    "opensecrets": "N00044065",
+    "votesmart": 119553,
+    "fec": [
+      "H0PA12181"
+    ],
+    "icpsr": 21985,
+    "wikipedia": "Fred Keller (politician)"
+  },
+  "name": {
+    "first": "Fred",
+    "last": "Keller",
+    "officialFull": "Fred Keller"
+  },
+  "bio": {
+    "birthday": "1965-10-23",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000395.jpg",
+  "websiteUrl": "https://keller.house.gov",
+  "office": "1717 Longworth House Office Building",
+  "phone": "202-225-3731",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-06-03",
+      "end": "2021-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 12,
+      "url": "https://keller.house.gov",
+      "office": "1717 Longworth House Office Building",
+      "phone": "202-225-3731",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 12,
+      "url": "https://keller.house.gov",
+      "office": "1717 Longworth House Office Building",
+      "phone": "202-225-3731",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 838,
+    "votesWithParty": 803,
+    "votesAgainstParty": 35,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.82338902147971,
+    "attendancePercent": 100,
+    "nominateDim1": 0.498,
+    "nominateDim2": 0.171,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000395",
+    "congressGov": "https://www.congress.gov/member/fred-keller/K000395",
+    "govtrack": "https://www.govtrack.us/congress/members/412843"
+  }
+}

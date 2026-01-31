@@ -1,0 +1,328 @@
+{
+  "bioguideId": "M001244",
+  "ids": {
+    "govtrack": 457033,
+    "fec": [
+      "S6FL00640"
+    ],
+    "wikipedia": "Ashley Moody"
+  },
+  "name": {
+    "first": "Ashley",
+    "middle": "Brooke",
+    "last": "Moody",
+    "officialFull": "Ashley Moody"
+  },
+  "bio": {
+    "birthday": "1975-03-28",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001244.jpg",
+  "websiteUrl": "https://www.moody.senate.gov",
+  "office": "387 Russell Senate Office Building",
+  "phone": "202-224-3041",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2025-01-21",
+      "end": "2026-11-03",
+      "state": "FL",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.moody.senate.gov",
+      "office": "387 Russell Senate Office Building",
+      "phone": "202-224-3041",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "SSHR",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR09",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions - Education and the American Family",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSHR12",
+      "committeeName": "Senate Committee on Health, Education, Labor, and Pensions - Primary Health and Retirement Security",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSGA",
+      "committeeName": "Senate Committee on Homeland Security and Governmental Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSGA20",
+      "committeeName": "Senate Committee on Homeland Security and Governmental Affairs - Disaster Management, District of Columbia, and Census",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSGA22",
+      "committeeName": "Senate Committee on Homeland Security and Governmental Affairs - Border Management, Federal Workforce, and Regulatory Affairs",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU",
+      "committeeName": "Senate Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU01",
+      "committeeName": "Senate Committee on the Judiciary - Antitrust, Competition Policy, and Consumer Rights",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU04",
+      "committeeName": "Senate Committee on the Judiciary - Border Security and Immigration",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU26",
+      "committeeName": "Senate Committee on the Judiciary - Intellectual Property",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "SSJU28",
+      "committeeName": "Senate Committee on the Judiciary - Privacy, Technology, and the Law",
+      "role": "Member",
+      "chamber": "senate"
+    },
+    {
+      "committeeId": "JSEC",
+      "committeeName": "Joint Economic Committee",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "SPAG",
+      "committeeName": "Senate Special Committee on Aging",
+      "role": "Member",
+      "chamber": "senate"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 655,
+    "votesWithParty": 650,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.23664122137404,
+    "attendancePercent": 100,
+    "nominateDim1": 0.727,
+    "nominateDim2": 0.212,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "s3747-119",
+      "title": "A bill to amend the Higher Education Act of 1965 to recognize students who have completed secondary school education in a home school setting as high school graduates, and for other purposes.",
+      "introducedDate": "2026-01-29",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2026-01-29",
+      "congress": 119,
+      "type": "s",
+      "number": 3747,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3747"
+    },
+    {
+      "billId": "s3704-119",
+      "title": "A bill to amend title 18, United States Code, to prohibit threats to a minor, and for other purposes.",
+      "introducedDate": "2026-01-27",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "s",
+      "number": 3704,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3704"
+    },
+    {
+      "billId": "s3649-119",
+      "title": "A bill to amend chapter 131 of title 5 to prohibit Members of Congress and their spouses and dependents from owning or trading stocks, and for other purposes.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "s",
+      "number": 3649,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3649"
+    },
+    {
+      "billId": "s3650-119",
+      "title": "A bill to amend title 18, United States Code, to prohibit taking minors across State lines in circumvention of laws requiring the involvement of parents in abortion decisions.",
+      "introducedDate": "2026-01-15",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2026-01-15",
+      "congress": 119,
+      "type": "s",
+      "number": 3650,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3650"
+    },
+    {
+      "billId": "s3627-119",
+      "title": "Pregnant Students’ Rights Act",
+      "introducedDate": "2026-01-13",
+      "latestAction": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 47 - 45. Record Vote Number: 12. (CR S286)",
+      "latestActionDate": "2026-01-27",
+      "congress": 119,
+      "type": "s",
+      "number": 3627,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3627"
+    },
+    {
+      "billId": "s3593-119",
+      "title": "A bill to increase the penalties for health care fraud, and for other purposes.",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "s",
+      "number": 3593,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3593"
+    },
+    {
+      "billId": "s3363-119",
+      "title": "TRACK Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "s",
+      "number": 3363,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3363"
+    },
+    {
+      "billId": "s3179-119",
+      "title": "Halo Act",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "s",
+      "number": 3179,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3179"
+    },
+    {
+      "billId": "s3082-119",
+      "title": "American Shores Protection Act of 2025",
+      "introducedDate": "2025-10-30",
+      "latestAction": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-10-30",
+      "congress": 119,
+      "type": "s",
+      "number": 3082,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3082"
+    },
+    {
+      "billId": "s2690-119",
+      "title": "Safer Truckers Act of 2025",
+      "introducedDate": "2025-09-03",
+      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "s",
+      "number": 2690,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2690"
+    },
+    {
+      "billId": "s2622-119",
+      "title": "Space Ready Act",
+      "introducedDate": "2025-07-31",
+      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-07-31",
+      "congress": 119,
+      "type": "s",
+      "number": 2622,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2622"
+    },
+    {
+      "billId": "s1809-119",
+      "title": "Drone Espionage Act",
+      "introducedDate": "2025-05-20",
+      "latestAction": "Committee on Homeland Security and Governmental Affairs Subcommittee on Border Management, Federal Workforce, and Regulatory Affairs. Hearings held.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "s",
+      "number": 1809,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1809"
+    },
+    {
+      "billId": "sres333-119",
+      "title": "A resolution commending and congratulating the Florida Panthers on winning the 2025 Stanley Cup Final.",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4584; text: CR S4626)",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "sres",
+      "number": 333,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/333"
+    },
+    {
+      "billId": "s1997-119",
+      "title": "Stop GAPS Act of 2025",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-06-09",
+      "congress": 119,
+      "type": "s",
+      "number": 1997,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1997"
+    },
+    {
+      "billId": "s1993-119",
+      "title": "RIPPLE Act of 2025",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-06-09",
+      "congress": 119,
+      "type": "s",
+      "number": 1993,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1993"
+    },
+    {
+      "billId": "s1827-119",
+      "title": "Expedited Removal of Criminal Aliens Act",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "s",
+      "number": 1827,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1827"
+    },
+    {
+      "billId": "s1782-119",
+      "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "s",
+      "number": 1782,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1782"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001244",
+    "congressGov": "https://www.congress.gov/member/ashley-moody/M001244",
+    "govtrack": "https://www.govtrack.us/congress/members/457033",
+    "senate": "https://www.moody.senate.gov"
+  }
+}

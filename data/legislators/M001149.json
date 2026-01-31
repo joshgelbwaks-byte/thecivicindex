@@ -1,0 +1,108 @@
+{
+  "bioguideId": "M001149",
+  "ids": {
+    "thomas": "01730",
+    "govtrack": 400274,
+    "opensecrets": "N00024770",
+    "votesmart": 6582,
+    "fec": [
+      "H2ME02097"
+    ],
+    "cspan": 1003591,
+    "icpsr": 20328,
+    "wikipedia": "Mike Michaud",
+    "ballotpedia": "Mike Michaud"
+  },
+  "name": {
+    "first": "Michael",
+    "middle": "H.",
+    "last": "Michaud",
+    "officialFull": "Michael H. Michaud"
+  },
+  "bio": {
+    "birthday": "1955-01-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001149.jpg",
+  "websiteUrl": "http://michaud.house.gov",
+  "contactForm": "http://michaud.house.gov/email",
+  "office": "1724 Longworth House Office Building",
+  "phone": "202-225-6306",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "ME",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/michaud",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "ME",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://www.house.gov/michaud",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "ME",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://michaud.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "ME",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://michaud.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "ME",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://michaud.house.gov",
+      "office": "1724 Longworth House Office Building",
+      "phone": "202-225-6306",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "ME",
+      "party": "Democrat",
+      "district": 2,
+      "url": "http://michaud.house.gov",
+      "office": "1724 Longworth House Office Building",
+      "phone": "202-225-6306",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001149",
+    "congressGov": "https://www.congress.gov/member/michael-michaud/M001149",
+    "govtrack": "https://www.govtrack.us/congress/members/400274"
+  }
+}

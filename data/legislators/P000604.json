@@ -1,0 +1,137 @@
+{
+  "bioguideId": "P000604",
+  "ids": {
+    "thomas": "02097",
+    "govtrack": 412506,
+    "opensecrets": "N00034639",
+    "votesmart": 90668,
+    "fec": [
+      "H2NJ10154"
+    ],
+    "cspan": 65639,
+    "icpsr": 31103,
+    "wikipedia": "Donald Payne Jr.",
+    "ballotpedia": "Donald Payne Jr."
+  },
+  "name": {
+    "first": "Donald",
+    "middle": "M.",
+    "last": "Payne",
+    "suffix": "Jr.",
+    "officialFull": "Donald M. Payne, Jr."
+  },
+  "bio": {
+    "birthday": "1958-12-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000604.jpg",
+  "websiteUrl": "https://payne.house.gov",
+  "office": "106 Cannon House Office Building",
+  "phone": "202-225-3436",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2012-11-15",
+      "end": "2013-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "office": "2310 Rayburn House Office Building",
+      "phone": "202-225-3436",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "http://payne.house.gov",
+      "office": "103 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "http://payne.house.gov",
+      "office": "103 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://payne.house.gov",
+      "office": "132 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://payne.house.gov",
+      "office": "103 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://payne.house.gov",
+      "office": "106 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2024-04-24",
+      "state": "NJ",
+      "party": "Democrat",
+      "district": 10,
+      "url": "https://payne.house.gov",
+      "office": "106 Cannon House Office Building",
+      "phone": "202-225-3436",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 699,
+    "votesWithParty": 692,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.99856938483548,
+    "attendancePercent": 100,
+    "nominateDim1": -0.52,
+    "nominateDim2": -0.096,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000604",
+    "congressGov": "https://www.congress.gov/member/donald-payne/P000604",
+    "govtrack": "https://www.govtrack.us/congress/members/412506"
+  }
+}

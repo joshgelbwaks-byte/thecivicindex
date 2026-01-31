@@ -1,0 +1,139 @@
+{
+  "bioguideId": "F000445",
+  "ids": {
+    "thomas": "01683",
+    "govtrack": 400137,
+    "opensecrets": "N00013799",
+    "votesmart": 5146,
+    "fec": [
+      "H2VA04052"
+    ],
+    "cspan": 89584,
+    "icpsr": 20143,
+    "wikipedia": "Randy Forbes",
+    "ballotpedia": "Randy Forbes"
+  },
+  "name": {
+    "first": "J.",
+    "middle": "Randy",
+    "last": "Forbes",
+    "officialFull": "J. Randy Forbes"
+  },
+  "bio": {
+    "birthday": "1952-02-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000445.jpg",
+  "websiteUrl": "http://forbes.house.gov",
+  "contactForm": "https://forbes.house.gov/contact/contactform.htm",
+  "office": "2135 Rayburn House Office Building",
+  "phone": "202-225-6365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-06-26",
+      "end": "2003-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://www.house.gov/forbes",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://www.house.gov/forbes",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://www.house.gov/forbes",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://www.house.gov/forbes",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://www.house.gov/forbes",
+      "office": "2438 Rayburn House Office Building",
+      "phone": "202-225-6365",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://forbes.house.gov",
+      "office": "2135 Rayburn House Office Building",
+      "phone": "202-225-6365",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://forbes.house.gov",
+      "office": "2135 Rayburn House Office Building",
+      "phone": "202-225-6365",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1041,
+    "votesWithParty": 993,
+    "votesAgainstParty": 48,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.38904899135446,
+    "attendancePercent": 100,
+    "nominateDim1": 0.407,
+    "nominateDim2": 0.218,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000445",
+    "congressGov": "https://www.congress.gov/member/j.-forbes/F000445",
+    "govtrack": "https://www.govtrack.us/congress/members/400137"
+  }
+}

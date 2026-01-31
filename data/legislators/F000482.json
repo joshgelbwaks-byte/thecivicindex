@@ -1,0 +1,219 @@
+{
+  "bioguideId": "F000482",
+  "ids": {
+    "govtrack": 457006,
+    "opensecrets": "N00054800",
+    "fec": [
+      "H4ND00061"
+    ],
+    "wikipedia": "Julie Fedorchak"
+  },
+  "name": {
+    "first": "Julie",
+    "middle": "Ann",
+    "last": "Fedorchak",
+    "officialFull": "Julie Fedorchak"
+  },
+  "bio": {
+    "birthday": "1968-09-28",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000482.jpg",
+  "websiteUrl": "https://fedorchak.house.gov",
+  "office": "1607 Longworth House Office Building",
+  "phone": "202-225-2611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "ND",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://fedorchak.house.gov",
+      "office": "1607 Longworth House Office Building",
+      "phone": "202-225-2611",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF03",
+      "committeeName": "House Committee on Energy and Commerce - Energy",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF18",
+      "committeeName": "House Committee on Energy and Commerce - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 337,
+    "votesWithParty": 330,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.92284866468842,
+    "attendancePercent": 100,
+    "nominateDim1": 0.625,
+    "nominateDim2": 0.184,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6633-119",
+      "title": "High-Capacity Grid Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6633,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6633"
+    },
+    {
+      "billId": "hr6336-119",
+      "title": "Fair Allocation of Interstate Rates Act",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 6336,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6336"
+    },
+    {
+      "billId": "hr5311-119",
+      "title": "CABLE Expansion Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5311,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5311"
+    },
+    {
+      "billId": "hjres105-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Became Public Law No: 119-49.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hjres",
+      "number": 105,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/105"
+    },
+    {
+      "billId": "hr3843-119",
+      "title": "Baseload Reliability Protection Act",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 3843,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3843"
+    },
+    {
+      "billId": "hr3062-119",
+      "title": "Promoting Cross-border Energy Infrastructure Act",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-09-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 3062,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3062"
+    },
+    {
+      "billId": "hr2838-119",
+      "title": "Ending Intermittent Energy Subsidies Act of 2025",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2838,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2838"
+    },
+    {
+      "billId": "hres290-119",
+      "title": "Recognizing that the retirement of nonintermittent electric generation facilities, before facilities with equal or greater reliability attributes are available, is a threat to the reliability of the United States electric grid.",
+      "introducedDate": "2025-04-02",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-02",
+      "congress": 119,
+      "type": "hres",
+      "number": 290,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/290"
+    },
+    {
+      "billId": "hjres79-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"Review of Final Rule Reclassification of Major Sources as Area Sources Under Section 112 of the Clean Air Act\".",
+      "introducedDate": "2025-03-24",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H1328-1329)",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hjres",
+      "number": 79,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/79"
+    },
+    {
+      "billId": "hr2252-119",
+      "title": "North Dakota Trust Lands Completion Act of 2025",
+      "introducedDate": "2025-03-21",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-03-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 2252,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2252"
+    },
+    {
+      "billId": "hr1830-119",
+      "title": "To designate the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the \"Commander Delbert Austin Olson Post Office\".",
+      "introducedDate": "2025-03-04",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1830,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1830"
+    },
+    {
+      "billId": "hres32-119",
+      "title": "Congratulating the North Dakota State University Bison football team for winning the 2024 National Collegiate Athletic Association Division I Football Championship Subdivision title.",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hres",
+      "number": 32,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/32"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000482",
+    "congressGov": "https://www.congress.gov/member/julie-fedorchak/F000482",
+    "govtrack": "https://www.govtrack.us/congress/members/457006",
+    "house": "https://fedorchak.house.gov"
+  }
+}

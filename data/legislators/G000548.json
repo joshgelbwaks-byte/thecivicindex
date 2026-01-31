@@ -1,0 +1,129 @@
+{
+  "bioguideId": "G000548",
+  "ids": {
+    "thomas": "01737",
+    "govtrack": 400145,
+    "opensecrets": "N00000743",
+    "votesmart": 4430,
+    "fec": [
+      "H8NJ05052"
+    ],
+    "cspan": 1003601,
+    "icpsr": 20336,
+    "wikipedia": "Scott Garrett",
+    "ballotpedia": "Scott Garrett"
+  },
+  "name": {
+    "first": "Scott",
+    "last": "Garrett",
+    "officialFull": "Scott Garrett"
+  },
+  "bio": {
+    "birthday": "1959-07-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000548.jpg",
+  "websiteUrl": "http://garrett.house.gov",
+  "contactForm": "https://garrettforms.house.gov/forms/writeyourrep/?zip5=07452&zip4=3321",
+  "office": "2232 Rayburn House Office Building",
+  "phone": "202-225-4465",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/garrett",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://www.house.gov/garrett",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://garrett.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://garrett.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://garrett.house.gov",
+      "office": "2244 Rayburn House Office Building",
+      "phone": "202-225-4465",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://garrett.house.gov",
+      "office": "2232 Rayburn House Office Building",
+      "phone": "202-225-4465",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://garrett.house.gov",
+      "office": "2232 Rayburn House Office Building",
+      "phone": "202-225-4465",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1099,
+    "votesWithParty": 1023,
+    "votesAgainstParty": 76,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.08462238398543,
+    "attendancePercent": 100,
+    "nominateDim1": 0.688,
+    "nominateDim2": -0.243,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000548",
+    "congressGov": "https://www.congress.gov/member/scott-garrett/G000548",
+    "govtrack": "https://www.govtrack.us/congress/members/400145"
+  }
+}

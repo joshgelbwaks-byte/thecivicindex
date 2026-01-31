@@ -1,0 +1,86 @@
+{
+  "bioguideId": "B001311",
+  "ids": {
+    "govtrack": 412844,
+    "opensecrets": "N00044335",
+    "votesmart": 92423,
+    "fec": [
+      "H0NC09187"
+    ],
+    "icpsr": 21986,
+    "wikipedia": "Dan Bishop",
+    "ballotpedia": "Dan Bishop"
+  },
+  "name": {
+    "first": "Dan",
+    "last": "Bishop",
+    "officialFull": "Dan Bishop"
+  },
+  "bio": {
+    "birthday": "1964-07-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001311.jpg",
+  "websiteUrl": "https://danbishop.house.gov",
+  "office": "2459 Rayburn House Office Building",
+  "phone": "202-225-1976",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-09-17",
+      "end": "2021-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://danbishop.house.gov/",
+      "office": "132 Cannon House Office Building",
+      "phone": "202-225-1976",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://danbishop.house.gov",
+      "office": "1207 Longworth House Office Building",
+      "phone": "202-225-1976",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 8,
+      "url": "https://danbishop.house.gov",
+      "office": "2459 Rayburn House Office Building",
+      "phone": "202-225-1976",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1042,
+    "votesWithParty": 995,
+    "votesAgainstParty": 47,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.489443378119,
+    "attendancePercent": 100,
+    "nominateDim1": 0.703,
+    "nominateDim2": -0.366,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001311",
+    "congressGov": "https://www.congress.gov/member/dan-bishop/B001311",
+    "govtrack": "https://www.govtrack.us/congress/members/412844"
+  }
+}

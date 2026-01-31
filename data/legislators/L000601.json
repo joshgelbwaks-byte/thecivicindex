@@ -1,0 +1,320 @@
+{
+  "bioguideId": "L000601",
+  "ids": {
+    "govtrack": 456928,
+    "opensecrets": "N00049718",
+    "votesmart": 186237,
+    "fec": [
+      "H2OH01194"
+    ],
+    "wikipedia": "Greg Landsman"
+  },
+  "name": {
+    "first": "Greg",
+    "middle": "John",
+    "last": "Landsman",
+    "officialFull": "Greg Landsman"
+  },
+  "bio": {
+    "birthday": "1976-12-04",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000601.jpg",
+  "websiteUrl": "https://landsman.house.gov",
+  "office": "2244 Rayburn House Office Building",
+  "phone": "202-225-2216",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://landsman.house.gov",
+      "office": "1432 Longworth House Office Building",
+      "phone": "202-225-2216",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://landsman.house.gov",
+      "office": "2244 Rayburn House Office Building",
+      "phone": "202-225-2216",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF18",
+      "committeeName": "House Committee on Energy and Commerce - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF14",
+      "committeeName": "House Committee on Energy and Commerce - Health",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 331,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.94202898550725,
+    "attendancePercent": 100,
+    "nominateDim1": -0.228,
+    "nominateDim2": 0.242,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6868-119",
+      "title": "ACCESS Through OTC Innovation Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6868,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6868"
+    },
+    {
+      "billId": "hr6753-119",
+      "title": "Campus Housing Affordability Act",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6753,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6753"
+    },
+    {
+      "billId": "hr6529-119",
+      "title": "Protecting Families from AI Data Center Energy Costs Act",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6529,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6529"
+    },
+    {
+      "billId": "hr6361-119",
+      "title": "Ban AI Denials in Medicare Act",
+      "introducedDate": "2025-12-02",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6361,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6361"
+    },
+    {
+      "billId": "hr6147-119",
+      "title": "Expanding Health Care Options for First Responders Act",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6147,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6147"
+    },
+    {
+      "billId": "hr5962-119",
+      "title": "To authorize the Department of Justice and the Department of State to provide law enforcement and intelligence technical assistance, training, capacity building, and advisory support to the Government of Ukraine to achieve the exchange of prisoners of war, the release of civilian detainees, and the return of forcibly transferred Ukrainian children, and for other purposes.",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5962,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5962"
+    },
+    {
+      "billId": "hr5403-119",
+      "title": "Enhancing COPS Hiring Program Grants for Local Law Enforcement Act",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5403,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5403"
+    },
+    {
+      "billId": "hres694-119",
+      "title": "Expressing the sense of the House of Representatives that the Centers for Medicare & Medicaid Services should halt the pilot program and should not jeopardize seniors' access to critical health care by utilizing artificial intelligence to determine Medicare coverage.",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 694,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/694"
+    },
+    {
+      "billId": "hr4807-119",
+      "title": "Protect Our Hospitals Act",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 4807,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4807"
+    },
+    {
+      "billId": "hr4509-119",
+      "title": "NOPAIN for Veterans Act",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 4509,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4509"
+    },
+    {
+      "billId": "hr3977-119",
+      "title": "Campus Housing Affordability for Foster Youth Act",
+      "introducedDate": "2025-06-12",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 3977,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3977"
+    },
+    {
+      "billId": "hr2942-119",
+      "title": "What Works for Preventing Veteran Suicide Act",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-05-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 2942,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2942"
+    },
+    {
+      "billId": "hr2859-119",
+      "title": "Child Care Nutrition Enhancement Act of 2025",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2859,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2859"
+    },
+    {
+      "billId": "hr2636-119",
+      "title": "Making Insulin Affordable for All Children Act",
+      "introducedDate": "2025-04-03",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 2636,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2636"
+    },
+    {
+      "billId": "hr2480-119",
+      "title": "Securing Semiconductor Supply Chains Act of 2025",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 2480,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2480"
+    },
+    {
+      "billId": "hr1709-119",
+      "title": "Understanding Cybersecurity of Mobile Networks Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-07-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 1709,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1709"
+    },
+    {
+      "billId": "hr950-119",
+      "title": "Saving Seniors Money on Prescriptions Act",
+      "introducedDate": "2025-02-04",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 950,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/950"
+    },
+    {
+      "billId": "hr10431-118",
+      "title": "Secret Service-Local Law Enforcement Partnership Act",
+      "introducedDate": "2024-12-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2024-12-16",
+      "congress": 118,
+      "type": "hr",
+      "number": 10431,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10431"
+    },
+    {
+      "billId": "hr10396-118",
+      "title": "NOPAIN for Veterans Act",
+      "introducedDate": "2024-12-12",
+      "latestAction": "Referred to the House Committee on Veterans' Affairs.",
+      "latestActionDate": "2024-12-12",
+      "congress": 118,
+      "type": "hr",
+      "number": 10396,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10396"
+    },
+    {
+      "billId": "hr10277-118",
+      "title": "Tax Relief for Renters Act of 2024",
+      "introducedDate": "2024-12-03",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2024-12-03",
+      "congress": 118,
+      "type": "hr",
+      "number": 10277,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10277"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000601",
+    "congressGov": "https://www.congress.gov/member/greg-landsman/L000601",
+    "govtrack": "https://www.govtrack.us/congress/members/456928",
+    "house": "https://landsman.house.gov"
+  }
+}

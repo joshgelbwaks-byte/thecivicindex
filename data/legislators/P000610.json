@@ -1,0 +1,367 @@
+{
+  "bioguideId": "P000610",
+  "ids": {
+    "thomas": "02274",
+    "govtrack": 412659,
+    "opensecrets": "N00035000",
+    "votesmart": 155929,
+    "fec": [
+      "H2VI00082"
+    ],
+    "cspan": 79090,
+    "wikipedia": "Stacey Plaskett",
+    "ballotpedia": "Stacey Plaskett"
+  },
+  "name": {
+    "first": "Stacey",
+    "middle": "E.",
+    "last": "Plaskett",
+    "officialFull": "Stacey E. Plaskett"
+  },
+  "bio": {
+    "birthday": "1966-05-13",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000610.jpg",
+  "websiteUrl": "https://plaskett.house.gov",
+  "office": "2059 Rayburn House Office Building",
+  "phone": "202-225-1790",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://plaskett.house.gov",
+      "office": "509 Cannon House Office Building",
+      "phone": "202-225-1790",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://plaskett.house.gov",
+      "office": "331 Cannon House Office Building",
+      "phone": "202-225-1790",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://plaskett.house.gov",
+      "office": "2404 Rayburn House Office Building",
+      "phone": "202-225-1790",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://plaskett.house.gov",
+      "office": "2404 Rayburn House Office Building",
+      "phone": "202-225-1790",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://plaskett.house.gov",
+      "office": "2059 Rayburn House Office Building",
+      "phone": "202-225-1790",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "VI",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://plaskett.house.gov",
+      "office": "2059 Rayburn House Office Building",
+      "phone": "202-225-1790",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSWM",
+      "committeeName": "House Committee on Ways and Means",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HLIG",
+      "committeeName": "House Permanent Select Committee on Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBU",
+      "committeeName": "House Committee on the Budget",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM01",
+      "committeeName": "House Committee on Ways and Means - Social Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM05",
+      "committeeName": "House Committee on Ways and Means - Tax",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HLIG06",
+      "committeeName": "House Permanent Select Committee on Intelligence - National Intelligence Enterprise",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HLIG04",
+      "committeeName": "House Permanent Select Committee on Intelligence - Defense Intelligence and Overhead Architecture",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 38,
+    "votesWithParty": 37,
+    "votesAgainstParty": 1,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.36842105263158,
+    "attendancePercent": 100,
+    "nominateDim1": -0.473,
+    "nominateDim2": 0.565,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6494-119",
+      "title": "Territories Health Equity Act of 2025",
+      "introducedDate": "2025-12-05",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 6494,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6494"
+    },
+    {
+      "billId": "hr6065-119",
+      "title": "Farm to School Act of 2025",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6065,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6065"
+    },
+    {
+      "billId": "hr5656-119",
+      "title": "To amend title 49, United States Code, to grant the United States Virgin Islands and Puerto Rico eligibility to issue commercial driver's licenses, and for other purposes.",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 5656,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5656"
+    },
+    {
+      "billId": "hr5409-119",
+      "title": "Territory Health Revitalization Act",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5409,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5409"
+    },
+    {
+      "billId": "hr5209-119",
+      "title": "HOPE for Haitian Prosperity Act of 2025",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5209,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5209"
+    },
+    {
+      "billId": "hr4292-119",
+      "title": "To establish within the legislative branch a Congressional Task Force on Voting Rights of United States Citizen Residents of Territories of the United States.",
+      "introducedDate": "2025-07-02",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 4292,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4292"
+    },
+    {
+      "billId": "hres360-119",
+      "title": "Expressing support for the designation of the last Tuesday of April each year as \"APOL1-Mediated Kidney Disease (AMKD) Awareness Day\".",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hres",
+      "number": 360,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/360"
+    },
+    {
+      "billId": "hr1838-119",
+      "title": "Broadband Internet for Small Ports Act",
+      "introducedDate": "2025-03-04",
+      "latestAction": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "latestActionDate": "2025-03-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 1838,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1838"
+    },
+    {
+      "billId": "hr1737-119",
+      "title": "To direct the Secretary of Commerce to submit to Congress a report containing an assessment of the value, cost, and feasibility of a trans-Atlantic submarine fiber optic cable connecting the contiguous United States, the United States Virgin Islands, Ghana, and Nigeria.",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-06-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 1737,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1737"
+    },
+    {
+      "billId": "hr368-119",
+      "title": "Territorial Tax Parity and Fairness Act",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 368,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/368"
+    },
+    {
+      "billId": "hr365-119",
+      "title": "Territorial Tax Parity Act of 2025",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 365,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/365"
+    },
+    {
+      "billId": "hr363-119",
+      "title": "Territorial Economic Recovery Act",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 363,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/363"
+    },
+    {
+      "billId": "hr362-119",
+      "title": "Virgin Islands Visa Waiver Act of 2025",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 362,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/362"
+    },
+    {
+      "billId": "hr367-119",
+      "title": "Territorial Tax Parity and Clarification Act",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 367,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/367"
+    },
+    {
+      "billId": "hr366-119",
+      "title": "To amend the Internal Revenue Code of 1986 to cover into the treasury of the Virgin Islands revenue from tax on fuel produced in the Virgin Islands and entered into the United States.",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 366,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/366"
+    },
+    {
+      "billId": "hr364-119",
+      "title": "Territorial Tax Equity and Economic Growth Act of 2025",
+      "introducedDate": "2025-01-13",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 364,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/364"
+    },
+    {
+      "billId": "hr10503-118",
+      "title": "REVIVE VI Act",
+      "introducedDate": "2024-12-18",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2024-12-18",
+      "congress": 118,
+      "type": "hr",
+      "number": 10503,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10503"
+    },
+    {
+      "billId": "hr10435-118",
+      "title": "HOPE for Haitian Prosperity Act of 2024",
+      "introducedDate": "2024-12-16",
+      "latestAction": "Referred to the Subcommittee on Trade.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 10435,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10435"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000610",
+    "congressGov": "https://www.congress.gov/member/stacey-plaskett/P000610",
+    "govtrack": "https://www.govtrack.us/congress/members/412659",
+    "house": "https://plaskett.house.gov"
+  }
+}

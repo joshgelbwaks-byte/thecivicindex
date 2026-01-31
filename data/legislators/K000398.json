@@ -1,0 +1,329 @@
+{
+  "bioguideId": "K000398",
+  "ids": {
+    "govtrack": 456917,
+    "opensecrets": "N00027502",
+    "votesmart": 43250,
+    "fec": [
+      "H0NJ07261"
+    ],
+    "wikipedia": "Thomas Kean Jr.",
+    "ballotpedia": "Thomas Kean Jr."
+  },
+  "name": {
+    "first": "Thomas",
+    "middle": "Howard",
+    "last": "Kean",
+    "suffix": "Jr.",
+    "officialFull": "Thomas H. Kean, Jr."
+  },
+  "bio": {
+    "birthday": "1968-09-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000398.jpg",
+  "websiteUrl": "https://kean.house.gov",
+  "office": "251 Cannon House Office Building",
+  "phone": "202-225-5361",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://kean.house.gov",
+      "office": "251 Cannon House Office Building",
+      "phone": "202-225-5361",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NJ",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://kean.house.gov",
+      "office": "251 Cannon House Office Building",
+      "phone": "202-225-5361",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA19",
+      "committeeName": "House Committee on Foreign Affairs - South and Central Asia",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF17",
+      "committeeName": "House Committee on Energy and Commerce - Commerce, Manufacturing, and Trade",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF14",
+      "committeeName": "House Committee on Energy and Commerce - Health",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA13",
+      "committeeName": "House Committee on Foreign Affairs - Middle East and North Africa",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 339,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.26086956521739,
+    "attendancePercent": 100,
+    "nominateDim1": 0.2,
+    "nominateDim2": 0.354,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7216-119",
+      "title": "Make American Housing Affordable (MAHA) Act of 2026",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7216,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7216"
+    },
+    {
+      "billId": "hr7168-119",
+      "title": "Seton Hall Fire Victims Remembrance Act of 2026",
+      "introducedDate": "2026-01-21",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 7168,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7168"
+    },
+    {
+      "billId": "hr6647-119",
+      "title": "Drone Safety Enhancement Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6647,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6647"
+    },
+    {
+      "billId": "hr6423-119",
+      "title": "HELP Copays Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6423,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6423"
+    },
+    {
+      "billId": "hr6322-119",
+      "title": "Stop Stealing our Chips Act",
+      "introducedDate": "2025-11-28",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-11-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 6322,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6322"
+    },
+    {
+      "billId": "hr6265-119",
+      "title": "Safer GAMING Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Forwarded by Subcommittee to Full Committee in the Nature of a Substitute (Amended) by Voice Vote.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6265,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6265"
+    },
+    {
+      "billId": "hr5957-119",
+      "title": "Connecting Veterans to Care Act of 2025",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-11-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5957,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5957"
+    },
+    {
+      "billId": "hr5956-119",
+      "title": "Defending Against Foreign Propaganda Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5956,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5956"
+    },
+    {
+      "billId": "hres848-119",
+      "title": "Supporting the role of the United States in helping save the lives of children and protecting the health of people in low-income countries with vaccines and immunization through Gavi, the Vaccine Alliance (\"Gavi\").",
+      "introducedDate": "2025-10-31",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-10-31",
+      "congress": 119,
+      "type": "hres",
+      "number": 848,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/848"
+    },
+    {
+      "billId": "hr5852-119",
+      "title": "Upper Raritan River Watershed Wild and Scenic River Study Act of 2025",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 5852,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5852"
+    },
+    {
+      "billId": "hr5772-119",
+      "title": "Remembering American Hostages Act of 2025",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5772,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5772"
+    },
+    {
+      "billId": "hr5634-119",
+      "title": "Veterans Flight Training Responsibility Act of 2025",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 5634,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5634"
+    },
+    {
+      "billId": "hr5584-119",
+      "title": "LIFT AI Act",
+      "introducedDate": "2025-09-26",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-09-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 5584,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584"
+    },
+    {
+      "billId": "hr5419-119",
+      "title": "Enhancing Administrative Reviews for Broadband Deployment Act",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5419,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5419"
+    },
+    {
+      "billId": "hr4036-119",
+      "title": "No Shorting America Act",
+      "introducedDate": "2025-06-17",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-06-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 4036,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4036"
+    },
+    {
+      "billId": "hr3771-119",
+      "title": "Protecting Coasts and Cities from Severe Weather Act",
+      "introducedDate": "2025-06-05",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3771,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3771"
+    },
+    {
+      "billId": "hr3635-119",
+      "title": "Foreign Adversary Investment Prohibition Act",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the Committee on Financial Services, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3635,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3635"
+    },
+    {
+      "billId": "hr2503-119",
+      "title": "Undersea Cable Control Act",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "latestActionDate": "2025-09-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 2503,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2503"
+    },
+    {
+      "billId": "hr2131-119",
+      "title": "Presidential Security Resources Reimbursement Act of 2025",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2131,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2131"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000398",
+    "congressGov": "https://www.congress.gov/member/thomas-kean/K000398",
+    "govtrack": "https://www.govtrack.us/congress/members/456917",
+    "house": "https://kean.house.gov"
+  }
+}

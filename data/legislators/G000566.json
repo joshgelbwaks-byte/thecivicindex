@@ -1,0 +1,100 @@
+{
+  "bioguideId": "G000566",
+  "ids": {
+    "thomas": "02058",
+    "govtrack": 412473,
+    "opensecrets": "N00030880",
+    "votesmart": 121782,
+    "fec": [
+      "H0SC04257"
+    ],
+    "cspan": 9268950,
+    "icpsr": 21175,
+    "wikipedia": "Trey Gowdy",
+    "ballotpedia": "Trey Gowdy"
+  },
+  "name": {
+    "first": "Trey",
+    "last": "Gowdy",
+    "officialFull": "Trey Gowdy"
+  },
+  "bio": {
+    "birthday": "1964-08-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000566.jpg",
+  "websiteUrl": "https://gowdy.house.gov",
+  "office": "2418 Rayburn House Office Building",
+  "phone": "202-225-6030",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://gowdy.house.gov/",
+      "office": "1237 Longworth House Office Building",
+      "phone": "202-225-6030",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://gowdy.house.gov",
+      "office": "1404 Longworth House Office Building",
+      "phone": "202-225-6030",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://gowdy.house.gov",
+      "office": "1404 Longworth House Office Building",
+      "phone": "202-225-6030",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://gowdy.house.gov",
+      "office": "2418 Rayburn House Office Building",
+      "phone": "202-225-6030",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 904,
+    "votesWithParty": 887,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.11946902654867,
+    "attendancePercent": 100,
+    "nominateDim1": 0.655,
+    "nominateDim2": -0.002,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000566",
+    "congressGov": "https://www.congress.gov/member/trey-gowdy/G000566",
+    "govtrack": "https://www.govtrack.us/congress/members/412473"
+  }
+}

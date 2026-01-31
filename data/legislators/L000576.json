@@ -1,0 +1,124 @@
+{
+  "bioguideId": "L000576",
+  "ids": {
+    "thomas": "02033",
+    "govtrack": 412445,
+    "opensecrets": "N00030676",
+    "votesmart": 123401,
+    "fec": [
+      "H0MO07113"
+    ],
+    "cspan": 61880,
+    "icpsr": 21150,
+    "wikipedia": "Billy Long",
+    "ballotpedia": "Billy Long"
+  },
+  "name": {
+    "first": "Billy",
+    "last": "Long",
+    "officialFull": "Billy Long"
+  },
+  "bio": {
+    "birthday": "1955-08-11",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000576.jpg",
+  "websiteUrl": "https://long.house.gov",
+  "office": "2454 Rayburn House Office Building",
+  "phone": "202-225-6536",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://long.house.gov/",
+      "office": "1541 Longworth House Office Building",
+      "phone": "202-225-6536",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://long.house.gov",
+      "office": "1541 Longworth House Office Building",
+      "phone": "202-225-6536",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://long.house.gov",
+      "office": "1541 Longworth House Office Building",
+      "phone": "202-225-6536",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://long.house.gov",
+      "office": "2454 Rayburn House Office Building",
+      "phone": "202-225-6536",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://long.house.gov",
+      "office": "2454 Rayburn House Office Building",
+      "phone": "202-225-6536",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MO",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://long.house.gov",
+      "office": "2454 Rayburn House Office Building",
+      "phone": "202-225-6536",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 827,
+    "votesWithParty": 790,
+    "votesAgainstParty": 37,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.52599758162032,
+    "attendancePercent": 100,
+    "nominateDim1": 0.544,
+    "nominateDim2": 0.244,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000576",
+    "congressGov": "https://www.congress.gov/member/billy-long/L000576",
+    "govtrack": "https://www.govtrack.us/congress/members/412445"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "bioguideId": "L000596",
+  "ids": {
+    "govtrack": 456891,
+    "opensecrets": "N00045228",
+    "votesmart": 191344,
+    "fec": [
+      "H0FL13158"
+    ],
+    "wikipedia": "Anna Paulina Luna",
+    "ballotpedia": "Anna Paulina Luna"
+  },
+  "name": {
+    "first": "Anna",
+    "middle": "Paulina",
+    "last": "Luna",
+    "officialFull": "Anna Paulina Luna"
+  },
+  "bio": {
+    "birthday": "1989-05-06",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000596.jpg",
+  "websiteUrl": "https://luna.house.gov",
+  "office": "226 Cannon House Office Building",
+  "phone": "202-225-5961",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 13,
+      "url": "https://luna.house.gov",
+      "office": "1017 Longworth House Office Building",
+      "phone": "202-225-5961",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 13,
+      "url": "https://luna.house.gov",
+      "office": "226 Cannon House Office Building",
+      "phone": "202-225-5961",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO06",
+      "committeeName": "House Committee on Oversight and Government Reform - Military and Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO12",
+      "committeeName": "House Committee on Oversight and Government Reform - Cybersecurity, Information Technology, and Government Innovation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO27",
+      "committeeName": "House Committee on Oversight and Government Reform - Health Care and Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA14",
+      "committeeName": "House Committee on Foreign Affairs - Europe",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA17",
+      "committeeName": "House Committee on Foreign Affairs - Oversight and Intelligence",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 329,
+    "votesWithParty": 312,
+    "votesAgainstParty": 17,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.83282674772036,
+    "attendancePercent": 100,
+    "nominateDim1": 0.564,
+    "nominateDim2": -0.492,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7221-119",
+      "title": "To amend the Investment Company Act of 1940 to prohibit certain large private funds and registered investment companies from purchasing single family homes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7221,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7221"
+    },
+    {
+      "billId": "hres1015-119",
+      "title": "Recommending that the House of Representatives find William J. Clinton and Hillary R. Clinton in contempt of Congress for refusal to comply with a subpoena duly issued by the Committee on Oversight and Government Reform.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hres",
+      "number": 1015,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1015"
+    },
+    {
+      "billId": "hr6754-119",
+      "title": "To exempt Members of the House of Representatives and Senators of the Senate from certain Federal passenger and baggage screening, and for other purposes.",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6754,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6754"
+    },
+    {
+      "billId": "hr6534-119",
+      "title": "To repeal a restriction on assistance to Azerbaijan.",
+      "introducedDate": "2025-12-09",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-12-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6534,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6534"
+    },
+    {
+      "billId": "hr6208-119",
+      "title": "No Surrogacy for Sex Offenders Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6208,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6208"
+    },
+    {
+      "billId": "hres883-119",
+      "title": "Providing for consideration of the bill (H.R. 2003) to amend the Higher Education Act of 1965 to lower the interest rate on Federal student loans to 2 percent.",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 883,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/883"
+    },
+    {
+      "billId": "hres801-119",
+      "title": "Providing for the consideration of the joint resolution (H. J. Res. 12) proposing an amendment to the Constitution of the United States to limit the number of terms that a Member of Congress may serve.",
+      "introducedDate": "2025-10-10",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-10-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 801,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/801"
+    },
+    {
+      "billId": "hres725-119",
+      "title": "Providing for consideration of the bill (H.R. 1908) to prohibit stock trading and ownership by Members of Congress and their spouses and dependent children, and for other purposes.",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Motion to Discharge Committee filed by Mrs. Luna. Petition No: 119-11. (<a href=\"https://clerk.house.gov/DischargePetition/2025120211\">Discharge petition</a> text with signatures.)",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hres",
+      "number": 725,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/725"
+    },
+    {
+      "billId": "hr5196-119",
+      "title": "Protect Our Farmers and Families Act of 2025",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5196,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5196"
+    },
+    {
+      "billId": "hres665-119",
+      "title": "Providing for consideration of the bill (H.R. 1908) to prohibit stock trading and ownership by Members of Congress and their spouses and dependent children, and for other purposes.",
+      "introducedDate": "2025-08-29",
+      "latestAction": "Referred to the House Committee on Rules.",
+      "latestActionDate": "2025-08-29",
+      "congress": 119,
+      "type": "hres",
+      "number": 665,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/665"
+    },
+    {
+      "billId": "hjres114-119",
+      "title": "Extending the emergency determined by the President on August 11, 2025 in the Executive Order titled \"Declaring a crime emergency in the District of Columbia\".",
+      "introducedDate": "2025-08-15",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-08-15",
+      "congress": 119,
+      "type": "hjres",
+      "number": 114,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/114"
+    },
+    {
+      "billId": "hres504-119",
+      "title": "Removing a certain Member from certain standing committees of the House of Representatives.",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the House Committee on Ethics.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hres",
+      "number": 504,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/504"
+    },
+    {
+      "billId": "hr3722-119",
+      "title": "Do or Dye Act",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 3722,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3722"
+    },
+    {
+      "billId": "hr3245-119",
+      "title": "American Privacy Restoration Act",
+      "introducedDate": "2025-05-07",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Intelligence (Permanent Select), Financial Services, Foreign Affairs, Energy and Commerce, Education and Workforce, Transportation and Infrastructure, and Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 3245,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3245"
+    },
+    {
+      "billId": "hr3072-119",
+      "title": "DOGE Codification Act of 2025",
+      "introducedDate": "2025-04-29",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-04-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3072,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3072"
+    },
+    {
+      "billId": "hr2863-119",
+      "title": "CRUSADE Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2863,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2863"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000596",
+    "congressGov": "https://www.congress.gov/member/anna-luna/L000596",
+    "govtrack": "https://www.govtrack.us/congress/members/456891",
+    "house": "https://luna.house.gov"
+  }
+}

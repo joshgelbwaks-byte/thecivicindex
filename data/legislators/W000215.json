@@ -1,0 +1,234 @@
+{
+  "bioguideId": "W000215",
+  "ids": {
+    "thomas": "01209",
+    "govtrack": 400425,
+    "opensecrets": "N00001861",
+    "votesmart": 26753,
+    "fec": [
+      "H6CA24048"
+    ],
+    "cspan": 8319,
+    "icpsr": 14280,
+    "wikipedia": "Henry Waxman",
+    "ballotpedia": "Henry Waxman"
+  },
+  "name": {
+    "first": "Henry",
+    "middle": "A.",
+    "last": "Waxman",
+    "officialFull": "Henry A. Waxman"
+  },
+  "bio": {
+    "birthday": "1939-09-12",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000215.jpg",
+  "websiteUrl": "http://waxman.house.gov",
+  "contactForm": "https://waxman.house.gov/contact-me/email-me",
+  "office": "2204 Rayburn House Office Building",
+  "phone": "202-225-3976",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1975-01-14",
+      "end": "1977-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 94
+    },
+    {
+      "type": "rep",
+      "start": "1977-01-04",
+      "end": "1979-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 95
+    },
+    {
+      "type": "rep",
+      "start": "1979-01-15",
+      "end": "1981-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 96
+    },
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 24,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 29,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.house.gov/waxman",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.house.gov/waxman",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.henrywaxman.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.henrywaxman.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 30,
+      "url": "http://www.henrywaxman.house.gov",
+      "office": "2204 Rayburn House Office Building",
+      "phone": "202-225-3976",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 33,
+      "url": "http://waxman.house.gov",
+      "office": "2204 Rayburn House Office Building",
+      "phone": "202-225-3976",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000215",
+    "congressGov": "https://www.congress.gov/member/henry-waxman/W000215",
+    "govtrack": "https://www.govtrack.us/congress/members/400425"
+  }
+}

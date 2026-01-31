@@ -1,0 +1,142 @@
+{
+  "bioguideId": "L000563",
+  "ids": {
+    "thomas": "01781",
+    "govtrack": 400630,
+    "opensecrets": "N00027239",
+    "votesmart": 33692,
+    "fec": [
+      "H4IL03077"
+    ],
+    "cspan": 1013046,
+    "icpsr": 20508,
+    "wikipedia": "Dan Lipinski",
+    "ballotpedia": "Daniel Lipinski"
+  },
+  "name": {
+    "first": "Daniel",
+    "middle": "William",
+    "last": "Lipinski",
+    "officialFull": "Daniel Lipinski"
+  },
+  "bio": {
+    "birthday": "1966-07-15",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000563.jpg",
+  "websiteUrl": "https://lipinski.house.gov",
+  "office": "2346 Rayburn House Office Building",
+  "phone": "202-225-5701",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.lipinski.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.lipinski.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.lipinski.house.gov",
+      "office": "1717 Longworth House Office Building",
+      "phone": "202-225-5701",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://www.lipinski.house.gov",
+      "office": "1717 Longworth House Office Building",
+      "phone": "202-225-5701",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "http://lipinski.house.gov",
+      "office": "2346 Rayburn House Office Building",
+      "phone": "202-225-5701",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://lipinski.house.gov",
+      "office": "2346 Rayburn House Office Building",
+      "phone": "202-225-5701",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "IL",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://lipinski.house.gov",
+      "office": "2346 Rayburn House Office Building",
+      "phone": "202-225-5701",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 787,
+    "votesWithParty": 754,
+    "votesAgainstParty": 33,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.80686149936467,
+    "attendancePercent": 100,
+    "nominateDim1": -0.227,
+    "nominateDim2": 0.176,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000563",
+    "congressGov": "https://www.congress.gov/member/daniel-lipinski/L000563",
+    "govtrack": "https://www.govtrack.us/congress/members/400630"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "bioguideId": "D000615",
+  "ids": {
+    "thomas": "02057",
+    "govtrack": 412472,
+    "opensecrets": "N00030752",
+    "votesmart": 47967,
+    "fec": [
+      "H0SC03077"
+    ],
+    "cspan": 62713,
+    "icpsr": 21174,
+    "wikipedia": "Jeff Duncan (politician)",
+    "ballotpedia": "Jeff Duncan"
+  },
+  "name": {
+    "first": "Jeff",
+    "last": "Duncan",
+    "officialFull": "Jeff Duncan"
+  },
+  "bio": {
+    "birthday": "1966-01-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000615.jpg",
+  "websiteUrl": "https://jeffduncan.house.gov",
+  "office": "2229 Rayburn House Office Building",
+  "phone": "202-225-5301",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jeffduncan.house.gov/",
+      "office": "116 Cannon House Office Building",
+      "phone": "202-225-5301",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jeffduncan.house.gov",
+      "office": "116 Cannon House Office Building",
+      "phone": "202-225-5301",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://jeffduncan.house.gov",
+      "office": "106 Cannon House Office Building",
+      "phone": "202-225-5301",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jeffduncan.house.gov",
+      "office": "2229 Rayburn House Office Building",
+      "phone": "202-225-5301",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jeffduncan.house.gov",
+      "office": "2229 Rayburn House Office Building",
+      "phone": "202-225-5301",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jeffduncan.house.gov",
+      "office": "2229 Rayburn House Office Building",
+      "phone": "202-225-5301",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://jeffduncan.house.gov",
+      "office": "2229 Rayburn House Office Building",
+      "phone": "202-225-5301",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1095,
+    "votesWithParty": 1055,
+    "votesAgainstParty": 40,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.34703196347031,
+    "attendancePercent": 100,
+    "nominateDim1": 0.695,
+    "nominateDim2": -0.095,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000615",
+    "congressGov": "https://www.congress.gov/member/jeff-duncan/D000615",
+    "govtrack": "https://www.govtrack.us/congress/members/412472"
+  }
+}

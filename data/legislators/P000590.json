@@ -1,0 +1,66 @@
+{
+  "bioguideId": "P000590",
+  "ids": {
+    "thomas": "01701",
+    "govtrack": 300080,
+    "opensecrets": "N00013823",
+    "votesmart": 35,
+    "fec": [
+      "S0AR00028"
+    ],
+    "cspan": 1002201,
+    "icpsr": 40301,
+    "wikipedia": "Mark Pryor",
+    "ballotpedia": "Mark Pryor"
+  },
+  "name": {
+    "first": "Mark",
+    "last": "Pryor",
+    "officialFull": "Mark L. Pryor"
+  },
+  "bio": {
+    "birthday": "1963-01-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000590.jpg",
+  "websiteUrl": "http://www.pryor.senate.gov",
+  "contactForm": "http://www.pryor.senate.gov/contact/form",
+  "office": "255 Dirksen Senate Office Building",
+  "phone": "202-224-2353",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "AR",
+      "party": "Democrat",
+      "class": 2,
+      "url": "http://pryor.senate.gov",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "AR",
+      "party": "Democrat",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.pryor.senate.gov",
+      "office": "255 Dirksen Senate Office Building",
+      "phone": "202-224-2353",
+      "congress": 111
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000590",
+    "congressGov": "https://www.congress.gov/member/mark-pryor/P000590",
+    "govtrack": "https://www.govtrack.us/congress/members/300080"
+  }
+}

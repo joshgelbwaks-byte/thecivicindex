@@ -1,0 +1,261 @@
+{
+  "bioguideId": "F000480",
+  "ids": {
+    "govtrack": 456958,
+    "opensecrets": "N00054216",
+    "votesmart": 169357,
+    "fec": [
+      "H4CA20181"
+    ],
+    "wikipedia": "Vince Fong",
+    "ballotpedia": "Vince Fong"
+  },
+  "name": {
+    "first": "Vince",
+    "last": "Fong",
+    "officialFull": "Vince Fong"
+  },
+  "bio": {
+    "birthday": "1979-10-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000480.jpg",
+  "websiteUrl": "https://fong.house.gov",
+  "office": "243 Cannon House Office Building",
+  "phone": "202-225-2915",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2024-06-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 20,
+      "url": "https://fong.house.gov",
+      "office": "2468 Rayburn House Office Building",
+      "phone": "202-225-2915",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 20,
+      "url": "https://fong.house.gov",
+      "office": "243 Cannon House Office Building",
+      "phone": "202-225-2915",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW14",
+      "committeeName": "House Committee on Transportation and Infrastructure - Railroads, Pipelines, and Hazardous Materials",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW02",
+      "committeeName": "House Committee on Transportation and Infrastructure - Water Resources and Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY15",
+      "committeeName": "House Committee on Science, Space, and Technology - Research and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY16",
+      "committeeName": "House Committee on Science, Space, and Technology - Space and Aeronautics",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 334,
+    "votesWithParty": 332,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.40119760479041,
+    "attendancePercent": 100,
+    "nominateDim1": 0.456,
+    "nominateDim2": 0.885,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr5513-119",
+      "title": "To amend the Federal Water Pollution Control Act to make certain technology investments eligible for additional subsidization, and for other purposes.",
+      "introducedDate": "2025-09-19",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-09-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 5513,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5513"
+    },
+    {
+      "billId": "hr5351-119",
+      "title": "NSF AI Education Act of 2025",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 5351,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5351"
+    },
+    {
+      "billId": "hr4661-119",
+      "title": "AMERICA DRIVES Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+      "latestActionDate": "2025-07-24",
+      "congress": 119,
+      "type": "hr",
+      "number": 4661,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4661"
+    },
+    {
+      "billId": "hr3810-119",
+      "title": "SKIM Act",
+      "introducedDate": "2025-06-06",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 3810,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3810"
+    },
+    {
+      "billId": "hr2709-119",
+      "title": "Save Our Sequoias Act",
+      "introducedDate": "2025-04-08",
+      "latestAction": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "latestActionDate": "2025-04-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2709,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2709"
+    },
+    {
+      "billId": "hr1223-119",
+      "title": "ANCHOR Act",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "latestActionDate": "2025-05-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 1223,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1223"
+    },
+    {
+      "billId": "hr477-119",
+      "title": "MACH Act",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 477,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/477"
+    },
+    {
+      "billId": "hr390-119",
+      "title": "ACERO Act",
+      "introducedDate": "2025-01-14",
+      "latestAction": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 34 - 0.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 390,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/390"
+    },
+    {
+      "billId": "hr227-119",
+      "title": "Clergy Act",
+      "introducedDate": "2025-01-07",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 370.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 227,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/227"
+    },
+    {
+      "billId": "hres1421-118",
+      "title": "Supporting the goals of \"Blood Cancer Awareness Month\".",
+      "introducedDate": "2024-09-03",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2024-09-03",
+      "congress": 118,
+      "type": "hres",
+      "number": 1421,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1421"
+    },
+    {
+      "billId": "hr9402-118",
+      "title": "NSF AI Education Act of 2024",
+      "introducedDate": "2024-08-23",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2024-09-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 9402,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9402"
+    },
+    {
+      "billId": "hr9347-118",
+      "title": "STOP TRANQ Act",
+      "introducedDate": "2024-08-13",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2024-08-13",
+      "congress": 118,
+      "type": "hr",
+      "number": 9347,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9347"
+    },
+    {
+      "billId": "hr8920-118",
+      "title": "Tule River Tribe Reserved Water Rights Settlement Act of 2024",
+      "introducedDate": "2024-07-02",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2024-07-23",
+      "congress": 118,
+      "type": "hr",
+      "number": 8920,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8920"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000480",
+    "congressGov": "https://www.congress.gov/member/vince-fong/F000480",
+    "govtrack": "https://www.govtrack.us/congress/members/456958",
+    "house": "https://fong.house.gov"
+  }
+}

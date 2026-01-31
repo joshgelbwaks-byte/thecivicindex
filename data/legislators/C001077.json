@@ -1,0 +1,111 @@
+{
+  "bioguideId": "C001077",
+  "ids": {
+    "thomas": "01912",
+    "govtrack": 412271,
+    "opensecrets": "N00024753",
+    "votesmart": 1535,
+    "fec": [
+      "H8CO06138",
+      "H2CO00019"
+    ],
+    "cspan": 1031340,
+    "icpsr": 20906,
+    "wikipedia": "Mike Coffman",
+    "ballotpedia": "Mike Coffman"
+  },
+  "name": {
+    "first": "Mike",
+    "last": "Coffman",
+    "officialFull": "Mike Coffman"
+  },
+  "bio": {
+    "birthday": "1955-03-19",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001077.jpg",
+  "websiteUrl": "https://coffman.house.gov",
+  "office": "2443 Rayburn House Office Building",
+  "phone": "202-225-7882",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://coffman.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://coffman.house.gov",
+      "office": "1222 Longworth House Office Building",
+      "phone": "202-225-7882",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://coffman.house.gov",
+      "office": "2443 Rayburn House Office Building",
+      "phone": "202-225-7882",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://coffman.house.gov",
+      "office": "2443 Rayburn House Office Building",
+      "phone": "202-225-7882",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CO",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://coffman.house.gov",
+      "office": "2443 Rayburn House Office Building",
+      "phone": "202-225-7882",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 953,
+    "votesWithParty": 865,
+    "votesAgainstParty": 88,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.7660020986359,
+    "attendancePercent": 100,
+    "nominateDim1": 0.492,
+    "nominateDim2": -0.213,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001077",
+    "congressGov": "https://www.congress.gov/member/mike-coffman/C001077",
+    "govtrack": "https://www.govtrack.us/congress/members/412271"
+  }
+}

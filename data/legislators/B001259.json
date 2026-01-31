@@ -1,0 +1,89 @@
+{
+  "bioguideId": "B001259",
+  "ids": {
+    "thomas": "01845",
+    "govtrack": 412208,
+    "opensecrets": "N00027464",
+    "votesmart": 57382,
+    "fec": [
+      "H6IA01098",
+      "S4IA00087"
+    ],
+    "cspan": 1020421,
+    "icpsr": 20719,
+    "wikipedia": "Bruce Braley",
+    "ballotpedia": "Bruce Braley"
+  },
+  "name": {
+    "first": "Bruce",
+    "middle": "L.",
+    "last": "Braley",
+    "officialFull": "Bruce L. Braley"
+  },
+  "bio": {
+    "birthday": "1957-10-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001259.jpg",
+  "websiteUrl": "http://braley.house.gov",
+  "contactForm": "http://braley.house.gov/contact",
+  "office": "2263 Rayburn House Office Building",
+  "phone": "202-225-2911",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://braley.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://braley.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://braley.house.gov",
+      "office": "1727 Longworth House Office Building",
+      "phone": "202-225-2911",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IA",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://braley.house.gov",
+      "office": "2263 Rayburn House Office Building",
+      "phone": "202-225-2911",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001259",
+    "congressGov": "https://www.congress.gov/member/bruce-braley/B001259",
+    "govtrack": "https://www.govtrack.us/congress/members/412208"
+  }
+}

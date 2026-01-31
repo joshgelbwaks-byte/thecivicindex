@@ -1,0 +1,333 @@
+{
+  "bioguideId": "B000740",
+  "ids": {
+    "govtrack": 456841,
+    "opensecrets": "N00044579",
+    "fec": [
+      "H0OK05205"
+    ],
+    "wikipedia": "Stephanie Bice",
+    "ballotpedia": "Stephanie Bice"
+  },
+  "name": {
+    "first": "Stephanie",
+    "middle": "I.",
+    "last": "Bice",
+    "officialFull": "Stephanie I. Bice"
+  },
+  "bio": {
+    "birthday": "1973-11-11",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000740.jpg",
+  "websiteUrl": "https://bice.house.gov",
+  "office": "2402 Rayburn House Office Building",
+  "phone": "202-225-2132",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://bice.house.gov",
+      "office": "1223 Longworth House Office Building",
+      "phone": "202-225-2132",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://bice.house.gov",
+      "office": "2437 Rayburn House Office Building",
+      "phone": "202-225-2132",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://bice.house.gov",
+      "office": "2402 Rayburn House Office Building",
+      "phone": "202-225-2132",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHA",
+      "committeeName": "House Committee on House Administration",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP07",
+      "committeeName": "House Committee on Appropriations - Labor, Health and Human Services, Education, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP20",
+      "committeeName": "House Committee on Appropriations - Transportation, Housing and Urban Development, and Related Agencies",
+      "role": "Vice Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHA27",
+      "committeeName": "House Committee on House Administration - Modernization and Innovation",
+      "role": "Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP18",
+      "committeeName": "House Committee on Appropriations - Military Construction, Veterans Affairs, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 342,
+    "votesWithParty": 339,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.12280701754386,
+    "attendancePercent": 100,
+    "nominateDim1": 0.413,
+    "nominateDim2": 0.331,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7153-119",
+      "title": "To improve connections between the Department of Agriculture and national and homeland security agencies, and for other purposes.",
+      "introducedDate": "2026-01-20",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2026-01-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 7153,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7153"
+    },
+    {
+      "billId": "hr6353-119",
+      "title": "To waive certain requirements under section 306018 of title 54, United States Code, with respect to undertakings to upgrade public water systems and treatment works.",
+      "introducedDate": "2025-12-02",
+      "latestAction": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Energy and Commerce, and Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6353,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6353"
+    },
+    {
+      "billId": "hr5456-119",
+      "title": "NWR Modernization Act of 2025",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5456,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5456"
+    },
+    {
+      "billId": "hr4836-119",
+      "title": "To designate the facility of the United States Postal Service located at 201 West Oklahoma Avenue in Guthrie, Oklahoma, as the \"Oscar J. Upham Post Office\".",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4836,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4836"
+    },
+    {
+      "billId": "hr3486-119",
+      "title": "Stop Illegal Entry Act of 2025",
+      "introducedDate": "2025-05-19",
+      "latestAction": "Received in the Senate.",
+      "latestActionDate": "2025-09-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3486,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3486"
+    },
+    {
+      "billId": "hr4364-119",
+      "title": "Secret Service Recording Accountability Act of 2025",
+      "introducedDate": "2025-07-14",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 4364,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4364"
+    },
+    {
+      "billId": "hconres43-119",
+      "title": "Expressing the sense of Congress that any public rendition of \"The Star-Spangled Banner\" must be performed as written by Francis Scott Key, in English.",
+      "introducedDate": "2025-07-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-10",
+      "congress": 119,
+      "type": "hconres",
+      "number": 43,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/43"
+    },
+    {
+      "billId": "hr3089-119",
+      "title": "More Paid Leave for More Americans Act",
+      "introducedDate": "2025-04-30",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, Armed Services, Oversight and Government Reform, House Administration, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3089,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3089"
+    },
+    {
+      "billId": "hr2756-119",
+      "title": "National Biotechnology Initiative Act of 2025",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Foreign Affairs, Agriculture, Energy and Commerce, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2756,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2756"
+    },
+    {
+      "billId": "hjres90-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Commodity Futures Trading Commission relating to \"Commission Guidance Regarding the Listing of Voluntary Carbon Credit Derivative Contracts\".",
+      "introducedDate": "2025-04-03",
+      "latestAction": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "latestActionDate": "2025-04-18",
+      "congress": 119,
+      "type": "hjres",
+      "number": 90,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/90"
+    },
+    {
+      "billId": "hr2101-119",
+      "title": "Duplicative Grant Consolidation Act",
+      "introducedDate": "2025-03-14",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-03-14",
+      "congress": 119,
+      "type": "hr",
+      "number": 2101,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2101"
+    },
+    {
+      "billId": "hr1824-119",
+      "title": "Supporting Disabled National Guardsmen Act",
+      "introducedDate": "2025-03-04",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1824,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1824"
+    },
+    {
+      "billId": "hr1555-119",
+      "title": "Bureau of Land Management Mineral Spacing Act",
+      "introducedDate": "2025-02-25",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-02-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 1555,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1555"
+    },
+    {
+      "billId": "hr1281-119",
+      "title": "Natural GAS Act of 2025",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1281,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1281"
+    },
+    {
+      "billId": "hr1234-119",
+      "title": "To direct the Librarian of Congress to promote the more cost-effective, efficient, and expanded availability of the Annotated Constitution and pocket-part supplements by replacing the hardbound versions with digital versions.",
+      "introducedDate": "2025-02-12",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Rules and Administration.",
+      "latestActionDate": "2025-04-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 1234,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1234"
+    },
+    {
+      "billId": "hr1184-119",
+      "title": "Stop CCP Land Act",
+      "introducedDate": "2025-02-11",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committees on Natural Resources, Energy and Commerce, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 1184,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1184"
+    },
+    {
+      "billId": "hr749-119",
+      "title": "Stop Illegal Reentry Act",
+      "introducedDate": "2025-01-28",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-01-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 749,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/749"
+    },
+    {
+      "billId": "hr656-119",
+      "title": "Protecting Military Parental Leave Evaluations Act",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 656,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/656"
+    },
+    {
+      "billId": "hjres24-119",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Walk-In Coolers and Walk-In Freezers\".",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Became Public Law No: 119-7.",
+      "latestActionDate": "2025-05-09",
+      "congress": 119,
+      "type": "hjres",
+      "number": 24,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/24"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B000740",
+    "congressGov": "https://www.congress.gov/member/stephanie-bice/B000740",
+    "govtrack": "https://www.govtrack.us/congress/members/456841",
+    "house": "https://bice.house.gov"
+  }
+}

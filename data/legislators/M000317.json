@@ -1,0 +1,308 @@
+{
+  "bioguideId": "M000317",
+  "ids": {
+    "govtrack": 456837,
+    "opensecrets": "N00044040",
+    "fec": [
+      "H0NY11078"
+    ],
+    "wikipedia": "Nicole Malliotakis"
+  },
+  "name": {
+    "first": "Nicole",
+    "last": "Malliotakis",
+    "officialFull": "Nicole Malliotakis"
+  },
+  "bio": {
+    "birthday": "1980-11-11",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M000317.jpg",
+  "websiteUrl": "https://malliotakis.house.gov",
+  "office": "1124 Longworth House Office Building",
+  "phone": "202-225-3371",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://malliotakis.house.gov",
+      "office": "417 Cannon House Office Building",
+      "phone": "202-225-3371",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://malliotakis.house.gov",
+      "office": "351 Cannon House Office Building",
+      "phone": "202-225-3371",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://malliotakis.house.gov",
+      "office": "1124 Longworth House Office Building",
+      "phone": "202-225-3371",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "JSEC",
+      "committeeName": "Joint Economic Committee",
+      "role": "Member",
+      "chamber": "joint"
+    },
+    {
+      "committeeId": "HSWM",
+      "committeeName": "House Committee on Ways and Means",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM06",
+      "committeeName": "House Committee on Ways and Means - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM05",
+      "committeeName": "House Committee on Ways and Means - Tax",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 345,
+    "votesWithParty": 332,
+    "votesAgainstParty": 13,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.23188405797102,
+    "attendancePercent": 100,
+    "nominateDim1": 0.335,
+    "nominateDim2": -0.079,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hjres137-119",
+      "title": "Commending Sail250® for its advancement of goodwill among nations, its dedication to continuing the legacy of commemorating the history of the United States, and its effort to educate the next generation of Americans about the Nation's maritime heritage.",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hjres",
+      "number": 137,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/137"
+    },
+    {
+      "billId": "hr6458-119",
+      "title": "Electronic Filing Improvement and Logistical Efficiency Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6458,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6458"
+    },
+    {
+      "billId": "hr5776-119",
+      "title": "EGG SAVE Act of 2025",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5776,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5776"
+    },
+    {
+      "billId": "hr5475-119",
+      "title": "No Tax on Overtime for All Workers Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5475,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5475"
+    },
+    {
+      "billId": "hres743-119",
+      "title": "Supporting the designation of \"Operation Enduring Freedom Day\" to honor the service, sacrifice, and courage of the men and women who served in Operation Enduring Freedom, their families, and those who lost their lives or were wounded in the conflict.",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hres",
+      "number": 743,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/743"
+    },
+    {
+      "billId": "hr5197-119",
+      "title": "Protect Beneficiaries from Middlemen Act",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5197,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5197"
+    },
+    {
+      "billId": "hr3456-119",
+      "title": "CHER Act of 2025",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 3456,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3456"
+    },
+    {
+      "billId": "hr3295-119",
+      "title": "Federal Animal Research Accountability Act of 2025",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3295,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3295"
+    },
+    {
+      "billId": "hr3112-119",
+      "title": "Better CARE for Animals Act of 2025",
+      "introducedDate": "2025-04-30",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-04-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 3112,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3112"
+    },
+    {
+      "billId": "hr3042-119",
+      "title": "MMEDS Act of 2025",
+      "introducedDate": "2025-04-28",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 3042,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3042"
+    },
+    {
+      "billId": "hr2866-119",
+      "title": "No Visas for Anti-Semitic Students Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2866,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2866"
+    },
+    {
+      "billId": "hr2687-119",
+      "title": "End Kidney Deaths Act",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2687,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2687"
+    },
+    {
+      "billId": "hr2686-119",
+      "title": "University Accountability Act",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2686,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2686"
+    },
+    {
+      "billId": "hr2685-119",
+      "title": "Crime Doesn’t Fly Act of 2025",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the Subcommittee on Transportation and Maritime Security.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2685,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2685"
+    },
+    {
+      "billId": "hr2684-119",
+      "title": "Dignity in Housing Act of 2025",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2684,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2684"
+    },
+    {
+      "billId": "hr2510-119",
+      "title": "American-Hellenic-Israeli Eastern Mediterranean Counterterrorism and Maritime Security Partnership Act of 2025",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2510,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2510"
+    },
+    {
+      "billId": "hr2509-119",
+      "title": "COMPLETE Care Act",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2509,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2509"
+    },
+    {
+      "billId": "hr2265-119",
+      "title": "No Foreign Election Interference Act",
+      "introducedDate": "2025-03-21",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-03-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 2265,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2265"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M000317",
+    "congressGov": "https://www.congress.gov/member/nicole-malliotakis/M000317",
+    "govtrack": "https://www.govtrack.us/congress/members/456837",
+    "house": "https://malliotakis.house.gov"
+  }
+}

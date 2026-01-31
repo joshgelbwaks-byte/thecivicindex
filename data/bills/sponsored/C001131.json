@@ -1,0 +1,101 @@
+[
+  {
+    "billId": "hr4992-119",
+    "title": "FEMA Critical Staffing Act",
+    "introducedDate": "2025-08-19",
+    "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+    "latestActionDate": "2025-08-20",
+    "congress": 119,
+    "type": "hr",
+    "number": 4992,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4992"
+  },
+  {
+    "billId": "hr4640-119",
+    "title": "Stop AI Price Gouging and Wage Fixing Act of 2025",
+    "introducedDate": "2025-07-23",
+    "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-07-23",
+    "congress": 119,
+    "type": "hr",
+    "number": 4640,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4640"
+  },
+  {
+    "billId": "hres1525-118",
+    "title": "Calling for comprehensive legislation that addresses United States policies contributing to forced migration and displacement, promotes an immigration system that addresses the root causes of migration, reaffirms United States commitment to asylum, and provides a roadmap to citizenship for immigrants living in the United States.",
+    "introducedDate": "2024-10-01",
+    "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Foreign Affairs, Financial Services, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2024-10-01",
+    "congress": 118,
+    "type": "hres",
+    "number": 1525,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1525"
+  },
+  {
+    "billId": "hr9557-118",
+    "title": "American Energy Worker Opportunity Act of 2024",
+    "introducedDate": "2024-09-12",
+    "latestAction": "Referred to the Committee on Education and the Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2024-09-12",
+    "congress": 118,
+    "type": "hr",
+    "number": 9557,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9557"
+  },
+  {
+    "billId": "hr7348-118",
+    "title": "Connect the Grid Act",
+    "introducedDate": "2024-02-14",
+    "latestAction": "Referred to the Subcommittee on Energy, Climate and Grid Security.",
+    "latestActionDate": "2024-02-16",
+    "congress": 118,
+    "type": "hr",
+    "number": 7348,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/7348"
+  },
+  {
+    "billId": "hr5701-118",
+    "title": "No Photo for Food Act of 2023",
+    "introducedDate": "2023-09-26",
+    "latestAction": "Referred to the Subcommittee on Nutrition, Foreign Agriculture, and Horticulture.",
+    "latestActionDate": "2024-01-11",
+    "congress": 118,
+    "type": "hr",
+    "number": 5701,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/5701"
+  },
+  {
+    "billId": "hr4979-118",
+    "title": "Fairness for Small-Scale Farmers and Ranchers Act",
+    "introducedDate": "2023-07-27",
+    "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2023-07-27",
+    "congress": 118,
+    "type": "hr",
+    "number": 4979,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/4979"
+  },
+  {
+    "billId": "hr4978-118",
+    "title": "Agricultural Worker Justice Act",
+    "introducedDate": "2023-07-27",
+    "latestAction": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
+    "latestActionDate": "2023-09-26",
+    "congress": 118,
+    "type": "hr",
+    "number": 4978,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/4978"
+  },
+  {
+    "billId": "hr2822-118",
+    "title": "Child Labor Exploitation Accountability Act",
+    "introducedDate": "2023-04-25",
+    "latestAction": "Referred to the House Committee on Agriculture.",
+    "latestActionDate": "2023-04-25",
+    "congress": 118,
+    "type": "hr",
+    "number": 2822,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/2822"
+  }
+]

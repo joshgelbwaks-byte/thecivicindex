@@ -1,0 +1,76 @@
+{
+  "bioguideId": "K000387",
+  "ids": {
+    "thomas": "02228",
+    "govtrack": 412614,
+    "opensecrets": "N00035820",
+    "votesmart": 71098,
+    "fec": [
+      "H4CA25123"
+    ],
+    "cspan": 76118,
+    "icpsr": 21505,
+    "wikipedia": "Steve Knight (politician)",
+    "ballotpedia": "Stephen Knight"
+  },
+  "name": {
+    "first": "Steve",
+    "last": "Knight",
+    "officialFull": "Stephen Knight"
+  },
+  "bio": {
+    "birthday": "1966-12-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/K/K000387.jpg",
+  "websiteUrl": "https://knight.house.gov",
+  "office": "1023 Longworth House Office Building",
+  "phone": "202-225-1956",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 25,
+      "url": "https://knight.house.gov",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-1956",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CA",
+      "party": "Republican",
+      "district": 25,
+      "url": "https://knight.house.gov",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-1956",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 944,
+    "votesWithParty": 881,
+    "votesAgainstParty": 63,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.32627118644068,
+    "attendancePercent": 100,
+    "nominateDim1": 0.397,
+    "nominateDim2": 0.188,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/K000387",
+    "congressGov": "https://www.congress.gov/member/steve-knight/K000387",
+    "govtrack": "https://www.govtrack.us/congress/members/412614"
+  }
+}

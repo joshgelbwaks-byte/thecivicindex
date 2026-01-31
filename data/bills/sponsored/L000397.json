@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hr6870-119",
+    "title": "GRACE Act",
+    "introducedDate": "2025-12-18",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-12-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 6870,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6870"
+  },
+  {
+    "billId": "hr6207-119",
+    "title": "Chip EQUIP Act",
+    "introducedDate": "2025-11-20",
+    "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-11-20",
+    "congress": 119,
+    "type": "hr",
+    "number": 6207,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207"
+  },
+  {
+    "billId": "hr5449-119",
+    "title": "Redistricting Reform Act of 2025",
+    "introducedDate": "2025-09-18",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-09-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 5449,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5449"
+  },
+  {
+    "billId": "hr4999-119",
+    "title": "Fusion Workforce Act",
+    "introducedDate": "2025-08-19",
+    "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+    "latestActionDate": "2025-08-19",
+    "congress": 119,
+    "type": "hr",
+    "number": 4999,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4999"
+  },
+  {
+    "billId": "hr4696-119",
+    "title": "Renewing Immigration Provisions of the Immigration Act of 1929",
+    "introducedDate": "2025-07-23",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-07-23",
+    "congress": 119,
+    "type": "hr",
+    "number": 4696,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4696"
+  },
+  {
+    "billId": "hr3227-119",
+    "title": "Farm Workforce Modernization Act of 2025",
+    "introducedDate": "2025-05-07",
+    "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Ways and Means, Education and Workforce, and Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-05-07",
+    "congress": 119,
+    "type": "hr",
+    "number": 3227,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3227"
+  },
+  {
+    "billId": "hr2946-119",
+    "title": "Clean Energy Victory Bond Act of 2025",
+    "introducedDate": "2025-04-17",
+    "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-04-17",
+    "congress": 119,
+    "type": "hr",
+    "number": 2946,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2946"
+  },
+  {
+    "billId": "hr2729-119",
+    "title": "Carnivals are Real Entertainment Act",
+    "introducedDate": "2025-04-08",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-04-08",
+    "congress": 119,
+    "type": "hr",
+    "number": 2729,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2729"
+  },
+  {
+    "billId": "hres244-119",
+    "title": "Recognizing the cultural and historical significance of Nowruz.",
+    "introducedDate": "2025-03-24",
+    "latestAction": "Referred to the House Committee on Foreign Affairs.",
+    "latestActionDate": "2025-03-24",
+    "congress": 119,
+    "type": "hres",
+    "number": 244,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/244"
+  },
+  {
+    "billId": "hr2207-119",
+    "title": "Saving DOE’s Workforce Act",
+    "introducedDate": "2025-03-18",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-03-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 2207,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2207"
+  },
+  {
+    "billId": "hr2208-119",
+    "title": "Saving NSF’s Workforce Act",
+    "introducedDate": "2025-03-18",
+    "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+    "latestActionDate": "2025-03-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 2208,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2208"
+  },
+  {
+    "billId": "hr2210-119",
+    "title": "Saving NASA’s Workforce Act",
+    "introducedDate": "2025-03-18",
+    "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+    "latestActionDate": "2025-03-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 2210,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2210"
+  },
+  {
+    "billId": "hr2209-119",
+    "title": "Saving NIST’s Workforce Act",
+    "introducedDate": "2025-03-18",
+    "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+    "latestActionDate": "2025-03-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 2209,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2209"
+  },
+  {
+    "billId": "hr2211-119",
+    "title": "Saving NOAA’s Workforce Act",
+    "introducedDate": "2025-03-18",
+    "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-03-18",
+    "congress": 119,
+    "type": "hr",
+    "number": 2211,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2211"
+  },
+  {
+    "billId": "hr791-119",
+    "title": "Foreign Anti-Digital Piracy Act",
+    "introducedDate": "2025-01-28",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-01-28",
+    "congress": 119,
+    "type": "hr",
+    "number": 791,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/791"
+  },
+  {
+    "billId": "hr9215-118",
+    "title": "Workforce for AI Trust Act",
+    "introducedDate": "2024-07-30",
+    "latestAction": "Ordered to be Reported by Voice Vote.",
+    "latestActionDate": "2024-09-11",
+    "congress": 118,
+    "type": "hr",
+    "number": 9215,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/9215"
+  },
+  {
+    "billId": "hr8897-118",
+    "title": "ZZZ’s to A’s Act",
+    "introducedDate": "2024-06-28",
+    "latestAction": "Referred to the House Committee on Education and the Workforce.",
+    "latestActionDate": "2024-06-28",
+    "congress": 118,
+    "type": "hr",
+    "number": 8897,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8897"
+  },
+  {
+    "billId": "hr8826-118",
+    "title": "Chip EQUIP Act",
+    "introducedDate": "2024-06-25",
+    "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2024-06-25",
+    "congress": 118,
+    "type": "hr",
+    "number": 8826,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8826"
+  },
+  {
+    "billId": "hr7806-118",
+    "title": "Justice for the Living Victims of Lockerbie Act",
+    "introducedDate": "2024-03-22",
+    "latestAction": "Referred to the House Committee on Foreign Affairs.",
+    "latestActionDate": "2024-03-22",
+    "congress": 118,
+    "type": "hr",
+    "number": 7806,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/7806"
+  },
+  {
+    "billId": "hr7724-118",
+    "title": "Real Courts, Rule of Law Act of 2024",
+    "introducedDate": "2024-03-19",
+    "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2024-03-19",
+    "congress": 118,
+    "type": "hr",
+    "number": 7724,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/7724"
+  }
+]

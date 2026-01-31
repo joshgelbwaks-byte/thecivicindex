@@ -1,0 +1,66 @@
+{
+  "bioguideId": "P000596",
+  "ids": {
+    "thomas": "01953",
+    "govtrack": 412306,
+    "opensecrets": "N00029168",
+    "votesmart": 110894,
+    "fec": [
+      "H8PR00062"
+    ],
+    "cspan": 1031305,
+    "wikipedia": "Pedro Pierluisi"
+  },
+  "name": {
+    "first": "Pedro",
+    "middle": "R.",
+    "last": "Pierluisi",
+    "officialFull": "Pedro R. Pierluisi"
+  },
+  "bio": {
+    "birthday": "1959-04-26",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000596.jpg",
+  "websiteUrl": "http://pierluisi.house.gov",
+  "contactForm": "https://pierluisi.house.gov/contact/email-me",
+  "office": "2410 Rayburn House Office Building",
+  "phone": "202-225-2615",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2013-01-03",
+      "state": "PR",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://pierluisi.house.gov",
+      "office": "1213 Longworth House Office Building",
+      "phone": "202-225-2615",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2017-01-03",
+      "state": "PR",
+      "party": "Democrat",
+      "district": 0,
+      "url": "http://pierluisi.house.gov",
+      "office": "2410 Rayburn House Office Building",
+      "phone": "202-225-2615",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000596",
+    "congressGov": "https://www.congress.gov/member/pedro-pierluisi/P000596",
+    "govtrack": "https://www.govtrack.us/congress/members/412306"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "bioguideId": "M001150",
+  "ids": {
+    "thomas": "01731",
+    "govtrack": 400276,
+    "opensecrets": "N00009795",
+    "votesmart": 2062,
+    "fec": [
+      "H6MI12181"
+    ],
+    "cspan": 1003594,
+    "icpsr": 20331,
+    "wikipedia": "Candice Miller",
+    "ballotpedia": "Candice Miller"
+  },
+  "name": {
+    "first": "Candice",
+    "middle": "S.",
+    "last": "Miller",
+    "officialFull": "Candice S. Miller"
+  },
+  "bio": {
+    "birthday": "1954-05-07",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001150.jpg",
+  "websiteUrl": "http://candicemiller.house.gov",
+  "contactForm": "http://candicemiller.house.gov/contact",
+  "office": "320 Cannon House Office Building",
+  "phone": "202-225-2106",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/candicemiller",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://www.house.gov/candicemiller",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://candicemiller.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://candicemiller.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://candicemiller.house.gov",
+      "office": "1034 Longworth House Office Building",
+      "phone": "202-225-2106",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://candicemiller.house.gov",
+      "office": "320 Cannon House Office Building",
+      "phone": "202-225-2106",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2016-12-31",
+      "state": "MI",
+      "party": "Republican",
+      "district": 10,
+      "url": "http://candicemiller.house.gov",
+      "office": "320 Cannon House Office Building",
+      "phone": "202-225-2106",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1056,
+    "votesWithParty": 981,
+    "votesAgainstParty": 75,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.89772727272727,
+    "attendancePercent": 100,
+    "nominateDim1": 0.343,
+    "nominateDim2": -0.001,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001150",
+    "congressGov": "https://www.congress.gov/member/candice-miller/M001150",
+    "govtrack": "https://www.govtrack.us/congress/members/400276"
+  }
+}

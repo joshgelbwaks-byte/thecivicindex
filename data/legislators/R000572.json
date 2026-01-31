@@ -1,0 +1,116 @@
+{
+  "bioguideId": "R000572",
+  "ids": {
+    "thomas": "01651",
+    "govtrack": 400342,
+    "opensecrets": "N00009668",
+    "votesmart": 8751,
+    "fec": [
+      "H0MI08042"
+    ],
+    "cspan": 86133,
+    "icpsr": 20120,
+    "wikipedia": "Mike Rogers (Michigan politician)",
+    "ballotpedia": "Mike Rogers (Michigan)"
+  },
+  "name": {
+    "first": "Mike",
+    "last": "Rogers",
+    "officialFull": "Mike Rogers"
+  },
+  "bio": {
+    "birthday": "1963-06-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000572.jpg",
+  "websiteUrl": "http://mikerogers.house.gov",
+  "contactForm": "https://mikerogers.house.gov/contact/contactform.htm?zip5=48915",
+  "office": "2112 Rayburn House Office Building",
+  "phone": "202-225-4872",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/mikerogers",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/mikerogers",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/mikerogers",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/mikerogers",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://www.house.gov/mikerogers",
+      "office": "133 Cannon House Office Building",
+      "phone": "202-225-4872",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 8,
+      "url": "http://mikerogers.house.gov",
+      "office": "2112 Rayburn House Office Building",
+      "phone": "202-225-4872",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000572",
+    "congressGov": "https://www.congress.gov/member/mike-rogers/R000572",
+    "govtrack": "https://www.govtrack.us/congress/members/400342"
+  }
+}

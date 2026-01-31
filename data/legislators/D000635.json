@@ -1,0 +1,187 @@
+{
+  "bioguideId": "D000635",
+  "ids": {
+    "govtrack": 457015,
+    "opensecrets": "N00054144",
+    "fec": [
+      "H4OR03192"
+    ],
+    "wikipedia": "Maxine Dexter"
+  },
+  "name": {
+    "first": "Maxine",
+    "middle": "Elizabeth",
+    "last": "Dexter",
+    "officialFull": "Maxine Dexter"
+  },
+  "bio": {
+    "birthday": "1972-12-05",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000635.jpg",
+  "websiteUrl": "https://dexter.house.gov",
+  "office": "1207 Longworth House Office Building",
+  "phone": "202-225-4811",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OR",
+      "party": "Democrat",
+      "district": 3,
+      "url": "https://dexter.house.gov",
+      "office": "1207 Longworth House Office Building",
+      "phone": "202-225-4811",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR",
+      "committeeName": "House Committee on Veterans' Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII15",
+      "committeeName": "House Committee on Natural Resources - Oversight and Investigations",
+      "role": "Ranking Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII10",
+      "committeeName": "House Committee on Natural Resources - Federal Lands",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR09",
+      "committeeName": "House Committee on Veterans' Affairs - Disability Assistance and Memorial Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSVR03",
+      "committeeName": "House Committee on Veterans' Affairs - Health",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 343,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.443,
+    "nominateDim2": -0.687,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6977-119",
+      "title": "To provide for the periodic issuance of up-to-date clinical guidance on addressing the health effects of per- and polyfluoroalkyl substances (PFAS), and for other purposes.",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 6977,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6977"
+    },
+    {
+      "billId": "hr5941-119",
+      "title": "Restoring Access for Detainees Act",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5941,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5941"
+    },
+    {
+      "billId": "hr4976-119",
+      "title": "Shielding Students from Wildfire Smoke Act",
+      "introducedDate": "2025-08-15",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-08-15",
+      "congress": 119,
+      "type": "hr",
+      "number": 4976,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4976"
+    },
+    {
+      "billId": "hr4844-119",
+      "title": "Farmworker Smoke and Excessive Heat Protection Act of 2025",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4844,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4844"
+    },
+    {
+      "billId": "hr4493-119",
+      "title": "Climate Health Emergency Act of 2025",
+      "introducedDate": "2025-07-17",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H3548-3549)",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 4493,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4493"
+    },
+    {
+      "billId": "hr4446-119",
+      "title": "FAST VETS Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Became Public Law No: 119-72.",
+      "latestActionDate": "2026-01-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 4446,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4446"
+    },
+    {
+      "billId": "hr3869-119",
+      "title": "Every Veteran Housed Act",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 3869,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3869"
+    },
+    {
+      "billId": "hr994-119",
+      "title": "Stop Musk Act",
+      "introducedDate": "2025-02-05",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-02-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 994,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/994"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000635",
+    "congressGov": "https://www.congress.gov/member/maxine-dexter/D000635",
+    "govtrack": "https://www.govtrack.us/congress/members/457015",
+    "house": "https://dexter.house.gov"
+  }
+}

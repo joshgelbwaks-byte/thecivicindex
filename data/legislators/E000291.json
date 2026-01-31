@@ -1,0 +1,90 @@
+{
+  "bioguideId": "E000291",
+  "ids": {
+    "thomas": "02036",
+    "govtrack": 412457,
+    "opensecrets": "N00031513",
+    "votesmart": 120897,
+    "fec": [
+      "H0NC02059"
+    ],
+    "cspan": 1033793,
+    "icpsr": 21159,
+    "wikipedia": "Renee Ellmers",
+    "ballotpedia": "Renee Ellmers"
+  },
+  "name": {
+    "first": "Renee",
+    "middle": "L.",
+    "last": "Ellmers",
+    "officialFull": "Renee L. Ellmers"
+  },
+  "bio": {
+    "birthday": "1964-02-09",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/E/E000291.jpg",
+  "websiteUrl": "http://ellmers.house.gov",
+  "contactForm": "https://ellmersforms.house.gov/contact-us1",
+  "office": "1210 Longworth House Office Building",
+  "phone": "202-225-4531",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://ellmers.house.gov/",
+      "office": "1533 Longworth House Office Building",
+      "phone": "202-225-4531",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://ellmers.house.gov",
+      "office": "426 Cannon House Office Building",
+      "phone": "202-225-4531",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://ellmers.house.gov",
+      "office": "1210 Longworth House Office Building",
+      "phone": "202-225-4531",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1018,
+    "votesWithParty": 955,
+    "votesAgainstParty": 63,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.81139489194499,
+    "attendancePercent": 100,
+    "nominateDim1": 0.406,
+    "nominateDim2": 0.338,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/E000291",
+    "congressGov": "https://www.congress.gov/member/renee-ellmers/E000291",
+    "govtrack": "https://www.govtrack.us/congress/members/412457"
+  }
+}

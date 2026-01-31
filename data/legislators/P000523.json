@@ -1,0 +1,228 @@
+{
+  "bioguideId": "P000523",
+  "ids": {
+    "thomas": "00930",
+    "govtrack": 400326,
+    "opensecrets": "N00002260",
+    "votesmart": 119,
+    "fec": [
+      "H6NC04037"
+    ],
+    "cspan": 6748,
+    "icpsr": 15438,
+    "wikipedia": "David Price (American politician)",
+    "ballotpedia": "David Price"
+  },
+  "name": {
+    "first": "David",
+    "middle": "E.",
+    "last": "Price",
+    "officialFull": "David E. Price"
+  },
+  "bio": {
+    "birthday": "1940-08-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000523.jpg",
+  "websiteUrl": "https://price.house.gov",
+  "office": "2108 Rayburn House Office Building",
+  "phone": "202-225-1784",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://www.house.gov/price",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://www.house.gov/price",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://price.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://price.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://price.house.gov",
+      "office": "2162 Rayburn House Office Building",
+      "phone": "202-225-1784",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://price.house.gov",
+      "office": "2162 Rayburn House Office Building",
+      "phone": "202-225-1784",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "http://price.house.gov",
+      "office": "2108 Rayburn House Office Building",
+      "phone": "202-225-1784",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://price.house.gov",
+      "office": "2108 Rayburn House Office Building",
+      "phone": "202-225-1784",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://price.house.gov",
+      "office": "2108 Rayburn House Office Building",
+      "phone": "202-225-1784",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 4,
+      "url": "https://price.house.gov",
+      "office": "2108 Rayburn House Office Building",
+      "phone": "202-225-1784",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 811,
+    "votesWithParty": 808,
+    "votesAgainstParty": 3,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.63008631319359,
+    "attendancePercent": 100,
+    "nominateDim1": -0.343,
+    "nominateDim2": -0.03,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000523",
+    "congressGov": "https://www.congress.gov/member/david-price/P000523",
+    "govtrack": "https://www.govtrack.us/congress/members/400326"
+  }
+}

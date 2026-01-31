@@ -1,0 +1,112 @@
+{
+  "bioguideId": "A000367",
+  "ids": {
+    "thomas": "02029",
+    "govtrack": 412438,
+    "opensecrets": "N00031938",
+    "votesmart": 105566,
+    "fec": [
+      "H0MI03126"
+    ],
+    "cspan": 1033767,
+    "icpsr": 21143,
+    "wikipedia": "Justin Amash",
+    "ballotpedia": "Justin Amash"
+  },
+  "name": {
+    "first": "Justin",
+    "last": "Amash",
+    "officialFull": "Justin Amash"
+  },
+  "bio": {
+    "birthday": "1980-04-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000367.jpg",
+  "websiteUrl": "https://amash.house.gov",
+  "office": "106 Cannon House Office Building",
+  "phone": "202-225-3831",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://amash.house.gov/",
+      "office": "114 Cannon House Office Building",
+      "phone": "202-225-3831",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://amash.house.gov",
+      "office": "114 Cannon House Office Building",
+      "phone": "202-225-3831",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://amash.house.gov",
+      "office": "114 Cannon House Office Building",
+      "phone": "202-225-3831",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://amash.house.gov",
+      "office": "114 Cannon House Office Building",
+      "phone": "202-225-3831",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MI",
+      "party": "Libertarian",
+      "district": 3,
+      "url": "https://amash.house.gov",
+      "office": "106 Cannon House Office Building",
+      "phone": "202-225-3831",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 369,
+    "votesWithParty": 304,
+    "votesAgainstParty": 65,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 82.38482384823848,
+    "attendancePercent": 100,
+    "nominateDim1": 0.654,
+    "nominateDim2": -0.757,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000367",
+    "congressGov": "https://www.congress.gov/member/justin-amash/A000367",
+    "govtrack": "https://www.govtrack.us/congress/members/412438"
+  }
+}

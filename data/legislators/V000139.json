@@ -1,0 +1,60 @@
+{
+  "bioguideId": "V000139",
+  "ids": {
+    "govtrack": 457038,
+    "fec": [
+      "H6TN07161"
+    ],
+    "wikipedia": "Matt Van Epps",
+    "ballotpedia": "Matt Van Epps"
+  },
+  "name": {
+    "first": "Matt",
+    "last": "Van Epps",
+    "officialFull": "Matt Van Epps"
+  },
+  "bio": {
+    "birthday": "1983-03-29",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/V/V000139.jpg",
+  "websiteUrl": "https://vanepps.house.gov/",
+  "office": "2446 Rayburn House Office Building",
+  "phone": "202-225-2811",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-12-04",
+      "end": "2027-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://vanepps.house.gov/",
+      "office": "2446 Rayburn House Office Building",
+      "phone": "202-225-2811",
+      "congress": 119
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 91,
+    "votesWithParty": 91,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.722,
+    "nominateDim2": 0.482,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/V000139",
+    "congressGov": "https://www.congress.gov/member/matt-van epps/V000139",
+    "govtrack": "https://www.govtrack.us/congress/members/457038",
+    "house": "https://vanepps.house.gov/"
+  }
+}

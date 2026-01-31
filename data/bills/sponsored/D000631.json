@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "hr7209-119",
+    "title": "TRAIN Act",
+    "introducedDate": "2026-01-22",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2026-01-22",
+    "congress": 119,
+    "type": "hr",
+    "number": 7209,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7209"
+  },
+  {
+    "billId": "hr6626-119",
+    "title": "PFAS Accountability Act of 2025",
+    "introducedDate": "2025-12-11",
+    "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-12-11",
+    "congress": 119,
+    "type": "hr",
+    "number": 6626,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6626"
+  },
+  {
+    "billId": "hr6434-119",
+    "title": "Freedom to Heal Act of 2025",
+    "introducedDate": "2025-12-04",
+    "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-12-04",
+    "congress": 119,
+    "type": "hr",
+    "number": 6434,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6434"
+  },
+  {
+    "billId": "hres845-119",
+    "title": "Expressing support for the recognition of the week of November 2 through November 8, 2025, as \"Drowsy Driving Prevention Week\".",
+    "introducedDate": "2025-10-31",
+    "latestAction": "Referred to the Subcommittee on Highways and Transit.",
+    "latestActionDate": "2025-11-01",
+    "congress": 119,
+    "type": "hres",
+    "number": 845,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/845"
+  },
+  {
+    "billId": "hr4224-119",
+    "title": "Background Check Point of Contact Act of 2025",
+    "introducedDate": "2025-06-27",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-06-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 4224,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4224"
+  },
+  {
+    "billId": "hr4221-119",
+    "title": "Undetectable Firearms Modernization Act",
+    "introducedDate": "2025-06-27",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-06-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 4221,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4221"
+  },
+  {
+    "billId": "hr4220-119",
+    "title": "Gun Violence Prevention Through Financial Intelligence Act",
+    "introducedDate": "2025-06-27",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2025-06-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 4220,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4220"
+  },
+  {
+    "billId": "hr4222-119",
+    "title": "Fire Sale Loophole Closing Act of 2025",
+    "introducedDate": "2025-06-27",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-06-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 4222,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4222"
+  },
+  {
+    "billId": "hr4223-119",
+    "title": "Gun Records Restoration and Preservation Act",
+    "introducedDate": "2025-06-27",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-06-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 4223,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4223"
+  },
+  {
+    "billId": "hr4225-119",
+    "title": "Protect Children Through Safe Gun Ownership Act",
+    "introducedDate": "2025-06-27",
+    "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latestActionDate": "2025-06-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 4225,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4225"
+  },
+  {
+    "billId": "hr3178-119",
+    "title": "Save Healthcare Workers Act",
+    "introducedDate": "2025-05-05",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2025-05-05",
+    "congress": 119,
+    "type": "hr",
+    "number": 3178,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3178"
+  },
+  {
+    "billId": "hr2420-119",
+    "title": "Northern Rockies Ecosystem Protection Act of 2025",
+    "introducedDate": "2025-03-27",
+    "latestAction": "Referred to the House Committee on Natural Resources.",
+    "latestActionDate": "2025-03-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 2420,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2420"
+  },
+  {
+    "billId": "hres235-119",
+    "title": "Recognizing the importance of sleep health and expressing support for the designation of the week of March 9 through March 15, 2025, as \"Sleep Awareness Week\".",
+    "introducedDate": "2025-03-21",
+    "latestAction": "Referred to the House Committee on Energy and Commerce.",
+    "latestActionDate": "2025-03-21",
+    "congress": 119,
+    "type": "hres",
+    "number": 235,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/235"
+  },
+  {
+    "billId": "hr1673-119",
+    "title": "To designate the facility of the United States Postal Service located at 28 East Airy Street in Norristown, Pennsylvania, as the \"Charles L. Blockson Post Office Building\".",
+    "introducedDate": "2025-02-27",
+    "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+    "latestActionDate": "2025-02-27",
+    "congress": 119,
+    "type": "hr",
+    "number": 1673,
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1673"
+  },
+  {
+    "billId": "hr10450-118",
+    "title": "Effective Assistance of Counsel in the Digital Era Act",
+    "introducedDate": "2024-12-17",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2024-12-17",
+    "congress": 118,
+    "type": "hr",
+    "number": 10450,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/10450"
+  },
+  {
+    "billId": "hres1565-118",
+    "title": "Expressing support for the recognition of the week of November 3 through November 9, 2024, as \"Drowsy Driving Prevention Week\".",
+    "introducedDate": "2024-11-08",
+    "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+    "latestActionDate": "2024-11-08",
+    "congress": 118,
+    "type": "hres",
+    "number": 1565,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/1565"
+  },
+  {
+    "billId": "hr8169-118",
+    "title": "Lead Free Forests Act of 2024",
+    "introducedDate": "2024-04-30",
+    "latestAction": "Referred to the Subcommittee on Forestry.",
+    "latestActionDate": "2024-09-03",
+    "congress": 118,
+    "type": "hr",
+    "number": 8169,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8169"
+  },
+  {
+    "billId": "hr8116-118",
+    "title": "Stop Wasteful and Outdated Medical Training on Animals Act",
+    "introducedDate": "2024-04-23",
+    "latestAction": "Referred to the House Committee on the Judiciary.",
+    "latestActionDate": "2024-04-23",
+    "congress": 118,
+    "type": "hr",
+    "number": 8116,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/8116"
+  },
+  {
+    "billId": "hr7537-118",
+    "title": "Flood History Information Act of 2024",
+    "introducedDate": "2024-03-05",
+    "latestAction": "Referred to the House Committee on Financial Services.",
+    "latestActionDate": "2024-03-05",
+    "congress": 118,
+    "type": "hr",
+    "number": 7537,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/7537"
+  },
+  {
+    "billId": "hr7469-118",
+    "title": "To designate the facility of the United States Postal Service located at 28 East Airy Street in Norristown, Pennsylvania, as the \"Charles L. Blockson Post Office Building\".",
+    "introducedDate": "2024-02-28",
+    "latestAction": "Referred to the House Committee on Oversight and Accountability.",
+    "latestActionDate": "2024-02-28",
+    "congress": 118,
+    "type": "hr",
+    "number": 7469,
+    "url": "https://www.congress.gov/bill/118th-congress/house-bill/7469"
+  }
+]

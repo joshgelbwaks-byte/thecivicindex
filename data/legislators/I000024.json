@@ -1,0 +1,159 @@
+{
+  "bioguideId": "I000024",
+  "ids": {
+    "thomas": "00583",
+    "govtrack": 300055,
+    "opensecrets": "N00005582",
+    "votesmart": 27027,
+    "fec": [
+      "S4OK00083",
+      "H6OK01102"
+    ],
+    "cspan": 5619,
+    "icpsr": 15424,
+    "wikipedia": "Jim Inhofe",
+    "ballotpedia": "Jim Inhofe"
+  },
+  "name": {
+    "first": "James",
+    "middle": "M.",
+    "last": "Inhofe",
+    "nickname": "Jim",
+    "officialFull": "James M. Inhofe"
+  },
+  "bio": {
+    "birthday": "1934-11-17",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/I/I000024.jpg",
+  "websiteUrl": "https://www.inhofe.senate.gov",
+  "contactForm": "https://www.inhofe.senate.gov/contact",
+  "office": "205 Russell Senate Office Building",
+  "phone": "202-224-4721",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 1,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 1,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "district": 1,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1994-11-15",
+      "state": "OK",
+      "party": "Republican",
+      "district": 1,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1994-11-17",
+      "end": "1997-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 2,
+      "congress": 103
+    },
+    {
+      "type": "sen",
+      "start": "1997-01-07",
+      "end": "2003-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 2,
+      "congress": 105
+    },
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 2,
+      "url": "http://inhofe.senate.gov/",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.inhofe.senate.gov",
+      "office": "205 Russell Senate Office Building",
+      "phone": "202-224-4721",
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2015-01-06",
+      "end": "2021-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "https://www.inhofe.senate.gov",
+      "office": "205 Russell Senate Office Building",
+      "phone": "202-224-4721",
+      "congress": 114
+    },
+    {
+      "type": "sen",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "OK",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "https://www.inhofe.senate.gov",
+      "office": "205 Russell Senate Office Building",
+      "phone": "202-224-4721",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 809,
+    "votesWithParty": 760,
+    "votesAgainstParty": 49,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.94313967861557,
+    "attendancePercent": 100,
+    "nominateDim1": 0.552,
+    "nominateDim2": 0.045,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/I000024",
+    "congressGov": "https://www.congress.gov/member/james-inhofe/I000024",
+    "govtrack": "https://www.govtrack.us/congress/members/300055"
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "bioguideId": "Y000033",
+  "ids": {
+    "thomas": "01256",
+    "govtrack": 400440,
+    "opensecrets": "N00007999",
+    "votesmart": 26717,
+    "fec": [
+      "H6AK00045"
+    ],
+    "cspan": 1897,
+    "icpsr": 14066,
+    "wikipedia": "Don Young",
+    "ballotpedia": "Don Young (Alaska)"
+  },
+  "name": {
+    "first": "Don",
+    "middle": "E.",
+    "last": "Young",
+    "officialFull": "Don Young"
+  },
+  "bio": {
+    "birthday": "1933-06-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Y/Y000033.jpg",
+  "websiteUrl": "https://donyoung.house.gov",
+  "office": "2314 Rayburn House Office Building",
+  "phone": "202-225-5765",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1973-03-06",
+      "end": "1975-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 93
+    },
+    {
+      "type": "rep",
+      "start": "1975-01-14",
+      "end": "1977-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 94
+    },
+    {
+      "type": "rep",
+      "start": "1977-01-04",
+      "end": "1979-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 95
+    },
+    {
+      "type": "rep",
+      "start": "1979-01-15",
+      "end": "1981-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 96
+    },
+    {
+      "type": "rep",
+      "start": "1981-01-05",
+      "end": "1983-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 97
+    },
+    {
+      "type": "rep",
+      "start": "1983-01-03",
+      "end": "1985-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 98
+    },
+    {
+      "type": "rep",
+      "start": "1985-01-03",
+      "end": "1987-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 99
+    },
+    {
+      "type": "rep",
+      "start": "1987-01-06",
+      "end": "1989-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 100
+    },
+    {
+      "type": "rep",
+      "start": "1989-01-03",
+      "end": "1991-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 101
+    },
+    {
+      "type": "rep",
+      "start": "1991-01-03",
+      "end": "1993-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 102
+    },
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://www.house.gov/donyoung",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://www.house.gov/donyoung",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://donyoung.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://donyoung.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://donyoung.house.gov",
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-5765",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://donyoung.house.gov",
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-5765",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "http://donyoung.house.gov",
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-5765",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://donyoung.house.gov",
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-5765",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://donyoung.house.gov",
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-5765",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-03-18",
+      "state": "AK",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://donyoung.house.gov",
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-5765",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 406,
+    "votesWithParty": 373,
+    "votesAgainstParty": 33,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.87192118226602,
+    "attendancePercent": 100,
+    "nominateDim1": 0.283,
+    "nominateDim2": 0.022,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Y000033",
+    "congressGov": "https://www.congress.gov/member/don-young/Y000033",
+    "govtrack": "https://www.govtrack.us/congress/members/400440"
+  }
+}

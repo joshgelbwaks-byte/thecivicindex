@@ -1,0 +1,72 @@
+{
+  "bioguideId": "M001135",
+  "ids": {
+    "govtrack": 456832,
+    "opensecrets": "N00042159",
+    "fec": [
+      "H8NC13067"
+    ],
+    "wikipedia": "Kathy Manning"
+  },
+  "name": {
+    "first": "Kathy",
+    "middle": "Ellen",
+    "last": "Manning",
+    "officialFull": "Kathy E. Manning"
+  },
+  "bio": {
+    "birthday": "1956-12-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001135.jpg",
+  "websiteUrl": "https://manning.house.gov",
+  "office": "307 Cannon House Office Building",
+  "phone": "202-225-3065",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://manning.house.gov",
+      "office": "415 Cannon House Office Building",
+      "phone": "202-225-3065",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://manning.house.gov",
+      "office": "307 Cannon House Office Building",
+      "phone": "202-225-3065",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1113,
+    "votesWithParty": 1084,
+    "votesAgainstParty": 29,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.39442946990117,
+    "attendancePercent": 100,
+    "nominateDim1": -0.276,
+    "nominateDim2": 0.348,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001135",
+    "congressGov": "https://www.congress.gov/member/kathy-manning/M001135",
+    "govtrack": "https://www.govtrack.us/congress/members/456832"
+  }
+}

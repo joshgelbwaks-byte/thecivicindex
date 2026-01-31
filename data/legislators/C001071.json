@@ -1,0 +1,79 @@
+{
+  "bioguideId": "C001071",
+  "ids": {
+    "thomas": "01825",
+    "govtrack": 412248,
+    "opensecrets": "N00027441",
+    "votesmart": 65905,
+    "fec": [
+      "S6TN00216",
+      "S4TN00187"
+    ],
+    "cspan": 1021114,
+    "icpsr": 40705,
+    "wikipedia": "Bob Corker",
+    "ballotpedia": "Bob Corker"
+  },
+  "name": {
+    "first": "Bob",
+    "last": "Corker",
+    "officialFull": "Bob Corker"
+  },
+  "bio": {
+    "birthday": "1952-08-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001071.jpg",
+  "websiteUrl": "https://www.corker.senate.gov",
+  "contactForm": "https://www.corker.senate.gov/public/index.cfm/emailme",
+  "office": "425 Dirksen Senate Office Building",
+  "phone": "202-224-3344",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "class": 1,
+      "url": "http://corker.senate.gov/",
+      "office": "185 Dirksen Senate Office Building",
+      "phone": "202-224-3344",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "TN",
+      "party": "Republican",
+      "class": 1,
+      "stateRank": "junior",
+      "url": "https://www.corker.senate.gov",
+      "office": "425 Dirksen Senate Office Building",
+      "phone": "202-224-3344",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 502,
+    "votesWithParty": 471,
+    "votesAgainstParty": 31,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.82470119521913,
+    "attendancePercent": 100,
+    "nominateDim1": 0.395,
+    "nominateDim2": -0.344,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001071",
+    "congressGov": "https://www.congress.gov/member/bob-corker/C001071",
+    "govtrack": "https://www.govtrack.us/congress/members/412248"
+  }
+}

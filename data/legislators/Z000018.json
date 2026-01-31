@@ -1,0 +1,351 @@
+{
+  "bioguideId": "Z000018",
+  "ids": {
+    "thomas": "02254",
+    "govtrack": 412640,
+    "opensecrets": "N00035616",
+    "votesmart": 104073,
+    "fec": [
+      "H4MT01041"
+    ],
+    "wikipedia": "Ryan Zinke"
+  },
+  "name": {
+    "first": "Ryan",
+    "last": "Zinke",
+    "officialFull": "Ryan K. Zinke"
+  },
+  "bio": {
+    "birthday": "1961-11-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/Z/Z000018.jpg",
+  "websiteUrl": "https://zinke.house.gov",
+  "office": "512 Cannon House Office Building",
+  "phone": "202-225-5628",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://zinke.house.gov",
+      "office": "113 Cannon House Office Building",
+      "phone": "202-225-3211",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2017-03-01",
+      "state": "MT",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://zinke.house.gov",
+      "office": "1419 Longworth House Office Building",
+      "phone": "202-225-3211",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://zinke.house.gov",
+      "office": "512 Cannon House Office Building",
+      "phone": "202-225-5628",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://zinke.house.gov",
+      "office": "512 Cannon House Office Building",
+      "phone": "202-225-5628",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA",
+      "committeeName": "House Committee on Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP20",
+      "committeeName": "House Committee on Appropriations - Transportation, Housing and Urban Development, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA05",
+      "committeeName": "House Committee on Foreign Affairs - East Asia and Pacific",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP06",
+      "committeeName": "House Committee on Appropriations - Interior, Environment, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSFA13",
+      "committeeName": "House Committee on Foreign Affairs - Middle East and North Africa",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP18",
+      "committeeName": "House Committee on Appropriations - Military Construction, Veterans Affairs, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 339,
+    "votesWithParty": 327,
+    "votesAgainstParty": 12,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.46017699115043,
+    "attendancePercent": 100,
+    "nominateDim1": 0.441,
+    "nominateDim2": -0.13,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres932-119",
+      "title": "Denouncing dangerous and seditious rhetoric by Members of Congress and expressing condemnation of Senator Mark Kelly, Senator Elissa Slotkin, Representative Jason Crow, Representative Christopher Deluzio, Representative Maggie Goodlander, and Representative Chrissy Houlahan for attempting to sow disallegiance amongst members of the United States military and intelligence community and encouraging them to act against the Commander in Chief and President of the United States and violate the Uniform Code of Military Justice.",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the Committee on Armed Services, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hres",
+      "number": 932,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/932"
+    },
+    {
+      "billId": "hr6120-119",
+      "title": "SROS Act",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6120,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6120"
+    },
+    {
+      "billId": "hr5102-119",
+      "title": "Greater Yellowstone Recreation Enhancement And Tourism Act",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-09-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 5102,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5102"
+    },
+    {
+      "billId": "hr4871-119",
+      "title": "COVID–19 Military Backpay Act of 2025",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4871,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4871"
+    },
+    {
+      "billId": "hr4870-119",
+      "title": "Greater Yellowstone Recreation Enhancement And Tourism Act",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4870,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4870"
+    },
+    {
+      "billId": "hr4753-119",
+      "title": "LEAD Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4753,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4753"
+    },
+    {
+      "billId": "hr3613-119",
+      "title": "Streamlining Foreign Military Sales Act of 2025",
+      "introducedDate": "2025-05-23",
+      "latestAction": "Ordered to be Reported by the Yeas and Nays: 27 - 23.",
+      "latestActionDate": "2025-07-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 3613,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3613"
+    },
+    {
+      "billId": "hr1762-119",
+      "title": "Forest Service Accountability Act",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "latestActionDate": "2025-03-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 1762,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1762"
+    },
+    {
+      "billId": "hr907-119",
+      "title": "Northern Montana Water Security Act of 2025",
+      "introducedDate": "2025-01-31",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-01-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 907,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/907"
+    },
+    {
+      "billId": "hr718-119",
+      "title": "Public Lands in Public Hands Act",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "latestActionDate": "2025-02-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 718,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/718"
+    },
+    {
+      "billId": "hr717-119",
+      "title": "Wildlife Movement Through Partnerships Act of 2025",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 717,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/717"
+    },
+    {
+      "billId": "hr716-119",
+      "title": "Fill the Lake Act",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 716,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/716"
+    },
+    {
+      "billId": "hr598-119",
+      "title": "FIR Act",
+      "introducedDate": "2025-01-21",
+      "latestAction": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "latestActionDate": "2025-02-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 598,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/598"
+    },
+    {
+      "billId": "hr9718-118",
+      "title": "Extending and Enhancing U.S.-U.K. Nuclear Cooperation for Mutual Defense Purposes Act",
+      "introducedDate": "2024-09-20",
+      "latestAction": "Ordered to be Reported by Voice Vote.",
+      "latestActionDate": "2024-09-24",
+      "congress": 118,
+      "type": "hr",
+      "number": 9718,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9718"
+    },
+    {
+      "billId": "hr9717-118",
+      "title": "Stop Russian Market Manipulation Act",
+      "introducedDate": "2024-09-20",
+      "latestAction": "Referred to the Subcommittee on Trade.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 9717,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9717"
+    },
+    {
+      "billId": "hr9178-118",
+      "title": "Veteran Prescription Safety Improvement Act",
+      "introducedDate": "2024-07-25",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2024-09-11",
+      "congress": 118,
+      "type": "hr",
+      "number": 9178,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9178"
+    },
+    {
+      "billId": "hr8952-118",
+      "title": "Crow Revenue Act",
+      "introducedDate": "2024-07-08",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2024-11-19",
+      "congress": 118,
+      "type": "hr",
+      "number": 8952,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8952"
+    },
+    {
+      "billId": "hr8953-118",
+      "title": "Crow Tribe Water Rights Settlement Amendments Act of 2024",
+      "introducedDate": "2024-07-08",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2024-07-23",
+      "congress": 118,
+      "type": "hr",
+      "number": 8953,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8953"
+    },
+    {
+      "billId": "hr8836-118",
+      "title": "Wildlife Movement Through Partnerships Act",
+      "introducedDate": "2024-06-25",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2024-09-10",
+      "congress": 118,
+      "type": "hr",
+      "number": 8836,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8836"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/Z000018",
+    "congressGov": "https://www.congress.gov/member/ryan-zinke/Z000018",
+    "govtrack": "https://www.govtrack.us/congress/members/412640",
+    "house": "https://zinke.house.gov"
+  }
+}

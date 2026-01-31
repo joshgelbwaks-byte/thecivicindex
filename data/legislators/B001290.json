@@ -1,0 +1,90 @@
+{
+  "bioguideId": "B001290",
+  "ids": {
+    "thomas": "02203",
+    "govtrack": 412605,
+    "opensecrets": "N00036013",
+    "votesmart": 152270,
+    "fec": [
+      "H4VA07143"
+    ],
+    "cspan": 75248,
+    "icpsr": 21553,
+    "wikipedia": "Dave Brat",
+    "ballotpedia": "David Brat"
+  },
+  "name": {
+    "first": "David",
+    "middle": "Alan",
+    "last": "Brat",
+    "nickname": "Dave",
+    "officialFull": "Dave Brat"
+  },
+  "bio": {
+    "birthday": "1964-07-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001290.jpg",
+  "websiteUrl": "https://brat.house.gov",
+  "office": "1628 Longworth House Office Building",
+  "phone": "202-225-2815",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2014-11-12",
+      "end": "2015-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://brat.house.gov/",
+      "office": "303 Cannon House Office Building",
+      "phone": "202-225-2815",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://brat.house.gov",
+      "office": "330 Cannon House Office Building",
+      "phone": "202-225-2815",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "VA",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://brat.house.gov",
+      "office": "1628 Longworth House Office Building",
+      "phone": "202-225-2815",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 942,
+    "votesWithParty": 913,
+    "votesAgainstParty": 29,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.92144373673037,
+    "attendancePercent": 100,
+    "nominateDim1": 0.829,
+    "nominateDim2": -0.325,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001290",
+    "congressGov": "https://www.congress.gov/member/david-brat/B001290",
+    "govtrack": "https://www.govtrack.us/congress/members/412605"
+  }
+}

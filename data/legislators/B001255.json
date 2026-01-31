@@ -1,0 +1,120 @@
+{
+  "bioguideId": "B001255",
+  "ids": {
+    "thomas": "01787",
+    "govtrack": 400636,
+    "opensecrets": "N00026595",
+    "votesmart": 35514,
+    "fec": [
+      "H4LA07029"
+    ],
+    "cspan": 1013047,
+    "icpsr": 20514,
+    "wikipedia": "Charles Boustany",
+    "ballotpedia": "Charles Boustany Jr."
+  },
+  "name": {
+    "first": "Charles",
+    "middle": "W.",
+    "last": "Boustany",
+    "suffix": "Jr.",
+    "officialFull": "Charles W. Boustany Jr."
+  },
+  "bio": {
+    "birthday": "1956-02-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001255.jpg",
+  "websiteUrl": "http://boustany.house.gov",
+  "contactForm": "https://boustanyforms.house.gov/contact-me/",
+  "office": "1431 Longworth House Office Building",
+  "phone": "202-225-2031",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 7,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.house.gov/boustany",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.house.gov/boustany",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://www.house.gov/boustany",
+      "office": "1431 Longworth House Office Building",
+      "phone": "202-225-2031",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://boustany.house.gov",
+      "office": "1431 Longworth House Office Building",
+      "phone": "202-225-2031",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://boustany.house.gov",
+      "office": "1431 Longworth House Office Building",
+      "phone": "202-225-2031",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1115,
+    "votesWithParty": 1075,
+    "votesAgainstParty": 40,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.41255605381166,
+    "attendancePercent": 100,
+    "nominateDim1": 0.392,
+    "nominateDim2": 0.308,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001255",
+    "congressGov": "https://www.congress.gov/member/charles-boustany/B001255",
+    "govtrack": "https://www.govtrack.us/congress/members/400636"
+  }
+}

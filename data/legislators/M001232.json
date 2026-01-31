@@ -1,0 +1,280 @@
+{
+  "bioguideId": "M001232",
+  "ids": {
+    "govtrack": 456993,
+    "opensecrets": "N00053899",
+    "fec": [
+      "H4MD06340"
+    ],
+    "wikipedia": "April McClain-Delaney"
+  },
+  "name": {
+    "first": "April",
+    "middle": "Lynn",
+    "last": "McClain Delaney",
+    "officialFull": "April McClain Delaney"
+  },
+  "bio": {
+    "birthday": "1964-05-28",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001232.jpg",
+  "websiteUrl": "https://mcclaindelaney.house.gov",
+  "office": "1130 Longworth House Office Building",
+  "phone": "202-225-2721",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MD",
+      "party": "Democrat",
+      "district": 6,
+      "url": "https://mcclaindelaney.house.gov",
+      "office": "1130 Longworth House Office Building",
+      "phone": "202-225-2721",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG",
+      "committeeName": "House Committee on Agriculture",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG22",
+      "committeeName": "House Committee on Agriculture - Commodity Markets, Digital Assets, and Rural Development",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAG14",
+      "committeeName": "House Committee on Agriculture - Conservation, Research, and Biotechnology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY15",
+      "committeeName": "House Committee on Science, Space, and Technology - Research and Technology",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 340,
+    "votesWithParty": 333,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.94117647058823,
+    "attendancePercent": 100,
+    "nominateDim1": -0.306,
+    "nominateDim2": 0.23,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7039-119",
+      "title": "Stop Executive Renaming for Vanity and Ego (SERVE) Act of 2026",
+      "introducedDate": "2026-01-13",
+      "latestAction": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Natural Resources, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 7039,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7039"
+    },
+    {
+      "billId": "hr6925-119",
+      "title": "Kennedy Center Protection Act",
+      "introducedDate": "2025-12-23",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-12-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 6925,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6925"
+    },
+    {
+      "billId": "hr6926-119",
+      "title": "Federal Property Integrity Act",
+      "introducedDate": "2025-12-23",
+      "latestAction": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Natural Resources, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 6926,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6926"
+    },
+    {
+      "billId": "hr6655-119",
+      "title": "CFTC Charitable Organization Exemption Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6655,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6655"
+    },
+    {
+      "billId": "hr6462-119",
+      "title": "Rural Recovery Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6462,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6462"
+    },
+    {
+      "billId": "hr6463-119",
+      "title": "Emergency Alert Grant Fairness Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Transportation and Infrastructure.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6463,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6463"
+    },
+    {
+      "billId": "hr6271-119",
+      "title": "Food Bank Emergency Support Act of 2025",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H4977)",
+      "latestActionDate": "2025-12-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 6271,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6271"
+    },
+    {
+      "billId": "hr6061-119",
+      "title": "American Farmers First Act",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H4782)",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6061,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6061"
+    },
+    {
+      "billId": "hr6011-119",
+      "title": "VA Work-Study Improvement Act",
+      "introducedDate": "2025-11-10",
+      "latestAction": "Referred to the Subcommittee on Economic Opportunity.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6011,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6011"
+    },
+    {
+      "billId": "hr5777-119",
+      "title": "National Fire Academy RESCUE Act",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5777,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5777"
+    },
+    {
+      "billId": "hr5716-119",
+      "title": "FARM SAFE Act",
+      "introducedDate": "2025-10-08",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-10-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5716,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5716"
+    },
+    {
+      "billId": "hr5326-119",
+      "title": "FLAME Act",
+      "introducedDate": "2025-09-11",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-09-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5326,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5326"
+    },
+    {
+      "billId": "hr5150-119",
+      "title": "Protecting Agricultural Borrower Information Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H3883)",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 5150,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5150"
+    },
+    {
+      "billId": "hr4702-119",
+      "title": "National Fire Academy Reporting Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4702,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4702"
+    },
+    {
+      "billId": "hr3296-119",
+      "title": "MIL FMLA Act",
+      "introducedDate": "2025-05-08",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Oversight and Government Reform, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 3296,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3296"
+    },
+    {
+      "billId": "hr3159-119",
+      "title": "Improving SCRA Benefit Utilization Act",
+      "introducedDate": "2025-05-01",
+      "latestAction": "Subcommittee Hearings Held",
+      "latestActionDate": "2026-01-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 3159,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3159"
+    },
+    {
+      "billId": "hr2947-119",
+      "title": "Deafblind DATA Act",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2947,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2947"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001232",
+    "congressGov": "https://www.congress.gov/member/april-mcclain delaney/M001232",
+    "govtrack": "https://www.govtrack.us/congress/members/456993",
+    "house": "https://mcclaindelaney.house.gov"
+  }
+}

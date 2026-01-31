@@ -1,0 +1,244 @@
+{
+  "bioguideId": "E000071",
+  "ids": {
+    "govtrack": 456862,
+    "opensecrets": "N00042243",
+    "fec": [
+      "H8TX06266"
+    ],
+    "wikipedia": "Jake Ellzey",
+    "ballotpedia": "Jake Ellzey"
+  },
+  "name": {
+    "first": "Jake",
+    "last": "Ellzey",
+    "officialFull": "Jake Ellzey"
+  },
+  "bio": {
+    "birthday": "1970-01-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/E/E000071.jpg",
+  "websiteUrl": "https://ellzey.house.gov",
+  "office": "1721 Longworth House Office Building",
+  "phone": "202-225-2002",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-07-30",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://ellzey.house.gov",
+      "office": "1725 Longworth House Office Building",
+      "phone": "202-225-2002",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://ellzey.house.gov",
+      "office": "1721 Longworth House Office Building",
+      "phone": "202-225-2002",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://ellzey.house.gov",
+      "office": "1721 Longworth House Office Building",
+      "phone": "202-225-2002",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAP",
+      "committeeName": "House Committee on Appropriations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM",
+      "committeeName": "House Committee on Small Business",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSM21",
+      "committeeName": "House Committee on Small Business - Rural Development, Energy, and Supply Chains",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP02",
+      "committeeName": "House Committee on Appropriations - Defense",
+      "role": "Vice Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP07",
+      "committeeName": "House Committee on Appropriations - Labor, Health and Human Services, Education, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAP06",
+      "committeeName": "House Committee on Appropriations - Interior, Environment, and Related Agencies",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 341,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.41690962099126,
+    "attendancePercent": 100,
+    "nominateDim1": 0.511,
+    "nominateDim2": 0.704,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres881-119",
+      "title": "Condemning the recent attacks on U.S. Immigration and Customs Enforcement and U.S. Customs and Border Protection Law Enforcement personnel and facilities.",
+      "introducedDate": "2025-11-17",
+      "latestAction": "Referred to the Committee on Homeland Security, and in addition to the Committees on the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 881,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/881"
+    },
+    {
+      "billId": "hres834-119",
+      "title": "Supporting the goals and ideals of Red Ribbon Week during the period of October 23 through October 31, 2025.",
+      "introducedDate": "2025-10-28",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-10-28",
+      "congress": 119,
+      "type": "hres",
+      "number": 834,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/834"
+    },
+    {
+      "billId": "hr4845-119",
+      "title": "To designate the National Memorial Day Parade, and for other purposes.",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 4845,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4845"
+    },
+    {
+      "billId": "hr3871-119",
+      "title": "Apprenticeship Infrastructure Tax Credit Act of 2025",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 3871,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3871"
+    },
+    {
+      "billId": "hr6591-118",
+      "title": "Encouraging Success Act",
+      "introducedDate": "2023-12-05",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+      "latestActionDate": "2024-02-29",
+      "congress": 118,
+      "type": "hr",
+      "number": 6591,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6591"
+    },
+    {
+      "billId": "hr6378-118",
+      "title": "To permit the remains of any Medal of Honor recipient to lie in honor in the rotunda of the United States Capitol, and for other purposes.",
+      "introducedDate": "2023-11-13",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2023-11-13",
+      "congress": 118,
+      "type": "hr",
+      "number": 6378,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6378"
+    },
+    {
+      "billId": "hres747-118",
+      "title": "Supporting the goals and ideals of Red Ribbon Week during the period of October 23 through October 31, 2023.",
+      "introducedDate": "2023-09-29",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2023-10-06",
+      "congress": 118,
+      "type": "hres",
+      "number": 747,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/747"
+    },
+    {
+      "billId": "hr8408-117",
+      "title": "Federal Mask Mandate Limitations Act",
+      "introducedDate": "2022-07-18",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2022-07-19",
+      "congress": 117,
+      "type": "hr",
+      "number": 8408,
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8408"
+    },
+    {
+      "billId": "hr6626-117",
+      "title": "To designate the facility of the United States Postal Service located at 3903 Melear Drive in Arlington, Texas, as the \"Ron Wright Post Office Building\".",
+      "introducedDate": "2022-02-07",
+      "latestAction": "Referred to the House Committee on Oversight and Reform.",
+      "latestActionDate": "2022-02-07",
+      "congress": 117,
+      "type": "hr",
+      "number": 6626,
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6626"
+    },
+    {
+      "billId": "hr6365-117",
+      "title": "To direct the Surface Transportation Board to require any high-speed rail project to acquire all land for the project before starting construction, and for other purposes.",
+      "introducedDate": "2022-01-10",
+      "latestAction": "Referred to the Subcommittee on Railroads, Pipelines, and Hazardous Materials.",
+      "latestActionDate": "2022-01-11",
+      "congress": 117,
+      "type": "hr",
+      "number": 6365,
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6365"
+    },
+    {
+      "billId": "hr5516-117",
+      "title": "VITAL Assessment Act",
+      "introducedDate": "2021-10-08",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "latestActionDate": "2021-11-17",
+      "congress": 117,
+      "type": "hr",
+      "number": 5516,
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5516"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/E000071",
+    "congressGov": "https://www.congress.gov/member/jake-ellzey/E000071",
+    "govtrack": "https://www.govtrack.us/congress/members/456862",
+    "house": "https://ellzey.house.gov"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "bioguideId": "C001111",
+  "ids": {
+    "govtrack": 412697,
+    "opensecrets": "N00002942",
+    "votesmart": 24311,
+    "fec": [
+      "H6FL13205"
+    ],
+    "cspan": 7960,
+    "icpsr": 21712,
+    "wikipedia": "Charlie Crist",
+    "ballotpedia": "Charlie Crist"
+  },
+  "name": {
+    "first": "Charlie",
+    "last": "Crist",
+    "officialFull": "Charlie Crist"
+  },
+  "bio": {
+    "birthday": "1956-07-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001111.jpg",
+  "websiteUrl": "https://crist.house.gov",
+  "office": "215 Cannon House Office Building",
+  "phone": "202-225-5961",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://crist.house.gov",
+      "office": "427 Cannon House Office Building",
+      "phone": "202-225-5961",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://crist.house.gov",
+      "office": "215 Cannon House Office Building",
+      "phone": "202-225-5961",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-08-31",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 13,
+      "url": "https://crist.house.gov",
+      "office": "215 Cannon House Office Building",
+      "phone": "202-225-5961",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 722,
+    "votesWithParty": 712,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.61495844875347,
+    "attendancePercent": 100,
+    "nominateDim1": -0.227,
+    "nominateDim2": 0.079,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001111",
+    "congressGov": "https://www.congress.gov/member/charlie-crist/C001111",
+    "govtrack": "https://www.govtrack.us/congress/members/412697"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "bioguideId": "P000618",
+  "ids": {
+    "govtrack": 412758,
+    "opensecrets": "N00040865",
+    "votesmart": 179393,
+    "fec": [
+      "H8CA45130"
+    ],
+    "icpsr": 21954,
+    "wikipedia": "Katie Porter",
+    "ballotpedia": "Katie Porter"
+  },
+  "name": {
+    "first": "Katie",
+    "last": "Porter",
+    "officialFull": "Katie Porter"
+  },
+  "bio": {
+    "birthday": "1974-01-03",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000618.jpg",
+  "websiteUrl": "https://porter.house.gov",
+  "office": "1233 Longworth House Office Building",
+  "phone": "202-225-5611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 45,
+      "url": "https://porter.house.gov",
+      "office": "1117 Longworth House Office Building",
+      "phone": "202-225-5611",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 45,
+      "url": "https://porter.house.gov",
+      "office": "1117 Longworth House Office Building",
+      "phone": "202-225-5611",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 47,
+      "url": "https://porter.house.gov",
+      "office": "1233 Longworth House Office Building",
+      "phone": "202-225-5611",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 988,
+    "votesWithParty": 960,
+    "votesAgainstParty": 28,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.16599190283401,
+    "attendancePercent": 100,
+    "nominateDim1": -0.236,
+    "nominateDim2": -0.332,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000618",
+    "congressGov": "https://www.congress.gov/member/katie-porter/P000618",
+    "govtrack": "https://www.govtrack.us/congress/members/412758"
+  }
+}

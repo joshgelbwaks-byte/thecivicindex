@@ -1,0 +1,75 @@
+{
+  "bioguideId": "R000103",
+  "ids": {
+    "govtrack": 456830,
+    "opensecrets": "N00035517",
+    "votesmart": 120815,
+    "fec": [
+      "H4MT00050"
+    ],
+    "wikipedia": "Matt Rosendale",
+    "ballotpedia": "Matthew Rosendale"
+  },
+  "name": {
+    "first": "Matthew",
+    "middle": "Martin",
+    "last": "Rosendale",
+    "suffix": "Sr.",
+    "officialFull": "Matthew M. Rosendale, Sr."
+  },
+  "bio": {
+    "birthday": "1960-07-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000103.jpg",
+  "websiteUrl": "https://rosendale.house.gov",
+  "office": "1023 Longworth House Office Building",
+  "phone": "202-225-3211",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 0,
+      "url": "https://rosendale.house.gov",
+      "office": "1037 Longworth House Office Building",
+      "phone": "202-225-3211",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "MT",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://rosendale.house.gov",
+      "office": "1023 Longworth House Office Building",
+      "phone": "202-225-3211",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1114,
+    "votesWithParty": 1061,
+    "votesAgainstParty": 53,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.2423698384201,
+    "attendancePercent": 100,
+    "nominateDim1": 0.753,
+    "nominateDim2": -0.658,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000103",
+    "congressGov": "https://www.congress.gov/member/matthew-rosendale/R000103",
+    "govtrack": "https://www.govtrack.us/congress/members/456830"
+  }
+}

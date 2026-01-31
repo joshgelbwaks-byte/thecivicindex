@@ -1,0 +1,63 @@
+{
+  "bioguideId": "L000594",
+  "ids": {
+    "govtrack": 456790,
+    "opensecrets": "N00046125",
+    "votesmart": 188718,
+    "fec": [
+      "S0GA00526"
+    ],
+    "wikipedia": "Kelly Loeffler",
+    "ballotpedia": "Kelly Loeffler"
+  },
+  "name": {
+    "first": "Kelly",
+    "last": "Loeffler",
+    "officialFull": "Kelly Loeffler"
+  },
+  "bio": {
+    "birthday": "1970-11-27",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000594.jpg",
+  "websiteUrl": "https://www.loeffler.senate.gov",
+  "contactForm": "https://www.loeffler.senate.gov/connect/email-kelly",
+  "office": "131 Russell Senate Office Building",
+  "phone": "202-224-3643",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2020-01-06",
+      "end": "2021-01-20",
+      "state": "GA",
+      "party": "Republican",
+      "class": 3,
+      "stateRank": "junior",
+      "url": "https://www.loeffler.senate.gov",
+      "office": "131 Russell Senate Office Building",
+      "phone": "202-224-3643",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 2,
+    "votesWithParty": 2,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.555,
+    "nominateDim2": -0.203,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000594",
+    "congressGov": "https://www.congress.gov/member/kelly-loeffler/L000594",
+    "govtrack": "https://www.govtrack.us/congress/members/456790"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "bioguideId": "C000567",
+  "ids": {
+    "thomas": "00213",
+    "govtrack": 300023,
+    "opensecrets": "N00003328",
+    "votesmart": 53312,
+    "fec": [
+      "S8MS00055"
+    ],
+    "cspan": 1200,
+    "icpsr": 14009,
+    "wikipedia": "Thad Cochran",
+    "ballotpedia": "Thad Cochran"
+  },
+  "name": {
+    "first": "Thad",
+    "last": "Cochran",
+    "officialFull": "Thad Cochran"
+  },
+  "bio": {
+    "birthday": "1937-12-07",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C000567.jpg",
+  "websiteUrl": "https://www.cochran.senate.gov",
+  "contactForm": "https://www.cochran.senate.gov/public/index.cfm/email-me",
+  "office": "113 Dirksen Senate Office Building",
+  "phone": "202-224-5054",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1973-01-03",
+      "end": "1975-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "congress": 93
+    },
+    {
+      "type": "rep",
+      "start": "1975-01-14",
+      "end": "1977-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "congress": 94
+    },
+    {
+      "type": "rep",
+      "start": "1977-01-04",
+      "end": "1979-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "congress": 95
+    },
+    {
+      "type": "sen",
+      "start": "1979-01-15",
+      "end": "1985-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "class": 2,
+      "congress": 96
+    },
+    {
+      "type": "sen",
+      "start": "1985-01-03",
+      "end": "1991-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "class": 2,
+      "congress": 99
+    },
+    {
+      "type": "sen",
+      "start": "1991-01-03",
+      "end": "1997-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "class": 2,
+      "congress": 102
+    },
+    {
+      "type": "sen",
+      "start": "1997-01-07",
+      "end": "2003-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "class": 2,
+      "congress": 105
+    },
+    {
+      "type": "sen",
+      "start": "2003-01-07",
+      "end": "2009-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "class": 2,
+      "url": "http://cochran.senate.gov",
+      "congress": 108
+    },
+    {
+      "type": "sen",
+      "start": "2009-01-06",
+      "end": "2015-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "http://www.cochran.senate.gov",
+      "office": "113 Dirksen Senate Office Building",
+      "phone": "202-224-5054",
+      "congress": 111
+    },
+    {
+      "type": "sen",
+      "start": "2015-01-06",
+      "end": "2018-04-01",
+      "state": "MS",
+      "party": "Republican",
+      "class": 2,
+      "stateRank": "senior",
+      "url": "https://www.cochran.senate.gov",
+      "office": "113 Dirksen Senate Office Building",
+      "phone": "202-224-5054",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 314,
+    "votesWithParty": 314,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.287,
+    "nominateDim2": 0.051,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C000567",
+    "congressGov": "https://www.congress.gov/member/thad-cochran/C000567",
+    "govtrack": "https://www.govtrack.us/congress/members/300023"
+  }
+}

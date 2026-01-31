@@ -1,0 +1,62 @@
+{
+  "bioguideId": "M001207",
+  "ids": {
+    "govtrack": 412767,
+    "opensecrets": "N00041561",
+    "votesmart": 173449,
+    "fec": [
+      "H8FL26039"
+    ],
+    "icpsr": 21947,
+    "wikipedia": "Debbie Mucarsel-Powell",
+    "ballotpedia": "Debbie Mucarsel-Powell"
+  },
+  "name": {
+    "first": "Debbie",
+    "last": "Mucarsel-Powell",
+    "officialFull": "Debbie Mucarsel-Powell"
+  },
+  "bio": {
+    "birthday": "1971-01-18",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001207.jpg",
+  "websiteUrl": "https://mucarsel-powell.house.gov",
+  "office": "114 Cannon House Office Building",
+  "phone": "202-225-2778",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 26,
+      "url": "https://mucarsel-powell.house.gov",
+      "office": "114 Cannon House Office Building",
+      "phone": "202-225-2778",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 806,
+    "votesWithParty": 786,
+    "votesAgainstParty": 20,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.51861042183623,
+    "attendancePercent": 100,
+    "nominateDim1": -0.345,
+    "nominateDim2": 0.332,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001207",
+    "congressGov": "https://www.congress.gov/member/debbie-mucarsel-powell/M001207",
+    "govtrack": "https://www.govtrack.us/congress/members/412767"
+  }
+}

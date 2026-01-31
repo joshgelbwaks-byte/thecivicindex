@@ -1,0 +1,88 @@
+{
+  "bioguideId": "W000819",
+  "ids": {
+    "thomas": "02255",
+    "govtrack": 412670,
+    "opensecrets": "N00035311",
+    "votesmart": 146255,
+    "fec": [
+      "H4NC06052"
+    ],
+    "cspan": 76376,
+    "icpsr": 21543,
+    "wikipedia": "Mark Walker (North Carolina politician)",
+    "ballotpedia": "Mark Walker (North Carolina)"
+  },
+  "name": {
+    "first": "Mark",
+    "last": "Walker",
+    "officialFull": "Mark Walker"
+  },
+  "bio": {
+    "birthday": "1969-05-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000819.jpg",
+  "websiteUrl": "https://walker.house.gov",
+  "office": "1725 Longworth House Office Building",
+  "phone": "202-225-3065",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://walker.house.gov",
+      "office": "312 Cannon House Office Building",
+      "phone": "202-225-3065",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://walker.house.gov",
+      "office": "1305 Longworth House Office Building",
+      "phone": "202-225-3065",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://walker.house.gov",
+      "office": "1725 Longworth House Office Building",
+      "phone": "202-225-3065",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 701,
+    "votesWithParty": 668,
+    "votesAgainstParty": 33,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.29243937232525,
+    "attendancePercent": 100,
+    "nominateDim1": 0.641,
+    "nominateDim2": 0.017,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000819",
+    "congressGov": "https://www.congress.gov/member/mark-walker/W000819",
+    "govtrack": "https://www.govtrack.us/congress/members/412670"
+  }
+}

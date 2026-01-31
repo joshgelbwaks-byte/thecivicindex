@@ -1,0 +1,286 @@
+{
+  "bioguideId": "B001324",
+  "ids": {
+    "govtrack": 456997,
+    "opensecrets": "N00053042",
+    "fec": [
+      "H4MO01134"
+    ],
+    "wikipedia": "Wesley Bell"
+  },
+  "name": {
+    "first": "Wesley",
+    "middle": "Jonell-Cleavon",
+    "last": "Bell",
+    "officialFull": "Wesley Bell"
+  },
+  "bio": {
+    "birthday": "1974-11-05",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001324.jpg",
+  "websiteUrl": "https://bell.house.gov",
+  "office": "1429 Longworth House Office Building",
+  "phone": "202-225-2406",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "MO",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://bell.house.gov",
+      "office": "1429 Longworth House Office Building",
+      "phone": "202-225-2406",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSAS",
+      "committeeName": "House Committee on Armed Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO33",
+      "committeeName": "House Committee on Oversight and Government Reform - Federal Law Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS25",
+      "committeeName": "House Committee on Armed Services - Tactical Air and Land Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSAS29",
+      "committeeName": "House Committee on Armed Services - Strategic Forces",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO27",
+      "committeeName": "House Committee on Oversight and Government Reform - Health Care and Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 334,
+    "votesAgainstParty": 9,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.37609329446065,
+    "attendancePercent": 100,
+    "nominateDim1": -0.507,
+    "nominateDim2": 0.515,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7197-119",
+      "title": "To amend Public Law 117-169 to improve access to home energy-efficiency rebates for working families, renters, and owners of older homes, and for other purposes.",
+      "introducedDate": "2026-01-22",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 7197,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7197"
+    },
+    {
+      "billId": "hr6252-119",
+      "title": "Food Assurance and Security Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the Committee on Agriculture, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-11-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 6252,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6252"
+    },
+    {
+      "billId": "hr6172-119",
+      "title": "Ending Forced Arbitration of Race Discrimination Act of 2025",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6172,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6172"
+    },
+    {
+      "billId": "hres828-119",
+      "title": "Supporting the designation of October 26, 2025, as the \"Day of the Deployed\".",
+      "introducedDate": "2025-10-24",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-10-24",
+      "congress": 119,
+      "type": "hres",
+      "number": 828,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/828"
+    },
+    {
+      "billId": "hr5794-119",
+      "title": "FEMA Operations Continuity Act of 2025",
+      "introducedDate": "2025-10-21",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 5794,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5794"
+    },
+    {
+      "billId": "hr5543-119",
+      "title": "Baltic Security Assessment Act of 2025",
+      "introducedDate": "2025-09-23",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-09-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 5543,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5543"
+    },
+    {
+      "billId": "hr5421-119",
+      "title": "William Lacy Clay Sr. Memorial Stamp Act",
+      "introducedDate": "2025-09-17",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5421,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5421"
+    },
+    {
+      "billId": "hr5254-119",
+      "title": "Gateway Partnership Act of 2025",
+      "introducedDate": "2025-09-10",
+      "latestAction": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 5254,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5254"
+    },
+    {
+      "billId": "hres680-119",
+      "title": "Recognizing suicide as a serious public health problem, expressing support for the designation of September 8, 2025, as ''988 Day'' and the role of 988 Suicide and Crisis Lifeline, and for other purposes.",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-08",
+      "congress": 119,
+      "type": "hres",
+      "number": 680,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/680"
+    },
+    {
+      "billId": "hr5132-119",
+      "title": "Healthy Servicemembers Act",
+      "introducedDate": "2025-09-04",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-09-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5132,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5132"
+    },
+    {
+      "billId": "hr4631-119",
+      "title": "St. Louis RECA Readjustment Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4631,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4631"
+    },
+    {
+      "billId": "hr4010-119",
+      "title": "Turning Untrusted Tutoring Origins Away from Resources Act of 2025",
+      "introducedDate": "2025-06-13",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-06-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 4010,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4010"
+    },
+    {
+      "billId": "hr3621-119",
+      "title": "Public Safety and Mental Health Reporting Act",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-05-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3621,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3621"
+    },
+    {
+      "billId": "hres345-119",
+      "title": "Expressing support for designation of the month of April 2025 as \"Parkinsons Awareness Month\".",
+      "introducedDate": "2025-04-24",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-04-24",
+      "congress": 119,
+      "type": "hres",
+      "number": 345,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/345"
+    },
+    {
+      "billId": "hr2816-119",
+      "title": "Shell Company Abuse Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2816,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2816"
+    },
+    {
+      "billId": "hr2669-119",
+      "title": "Community First Act",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Sponsor introductory remarks on measure. (CR H1568)",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2669,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2669"
+    },
+    {
+      "billId": "hr2668-119",
+      "title": "DART Act of 2025",
+      "introducedDate": "2025-04-07",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-04-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 2668,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2668"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001324",
+    "congressGov": "https://www.congress.gov/member/wesley-bell/B001324",
+    "govtrack": "https://www.govtrack.us/congress/members/456997",
+    "house": "https://bell.house.gov"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "bioguideId": "C001132",
+  "ids": {
+    "govtrack": 456879,
+    "opensecrets": "N00048953",
+    "votesmart": 205885,
+    "fec": [
+      "H2AZ01354"
+    ],
+    "wikipedia": "Eli Crane",
+    "ballotpedia": "Eli Crane"
+  },
+  "name": {
+    "first": "Eli",
+    "last": "Crane",
+    "officialFull": "Elijah Crane"
+  },
+  "bio": {
+    "birthday": "1980-01-03",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001132.jpg",
+  "websiteUrl": "https://crane.house.gov",
+  "office": "307 Cannon House Office Building",
+  "phone": "202-225-3361",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://crane.house.gov",
+      "office": "1229 Longworth House Office Building",
+      "phone": "202-225-3361",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "AZ",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://crane.house.gov",
+      "office": "307 Cannon House Office Building",
+      "phone": "202-225-3361",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSHM",
+      "committeeName": "House Committee on Homeland Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO",
+      "committeeName": "House Committee on Oversight and Government Reform",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO06",
+      "committeeName": "House Committee on Oversight and Government Reform - Military and Foreign Affairs",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSGO12",
+      "committeeName": "House Committee on Oversight and Government Reform - Cybersecurity, Information Technology, and Government Innovation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM07",
+      "committeeName": "House Committee on Homeland Security - Transportation and Maritime Security",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSHM11",
+      "committeeName": "House Committee on Homeland Security - Border Security and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 334,
+    "votesAgainstParty": 10,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.09302325581395,
+    "attendancePercent": 100,
+    "nominateDim1": 0.747,
+    "nominateDim2": -0.665,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6959-119",
+      "title": "Nick Shirley Congressional Gold Medal Act",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 6959,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6959"
+    },
+    {
+      "billId": "hr6941-119",
+      "title": "Atmosphere Study Act",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 6941,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6941"
+    },
+    {
+      "billId": "hr6942-119",
+      "title": "Nick Shirley Congressional Gold Medal Act",
+      "introducedDate": "2026-01-06",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-01-06",
+      "congress": 119,
+      "type": "hr",
+      "number": 6942,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6942"
+    },
+    {
+      "billId": "hr6931-119",
+      "title": "To approve the settlement of water rights claims of the Yavapai-Apache Nation in the State of Arizona, to authorize construction of a water project relating to those water rights claims, and for other purposes.",
+      "introducedDate": "2025-12-26",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-12-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 6931,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6931"
+    },
+    {
+      "billId": "hr6846-119",
+      "title": "DEFEND Act",
+      "introducedDate": "2025-12-18",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2025-12-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6846,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6846"
+    },
+    {
+      "billId": "hr5729-119",
+      "title": "North Rim Restoration Act of 2025",
+      "introducedDate": "2025-10-10",
+      "latestAction": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
+      "latestActionDate": "2026-01-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 5729,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5729"
+    },
+    {
+      "billId": "hr4919-119",
+      "title": "To designate the facility of the United States Postal Service located at 765 West Old Route 66 in Ash Fork, Arizona, as the \"Fayrene Hume Post Office\".",
+      "introducedDate": "2025-08-08",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-08-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 4919,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4919"
+    },
+    {
+      "billId": "hr4126-119",
+      "title": "ARMS Act",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the House Committee on Homeland Security.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4126,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4126"
+    },
+    {
+      "billId": "hr3713-119",
+      "title": "Legacy Mine Cleanup Act of 2025",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-06-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3713,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3713"
+    },
+    {
+      "billId": "hr3625-119",
+      "title": "To prohibit the allocation of funds to the National Endowment for Democracy.",
+      "introducedDate": "2025-05-29",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-05-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 3625,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3625"
+    },
+    {
+      "billId": "hr3334-119",
+      "title": "USCP Empowerment Act of 2025",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the Committee on House Administration, and in addition to the Committees on Transportation and Infrastructure, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3334,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3334"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001132",
+    "congressGov": "https://www.congress.gov/member/eli-crane/C001132",
+    "govtrack": "https://www.govtrack.us/congress/members/456879",
+    "house": "https://crane.house.gov"
+  }
+}

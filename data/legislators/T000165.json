@@ -1,0 +1,278 @@
+{
+  "bioguideId": "T000165",
+  "ids": {
+    "govtrack": 456791,
+    "opensecrets": "N00045307",
+    "fec": [
+      "H0WI07101"
+    ],
+    "wikipedia": "Tom Tiffany",
+    "ballotpedia": "Tom Tiffany"
+  },
+  "name": {
+    "first": "Thomas",
+    "middle": "P.",
+    "last": "Tiffany",
+    "officialFull": "Thomas P. Tiffany"
+  },
+  "bio": {
+    "birthday": "1957-12-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/T/T000165.jpg",
+  "websiteUrl": "https://tiffany.house.gov",
+  "office": "451 Cannon House Office Building",
+  "phone": "202-225-3365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2020-05-19",
+      "end": "2021-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "office": "1714 Longworth House Office Building",
+      "phone": "202-225-3365",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://tiffany.house.gov",
+      "office": "1719 Longworth House Office Building",
+      "phone": "202-225-3365",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://tiffany.house.gov",
+      "office": "451 Cannon House Office Building",
+      "phone": "202-225-3365",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "WI",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://tiffany.house.gov",
+      "office": "451 Cannon House Office Building",
+      "phone": "202-225-3365",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSII",
+      "committeeName": "House Committee on Natural Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII06",
+      "committeeName": "House Committee on Natural Resources - Energy and Mineral Resources",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSII10",
+      "committeeName": "House Committee on Natural Resources - Federal Lands",
+      "role": "Chair",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU01",
+      "committeeName": "House Committee on the Judiciary - Immigration Integrity, Security, and Enforcement",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU08",
+      "committeeName": "House Committee on the Judiciary - Crime and Federal Government Surveillance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 333,
+    "votesWithParty": 325,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.5975975975976,
+    "attendancePercent": 100,
+    "nominateDim1": 0.642,
+    "nominateDim2": -0.252,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7304-119",
+      "title": "OMAR Act",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7304,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7304"
+    },
+    {
+      "billId": "hr6414-119",
+      "title": "CARE Act of 2025",
+      "introducedDate": "2025-12-03",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 6414,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6414"
+    },
+    {
+      "billId": "hr6119-119",
+      "title": "To designate the facility of the United States Postal Service located at 202 South Chestnut Avenue in Marshfield, Wisconsin, as the \"Army Corporal Gordon 'Gordy' Richard Schmoll Post Office Building\".",
+      "introducedDate": "2025-11-18",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-11-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 6119,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6119"
+    },
+    {
+      "billId": "hr5497-119",
+      "title": "Apostle Islands National Park and Preserve Act",
+      "introducedDate": "2025-09-18",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 5497,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5497"
+    },
+    {
+      "billId": "hr4743-119",
+      "title": "CAP Act of 2025",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4743,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4743"
+    },
+    {
+      "billId": "hr4468-119",
+      "title": "Federal Interviews Reform Act",
+      "introducedDate": "2025-07-16",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-07-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 4468,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4468"
+    },
+    {
+      "billId": "hr4207-119",
+      "title": "No WHO Pandemic Preparedness Treaty Without Senate Approval Act",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4207,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4207"
+    },
+    {
+      "billId": "hr3937-119",
+      "title": "Wabeno Economic Development Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 3937,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3937"
+    },
+    {
+      "billId": "hjres93-119",
+      "title": "Withdrawing approval of the Agreement Establishing the World Trade Organization.",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 125.",
+      "latestActionDate": "2025-06-12",
+      "congress": 119,
+      "type": "hjres",
+      "number": 93,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/93"
+    },
+    {
+      "billId": "hr1754-119",
+      "title": "FARM Act of 2025",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-02-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 1754,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1754"
+    },
+    {
+      "billId": "hr1353-119",
+      "title": "Justice for Murder Victims Act",
+      "introducedDate": "2025-02-13",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-02-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 1353,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1353"
+    },
+    {
+      "billId": "hconres8-119",
+      "title": "Expressing the sense of Congress that the United States should resume normal diplomatic relations with Taiwan, negotiate a bilateral free trade agreement with Taiwan, and support Taiwans membership in international organizations.",
+      "introducedDate": "2025-02-06",
+      "latestAction": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-02-06",
+      "congress": 119,
+      "type": "hconres",
+      "number": 8,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8"
+    },
+    {
+      "billId": "hr711-119",
+      "title": "FAIR Act of 2025",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, Education and Workforce, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-01-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 711,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/711"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/T000165",
+    "congressGov": "https://www.congress.gov/member/thomas-tiffany/T000165",
+    "govtrack": "https://www.govtrack.us/congress/members/456791",
+    "house": "https://tiffany.house.gov"
+  }
+}

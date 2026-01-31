@@ -1,0 +1,61 @@
+{
+  "bioguideId": "H001084",
+  "ids": {
+    "govtrack": 456834,
+    "opensecrets": "N00041454",
+    "votesmart": 121681,
+    "fec": [
+      "H8NM02156"
+    ],
+    "wikipedia": "Yvette Herrell",
+    "ballotpedia": "Yvette Herrell"
+  },
+  "name": {
+    "first": "Yvette",
+    "last": "Herrell",
+    "officialFull": "Yvette Herrell"
+  },
+  "bio": {
+    "birthday": "1964-03-16",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001084.jpg",
+  "websiteUrl": "https://herrell.house.gov",
+  "office": "1305 Longworth House Office Building",
+  "phone": "202-225-2365",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NM",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://herrell.house.gov",
+      "office": "1305 Longworth House Office Building",
+      "phone": "202-225-2365",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 816,
+    "votesWithParty": 736,
+    "votesAgainstParty": 80,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.19607843137256,
+    "attendancePercent": 100,
+    "nominateDim1": 0.936,
+    "nominateDim2": 0.352,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001084",
+    "congressGov": "https://www.congress.gov/member/yvette-herrell/H001084",
+    "govtrack": "https://www.govtrack.us/congress/members/456834"
+  }
+}

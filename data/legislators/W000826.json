@@ -1,0 +1,99 @@
+{
+  "bioguideId": "W000826",
+  "ids": {
+    "govtrack": 412751,
+    "opensecrets": "N00041997",
+    "votesmart": 178895,
+    "fec": [
+      "H8PA15229"
+    ],
+    "icpsr": 21763,
+    "wikipedia": "Susan Wild",
+    "ballotpedia": "Susan Wild"
+  },
+  "name": {
+    "first": "Susan",
+    "middle": "Ellis",
+    "last": "Wild",
+    "officialFull": "Susan Wild"
+  },
+  "bio": {
+    "birthday": "1957-06-07",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000826.jpg",
+  "websiteUrl": "https://wild.house.gov",
+  "office": "1027 Longworth House Office Building",
+  "phone": "202-225-6411",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2018-11-27",
+      "end": "2019-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 15,
+      "url": "https://wild.house.gov",
+      "office": "2082 Rayburn House Office Building",
+      "phone": "202-225-6411",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://wild.house.gov",
+      "office": "1607 Longworth House Office Building",
+      "phone": "202-225-6411",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://wild.house.gov",
+      "office": "1027 Longworth House Office Building",
+      "phone": "202-225-6411",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "PA",
+      "party": "Democrat",
+      "district": 7,
+      "url": "https://wild.house.gov",
+      "office": "1027 Longworth House Office Building",
+      "phone": "202-225-6411",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1070,
+    "votesWithParty": 1019,
+    "votesAgainstParty": 51,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.23364485981308,
+    "attendancePercent": 100,
+    "nominateDim1": -0.261,
+    "nominateDim2": 0.305,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000826",
+    "congressGov": "https://www.congress.gov/member/susan-wild/W000826",
+    "govtrack": "https://www.govtrack.us/congress/members/412751"
+  }
+}

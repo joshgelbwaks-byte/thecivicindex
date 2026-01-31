@@ -1,0 +1,62 @@
+{
+  "bioguideId": "R000613",
+  "ids": {
+    "govtrack": 412803,
+    "opensecrets": "N00041588",
+    "votesmart": 180409,
+    "fec": [
+      "H8NY11113"
+    ],
+    "icpsr": 21958,
+    "wikipedia": "Max Rose",
+    "ballotpedia": "Max Rose"
+  },
+  "name": {
+    "first": "Max",
+    "last": "Rose",
+    "officialFull": "Max Rose"
+  },
+  "bio": {
+    "birthday": "1986-11-28",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000613.jpg",
+  "websiteUrl": "https://maxrose.house.gov",
+  "office": "1529 Longworth House Office Building",
+  "phone": "202-225-3371",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 11,
+      "url": "https://maxrose.house.gov",
+      "office": "1529 Longworth House Office Building",
+      "phone": "202-225-3371",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 801,
+    "votesWithParty": 758,
+    "votesAgainstParty": 43,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.63171036204744,
+    "attendancePercent": 100,
+    "nominateDim1": -0.176,
+    "nominateDim2": 0.269,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000613",
+    "congressGov": "https://www.congress.gov/member/max-rose/R000613",
+    "govtrack": "https://www.govtrack.us/congress/members/412803"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "bioguideId": "C001104",
+  "ids": {
+    "govtrack": 456833,
+    "opensecrets": "N00046252",
+    "votesmart": 188527,
+    "fec": [
+      "H0NC11233"
+    ],
+    "wikipedia": "Madison Cawthorn",
+    "ballotpedia": "Madison Cawthorn"
+  },
+  "name": {
+    "first": "Madison",
+    "last": "Cawthorn",
+    "officialFull": "Madison Cawthorn"
+  },
+  "bio": {
+    "birthday": "1995-08-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001104.jpg",
+  "websiteUrl": "https://cawthorn.house.gov",
+  "office": "102 Cannon House Office Building",
+  "phone": "202-225-6401",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NC",
+      "party": "Republican",
+      "district": 11,
+      "url": "https://cawthorn.house.gov",
+      "office": "102 Cannon House Office Building",
+      "phone": "202-225-6401",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 809,
+    "votesWithParty": 725,
+    "votesAgainstParty": 84,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.61681087762669,
+    "attendancePercent": 100,
+    "nominateDim1": 0.555,
+    "nominateDim2": -0.243,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001104",
+    "congressGov": "https://www.congress.gov/member/madison-cawthorn/C001104",
+    "govtrack": "https://www.govtrack.us/congress/members/456833"
+  }
+}

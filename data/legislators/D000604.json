@@ -1,0 +1,130 @@
+{
+  "bioguideId": "D000604",
+  "ids": {
+    "thomas": "01799",
+    "govtrack": 400648,
+    "opensecrets": "N00026171",
+    "votesmart": 9121,
+    "fec": [
+      "H4PA15087"
+    ],
+    "cspan": 1011395,
+    "icpsr": 20526,
+    "wikipedia": "Charlie Dent",
+    "ballotpedia": "Charles W. Dent"
+  },
+  "name": {
+    "first": "Charles",
+    "middle": "W.",
+    "last": "Dent",
+    "officialFull": "Charles W. Dent"
+  },
+  "bio": {
+    "birthday": "1960-05-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/D/D000604.jpg",
+  "websiteUrl": "https://dent.house.gov",
+  "office": "2082 Rayburn House Office Building",
+  "phone": "202-225-6411",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://dent.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://dent.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://dent.house.gov",
+      "office": "1009 Longworth House Office Building",
+      "phone": "202-225-6411",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "url": "http://dent.house.gov",
+      "office": "2455 Rayburn House Office Building",
+      "phone": "202-225-6411",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://dent.house.gov",
+      "office": "2211 Rayburn House Office Building",
+      "phone": "202-225-6411",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2018-05-12",
+      "state": "PA",
+      "party": "Republican",
+      "district": 15,
+      "url": "https://dent.house.gov",
+      "office": "2082 Rayburn House Office Building",
+      "phone": "202-225-6411",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 708,
+    "votesWithParty": 678,
+    "votesAgainstParty": 30,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.76271186440678,
+    "attendancePercent": 100,
+    "nominateDim1": 0.244,
+    "nominateDim2": -0.085,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/D000604",
+    "congressGov": "https://www.congress.gov/member/charles-dent/D000604",
+    "govtrack": "https://www.govtrack.us/congress/members/400648"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "bioguideId": "R000592",
+  "ids": {
+    "thomas": "02017",
+    "govtrack": 412426,
+    "opensecrets": "N00031741",
+    "votesmart": 34167,
+    "fec": [
+      "H0IN04170"
+    ],
+    "cspan": 61832,
+    "icpsr": 21131,
+    "wikipedia": "Todd Rokita",
+    "ballotpedia": "Todd Rokita"
+  },
+  "name": {
+    "first": "Todd",
+    "last": "Rokita",
+    "officialFull": "Todd Rokita"
+  },
+  "bio": {
+    "birthday": "1970-02-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/R/R000592.jpg",
+  "websiteUrl": "http://rokita.house.gov",
+  "office": "2439 Rayburn House Office Building",
+  "phone": "202-225-5037",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://rokita.house.gov/",
+      "office": "236 Cannon House Office Building",
+      "phone": "202-225-5037",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://rokita.house.gov",
+      "office": "236 Cannon House Office Building",
+      "phone": "202-225-5037",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://rokita.house.gov",
+      "office": "1717 Longworth House Office Building",
+      "phone": "202-225-5037",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://rokita.house.gov",
+      "office": "2439 Rayburn House Office Building",
+      "phone": "202-225-5037",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 925,
+    "votesWithParty": 867,
+    "votesAgainstParty": 58,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.72972972972973,
+    "attendancePercent": 100,
+    "nominateDim1": 0.602,
+    "nominateDim2": -0.16,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/R000592",
+    "congressGov": "https://www.congress.gov/member/todd-rokita/R000592",
+    "govtrack": "https://www.govtrack.us/congress/members/412426"
+  }
+}

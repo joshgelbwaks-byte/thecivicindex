@@ -1,0 +1,100 @@
+{
+  "bioguideId": "M001182",
+  "ids": {
+    "thomas": "02059",
+    "govtrack": 412474,
+    "opensecrets": "N00031412",
+    "votesmart": 60348,
+    "fec": [
+      "H0SC05031"
+    ],
+    "cspan": 623510,
+    "icpsr": 21176,
+    "wikipedia": "Mick Mulvaney",
+    "ballotpedia": "Mick Mulvaney"
+  },
+  "name": {
+    "first": "Mick",
+    "last": "Mulvaney",
+    "officialFull": "Mick Mulvaney"
+  },
+  "bio": {
+    "birthday": "1967-07-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001182.jpg",
+  "websiteUrl": "https://mulvaney.house.gov",
+  "office": "2350 Rayburn House Office Building",
+  "phone": "202-225-5501",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mulvaney.house.gov/",
+      "office": "1004 Longworth House Office Building",
+      "phone": "202-225-5501",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 5,
+      "url": "http://mulvaney.house.gov",
+      "office": "1207 Longworth House Office Building",
+      "phone": "202-225-5501",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "SC",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://mulvaney.house.gov",
+      "office": "2419 Rayburn House Office Building",
+      "phone": "202-225-5501",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2017-02-16",
+      "state": "SC",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://mulvaney.house.gov",
+      "office": "2350 Rayburn House Office Building",
+      "phone": "202-225-5501",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 5,
+    "votesWithParty": 5,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": 0.75,
+    "nominateDim2": -0.592,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001182",
+    "congressGov": "https://www.congress.gov/member/mick-mulvaney/M001182",
+    "govtrack": "https://www.govtrack.us/congress/members/412474"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "bioguideId": "O000086",
+  "ids": {
+    "govtrack": 456852,
+    "opensecrets": "N00045812",
+    "votesmart": 191166,
+    "fec": [
+      "H0UT04076"
+    ],
+    "wikipedia": "Burgess Owens",
+    "ballotpedia": "Burgess Owens"
+  },
+  "name": {
+    "first": "Clarence",
+    "last": "Owens",
+    "nickname": "Burgess",
+    "officialFull": "Burgess Owens"
+  },
+  "bio": {
+    "birthday": "1951-08-02",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/O/O000086.jpg",
+  "websiteUrl": "https://owens.house.gov",
+  "office": "309 Cannon House Office Building",
+  "phone": "202-225-3011",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://owens.house.gov",
+      "office": "1039 Longworth House Office Building",
+      "phone": "202-225-3011",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://owens.house.gov",
+      "office": "309 Cannon House Office Building",
+      "phone": "202-225-3011",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "UT",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://owens.house.gov",
+      "office": "309 Cannon House Office Building",
+      "phone": "202-225-3011",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSPW",
+      "committeeName": "House Committee on Transportation and Infrastructure",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED",
+      "committeeName": "House Committee on Education and Workforce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW05",
+      "committeeName": "House Committee on Transportation and Infrastructure - Aviation",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW14",
+      "committeeName": "House Committee on Transportation and Infrastructure - Railroads, Pipelines, and Hazardous Materials",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSPW12",
+      "committeeName": "House Committee on Transportation and Infrastructure - Highways and Transit",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED13",
+      "committeeName": "House Committee on Education and Workforce - Higher Education and Workforce Development",
+      "role": "Chairman",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED14",
+      "committeeName": "House Committee on Education and Workforce - Early Childhood, Elementary, and Secondary Education",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSED02",
+      "committeeName": "House Committee on Education and Workforce - Health, Employment, Labor, and Pensions",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 343,
+    "votesWithParty": 335,
+    "votesAgainstParty": 8,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.667638483965,
+    "attendancePercent": 100,
+    "nominateDim1": 0.452,
+    "nominateDim2": 0.168,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6809-119",
+      "title": "Alyssa’s Act of 2025",
+      "introducedDate": "2025-12-17",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on the Judiciary, Homeland Security, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 6809,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6809"
+    },
+    {
+      "billId": "hr6475-119",
+      "title": "Preventing Child Trafficking Act of 2025",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6475,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6475"
+    },
+    {
+      "billId": "hr4716-119",
+      "title": "To transfer administrative jurisdiction of certain Federal land in Saratoga Springs, Utah, from the Secretary of the Interior to the United States Postal Service for construction of a post office, and for other purposes.",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4716,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4716"
+    },
+    {
+      "billId": "hres535-119",
+      "title": "Recognizing June 24th as Public Safety Awareness Day to promote citizen empowerment, effective law enforcement, community-based crime prevention, and prudent public policy in support of safer neighborhoods nationwide.",
+      "introducedDate": "2025-06-23",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-06-23",
+      "congress": 119,
+      "type": "hres",
+      "number": 535,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/535"
+    },
+    {
+      "billId": "hr3888-119",
+      "title": "Water Quality Criteria Development and Transparency Act",
+      "introducedDate": "2025-06-10",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2025-06-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3888,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3888"
+    },
+    {
+      "billId": "hres487-119",
+      "title": "Expressing the sense of the House of Representatives that fatherhood is essential to the development of all children, and that the increased involvement of fathers in the home will lead to economic prosperity, educational excellence, and improved social mobility for children across all racial and ethnic groups.",
+      "introducedDate": "2025-06-06",
+      "latestAction": "Referred to the Committee on Education and Workforce, and in addition to the Committees on the Judiciary, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-06",
+      "congress": 119,
+      "type": "hres",
+      "number": 487,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/487"
+    },
+    {
+      "billId": "hr3519-119",
+      "title": "Universal School Choice Act",
+      "introducedDate": "2025-05-20",
+      "latestAction": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-05-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 3519,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3519"
+    },
+    {
+      "billId": "hr3499-119",
+      "title": "Outdoor Recreational Outfitting and Guiding Act",
+      "introducedDate": "2025-05-19",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-05-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 3499,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3499"
+    },
+    {
+      "billId": "hres422-119",
+      "title": "Expressing support for recognizing the month of May as \"Excellence in Education: Merit Day Celebration\".",
+      "introducedDate": "2025-05-15",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-05-15",
+      "congress": 119,
+      "type": "hres",
+      "number": 422,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/422"
+    },
+    {
+      "billId": "hr2952-119",
+      "title": "SALT Act",
+      "introducedDate": "2025-04-17",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 2952,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2952"
+    },
+    {
+      "billId": "hr2617-119",
+      "title": "Say No to Indoctrination Act",
+      "introducedDate": "2025-04-03",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 378.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 2617,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2617"
+    },
+    {
+      "billId": "hr2651-119",
+      "title": "One Door to Work Act",
+      "introducedDate": "2025-04-03",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-03",
+      "congress": 119,
+      "type": "hr",
+      "number": 2651,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2651"
+    },
+    {
+      "billId": "hr2516-119",
+      "title": "Accreditation for College Excellence Act of 2025",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 380.",
+      "latestActionDate": "2026-01-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 2516,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2516"
+    },
+    {
+      "billId": "hr2457-119",
+      "title": "Mining Schools Act of 2025",
+      "introducedDate": "2025-03-27",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-03-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 2457,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2457"
+    },
+    {
+      "billId": "hr2271-119",
+      "title": "Change of Ownership and Conversion Improvement Act",
+      "introducedDate": "2025-03-21",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-03-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 2271,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2271"
+    },
+    {
+      "billId": "hr1174-119",
+      "title": "Ensuring Distance Education Act",
+      "introducedDate": "2025-02-10",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 1174,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1174"
+    },
+    {
+      "billId": "hr1023-119",
+      "title": "RIFA Act",
+      "introducedDate": "2025-02-05",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-02-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 1023,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1023"
+    },
+    {
+      "billId": "hr9167-118",
+      "title": "Sanctuary City Oversight and Responsibility in Enforcement Act of 2024",
+      "introducedDate": "2024-07-25",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2024-07-25",
+      "congress": 118,
+      "type": "hr",
+      "number": 9167,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9167"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/O000086",
+    "congressGov": "https://www.congress.gov/member/clarence-owens/O000086",
+    "govtrack": "https://www.govtrack.us/congress/members/456852",
+    "house": "https://owens.house.gov"
+  }
+}

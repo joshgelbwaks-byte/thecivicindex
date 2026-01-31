@@ -1,0 +1,155 @@
+{
+  "bioguideId": "G000552",
+  "ids": {
+    "thomas": "01801",
+    "govtrack": 400651,
+    "opensecrets": "N00026148",
+    "votesmart": 50029,
+    "fec": [
+      "H4TX04039"
+    ],
+    "cspan": 1011394,
+    "icpsr": 20527,
+    "wikipedia": "Louie Gohmert",
+    "ballotpedia": "Louie Gohmert"
+  },
+  "name": {
+    "first": "Louie",
+    "middle": "B.",
+    "last": "Gohmert",
+    "suffix": "Jr.",
+    "officialFull": "Louie Gohmert"
+  },
+  "bio": {
+    "birthday": "1953-08-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000552.jpg",
+  "websiteUrl": "https://gohmert.house.gov",
+  "office": "2269 Rayburn House Office Building",
+  "phone": "202-225-3035",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://gohmert.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://gohmert.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://gohmert.house.gov",
+      "office": "2440 Rayburn House Office Building",
+      "phone": "202-225-3035",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://gohmert.house.gov",
+      "office": "2243 Rayburn House Office Building",
+      "phone": "202-225-3035",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://gohmert.house.gov",
+      "office": "2243 Rayburn House Office Building",
+      "phone": "202-225-3035",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://gohmert.house.gov",
+      "office": "2243 Rayburn House Office Building",
+      "phone": "202-225-3035",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://gohmert.house.gov",
+      "office": "2267 Rayburn House Office Building",
+      "phone": "202-225-3035",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://gohmert.house.gov",
+      "office": "2269 Rayburn House Office Building",
+      "phone": "202-225-3035",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 789,
+    "votesWithParty": 703,
+    "votesAgainstParty": 86,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.10012674271229,
+    "attendancePercent": 100,
+    "nominateDim1": 0.644,
+    "nominateDim2": -0.406,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000552",
+    "congressGov": "https://www.congress.gov/member/louie-gohmert/G000552",
+    "govtrack": "https://www.govtrack.us/congress/members/400651"
+  }
+}

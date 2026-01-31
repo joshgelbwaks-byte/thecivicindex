@@ -1,0 +1,62 @@
+{
+  "bioguideId": "C001124",
+  "ids": {
+    "govtrack": 412755,
+    "opensecrets": "N00028122",
+    "votesmart": 57197,
+    "fec": [
+      "H8CA10167"
+    ],
+    "icpsr": 21909,
+    "wikipedia": "TJ Cox",
+    "ballotpedia": "TJ Cox"
+  },
+  "name": {
+    "first": "TJ",
+    "last": "Cox",
+    "officialFull": "TJ Cox"
+  },
+  "bio": {
+    "birthday": "1963-07-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001124.jpg",
+  "websiteUrl": "https://cox.house.gov",
+  "office": "1728 Longworth House Office Building",
+  "phone": "202-225-4695",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "CA",
+      "party": "Democrat",
+      "district": 21,
+      "url": "https://cox.house.gov",
+      "office": "1728 Longworth House Office Building",
+      "phone": "202-225-4695",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 800,
+    "votesWithParty": 786,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.25,
+    "attendancePercent": 100,
+    "nominateDim1": -0.343,
+    "nominateDim2": 0.478,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001124",
+    "congressGov": "https://www.congress.gov/member/tj-cox/C001124",
+    "govtrack": "https://www.govtrack.us/congress/members/412755"
+  }
+}

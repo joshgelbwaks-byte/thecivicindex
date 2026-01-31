@@ -1,0 +1,65 @@
+{
+  "bioguideId": "S000937",
+  "ids": {
+    "thomas": "01114",
+    "govtrack": 410396,
+    "opensecrets": "N00005918",
+    "votesmart": 21703,
+    "fec": [
+      "H6TX22143",
+      "H0TX09077"
+    ],
+    "cspan": 3626,
+    "icpsr": 29570,
+    "wikipedia": "Steve Stockman",
+    "ballotpedia": "Steve Stockman"
+  },
+  "name": {
+    "first": "Steve",
+    "last": "Stockman",
+    "officialFull": "Steve Stockman"
+  },
+  "bio": {
+    "birthday": "1956-11-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/S/S000937.jpg",
+  "websiteUrl": "http://stockman.house.gov",
+  "contactForm": "https://stockman.house.gov/contact/email-me",
+  "office": "326 Cannon House Office Building",
+  "phone": "202-225-1555",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 9,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 36,
+      "url": "http://stockman.house.gov",
+      "office": "326 Cannon House Office Building",
+      "phone": "202-225-1555",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/S000937",
+    "congressGov": "https://www.congress.gov/member/steve-stockman/S000937",
+    "govtrack": "https://www.govtrack.us/congress/members/410396"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "bioguideId": "C001045",
+  "ids": {
+    "thomas": "01643",
+    "govtrack": 400086,
+    "opensecrets": "N00012739",
+    "votesmart": 31130,
+    "fec": [
+      "H0FL04066"
+    ],
+    "cspan": 1007679,
+    "icpsr": 20111,
+    "wikipedia": "Ander Crenshaw",
+    "ballotpedia": "Ander Crenshaw"
+  },
+  "name": {
+    "first": "Ander",
+    "last": "Crenshaw",
+    "officialFull": "Ander Crenshaw"
+  },
+  "bio": {
+    "birthday": "1944-09-01",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/C/C001045.jpg",
+  "websiteUrl": "https://crenshaw.house.gov",
+  "contactForm": "https://forms.house.gov/write/crenshaw/email-me.shtml",
+  "office": "2161 Rayburn House Office Building",
+  "phone": "202-225-2501",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://crenshaw.house.gov",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://crenshaw.house.gov",
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://crenshaw.house.gov",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://crenshaw.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://crenshaw.house.gov",
+      "office": "440 Cannon House Office Building",
+      "phone": "202-225-2501",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://crenshaw.house.gov",
+      "office": "440 Cannon House Office Building",
+      "phone": "202-225-2501",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://crenshaw.house.gov",
+      "office": "2161 Rayburn House Office Building",
+      "phone": "202-225-2501",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1109,
+    "votesWithParty": 1086,
+    "votesAgainstParty": 23,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.92605951307483,
+    "attendancePercent": 100,
+    "nominateDim1": 0.333,
+    "nominateDim2": 0.337,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/C001045",
+    "congressGov": "https://www.congress.gov/member/ander-crenshaw/C001045",
+    "govtrack": "https://www.govtrack.us/congress/members/400086"
+  }
+}

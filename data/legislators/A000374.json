@@ -1,0 +1,88 @@
+{
+  "bioguideId": "A000374",
+  "ids": {
+    "thomas": "02244",
+    "govtrack": 412630,
+    "opensecrets": "N00036633",
+    "votesmart": 155414,
+    "fec": [
+      "H4LA05221"
+    ],
+    "cspan": 76236,
+    "icpsr": 21522,
+    "wikipedia": "Ralph Abraham (politician)",
+    "ballotpedia": "Ralph Abraham"
+  },
+  "name": {
+    "first": "Ralph",
+    "last": "Abraham",
+    "officialFull": "Ralph Lee Abraham"
+  },
+  "bio": {
+    "birthday": "1954-09-16",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/A/A000374.jpg",
+  "websiteUrl": "https://abraham.house.gov",
+  "office": "417 Cannon House Office Building",
+  "phone": "202-225-8490",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://abraham.house.gov",
+      "office": "417 Cannon House Office Building",
+      "phone": "202-225-8490",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://abraham.house.gov",
+      "office": "417 Cannon House Office Building",
+      "phone": "202-225-8490",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "LA",
+      "party": "Republican",
+      "district": 5,
+      "url": "https://abraham.house.gov",
+      "office": "417 Cannon House Office Building",
+      "phone": "202-225-8490",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 491,
+    "votesWithParty": 462,
+    "votesAgainstParty": 29,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.09368635437882,
+    "attendancePercent": 100,
+    "nominateDim1": 0.541,
+    "nominateDim2": 0.257,
+    "congressNumber": 116
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/A000374",
+    "congressGov": "https://www.congress.gov/member/ralph-abraham/A000374",
+    "govtrack": "https://www.govtrack.us/congress/members/412630"
+  }
+}

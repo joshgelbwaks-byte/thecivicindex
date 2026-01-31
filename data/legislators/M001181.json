@@ -1,0 +1,100 @@
+{
+  "bioguideId": "M001181",
+  "ids": {
+    "thomas": "02052",
+    "govtrack": 412466,
+    "opensecrets": "N00031134",
+    "votesmart": 119474,
+    "fec": [
+      "H0PA07082"
+    ],
+    "cspan": 1033856,
+    "icpsr": 21168,
+    "wikipedia": "Pat Meehan",
+    "ballotpedia": "Patrick Meehan"
+  },
+  "name": {
+    "first": "Patrick",
+    "last": "Meehan",
+    "officialFull": "Patrick Meehan"
+  },
+  "bio": {
+    "birthday": "1955-10-20",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001181.jpg",
+  "websiteUrl": "https://meehan.house.gov",
+  "office": "2305 Rayburn House Office Building",
+  "phone": "202-225-2011",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://meehan.house.gov/",
+      "office": "513 Cannon House Office Building",
+      "phone": "202-225-2011",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 7,
+      "url": "http://meehan.house.gov",
+      "office": "204 Cannon House Office Building",
+      "phone": "202-225-2011",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "PA",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://meehan.house.gov",
+      "office": "434 Cannon House Office Building",
+      "phone": "202-225-2011",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2018-04-27",
+      "state": "PA",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://meehan.house.gov",
+      "office": "2305 Rayburn House Office Building",
+      "phone": "202-225-2011",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 698,
+    "votesWithParty": 640,
+    "votesAgainstParty": 58,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.69054441260745,
+    "attendancePercent": 100,
+    "nominateDim1": 0.22,
+    "nominateDim2": 0.076,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001181",
+    "congressGov": "https://www.congress.gov/member/patrick-meehan/M001181",
+    "govtrack": "https://www.govtrack.us/congress/members/412466"
+  }
+}

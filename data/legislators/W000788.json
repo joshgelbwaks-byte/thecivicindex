@@ -1,0 +1,326 @@
+{
+  "bioguideId": "W000788",
+  "ids": {
+    "govtrack": 456811,
+    "opensecrets": "N00047361",
+    "fec": [
+      "H0GA05301"
+    ],
+    "wikipedia": "Nikema Williams",
+    "ballotpedia": "Nikema Williams"
+  },
+  "name": {
+    "first": "Nikema",
+    "middle": "Natassha",
+    "last": "Williams",
+    "officialFull": "Nikema Williams"
+  },
+  "bio": {
+    "birthday": "1978-07-30",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/W/W000788.jpg",
+  "websiteUrl": "https://nikemawilliams.house.gov",
+  "office": "1406 Longworth House Office Building",
+  "phone": "202-225-3801",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "GA",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://nikemawilliams.house.gov",
+      "office": "1406 Longworth House Office Building",
+      "phone": "202-225-3801",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "GA",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://nikemawilliams.house.gov",
+      "office": "1406 Longworth House Office Building",
+      "phone": "202-225-3801",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "GA",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://nikemawilliams.house.gov",
+      "office": "1406 Longworth House Office Building",
+      "phone": "202-225-3801",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSBA",
+      "committeeName": "House Committee on Financial Services",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA09",
+      "committeeName": "House Committee on Financial Services - Oversight and Investigations",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBA04",
+      "committeeName": "House Committee on Financial Services - Housing and Insurance",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 335,
+    "votesWithParty": 333,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.40298507462687,
+    "attendancePercent": 100,
+    "nominateDim1": -0.447,
+    "nominateDim2": -0.397,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6682-119",
+      "title": "Endometriosis CARE Act",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6682,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6682"
+    },
+    {
+      "billId": "hconres65-119",
+      "title": "Commending State and local governments for championing reproductive rights as human rights.",
+      "introducedDate": "2025-12-10",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-10",
+      "congress": 119,
+      "type": "hconres",
+      "number": 65,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/65"
+    },
+    {
+      "billId": "hr6245-119",
+      "title": "PLAY Act",
+      "introducedDate": "2025-11-20",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-20",
+      "congress": 119,
+      "type": "hr",
+      "number": 6245,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6245"
+    },
+    {
+      "billId": "hr6045-119",
+      "title": "COACH Act",
+      "introducedDate": "2025-11-13",
+      "latestAction": "Referred to the House Committee on Small Business.",
+      "latestActionDate": "2025-11-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 6045,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6045"
+    },
+    {
+      "billId": "hres868-119",
+      "title": "Honoring the Alpha Kappa Alpha Sorority, Incorporated, Chi Chapter, on its centennial anniversary.",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hres",
+      "number": 868,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/868"
+    },
+    {
+      "billId": "hr5990-119",
+      "title": "Whole-Home Repairs Act of 2025",
+      "introducedDate": "2025-11-07",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-11-07",
+      "congress": 119,
+      "type": "hr",
+      "number": 5990,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5990"
+    },
+    {
+      "billId": "hr5925-119",
+      "title": "HHS Reproductive and Sexual Health Ombuds Act of 2025",
+      "introducedDate": "2025-11-04",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-11-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 5925,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5925"
+    },
+    {
+      "billId": "hr5417-119",
+      "title": "Health Access Innovation Act of 2025",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 5417,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5417"
+    },
+    {
+      "billId": "hr5099-119",
+      "title": "SAFES Act",
+      "introducedDate": "2025-09-02",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-09-02",
+      "congress": 119,
+      "type": "hr",
+      "number": 5099,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5099"
+    },
+    {
+      "billId": "hr4917-119",
+      "title": "Expanding the VOTE Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4917,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4917"
+    },
+    {
+      "billId": "hr4912-119",
+      "title": "Help America Run Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4912,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4912"
+    },
+    {
+      "billId": "hr4916-119",
+      "title": "Youth Voting Rights Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the Committee on House Administration, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4916,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4916"
+    },
+    {
+      "billId": "hr4915-119",
+      "title": "Election Mail Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the Committee on House Administration, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4915,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4915"
+    },
+    {
+      "billId": "hr4908-119",
+      "title": "Time Off to Vote Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4908,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4908"
+    },
+    {
+      "billId": "hr4909-119",
+      "title": "Voters on the Move Registration Act of 2025",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4909,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4909"
+    },
+    {
+      "billId": "hr4913-119",
+      "title": "CHALLENGES Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4913,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4913"
+    },
+    {
+      "billId": "hr4914-119",
+      "title": "Unhoused Voter Opportunity Through Elections Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the Committee on House Administration, and in addition to the Committees on Financial Services, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4914,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4914"
+    },
+    {
+      "billId": "hr4911-119",
+      "title": "POLL Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4911,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4911"
+    },
+    {
+      "billId": "hr4910-119",
+      "title": "Sustaining Our Democracy Act",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the House Committee on House Administration.",
+      "latestActionDate": "2025-08-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 4910,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4910"
+    },
+    {
+      "billId": "hr4827-119",
+      "title": "Medical Debt Relief Act of 2025",
+      "introducedDate": "2025-07-29",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2025-07-29",
+      "congress": 119,
+      "type": "hr",
+      "number": 4827,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4827"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/W000788",
+    "congressGov": "https://www.congress.gov/member/nikema-williams/W000788",
+    "govtrack": "https://www.govtrack.us/congress/members/456811",
+    "house": "https://nikemawilliams.house.gov"
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "bioguideId": "B001318",
+  "ids": {
+    "govtrack": 456948,
+    "opensecrets": "N00049900",
+    "votesmart": 154056,
+    "fec": [
+      "H2VT01076"
+    ],
+    "wikipedia": "Becca Balint",
+    "ballotpedia": "Becca Balint"
+  },
+  "name": {
+    "first": "Becca",
+    "middle": "A.",
+    "last": "Balint",
+    "officialFull": "Becca Balint"
+  },
+  "bio": {
+    "birthday": "1968-05-04",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001318.jpg",
+  "websiteUrl": "https://balint.house.gov",
+  "office": "1510 Longworth House Office Building",
+  "phone": "202-225-4115",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://balint.house.gov",
+      "office": "1408 Longworth House Office Building",
+      "phone": "202-225-4115",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "VT",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://balint.house.gov",
+      "office": "1510 Longworth House Office Building",
+      "phone": "202-225-4115",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSJU",
+      "committeeName": "House Committee on the Judiciary",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBU",
+      "committeeName": "House Committee on the Budget",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU10",
+      "committeeName": "House Committee on the Judiciary - The Constitution and Limited Government",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSJU05",
+      "committeeName": "House Committee on the Judiciary - The Administrative State, Regulatory Reform, and Antitrust",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 344,
+    "votesWithParty": 342,
+    "votesAgainstParty": 2,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.4186046511628,
+    "attendancePercent": 100,
+    "nominateDim1": -0.444,
+    "nominateDim2": -0.494,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr7277-119",
+      "title": "To amend title XVIII of the Social Security Act to provide Medicare coverage of ambulance services that do not include transportation.",
+      "introducedDate": "2026-01-30",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-01-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 7277,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7277"
+    },
+    {
+      "billId": "hr6613-119",
+      "title": "Nuclear Plant Decommissioning Act of 2025",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Transportation and Infrastructure, and Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6613,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6613"
+    },
+    {
+      "billId": "hres945-119",
+      "title": "Congratulating Vermont Green Football Club on winning the United Soccer League Two National Championship.",
+      "introducedDate": "2025-12-11",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hres",
+      "number": 945,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/945"
+    },
+    {
+      "billId": "hr6249-119",
+      "title": "Addressing Addiction After Disasters Act",
+      "introducedDate": "2025-11-21",
+      "latestAction": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "latestActionDate": "2025-11-22",
+      "congress": 119,
+      "type": "hr",
+      "number": 6249,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6249"
+    },
+    {
+      "billId": "hr6124-119",
+      "title": "End Rent Fixing Act of 2025",
+      "introducedDate": "2025-11-19",
+      "latestAction": "Referred to the House Committee on the Judiciary.",
+      "latestActionDate": "2025-11-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6124,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6124"
+    },
+    {
+      "billId": "hres827-119",
+      "title": "Expressing support for the recognition of October 26, 2025, as Intersex Awareness Day, and supporting the goals and ideals of Intersex Awareness Day.",
+      "introducedDate": "2025-10-24",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-10-24",
+      "congress": 119,
+      "type": "hres",
+      "number": 827,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/827"
+    },
+    {
+      "billId": "hres811-119",
+      "title": "Expressing support for the designation of the week of October 24, 2025, to October 31, 2025, as \"Bat Week\".",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 811,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/811"
+    },
+    {
+      "billId": "hr4157-119",
+      "title": "Equal Dignity for Married Taxpayers Act",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-06-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 4157,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4157"
+    },
+    {
+      "billId": "hr3708-119",
+      "title": "No Place for LGBTQ+ Hate Act",
+      "introducedDate": "2025-06-04",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Education and Workforce, Armed Services, Oversight and Government Reform, Financial Services, Energy and Commerce, Foreign Affairs, and Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 3708,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3708"
+    },
+    {
+      "billId": "hr3181-119",
+      "title": "Nulhegan River and Paul Stream Wild and Scenic River Study Act of 2025",
+      "introducedDate": "2025-05-05",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-05-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 3181,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3181"
+    },
+    {
+      "billId": "hr2487-119",
+      "title": "Transgender Health Care Access Act",
+      "introducedDate": "2025-03-31",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-03-31",
+      "congress": 119,
+      "type": "hr",
+      "number": 2487,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2487"
+    },
+    {
+      "billId": "hr2029-119",
+      "title": "Stop Comstock Act",
+      "introducedDate": "2025-03-11",
+      "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-03-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 2029,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2029"
+    },
+    {
+      "billId": "hr1448-119",
+      "title": "PEER Mental Health Act of 2025",
+      "introducedDate": "2025-02-21",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-02-21",
+      "congress": 119,
+      "type": "hr",
+      "number": 1448,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1448"
+    },
+    {
+      "billId": "hr986-119",
+      "title": "Marsh-Billings-Rockefeller National Historical Park Establishment Act Amendments Act of 2025",
+      "introducedDate": "2025-02-05",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2025-02-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 986,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/986"
+    },
+    {
+      "billId": "hres58-119",
+      "title": "Congratulating the University of Vermont men's soccer team on winning the 2024 National Collegiate Athletic Association Division I men's soccer national championship.",
+      "introducedDate": "2025-01-23",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-01-23",
+      "congress": 119,
+      "type": "hres",
+      "number": 58,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/58"
+    },
+    {
+      "billId": "hr10448-118",
+      "title": "Combating Loneliness Act",
+      "introducedDate": "2024-12-17",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Financial Services, Education and the Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-12-17",
+      "congress": 118,
+      "type": "hr",
+      "number": 10448,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10448"
+    },
+    {
+      "billId": "hres1552-118",
+      "title": "Expressing support for the recognition of October 26, 2024, as Intersex Awareness Day, and supporting the goals and ideals of Intersex Awareness Day.",
+      "introducedDate": "2024-10-25",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and the Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2024-10-25",
+      "congress": 118,
+      "type": "hres",
+      "number": 1552,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1552"
+    },
+    {
+      "billId": "hres1501-118",
+      "title": "Expressing support for the designation of the week of October 24, 2024, to October 31, 2024, as \"Bat Week\".",
+      "introducedDate": "2024-09-25",
+      "latestAction": "Referred to the Subcommittee on Forestry.",
+      "latestActionDate": "2024-10-02",
+      "congress": 118,
+      "type": "hres",
+      "number": 1501,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1501"
+    },
+    {
+      "billId": "hr9683-118",
+      "title": "Marsh-Billings-Rockefeller National Historical Park Establishment Act Amendments Act of 2024",
+      "introducedDate": "2024-09-19",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2024-09-19",
+      "congress": 118,
+      "type": "hr",
+      "number": 9683,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9683"
+    },
+    {
+      "billId": "hr9097-118",
+      "title": "Lake Champlain Basin Program Reauthorization Act of 2024",
+      "introducedDate": "2024-07-23",
+      "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
+      "latestActionDate": "2024-07-24",
+      "congress": 118,
+      "type": "hr",
+      "number": 9097,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9097"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001318",
+    "congressGov": "https://www.congress.gov/member/becca-balint/B001318",
+    "govtrack": "https://www.govtrack.us/congress/members/456948",
+    "house": "https://balint.house.gov"
+  }
+}

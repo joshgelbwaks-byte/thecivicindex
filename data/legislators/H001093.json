@@ -1,0 +1,338 @@
+{
+  "bioguideId": "H001093",
+  "ids": {
+    "govtrack": 456903,
+    "opensecrets": "N00037427",
+    "votesmart": 149614,
+    "fec": [
+      "H6IN09143"
+    ],
+    "wikipedia": "Erin Houchin"
+  },
+  "name": {
+    "first": "Erin",
+    "middle": "Suzanne",
+    "last": "Houchin",
+    "officialFull": "Erin Houchin"
+  },
+  "bio": {
+    "birthday": "1976-09-24",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001093.jpg",
+  "websiteUrl": "https://houchin.house.gov",
+  "office": "342 Cannon House Office Building",
+  "phone": "202-225-5315",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://houchin.house.gov",
+      "office": "1632 Longworth House Office Building",
+      "phone": "202-225-5315",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "district": 9,
+      "url": "https://houchin.house.gov",
+      "office": "342 Cannon House Office Building",
+      "phone": "202-225-5315",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSIF",
+      "committeeName": "House Committee on Energy and Commerce",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSRU",
+      "committeeName": "House Committee on Rules",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSBU",
+      "committeeName": "House Committee on the Budget",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF16",
+      "committeeName": "House Committee on Energy and Commerce - Communications and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF17",
+      "committeeName": "House Committee on Energy and Commerce - Commerce, Manufacturing, and Trade",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSIF14",
+      "committeeName": "House Committee on Energy and Commerce - Health",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSRU02",
+      "committeeName": "House Committee on Rules - Legislative and Budget Process",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 340,
+    "votesWithParty": 333,
+    "votesAgainstParty": 7,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 97.94117647058823,
+    "attendancePercent": 100,
+    "nominateDim1": 0.637,
+    "nominateDim2": 0.226,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hres979-119",
+      "title": "Electing a Member to a certain standing committee of the House of Representatives.",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hres",
+      "number": 979,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/979"
+    },
+    {
+      "billId": "hres977-119",
+      "title": "Providing for consideration of the bill (H.R. 4593) to amend the Energy Policy and Conservation Act to revise the definition of showerhead; providing for consideration of the bill (H.R. 5184) to prohibit the Secretary of Energy from enforcing energy efficiency standards applicable to manufactured housing, and for other purposes; and providing for consideration of the bill (H.R. 6938) making consolidated appropriations for the fiscal year ending September 30, 2026, and for other purposes.",
+      "introducedDate": "2026-01-07",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2026-01-07",
+      "congress": 119,
+      "type": "hres",
+      "number": 977,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/977"
+    },
+    {
+      "billId": "hr6750-119",
+      "title": "To codify Executive Order 14388 (relating to improving our Nation through better design).",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6750,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6750"
+    },
+    {
+      "billId": "hr6749-119",
+      "title": "Eliminating Information Silos Act of 2025",
+      "introducedDate": "2025-12-16",
+      "latestAction": "Referred to the House Committee on Oversight and Government Reform.",
+      "latestActionDate": "2025-12-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 6749,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6749"
+    },
+    {
+      "billId": "hr6489-119",
+      "title": "SAFE BOTs Act",
+      "introducedDate": "2025-12-05",
+      "latestAction": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 6489,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6489"
+    },
+    {
+      "billId": "hr6488-119",
+      "title": "RESET Act",
+      "introducedDate": "2025-12-05",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-05",
+      "congress": 119,
+      "type": "hr",
+      "number": 6488,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6488"
+    },
+    {
+      "billId": "hr5769-119",
+      "title": "21st Century Dyslexia Act",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5769,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5769"
+    },
+    {
+      "billId": "hres790-119",
+      "title": "Designating October 10, 2025, as \"American Girls in Sports Day\".",
+      "introducedDate": "2025-10-06",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-10-06",
+      "congress": 119,
+      "type": "hres",
+      "number": 790,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/790"
+    },
+    {
+      "billId": "hr5629-119",
+      "title": "To provide that the final rule of the Department of Health and Human Services titled \"Medications for the Treatment of Opioid Use Disorder\", except for the portion of the final rule relating to accreditation of opioid treatment programs, shall have no force or effect.",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5629,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5629"
+    },
+    {
+      "billId": "hr5630-119",
+      "title": "To amend the Public Health Service Act to require additional information in State plans for Substance Use Prevention, Treatment, and Recovery Services block grants.",
+      "introducedDate": "2025-09-30",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-09-30",
+      "congress": 119,
+      "type": "hr",
+      "number": 5630,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5630"
+    },
+    {
+      "billId": "hres722-119",
+      "title": "Providing for consideration of the bill (H.R. 5371) making continuing appropriations and extensions for fiscal year 2026, and for other purposes; providing for consideration of the resolution (H. Res. 719) honoring the life and legacy of Charles \"Charlie\" James Kirk; and for other purposes.",
+      "introducedDate": "2025-09-16",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-09-17",
+      "congress": 119,
+      "type": "hres",
+      "number": 722,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/722"
+    },
+    {
+      "billId": "hr5360-119",
+      "title": "AWARE Act",
+      "introducedDate": "2025-09-15",
+      "latestAction": "Forwarded by Subcommittee to Full Committee in the Nature of a Substitute (Amended) by Voice Vote.",
+      "latestActionDate": "2025-12-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 5360,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5360"
+    },
+    {
+      "billId": "hr5184-119",
+      "title": "Affordable HOMES Act",
+      "introducedDate": "2025-09-08",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2026-01-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 5184,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5184"
+    },
+    {
+      "billId": "hr4950-119",
+      "title": "Data BRIDGE Act",
+      "introducedDate": "2025-08-12",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-08-12",
+      "congress": 119,
+      "type": "hr",
+      "number": 4950,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4950"
+    },
+    {
+      "billId": "hr4927-119",
+      "title": "CABLE Competition Act",
+      "introducedDate": "2025-08-08",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-08-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 4927,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4927"
+    },
+    {
+      "billId": "hr4886-119",
+      "title": "Larry Barrett Veterans’ Memory Care Act of 2025",
+      "introducedDate": "2025-08-05",
+      "latestAction": "Referred to the Subcommittee on Health.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 4886,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4886"
+    },
+    {
+      "billId": "hr3913-119",
+      "title": "Putting American Students First Act",
+      "introducedDate": "2025-06-11",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-06-11",
+      "congress": 119,
+      "type": "hr",
+      "number": 3913,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3913"
+    },
+    {
+      "billId": "hres489-119",
+      "title": "Providing for consideration of the bill (H.R. 884) to prohibit individuals who are not citizens of the United States from voting in elections in the District of Columbia and to repeal the Local Resident Voting Rights Amendment Act of 2022; providing for consideration of the bill (H.R. 2056) to require the District of Columbia to comply with federal immigration laws; providing for consideration of the bill (H.R. 2096) to restore the right to negotiate matters pertaining to the discipline of law enforcement officers of the District of Columbia through collective bargaining, to restore the statute of limitations for bringing disciplinary cases against members or civilian employees of the Metropolitan Police Department of the District of Columbia, and for other purposes; and providing for consideration of the bill (S. 331) to amend the Controlled Substances Act with respect to the scheduling of fentanyl-related substances, and for other purposes.",
+      "introducedDate": "2025-06-09",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-06-10",
+      "congress": 119,
+      "type": "hres",
+      "number": 489,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/489"
+    },
+    {
+      "billId": "hres436-119",
+      "title": "Providing for consideration of the bill (H.R. 1) to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+      "introducedDate": "2025-05-21",
+      "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
+      "latestActionDate": "2025-05-22",
+      "congress": 119,
+      "type": "hres",
+      "number": 436,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/436"
+    },
+    {
+      "billId": "hr2778-119",
+      "title": "Safeguarding American Education From Foreign Control Act",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-04-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 2778,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2778"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001093",
+    "congressGov": "https://www.congress.gov/member/erin-houchin/H001093",
+    "govtrack": "https://www.govtrack.us/congress/members/456903",
+    "house": "https://houchin.house.gov"
+  }
+}

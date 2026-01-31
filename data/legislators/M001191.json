@@ -1,0 +1,77 @@
+{
+  "bioguideId": "M001191",
+  "ids": {
+    "thomas": "02117",
+    "govtrack": 412527,
+    "opensecrets": "N00033091",
+    "votesmart": 137652,
+    "fec": [
+      "H2FL22072"
+    ],
+    "cspan": 95348,
+    "icpsr": 21319,
+    "wikipedia": "Patrick Murphy (Florida politician)",
+    "ballotpedia": "Patrick Murphy (Florida)"
+  },
+  "name": {
+    "first": "Patrick",
+    "last": "Murphy",
+    "officialFull": "Patrick Murphy"
+  },
+  "bio": {
+    "birthday": "1983-03-30",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001191.jpg",
+  "websiteUrl": "http://patrickmurphy.house.gov",
+  "contactForm": "http://patrickmurphy.house.gov/contact/",
+  "office": "211 Cannon House Office Building",
+  "phone": "202-225-3026",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://patrickmurphy.house.gov",
+      "office": "1517 Longworth House Office Building",
+      "phone": "202-225-3026",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "FL",
+      "party": "Democrat",
+      "district": 18,
+      "url": "http://patrickmurphy.house.gov",
+      "office": "211 Cannon House Office Building",
+      "phone": "202-225-3026",
+      "congress": 114
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1085,
+    "votesWithParty": 1000,
+    "votesAgainstParty": 85,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 92.16589861751152,
+    "attendancePercent": 100,
+    "nominateDim1": -0.186,
+    "nominateDim2": -0.026,
+    "congressNumber": 114
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001191",
+    "congressGov": "https://www.congress.gov/member/patrick-murphy/M001191",
+    "govtrack": "https://www.govtrack.us/congress/members/412527"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "bioguideId": "M001222",
+  "ids": {
+    "govtrack": 456929,
+    "opensecrets": "N00048277",
+    "votesmart": 206947,
+    "fec": [
+      "H2OH16051"
+    ],
+    "wikipedia": "Max Miller (politician)"
+  },
+  "name": {
+    "first": "Max",
+    "middle": "Leonard",
+    "last": "Miller",
+    "officialFull": "Max L. Miller"
+  },
+  "bio": {
+    "birthday": "1988-11-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001222.jpg",
+  "websiteUrl": "https://maxmiller.house.gov",
+  "office": "143 Cannon House Office Building",
+  "phone": "202-225-3876",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://maxmiller.house.gov",
+      "office": "143 Cannon House Office Building",
+      "phone": "202-225-3876",
+      "congress": 118
+    },
+    {
+      "type": "rep",
+      "start": "2025-01-03",
+      "end": "2027-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 7,
+      "url": "https://maxmiller.house.gov",
+      "office": "143 Cannon House Office Building",
+      "phone": "202-225-3876",
+      "congress": 119
+    }
+  ],
+  "committees": [
+    {
+      "committeeId": "HSSY",
+      "committeeName": "House Committee on Science, Space, and Technology",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM",
+      "committeeName": "House Committee on Ways and Means",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSSY18",
+      "committeeName": "House Committee on Science, Space, and Technology - Environment",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM06",
+      "committeeName": "House Committee on Ways and Means - Oversight",
+      "role": "Member",
+      "chamber": "house"
+    },
+    {
+      "committeeId": "HSWM03",
+      "committeeName": "House Committee on Ways and Means - Work and Welfare",
+      "role": "Member",
+      "chamber": "house"
+    }
+  ],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 328,
+    "votesWithParty": 314,
+    "votesAgainstParty": 14,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 95.73170731707317,
+    "attendancePercent": 100,
+    "nominateDim1": 0.382,
+    "nominateDim2": 0.019,
+    "congressNumber": 119
+  },
+  "sponsoredBills": [
+    {
+      "billId": "hr6999-119",
+      "title": "Tax Relief for Fraud Victims Act",
+      "introducedDate": "2026-01-09",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-09",
+      "congress": 119,
+      "type": "hr",
+      "number": 6999,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6999"
+    },
+    {
+      "billId": "hr6985-119",
+      "title": "Facilitating Useful Loss Limitations to Help Our Unique Service Economy (FULL HOUSE) Act",
+      "introducedDate": "2026-01-08",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2026-01-08",
+      "congress": 119,
+      "type": "hr",
+      "number": 6985,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6985"
+    },
+    {
+      "billId": "hr6914-119",
+      "title": "Trusted Importer and Competitive Manufacturing Act of 2025",
+      "introducedDate": "2025-12-19",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-12-19",
+      "congress": 119,
+      "type": "hr",
+      "number": 6914,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6914"
+    },
+    {
+      "billId": "hr6420-119",
+      "title": "ACCESS Act",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6420,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6420"
+    },
+    {
+      "billId": "hr6421-119",
+      "title": "To amend the Patient Protection and Affordable Care Act to expand eligibility for catastrophic plans.",
+      "introducedDate": "2025-12-04",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-12-04",
+      "congress": 119,
+      "type": "hr",
+      "number": 6421,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6421"
+    },
+    {
+      "billId": "hr6331-119",
+      "title": "ADVERSARIES Act",
+      "introducedDate": "2025-12-01",
+      "latestAction": "Referred to the House Committee on Foreign Affairs.",
+      "latestActionDate": "2025-12-01",
+      "congress": 119,
+      "type": "hr",
+      "number": 6331,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6331"
+    },
+    {
+      "billId": "hr5779-119",
+      "title": "American Workforce Act",
+      "introducedDate": "2025-10-17",
+      "latestAction": "Referred to the House Committee on Education and Workforce.",
+      "latestActionDate": "2025-10-17",
+      "congress": 119,
+      "type": "hr",
+      "number": 5779,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5779"
+    },
+    {
+      "billId": "hjres116-119",
+      "title": "Honoring the sacrifice of Marine Corps Lance Corporal David L. Espinoza, Marine Corps Sergeant Nicole L. Gee, Marine Corps Staff Sergeant Darin Taylor Hoover, Army Staff Sergeant Ryan Christian Knauss, Marine Corps Corporal Hunter Lopez, Marine Corps Lance Corporal Rylee J. McCollum, Marine Corps Lance Corporal Dylan R. Merola, Marine Corps Lance Corporal Kareem M. Nikoui, Marine Corps Corporal Daegan W. Page, Marine Corps Sergeant Johanny Rosario, Marine Corps Corporal Humberto A. Sanchez, Marine Corps Lance Corporal Jared M. Schmitz, and Navy Petty Officer Third Class Maxton W. Soviak.",
+      "introducedDate": "2025-08-26",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-08-26",
+      "congress": 119,
+      "type": "hjres",
+      "number": 116,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116"
+    },
+    {
+      "billId": "hres628-119",
+      "title": "Recognizing the 20th anniversary of the Renewable Fuel Standard and its foundational role in strengthening United States energy security, supporting rural communities, growing the United States economy, and improving environmental performance.",
+      "introducedDate": "2025-08-01",
+      "latestAction": "Referred to the House Committee on Energy and Commerce.",
+      "latestActionDate": "2025-08-01",
+      "congress": 119,
+      "type": "hres",
+      "number": 628,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/628"
+    },
+    {
+      "billId": "hr4625-119",
+      "title": "NEPTUNE Act",
+      "introducedDate": "2025-07-23",
+      "latestAction": "Referred to the House Committee on Armed Services.",
+      "latestActionDate": "2025-07-23",
+      "congress": 119,
+      "type": "hr",
+      "number": 4625,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4625"
+    },
+    {
+      "billId": "hr4193-119",
+      "title": "Time is Money Act",
+      "introducedDate": "2025-06-26",
+      "latestAction": "Referred to the Subcommittee on Aviation.",
+      "latestActionDate": "2025-06-27",
+      "congress": 119,
+      "type": "hr",
+      "number": 4193,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4193"
+    },
+    {
+      "billId": "hr4141-119",
+      "title": "Advanced Weather Model Computing Development Act",
+      "introducedDate": "2025-06-25",
+      "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2025-06-25",
+      "congress": 119,
+      "type": "hr",
+      "number": 4141,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4141"
+    },
+    {
+      "billId": "hr3358-119",
+      "title": "Harvest to Hue Act",
+      "introducedDate": "2025-05-13",
+      "latestAction": "Referred to the House Committee on Agriculture.",
+      "latestActionDate": "2025-05-13",
+      "congress": 119,
+      "type": "hr",
+      "number": 3358,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3358"
+    },
+    {
+      "billId": "hr2871-119",
+      "title": "Safeguarding U.S. Supply Chains Act",
+      "introducedDate": "2025-04-10",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-04-10",
+      "congress": 119,
+      "type": "hr",
+      "number": 2871,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2871"
+    },
+    {
+      "billId": "hr2791-119",
+      "title": "Homes for Heroes Act",
+      "introducedDate": "2025-04-09",
+      "latestAction": "Placed on the Union Calendar, Calendar No. 257.",
+      "latestActionDate": "2025-09-18",
+      "congress": 119,
+      "type": "hr",
+      "number": 2791,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2791"
+    },
+    {
+      "billId": "hr1719-119",
+      "title": "Farm to Fly Act of 2025",
+      "introducedDate": "2025-02-27",
+      "latestAction": "Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.",
+      "latestActionDate": "2025-03-28",
+      "congress": 119,
+      "type": "hr",
+      "number": 1719,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1719"
+    },
+    {
+      "billId": "hr1534-119",
+      "title": "IMPACT Act",
+      "introducedDate": "2025-02-24",
+      "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "2025-03-26",
+      "congress": 119,
+      "type": "hr",
+      "number": 1534,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1534"
+    },
+    {
+      "billId": "hr523-119",
+      "title": "Permanent Tax Cuts for American Families Act of 2025",
+      "introducedDate": "2025-01-16",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2025-01-16",
+      "congress": 119,
+      "type": "hr",
+      "number": 523,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/523"
+    },
+    {
+      "billId": "hr9723-118",
+      "title": "National Windstorm Impact Reduction Program Reauthorization Act of 2024",
+      "introducedDate": "2024-09-20",
+      "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
+      "latestActionDate": "2024-09-25",
+      "congress": 118,
+      "type": "hr",
+      "number": 9723,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9723"
+    },
+    {
+      "billId": "hr9338-118",
+      "title": "To amend the Internal Revenue Code of 1986 to restrict the advanced manufacturing production credit with respect to components produced by, or in connection with, foreign entities of concern.",
+      "introducedDate": "2024-08-09",
+      "latestAction": "Referred to the House Committee on Ways and Means.",
+      "latestActionDate": "2024-08-09",
+      "congress": 118,
+      "type": "hr",
+      "number": 9338,
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9338"
+    }
+  ],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001222",
+    "congressGov": "https://www.congress.gov/member/max-miller/M001222",
+    "govtrack": "https://www.govtrack.us/congress/members/456929",
+    "house": "https://maxmiller.house.gov"
+  }
+}

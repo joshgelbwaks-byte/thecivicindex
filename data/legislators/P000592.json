@@ -1,0 +1,129 @@
+{
+  "bioguideId": "P000592",
+  "ids": {
+    "thomas": "01802",
+    "govtrack": 400652,
+    "opensecrets": "N00026457",
+    "votesmart": 49198,
+    "fec": [
+      "H4TX02108"
+    ],
+    "cspan": 1011398,
+    "icpsr": 20528,
+    "wikipedia": "Ted Poe",
+    "ballotpedia": "Ted Poe"
+  },
+  "name": {
+    "first": "Ted",
+    "last": "Poe",
+    "officialFull": "Ted Poe"
+  },
+  "bio": {
+    "birthday": "1948-09-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000592.jpg",
+  "websiteUrl": "https://poe.house.gov",
+  "office": "2132 Rayburn House Office Building",
+  "phone": "202-225-6565",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 2,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/poe",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/poe",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://www.house.gov/poe",
+      "office": "430 Cannon House Office Building",
+      "phone": "202-225-6565",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://poe.house.gov",
+      "office": "2412 Rayburn House Office Building",
+      "phone": "202-225-6565",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://poe.house.gov",
+      "office": "2412 Rayburn House Office Building",
+      "phone": "202-225-6565",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 2,
+      "url": "https://poe.house.gov",
+      "office": "2132 Rayburn House Office Building",
+      "phone": "202-225-6565",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 896,
+    "votesWithParty": 820,
+    "votesAgainstParty": 76,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.51785714285714,
+    "attendancePercent": 100,
+    "nominateDim1": 0.594,
+    "nominateDim2": -0.029,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000592",
+    "congressGov": "https://www.congress.gov/member/ted-poe/P000592",
+    "govtrack": "https://www.govtrack.us/congress/members/400652"
+  }
+}

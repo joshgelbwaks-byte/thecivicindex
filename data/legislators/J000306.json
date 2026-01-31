@@ -1,0 +1,61 @@
+{
+  "bioguideId": "J000306",
+  "ids": {
+    "govtrack": 456840,
+    "opensecrets": "N00044908",
+    "votesmart": 191209,
+    "fec": [
+      "H0NY17174"
+    ],
+    "wikipedia": "Mondaire Jones",
+    "ballotpedia": "Mondaire Jones"
+  },
+  "name": {
+    "first": "Mondaire",
+    "last": "Jones",
+    "officialFull": "Mondaire Jones"
+  },
+  "bio": {
+    "birthday": "1987-05-18",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000306.jpg",
+  "websiteUrl": "https://jones.house.gov",
+  "office": "1017 Longworth House Office Building",
+  "phone": "202-225-6506",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "NY",
+      "party": "Democrat",
+      "district": 17,
+      "url": "https://jones.house.gov",
+      "office": "1017 Longworth House Office Building",
+      "phone": "202-225-6506",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 832,
+    "votesWithParty": 826,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.27884615384616,
+    "attendancePercent": 100,
+    "nominateDim1": -0.414,
+    "nominateDim2": -0.533,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000306",
+    "congressGov": "https://www.congress.gov/member/mondaire-jones/J000306",
+    "govtrack": "https://www.govtrack.us/congress/members/456840"
+  }
+}

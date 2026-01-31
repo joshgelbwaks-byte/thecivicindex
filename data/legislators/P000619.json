@@ -1,0 +1,74 @@
+{
+  "bioguideId": "P000619",
+  "ids": {
+    "govtrack": 456870,
+    "opensecrets": "N00050780",
+    "votesmart": 207620,
+    "fec": [
+      "H2AK01158"
+    ],
+    "wikipedia": "Mary Peltola",
+    "ballotpedia": "Mary Peltola"
+  },
+  "name": {
+    "first": "Mary",
+    "middle": "Sattler",
+    "last": "Peltola",
+    "officialFull": "Mary Sattler Peltola"
+  },
+  "bio": {
+    "birthday": "1973-08-31",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000619.jpg",
+  "websiteUrl": "https://peltola.house.gov",
+  "office": "153 Cannon House Office Building",
+  "phone": "202-225-5765",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2022-09-13",
+      "end": "2023-01-03",
+      "state": "AK",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://peltola.house.gov",
+      "office": "2314 Rayburn House Office Building",
+      "phone": "202-225-5765",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "AK",
+      "party": "Democrat",
+      "district": 0,
+      "url": "https://peltola.house.gov",
+      "office": "153 Cannon House Office Building",
+      "phone": "202-225-5765",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 902,
+    "votesWithParty": 808,
+    "votesAgainstParty": 94,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 89.57871396895787,
+    "attendancePercent": 100,
+    "nominateDim1": -0.138,
+    "nominateDim2": 0.378,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000619",
+    "congressGov": "https://www.congress.gov/member/mary-peltola/P000619",
+    "govtrack": "https://www.govtrack.us/congress/members/456870"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "bioguideId": "V000132",
+  "ids": {
+    "thomas": "02167",
+    "govtrack": 412580,
+    "opensecrets": "N00034349",
+    "votesmart": 137719,
+    "fec": [
+      "H2TX27190"
+    ],
+    "cspan": 95434,
+    "icpsr": 21366,
+    "wikipedia": "Filemon Vela Jr.",
+    "ballotpedia": "Filemon Vela"
+  },
+  "name": {
+    "first": "Filemon",
+    "last": "Vela",
+    "officialFull": "Filemon Vela"
+  },
+  "bio": {
+    "birthday": "1963-02-13",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/V/V000132.jpg",
+  "websiteUrl": "https://vela.house.gov",
+  "office": "307 Cannon House Office Building",
+  "phone": "202-225-9901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 34,
+      "url": "http://vela.house.gov",
+      "office": "437 Cannon House Office Building",
+      "phone": "202-225-9901",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 34,
+      "url": "http://vela.house.gov",
+      "office": "437 Cannon House Office Building",
+      "phone": "202-225-9901",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 34,
+      "url": "https://vela.house.gov",
+      "office": "437 Cannon House Office Building",
+      "phone": "202-225-9901",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 34,
+      "url": "https://vela.house.gov",
+      "office": "307 Cannon House Office Building",
+      "phone": "202-225-9901",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-03-31",
+      "state": "TX",
+      "party": "Democrat",
+      "district": 34,
+      "url": "https://vela.house.gov",
+      "office": "307 Cannon House Office Building",
+      "phone": "202-225-9901",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 443,
+    "votesWithParty": 437,
+    "votesAgainstParty": 6,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98.64559819413093,
+    "attendancePercent": 100,
+    "nominateDim1": -0.311,
+    "nominateDim2": 0.407,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/V000132",
+    "congressGov": "https://www.congress.gov/member/filemon-vela/V000132",
+    "govtrack": "https://www.govtrack.us/congress/members/412580"
+  }
+}

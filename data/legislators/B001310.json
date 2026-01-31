@@ -1,0 +1,64 @@
+{
+  "bioguideId": "B001310",
+  "ids": {
+    "govtrack": 412839,
+    "opensecrets": "N00041731",
+    "votesmart": 148564,
+    "fec": [
+      "S8IN00171"
+    ],
+    "icpsr": 41900,
+    "wikipedia": "Mike Braun",
+    "ballotpedia": "Mike Braun"
+  },
+  "name": {
+    "first": "Mike",
+    "last": "Braun",
+    "officialFull": "Mike Braun"
+  },
+  "bio": {
+    "birthday": "1954-03-24",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001310.jpg",
+  "websiteUrl": "https://www.braun.senate.gov",
+  "contactForm": "https://www.braun.senate.gov/contact-mike",
+  "office": "404 Russell Senate Office Building",
+  "phone": "202-224-4814",
+  "terms": [
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "IN",
+      "party": "Republican",
+      "class": 1,
+      "stateRank": "junior",
+      "url": "https://www.braun.senate.gov",
+      "office": "404 Russell Senate Office Building",
+      "phone": "202-224-4814",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 579,
+    "votesWithParty": 530,
+    "votesAgainstParty": 49,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.53713298791018,
+    "attendancePercent": 100,
+    "nominateDim1": 0.8,
+    "nominateDim2": 0.6,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001310",
+    "congressGov": "https://www.congress.gov/member/mike-braun/B001310",
+    "govtrack": "https://www.govtrack.us/congress/members/412839"
+  }
+}

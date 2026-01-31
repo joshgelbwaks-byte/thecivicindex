@@ -1,0 +1,62 @@
+{
+  "bioguideId": "M001221",
+  "ids": {
+    "govtrack": 456925,
+    "opensecrets": "N00049147",
+    "votesmart": 69202,
+    "fec": [
+      "H2NY19127"
+    ],
+    "wikipedia": "Marc Molinaro",
+    "ballotpedia": "Marcus Molinaro"
+  },
+  "name": {
+    "first": "Marcus",
+    "middle": "J.",
+    "last": "Molinaro",
+    "officialFull": "Marcus J. Molinaro"
+  },
+  "bio": {
+    "birthday": "1975-10-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/M/M001221.jpg",
+  "websiteUrl": "https://molinaro.house.gov",
+  "office": "1207 Longworth House Office Building",
+  "phone": "202-225-5441",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2025-01-03",
+      "state": "NY",
+      "party": "Republican",
+      "district": 19,
+      "url": "https://molinaro.house.gov",
+      "office": "1207 Longworth House Office Building",
+      "phone": "202-225-5441",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 1080,
+    "votesWithParty": 1009,
+    "votesAgainstParty": 71,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 93.42592592592592,
+    "attendancePercent": 100,
+    "nominateDim1": 0.25,
+    "nominateDim2": 0.104,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/M001221",
+    "congressGov": "https://www.congress.gov/member/marcus-molinaro/M001221",
+    "govtrack": "https://www.govtrack.us/congress/members/456925"
+  }
+}

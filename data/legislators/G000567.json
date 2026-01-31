@@ -1,0 +1,67 @@
+{
+  "bioguideId": "G000567",
+  "ids": {
+    "thomas": "01990",
+    "govtrack": 412401,
+    "opensecrets": "N00031297",
+    "votesmart": 119213,
+    "fec": [
+      "H0AR02107"
+    ],
+    "cspan": 1024660,
+    "icpsr": 21107,
+    "wikipedia": "Tim Griffin",
+    "ballotpedia": "Tim Griffin"
+  },
+  "name": {
+    "first": "Tim",
+    "last": "Griffin",
+    "officialFull": "Tim Griffin"
+  },
+  "bio": {
+    "birthday": "1968-08-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/G/G000567.jpg",
+  "websiteUrl": "http://griffin.house.gov",
+  "contactForm": "https://timgriffinforms.house.gov/forms/writeyourrep/",
+  "office": "1232 Longworth House Office Building",
+  "phone": "202-225-2506",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "AR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://griffin.house.gov/",
+      "office": "1232 Longworth House Office Building",
+      "phone": "202-225-2506",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "AR",
+      "party": "Republican",
+      "district": 2,
+      "url": "http://griffin.house.gov",
+      "office": "1232 Longworth House Office Building",
+      "phone": "202-225-2506",
+      "congress": 113
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": null,
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/G000567",
+    "congressGov": "https://www.congress.gov/member/tim-griffin/G000567",
+    "govtrack": "https://www.govtrack.us/congress/members/412401"
+  }
+}

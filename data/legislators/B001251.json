@@ -1,0 +1,166 @@
+{
+  "bioguideId": "B001251",
+  "ids": {
+    "thomas": "01761",
+    "govtrack": 400616,
+    "opensecrets": "N00027035",
+    "votesmart": 41077,
+    "fec": [
+      "H4NC01046"
+    ],
+    "cspan": 1013540,
+    "icpsr": 20340,
+    "wikipedia": "G. K. Butterfield",
+    "ballotpedia": "G.K. Butterfield"
+  },
+  "name": {
+    "first": "George",
+    "middle": "Kenneth",
+    "last": "Butterfield",
+    "suffix": "Jr.",
+    "nickname": "G.K.",
+    "officialFull": "G. K. Butterfield"
+  },
+  "bio": {
+    "birthday": "1947-04-27",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B001251.jpg",
+  "websiteUrl": "https://butterfield.house.gov",
+  "office": "2080 Rayburn House Office Building",
+  "phone": "202-225-3101",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2004-07-21",
+      "end": "2005-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/butterfield/",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "congress": 109
+    },
+    {
+      "type": "rep",
+      "start": "2007-01-04",
+      "end": "2009-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/butterfield",
+      "congress": 110
+    },
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/butterfield",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://www.house.gov/butterfield",
+      "office": "2305 Rayburn House Office Building",
+      "phone": "202-225-3101",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://butterfield.house.gov",
+      "office": "2305 Rayburn House Office Building",
+      "phone": "202-225-3101",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "http://butterfield.house.gov",
+      "office": "2305 Rayburn House Office Building",
+      "phone": "202-225-3101",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://butterfield.house.gov",
+      "office": "2080 Rayburn House Office Building",
+      "phone": "202-225-3101",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://butterfield.house.gov",
+      "office": "2080 Rayburn House Office Building",
+      "phone": "202-225-3101",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2022-12-30",
+      "state": "NC",
+      "party": "Democrat",
+      "district": 1,
+      "url": "https://butterfield.house.gov",
+      "office": "2080 Rayburn House Office Building",
+      "phone": "202-225-3101",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 827,
+    "votesWithParty": 822,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 99.39540507859735,
+    "attendancePercent": 100,
+    "nominateDim1": -0.404,
+    "nominateDim2": 0.184,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B001251",
+    "congressGov": "https://www.congress.gov/member/george-butterfield/B001251",
+    "govtrack": "https://www.govtrack.us/congress/members/400616"
+  }
+}

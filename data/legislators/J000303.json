@@ -1,0 +1,60 @@
+{
+  "bioguideId": "J000303",
+  "ids": {
+    "govtrack": 412752,
+    "opensecrets": "N00042648",
+    "votesmart": 75766,
+    "fec": [
+      "H8MI13243"
+    ],
+    "wikipedia": "Brenda Jones (politician)",
+    "ballotpedia": "Brenda Jones (Michigan)"
+  },
+  "name": {
+    "first": "Brenda",
+    "middle": "B.",
+    "last": "Jones",
+    "officialFull": "Brenda Jones"
+  },
+  "bio": {
+    "birthday": "1959-10-24",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000303.jpg",
+  "office": "2426 Rayburn House Office Building",
+  "phone": "202-225-5126",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2018-11-29",
+      "end": "2019-01-03",
+      "state": "MI",
+      "party": "Democrat",
+      "district": 13,
+      "office": "2426 Rayburn House Office Building",
+      "phone": "202-225-5126",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 33,
+    "votesWithParty": 33,
+    "votesAgainstParty": 0,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 100,
+    "attendancePercent": 100,
+    "nominateDim1": -0.565,
+    "nominateDim2": 0.449,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000303",
+    "congressGov": "https://www.congress.gov/member/brenda-jones/J000303",
+    "govtrack": "https://www.govtrack.us/congress/members/412752"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "bioguideId": "B000944",
+  "ids": {
+    "thomas": "00136",
+    "govtrack": 400050,
+    "opensecrets": "N00003535",
+    "votesmart": 27018,
+    "fec": [
+      "H2OH13033",
+      "S6OH00163"
+    ],
+    "cspan": 5051,
+    "icpsr": 29389,
+    "wikipedia": "Sherrod Brown",
+    "ballotpedia": "Sherrod Brown"
+  },
+  "name": {
+    "first": "Sherrod",
+    "last": "Brown",
+    "officialFull": "Sherrod Brown"
+  },
+  "bio": {
+    "birthday": "1952-11-09",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/B/B000944.jpg",
+  "websiteUrl": "https://www.brown.senate.gov",
+  "contactForm": "https://www.brown.senate.gov/contact/",
+  "office": "503 Hart Senate Office Building",
+  "phone": "202-224-2315",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "1993-01-05",
+      "end": "1995-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 103
+    },
+    {
+      "type": "rep",
+      "start": "1995-01-04",
+      "end": "1997-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 104
+    },
+    {
+      "type": "rep",
+      "start": "1997-01-07",
+      "end": "1999-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 105
+    },
+    {
+      "type": "rep",
+      "start": "1999-01-06",
+      "end": "2001-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 106
+    },
+    {
+      "type": "rep",
+      "start": "2001-01-03",
+      "end": "2003-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "congress": 107
+    },
+    {
+      "type": "rep",
+      "start": "2003-01-07",
+      "end": "2005-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "url": "http://www.house.gov/sherrodbrown",
+      "congress": 108
+    },
+    {
+      "type": "rep",
+      "start": "2005-01-04",
+      "end": "2007-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "district": 13,
+      "url": "http://www.house.gov/sherrodbrown",
+      "congress": 109
+    },
+    {
+      "type": "sen",
+      "start": "2007-01-04",
+      "end": "2013-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "class": 1,
+      "url": "http://brown.senate.gov/",
+      "office": "713 Hart Senate Office Building",
+      "phone": "202-224-2315",
+      "congress": 110
+    },
+    {
+      "type": "sen",
+      "start": "2013-01-03",
+      "end": "2019-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.brown.senate.gov",
+      "office": "713 Hart Senate Office Building",
+      "phone": "202-224-2315",
+      "congress": 113
+    },
+    {
+      "type": "sen",
+      "start": "2019-01-03",
+      "end": "2025-01-03",
+      "state": "OH",
+      "party": "Democrat",
+      "class": 1,
+      "stateRank": "senior",
+      "url": "https://www.brown.senate.gov",
+      "office": "503 Hart Senate Office Building",
+      "phone": "202-224-2315",
+      "congress": 116
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 649,
+    "votesWithParty": 626,
+    "votesAgainstParty": 23,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 96.45608628659477,
+    "attendancePercent": 100,
+    "nominateDim1": -0.425,
+    "nominateDim2": -0.097,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/B000944",
+    "congressGov": "https://www.congress.gov/member/sherrod-brown/B000944",
+    "govtrack": "https://www.govtrack.us/congress/members/400050"
+  }
+}

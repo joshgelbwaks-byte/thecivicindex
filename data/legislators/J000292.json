@@ -1,0 +1,136 @@
+{
+  "bioguideId": "J000292",
+  "ids": {
+    "thomas": "02046",
+    "govtrack": 412460,
+    "opensecrets": "N00032088",
+    "votesmart": 120649,
+    "fec": [
+      "H0OH06189"
+    ],
+    "cspan": 623472,
+    "icpsr": 21162,
+    "wikipedia": "Bill Johnson (Ohio politician)",
+    "ballotpedia": "Bill Johnson (Ohio)"
+  },
+  "name": {
+    "first": "Bill",
+    "last": "Johnson",
+    "officialFull": "Bill Johnson"
+  },
+  "bio": {
+    "birthday": "1954-11-10",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/J/J000292.jpg",
+  "websiteUrl": "https://billjohnson.house.gov",
+  "office": "2082 Rayburn House Office Building",
+  "phone": "202-225-5705",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://billjohnson.house.gov/",
+      "office": "317 Cannon House Office Building",
+      "phone": "202-225-5705",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://billjohnson.house.gov",
+      "office": "1710 Longworth House Office Building",
+      "phone": "202-225-5705",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "http://billjohnson.house.gov",
+      "office": "1710 Longworth House Office Building",
+      "phone": "202-225-5705",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://billjohnson.house.gov",
+      "office": "1710 Longworth House Office Building",
+      "phone": "202-225-5705",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://billjohnson.house.gov",
+      "office": "2336 Rayburn House Office Building",
+      "phone": "202-225-5705",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://billjohnson.house.gov",
+      "office": "2336 Rayburn House Office Building",
+      "phone": "202-225-5705",
+      "congress": 117
+    },
+    {
+      "type": "rep",
+      "start": "2023-01-03",
+      "end": "2024-01-21",
+      "state": "OH",
+      "party": "Republican",
+      "district": 6,
+      "url": "https://billjohnson.house.gov",
+      "office": "2082 Rayburn House Office Building",
+      "phone": "202-225-5705",
+      "congress": 118
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 659,
+    "votesWithParty": 623,
+    "votesAgainstParty": 36,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.53717754172989,
+    "attendancePercent": 100,
+    "nominateDim1": 0.436,
+    "nominateDim2": 0.235,
+    "congressNumber": 118
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/J000292",
+    "congressGov": "https://www.congress.gov/member/bill-johnson/J000292",
+    "govtrack": "https://www.govtrack.us/congress/members/412460"
+  }
+}

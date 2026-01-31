@@ -1,0 +1,125 @@
+{
+  "bioguideId": "P000601",
+  "ids": {
+    "thomas": "02035",
+    "govtrack": 412443,
+    "opensecrets": "N00031958",
+    "votesmart": 69521,
+    "fec": [
+      "H0MS04120"
+    ],
+    "cspan": 61886,
+    "icpsr": 21148,
+    "wikipedia": "Steven Palazzo",
+    "ballotpedia": "Steven Palazzo"
+  },
+  "name": {
+    "first": "Steven",
+    "middle": "M.",
+    "last": "Palazzo",
+    "officialFull": "Steven M. Palazzo"
+  },
+  "bio": {
+    "birthday": "1970-02-21",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000601.jpg",
+  "websiteUrl": "https://palazzo.house.gov",
+  "office": "2349 Rayburn House Office Building",
+  "phone": "202-225-5772",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://palazzo.house.gov/",
+      "office": "331 Cannon House Office Building",
+      "phone": "202-225-5772",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://palazzo.house.gov",
+      "office": "331 Cannon House Office Building",
+      "phone": "202-225-5772",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "url": "http://palazzo.house.gov",
+      "office": "331 Cannon House Office Building",
+      "phone": "202-225-5772",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://palazzo.house.gov",
+      "office": "2349 Rayburn House Office Building",
+      "phone": "202-225-5772",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://palazzo.house.gov",
+      "office": "2349 Rayburn House Office Building",
+      "phone": "202-225-5772",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "MS",
+      "party": "Republican",
+      "district": 4,
+      "url": "https://palazzo.house.gov",
+      "office": "2349 Rayburn House Office Building",
+      "phone": "202-225-5772",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 819,
+    "votesWithParty": 773,
+    "votesAgainstParty": 46,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.38339438339437,
+    "attendancePercent": 100,
+    "nominateDim1": 0.535,
+    "nominateDim2": 0.45,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000601",
+    "congressGov": "https://www.congress.gov/member/steven-palazzo/P000601",
+    "govtrack": "https://www.govtrack.us/congress/members/412443"
+  }
+}

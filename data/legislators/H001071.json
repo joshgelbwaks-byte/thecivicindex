@@ -1,0 +1,101 @@
+{
+  "bioguideId": "H001071",
+  "ids": {
+    "thomas": "02237",
+    "govtrack": 412623,
+    "opensecrets": "N00032243",
+    "votesmart": 122246,
+    "fec": [
+      "H0GA07125"
+    ],
+    "cspan": 94974,
+    "icpsr": 21514,
+    "wikipedia": "Jody Hice",
+    "ballotpedia": "Jody Hice"
+  },
+  "name": {
+    "first": "Jody",
+    "middle": "B.",
+    "last": "Hice",
+    "officialFull": "Jody B. Hice"
+  },
+  "bio": {
+    "birthday": "1960-04-22",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/H/H001071.jpg",
+  "websiteUrl": "https://hice.house.gov",
+  "office": "404 Cannon House Office Building",
+  "phone": "202-225-4101",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://hice.house.gov",
+      "office": "1516 Longworth House Office Building",
+      "phone": "202-225-4101",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://hice.house.gov",
+      "office": "324 Cannon House Office Building",
+      "phone": "202-225-4101",
+      "congress": 115
+    },
+    {
+      "type": "rep",
+      "start": "2019-01-03",
+      "end": "2021-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://hice.house.gov",
+      "office": "409 Cannon House Office Building",
+      "phone": "202-225-4101",
+      "congress": 116
+    },
+    {
+      "type": "rep",
+      "start": "2021-01-03",
+      "end": "2023-01-03",
+      "state": "GA",
+      "party": "Republican",
+      "district": 10,
+      "url": "https://hice.house.gov",
+      "office": "404 Cannon House Office Building",
+      "phone": "202-225-4101",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 786,
+    "votesWithParty": 722,
+    "votesAgainstParty": 64,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 91.85750636132316,
+    "attendancePercent": 100,
+    "nominateDim1": 0.797,
+    "nominateDim2": -0.242,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/H001071",
+    "congressGov": "https://www.congress.gov/member/jody-hice/H001071",
+    "govtrack": "https://www.govtrack.us/congress/members/412623"
+  }
+}

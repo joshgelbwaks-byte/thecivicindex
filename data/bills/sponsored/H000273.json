@@ -1,0 +1,90 @@
+[
+  {
+    "billId": "sres569-119",
+    "title": "A resolution expressing support for declaring 2026 the \"Year of Math\" in the United States.",
+    "introducedDate": "2025-12-18",
+    "latestAction": "Referred to the Committee on Commerce, Science, and Transportation. (text: CR S8924-8925)",
+    "latestActionDate": "2025-12-18",
+    "congress": 119,
+    "type": "sres",
+    "number": 569,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/569"
+  },
+  {
+    "billId": "s3576-119",
+    "title": "PREPARE Act of 2025",
+    "introducedDate": "2025-12-18",
+    "latestAction": "Read twice and referred to the Committee on the Judiciary.",
+    "latestActionDate": "2025-12-18",
+    "congress": 119,
+    "type": "s",
+    "number": 3576,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3576"
+  },
+  {
+    "billId": "s3341-119",
+    "title": "Investing in All of America Act of 2025",
+    "introducedDate": "2025-12-03",
+    "latestAction": "Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+    "latestActionDate": "2025-12-03",
+    "congress": 119,
+    "type": "s",
+    "number": 3341,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3341"
+  },
+  {
+    "billId": "s3323-119",
+    "title": "Family Vaccine Protection Act",
+    "introducedDate": "2025-12-03",
+    "latestAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+    "latestActionDate": "2025-12-03",
+    "congress": 119,
+    "type": "s",
+    "number": 3323,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3323"
+  },
+  {
+    "billId": "s3247-119",
+    "title": "Dark and Quiet Skies Act of 2025",
+    "introducedDate": "2025-11-20",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2025-11-20",
+    "congress": 119,
+    "type": "s",
+    "number": 3247,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3247"
+  },
+  {
+    "billId": "s3042-119",
+    "title": "Justice for America’s Veterans and Survivors Act of 2025",
+    "introducedDate": "2025-10-23",
+    "latestAction": "Read twice and referred to the Committee on Veterans' Affairs.",
+    "latestActionDate": "2025-10-23",
+    "congress": 119,
+    "type": "s",
+    "number": 3042,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3042"
+  },
+  {
+    "billId": "s2888-119",
+    "title": "SPACEPORT Act",
+    "introducedDate": "2025-09-18",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "latestActionDate": "2025-09-18",
+    "congress": 119,
+    "type": "s",
+    "number": 2888,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2888"
+  },
+  {
+    "billId": "s2832-119",
+    "title": "Native American Entrepreneurial and Opportunity Act of 2025",
+    "introducedDate": "2025-09-17",
+    "latestAction": "Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+    "latestActionDate": "2025-09-17",
+    "congress": 119,
+    "type": "s",
+    "number": 2832,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2832"
+  }
+]

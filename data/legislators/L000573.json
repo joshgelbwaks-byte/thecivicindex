@@ -1,0 +1,101 @@
+{
+  "bioguideId": "L000573",
+  "ids": {
+    "thomas": "02011",
+    "govtrack": 412419,
+    "opensecrets": "N00031377",
+    "votesmart": 57391,
+    "fec": [
+      "H0ID01253"
+    ],
+    "cspan": 94987,
+    "icpsr": 21125,
+    "wikipedia": "Raúl Labrador",
+    "ballotpedia": "Raul Labrador"
+  },
+  "name": {
+    "first": "Raúl",
+    "middle": "R.",
+    "last": "Labrador",
+    "officialFull": "Raúl R. Labrador"
+  },
+  "bio": {
+    "birthday": "1967-12-08",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/L/L000573.jpg",
+  "websiteUrl": "https://labrador.house.gov",
+  "office": "1523 Longworth House Office Building",
+  "phone": "202-225-6611",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "ID",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://labrador.house.gov/",
+      "office": "1523 Longworth House Office Building",
+      "phone": "202-225-6611",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "ID",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://labrador.house.gov",
+      "office": "1523 Longworth House Office Building",
+      "phone": "202-225-6611",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "ID",
+      "party": "Republican",
+      "district": 1,
+      "url": "http://labrador.house.gov",
+      "office": "1523 Longworth House Office Building",
+      "phone": "202-225-6611",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "ID",
+      "party": "Republican",
+      "district": 1,
+      "url": "https://labrador.house.gov",
+      "office": "1523 Longworth House Office Building",
+      "phone": "202-225-6611",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 818,
+    "votesWithParty": 772,
+    "votesAgainstParty": 46,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.37652811735941,
+    "attendancePercent": 100,
+    "nominateDim1": 0.735,
+    "nominateDim2": -0.571,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/L000573",
+    "congressGov": "https://www.congress.gov/member/raúl-labrador/L000573",
+    "govtrack": "https://www.govtrack.us/congress/members/412419"
+  }
+}

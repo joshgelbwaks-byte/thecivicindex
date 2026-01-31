@@ -1,0 +1,110 @@
+{
+  "bioguideId": "P000594",
+  "ids": {
+    "thomas": "01930",
+    "govtrack": 412303,
+    "opensecrets": "N00029391",
+    "votesmart": 3833,
+    "fec": [
+      "H8MN03077"
+    ],
+    "cspan": 1030000,
+    "icpsr": 20924,
+    "wikipedia": "Erik Paulsen",
+    "ballotpedia": "Erik Paulsen"
+  },
+  "name": {
+    "first": "Erik",
+    "last": "Paulsen",
+    "officialFull": "Erik Paulsen"
+  },
+  "bio": {
+    "birthday": "1965-05-14",
+    "gender": "M"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/P/P000594.jpg",
+  "websiteUrl": "https://paulsen.house.gov",
+  "office": "127 Cannon House Office Building",
+  "phone": "202-225-2871",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2009-01-06",
+      "end": "2011-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://paulsen.house.gov",
+      "congress": 111
+    },
+    {
+      "type": "rep",
+      "start": "2011-01-05",
+      "end": "2013-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://paulsen.house.gov",
+      "office": "127 Cannon House Office Building",
+      "phone": "202-225-2871",
+      "congress": 112
+    },
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://paulsen.house.gov",
+      "office": "127 Cannon House Office Building",
+      "phone": "202-225-2871",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 3,
+      "url": "http://paulsen.house.gov",
+      "office": "127 Cannon House Office Building",
+      "phone": "202-225-2871",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "MN",
+      "party": "Republican",
+      "district": 3,
+      "url": "https://paulsen.house.gov",
+      "office": "127 Cannon House Office Building",
+      "phone": "202-225-2871",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 951,
+    "votesWithParty": 859,
+    "votesAgainstParty": 92,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 90.32597266035752,
+    "attendancePercent": 100,
+    "nominateDim1": 0.402,
+    "nominateDim2": -0.191,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/P000594",
+    "congressGov": "https://www.congress.gov/member/erik-paulsen/P000594",
+    "govtrack": "https://www.govtrack.us/congress/members/412303"
+  }
+}

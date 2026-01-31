@@ -1,0 +1,79 @@
+[
+  {
+    "billId": "s3385-119",
+    "title": "Lower Health Care Costs Act",
+    "introducedDate": "2025-12-08",
+    "latestAction": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 51 - 48. Record Vote Number: 644. (CR S8654-8655)",
+    "latestActionDate": "2025-12-11",
+    "congress": 119,
+    "type": "s",
+    "number": 3385,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3385"
+  },
+  {
+    "billId": "sres533-119",
+    "title": "A resolution condemning white supremacy, hate, and antisemitism, and efforts to give a platform to these dangerous ideologies.",
+    "introducedDate": "2025-12-08",
+    "latestAction": "Referred to the Committee on the Judiciary. (Sponsor introductory remarks on measure: CR S8531-8532; text: CR S8531)",
+    "latestActionDate": "2025-12-08",
+    "congress": 119,
+    "type": "sres",
+    "number": 533,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/533"
+  },
+  {
+    "billId": "s2925-119",
+    "title": "MIND Act of 2025",
+    "introducedDate": "2025-09-29",
+    "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (text: CR S6834-3836)",
+    "latestActionDate": "2025-09-29",
+    "congress": 119,
+    "type": "s",
+    "number": 2925,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2925"
+  },
+  {
+    "billId": "sres402-119",
+    "title": "A resolution recognizing Lloyd Ashburn Williams's unparalleled dedication to fostering economic empowerment, cultural pride, and social equity in Harlem.",
+    "introducedDate": "2025-09-18",
+    "latestAction": "Referred to the Committee on the Judiciary. (text: CR S6736)",
+    "latestActionDate": "2025-09-18",
+    "congress": 119,
+    "type": "sres",
+    "number": 402,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/402"
+  },
+  {
+    "billId": "sres368-119",
+    "title": "A resolution commemorating the continuation of the semicentennial of hip hop and designating August 11, 2025, as \"Hip Hop Celebration Day\", designating August 2025 as \"Hip Hop Recognition Month\", and designating November 2025 as \"Hip Hop History Month\".",
+    "introducedDate": "2025-08-02",
+    "latestAction": "Referred to the Committee on the Judiciary. (text: CR S5515-5516)",
+    "latestActionDate": "2025-08-02",
+    "congress": 119,
+    "type": "sres",
+    "number": 368,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/368"
+  },
+  {
+    "billId": "s2681-119",
+    "title": "Lowering Electric Bills Act",
+    "introducedDate": "2025-08-02",
+    "latestAction": "Read twice and referred to the Committee on Finance. (text: CR S5515)",
+    "latestActionDate": "2025-08-02",
+    "congress": 119,
+    "type": "s",
+    "number": 2681,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2681"
+  },
+  {
+    "billId": "s2556-119",
+    "title": "Protecting Health Care and Lowering Costs Act",
+    "introducedDate": "2025-07-30",
+    "latestAction": "Read twice and referred to the Committee on Finance. (text: CR S4908)",
+    "latestActionDate": "2025-07-30",
+    "congress": 119,
+    "type": "s",
+    "number": 2556,
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2556"
+  }
+]

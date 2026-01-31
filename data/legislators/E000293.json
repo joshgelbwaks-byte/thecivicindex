@@ -1,0 +1,89 @@
+{
+  "bioguideId": "E000293",
+  "ids": {
+    "thomas": "02114",
+    "govtrack": 412524,
+    "opensecrets": "N00033217",
+    "votesmart": 72826,
+    "fec": [
+      "H2CT05131"
+    ],
+    "cspan": 1020906,
+    "icpsr": 21316,
+    "wikipedia": "Elizabeth Esty",
+    "ballotpedia": "Elizabeth Esty"
+  },
+  "name": {
+    "first": "Elizabeth",
+    "middle": "H.",
+    "last": "Esty",
+    "officialFull": "Elizabeth H. Esty"
+  },
+  "bio": {
+    "birthday": "1959-08-25",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/E/E000293.jpg",
+  "websiteUrl": "https://esty.house.gov",
+  "office": "221 Cannon House Office Building",
+  "phone": "202-225-4476",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2013-01-03",
+      "end": "2015-01-03",
+      "state": "CT",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://esty.house.gov",
+      "office": "509 Cannon House Office Building",
+      "phone": "202-225-4476",
+      "congress": 113
+    },
+    {
+      "type": "rep",
+      "start": "2015-01-06",
+      "end": "2017-01-03",
+      "state": "CT",
+      "party": "Democrat",
+      "district": 5,
+      "url": "http://esty.house.gov",
+      "office": "405 Cannon House Office Building",
+      "phone": "202-225-4476",
+      "congress": 114
+    },
+    {
+      "type": "rep",
+      "start": "2017-01-03",
+      "end": "2019-01-03",
+      "state": "CT",
+      "party": "Democrat",
+      "district": 5,
+      "url": "https://esty.house.gov",
+      "office": "221 Cannon House Office Building",
+      "phone": "202-225-4476",
+      "congress": 115
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 954,
+    "votesWithParty": 906,
+    "votesAgainstParty": 48,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 94.9685534591195,
+    "attendancePercent": 100,
+    "nominateDim1": -0.315,
+    "nominateDim2": -0.078,
+    "congressNumber": 115
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/E000293",
+    "congressGov": "https://www.congress.gov/member/elizabeth-esty/E000293",
+    "govtrack": "https://www.govtrack.us/congress/members/412524"
+  }
+}

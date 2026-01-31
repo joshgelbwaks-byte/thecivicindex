@@ -1,0 +1,59 @@
+{
+  "bioguideId": "F000473",
+  "ids": {
+    "govtrack": 456867,
+    "opensecrets": "N00048049",
+    "votesmart": 200995,
+    "fec": [
+      "H2TX34113"
+    ],
+    "wikipedia": "Mayra Flores",
+    "ballotpedia": "Mayra Flores"
+  },
+  "name": {
+    "first": "Mayra",
+    "last": "Flores",
+    "officialFull": "Mayra Flores"
+  },
+  "bio": {
+    "birthday": "1986-01-01",
+    "gender": "F"
+  },
+  "photoUrl": "https://bioguide.congress.gov/bioguide/photo/F/F000473.jpg",
+  "office": "307 Cannon House Office Building",
+  "phone": "202-225-9901",
+  "terms": [
+    {
+      "type": "rep",
+      "start": "2022-06-21",
+      "end": "2023-01-03",
+      "state": "TX",
+      "party": "Republican",
+      "district": 34,
+      "office": "307 Cannon House Office Building",
+      "phone": "202-225-9901",
+      "congress": 117
+    }
+  ],
+  "committees": [],
+  "leadershipRoles": [],
+  "votingSummary": {
+    "totalVotes": 250,
+    "votesWithParty": 245,
+    "votesAgainstParty": 5,
+    "missedVotes": 0,
+    "partyLoyaltyPercent": 98,
+    "attendancePercent": 100,
+    "nominateDim1": 0.336,
+    "nominateDim2": 0.623,
+    "congressNumber": 117
+  },
+  "sponsoredBills": [],
+  "cosponsoredBills": [],
+  "keyVotes": [],
+  "sources": {
+    "bioguide": "https://bioguide.congress.gov/search/bio/F000473",
+    "congressGov": "https://www.congress.gov/member/mayra-flores/F000473",
+    "govtrack": "https://www.govtrack.us/congress/members/456867"
+  }
+}
